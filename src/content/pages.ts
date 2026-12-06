@@ -27,11 +27,11 @@ export interface HomeContent {
 
 export const HOME: Localized<HomeContent> = {
   en: {
-    title: "Airport Transfers in Agadir & Marrakech | Atlas Bay Transfers",
+    title: "Morocco Airport Transfers: Agadir, Marrakech & more | Atlas Bay",
     description:
-      "Private airport transfers in Morocco: Agadir (AGA) to your hotel or Taghazout, Marrakech (RAK) to your hotel or riad. Clear meeting points, per-vehicle prices.",
-    h1: "Private airport transfers in Agadir and Marrakech",
-    lead: "Pick your airport, see how the pickup works on your exact route, then book with a licensed local partner.",
+      "Private transfers to and from Agadir, Marrakech, Casablanca, Rabat-Salé, Fes and Tangier airports: hotels, riads, surf towns. Clear pickup, per-vehicle prices.",
+    h1: "Private airport transfers in Morocco",
+    lead: "Pick your airport and direction, see how the pickup works on your exact route, then book with a licensed local partner.",
     citiesTitle: "Choose your airport",
     agadirBlurb:
       "Al Massira Airport (AGA), about 25 km from the city. Transfers to Agadir hotels and to the surf coast at Taghazout.",
@@ -60,11 +60,11 @@ export const HOME: Localized<HomeContent> = {
     ],
   },
   fr: {
-    title: "Transferts aéroport à Agadir et Marrakech | Atlas Bay Transfers",
+    title: "Transferts aéroport au Maroc : Agadir, Marrakech… | Atlas Bay",
     description:
-      "Transferts aéroport privés au Maroc : Agadir (AGA) vers votre hôtel ou Taghazout, Marrakech (RAK) vers votre hôtel ou riad. Rendez-vous clair, prix par véhicule.",
-    h1: "Transferts aéroport privés à Agadir et Marrakech",
-    lead: "Choisissez votre aéroport, découvrez comment se passe la prise en charge sur votre trajet, puis réservez auprès d'un partenaire local agréé.",
+      "Transferts privés depuis et vers les aéroports d'Agadir, Marrakech, Casablanca, Rabat-Salé, Fès et Tanger : hôtels, riads, spots de surf. Prix par véhicule.",
+    h1: "Transferts aéroport privés au Maroc",
+    lead: "Choisissez votre aéroport et votre sens de trajet, découvrez comment se passe la prise en charge, puis réservez auprès d'un partenaire local agréé.",
     citiesTitle: "Choisissez votre aéroport",
     agadirBlurb:
       "Aéroport Al Massira (AGA), à environ 25 km de la ville. Transferts vers les hôtels d'Agadir et la côte surf de Taghazout.",

@@ -2,10 +2,58 @@ export const LOCALES = ["en", "fr"] as const;
 export type Locale = (typeof LOCALES)[number];
 export type Localized<T = string> = Record<Locale, T>;
 
-/** Where a piece of data comes from. Samples must never reach an indexable page. */
-export type DataStatus = "verified" | "sample";
+/* ─────────────────────────── Geography ─────────────────────────── */
 
-export type CityId = "agadir" | "marrakech";
+export type AirportCode = "AGA" | "RAK" | "CMN" | "RBA" | "FEZ" | "TNG";
+
+export interface Airport {
+  code: AirportCode;
+  icao: string;
+  /** Short city name used in titles: "Agadir", "Fès"/"Fes". */
+  city: Localized;
+  /** Full airport name: "Agadir Al Massira Airport". */
+  name: Localized;
+  /** Sourced facts shown on the hub (pending facts are never shown). */
+  facts: Fact[];
+}
+
+/** Traits that switch on extra guidance in the route template. */
+export type DestinationTrait = "medina" | "surf" | "resort_city";
+
+export interface Destination {
+  /** Unique per airport, used in route IDs: `${airport}-${id}` / `${id}-${airport}`. */
+  id: string;
+  airport: AirportCode;
+  /** The airport's own city → the from-airport route is the airport hub. */
+  isAirportCity: boolean;
+  name: Localized;
+  /** Slug fragment ("taghazout", "fes"…). */
+  slug: Localized;
+  traits: DestinationTrait[];
+}
+
+/* ─────────────────────────── Routes ─────────────────────────── */
+
+export type Direction = "from_airport" | "to_airport";
+
+/** One direction of one trip. Pages, selectors, sitemap and offers all key on Route.id. */
+export interface Route {
+  id: string;
+  airport: AirportCode;
+  destinationId: string;
+  direction: Direction;
+  /** True for "airport → its own city": rendered as the airport hub. */
+  isHub: boolean;
+  slugs: Localized;
+  name: Localized;
+  shortName: Localized;
+  from: Localized;
+  to: Localized;
+  /** Route ID of the opposite direction (always exists for airport routes). */
+  reverseId: string;
+}
+
+/* ─────────────────────────── Partners & offers ─────────────────────────── */
 
 /**
  * A partner company that operates rides. Atlas Bay only refers travelers.
@@ -18,96 +66,36 @@ export interface Partner {
   name: string;
   /** Legal operator / licence details, only when confirmed in writing. */
   operator?: { legalName: string; licence?: string; country: string };
-  pricingModel: "per_vehicle" | "per_person";
-  currency: string;
-  supportsReturnTrip: boolean;
+  /** Operator booking terms (source for offer terms). */
   termsUrl?: string;
-  /** Partner's own support contact (shown only when confirmed). */
   supportContact?: { email?: string; phone?: string };
-  handoff: PartnerHandoff;
+  /** How the partner reads our tracking. */
+  tracking: {
+    /** Query parameter the partner reads as sub-ID / click reference. */
+    subIdParam: string;
+    /** Max sub-ID length the partner accepts (truncated safely). */
+    subIdMaxLength: number;
+    /** Allow-list of parameters we may add. Anything not listed is dropped. */
+    permittedParams: string[];
+    /** Optional fields the partner flow can pre-fill. Only these may be asked on our site. */
+    prefill?: { date?: string; passengers?: string; returnTrip?: string };
+  };
   source: string;
   verifiedOn: string | null;
 }
 
-export interface PartnerHandoff {
-  type: "deep_link";
-  /**
-   * Base URL including any attribution parameters the partner gave us (e.g. ?aid=123).
-   * Those existing parameters are always preserved.
-   */
-  baseUrl: string;
-  /** Query parameter the partner reads as sub-ID / click reference. */
-  subIdParam: string;
-  /** Max sub-ID length the partner accepts (truncated safely). */
-  subIdMaxLength: number;
-  /**
-   * Allow-list of parameters we may add. Anything not listed is dropped.
-   * `route` params come from Route.partnerRouteParams.
-   */
-  permittedParams: string[];
-  /** Optional fields the partner flow can pre-fill. Only these may be asked on our site. */
-  prefill?: { date?: string; passengers?: string; returnTrip?: string };
-}
-
-export interface Fare {
+export interface VehicleOption {
   vehicle: Localized;
   maxPassengers: number;
   maxSuitcases: number;
-  /** Confirmed starting price for the whole vehicle (or per person if pricingModel says so). */
-  fromPrice: number;
-  status: DataStatus;
-}
-
-/** A fact shown in the facts table. Pending facts are hidden from public pages. */
-export interface Fact {
-  label: Localized;
-  value: Localized;
-  status: "verified" | "estimate" | "pending";
-  sourceId?: string;
-}
-
-export interface Route {
-  id: string;
-  city: CityId;
-  airportCode: "AGA" | "RAK";
-  direction: "from_airport" | "to_airport" | "intercity";
-  /** Localized slugs, without slashes. */
-  slugs: Localized;
-  /** "hub" = this route is served by the city hub page (same search intent). */
-  landing: "own_page" | "hub";
-  name: Localized;
-  shortName: Localized;
-  from: Localized;
-  to: Localized;
-  /** Is a page generated at all? Unpublished routes exist only in data. */
-  published: boolean;
-  /**
-   * Partner coverage. null = no verified partner yet → honest unavailable state.
-   * The fixture partner is attached at runtime only when DEMO_FIXTURES=true.
-   */
-  partnerId: string | null;
-  /** Extra params for a route-specific deep link (must be in partner.permittedParams). */
-  partnerRouteParams?: Record<string, string>;
-  fares: Fare[];
-  /**
-   * Operator service terms, copied from the operator's own booking terms.
-   * Leave a field undefined until it is confirmed: the site then says
-   * "shown by the partner before you pay" instead of making a promise.
-   */
-  terms: ServiceTerms;
-  /** Where the terms come from (e.g. the operator's terms URL or a dated email) — required once any term is set. */
-  termsSource?: string;
-  facts: Fact[];
-  verifiedOn: string | null;
-  source: string;
-  /** Opposite-direction route, if any. */
-  returnRouteId?: string;
+  /** Confirmed starting price for this vehicle (only in "fixed_from" offers). */
+  fromPrice?: number;
 }
 
 export interface ServiceTerms {
   /** Exact meeting point, e.g. "Public arrivals hall, driver holds a name sign". */
   meetingPoint?: Localized;
-  /** Free waiting time after landing, e.g. "60 minutes after landing". */
+  /** Free waiting time after landing (or at the hotel for to-airport trips). */
   waitingTime?: Localized;
   /** What happens if the flight is late. */
   flightDelay?: Localized;
@@ -119,6 +107,44 @@ export interface ServiceTerms {
   extras?: Localized;
 }
 
+/**
+ * The commercial offer for ONE direction of ONE route.
+ * Each direction is stored and verified separately (AGA → Taghazout ≠ Taghazout → AGA).
+ * Only `status: "verified"` offers from a verified partner make a route bookable and indexable.
+ */
+export interface DirectionOffer {
+  routeId: string;
+  partnerId: string;
+  /** verified = checked by a person · unverified = entered, not yet checked · sample = demo fixture. */
+  status: "verified" | "unverified" | "sample";
+  /** Route-specific booking or quote link from the partner (may already contain their params). */
+  bookingUrl: string;
+  /** Partner referral / affiliate ID, added as `param=id` if the link does not already carry it. */
+  referral: { param: string; id: string };
+  /** fixed_from → confirmed starting fares · live_quote → the partner prices each trip live. */
+  priceMode: "fixed_from" | "live_quote";
+  pricingBasis: "per_vehicle" | "per_person";
+  currency: string;
+  /** Vehicle capacities (with fromPrice when priceMode is fixed_from). */
+  vehicles: VehicleOption[];
+  /** Operator terms for this direction; leave fields empty until confirmed. */
+  terms: ServiceTerms;
+  termsSource?: string;
+  verifiedOn: string | null;
+  /** Evidence: e.g. "Partner rate card PDF, 2027-01-12". */
+  source: string;
+}
+
+/* ─────────────────────────── Facts & sources ─────────────────────────── */
+
+/** A fact shown in the facts table. Pending facts are hidden from public pages. */
+export interface Fact {
+  label: Localized;
+  value: Localized;
+  status: "verified" | "estimate" | "pending";
+  sourceId?: string;
+}
+
 export interface Source {
   id: string;
   title: string;
@@ -126,4 +152,20 @@ export interface Source {
   publisher: string;
   /** Date a human actually opened and read the source. null = not yet checked. */
   checkedOn: string | null;
+}
+
+/* ─────────────────────────── Internal only ─────────────────────────── */
+
+/** Competitor price seen during research. INTERNAL: never rendered on public pages. */
+export interface CompetitorBenchmark {
+  routeId: string;
+  competitor: string;
+  url: string;
+  price: number;
+  currency: string;
+  basis: "per_vehicle" | "per_person" | "from_price" | "unknown";
+  vehicle?: string;
+  checkedOn: string;
+  reliability: "page" | "search_snippet" | "anecdotal";
+  notes?: string;
 }

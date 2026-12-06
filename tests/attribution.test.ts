@@ -28,54 +28,60 @@ describe("sub-ID", () => {
   });
 });
 
-describe("partner URL", () => {
+describe("partner URL for one route direction", () => {
   const partner: Partner = {
     ...FIXTURE_PARTNER,
     status: "verified",
-    handoff: {
-      type: "deep_link",
-      baseUrl: "https://partner.example/book?aid=ATLAS42&utm_source=partner-own",
+    tracking: {
       subIdParam: "sub_id",
       subIdMaxLength: 64,
-      permittedParams: ["sub_id", "pickup", "dropoff", "lang", "date", "pax"],
+      permittedParams: ["sub_id", "lang", "date", "pax"],
       prefill: { date: "date", passengers: "pax" },
     },
   };
+  const offer = {
+    bookingUrl: "https://partner.example/quote/agadir-airport/taghazout?utm_source=partner-own",
+    referral: { param: "aid", id: "ATLAS42" },
+  };
 
-  it("preserves the partner's existing attribution parameters", () => {
-    const url = buildPartnerUrl({ partner, routeParams: { pickup: "AGA" }, ctx, origin: "http://localhost:3000" });
+  it("uses the route-specific link, adds the referral ID and keeps the partner's own params", () => {
+    const url = buildPartnerUrl({ partner, offer, ctx, origin: "http://localhost:3000/" });
+    expect(url.origin + url.pathname).toBe("https://partner.example/quote/agadir-airport/taghazout");
     expect(url.searchParams.get("aid")).toBe("ATLAS42");
     expect(url.searchParams.get("utm_source")).toBe("partner-own");
-    expect(url.searchParams.get("pickup")).toBe("AGA");
     expect(url.searchParams.get("sub_id")).toBe("ab.fr.aga-taghazout.hero.abc123xyz0");
-    expect(url.origin).toBe("https://partner.example");
   });
 
-  it("never adds parameters outside the allow-list or overwrites the partner's own", () => {
+  it("never overwrites a referral ID already in the partner's link", () => {
     const url = buildPartnerUrl({
       partner,
-      routeParams: { pickup: "AGA", aid: "HIJACK", email: "someone@example.com" },
+      offer: { ...offer, bookingUrl: "https://partner.example/q?aid=THEIRS" },
       ctx,
-      origin: "http://localhost:3000",
+      origin: "x:/",
     });
-    expect(url.searchParams.get("aid")).toBe("ATLAS42");
-    expect(url.searchParams.has("email")).toBe(false);
+    expect(url.searchParams.get("aid")).toBe("THEIRS");
   });
 
   it("passes prefill fields only when valid and supported", () => {
-    const ok = buildPartnerUrl({ partner, routeParams: {}, ctx, origin: "x:", prefill: { date: "2027-03-14", passengers: "4" } });
+    const ok = buildPartnerUrl({ partner, offer, ctx, origin: "x:/", prefill: { date: "2027-03-14", passengers: "4" } });
     expect(ok.searchParams.get("date")).toBe("2027-03-14");
     expect(ok.searchParams.get("pax")).toBe("4");
-    const bad = buildPartnerUrl({ partner, routeParams: {}, ctx, origin: "x:", prefill: { date: "next friday", passengers: "999" } });
+    const bad = buildPartnerUrl({ partner, offer, ctx, origin: "x:/", prefill: { date: "next friday", passengers: "999" } });
     expect(bad.searchParams.has("date")).toBe(false);
     expect(bad.searchParams.has("pax")).toBe(false);
-    const unsupported = buildPartnerUrl({ partner: FIXTURE_PARTNER, routeParams: {}, ctx, origin: "http://localhost:3000", prefill: { date: "2027-03-14" } });
-    expect(unsupported.searchParams.has("date")).toBe(false);
+    const unsupported = buildPartnerUrl({ partner: FIXTURE_PARTNER, offer, ctx, origin: "x:/", prefill: { passengers: "4" } });
+    expect(unsupported.searchParams.has("pax")).toBe(false);
   });
 
-  it("resolves the fixture partner to the local demo page", () => {
-    const url = buildPartnerUrl({ partner: FIXTURE_PARTNER, routeParams: {}, ctx, origin: "http://localhost:3000" });
-    expect(url.pathname).toBe("/demo-partner/");
+  it("resolves relative demo links under a sub-path (GitHub Pages)", () => {
+    const url = buildPartnerUrl({
+      partner: FIXTURE_PARTNER,
+      offer: { bookingUrl: "demo-partner/?route=aga-taghazout", referral: { param: "aid", id: "ATLASBAY-DEMO" } },
+      ctx,
+      origin: "https://user.github.io/atlas-bay-transfers/",
+    });
+    expect(url.pathname).toBe("/atlas-bay-transfers/demo-partner/");
+    expect(url.searchParams.get("route")).toBe("aga-taghazout");
     expect(url.searchParams.get("aid")).toBe("ATLASBAY-DEMO");
   });
 });

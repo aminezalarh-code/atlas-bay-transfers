@@ -1,13 +1,11 @@
 import Link from "next/link";
 import type { Locale, Route, ServiceTerms } from "@/types";
-import type { BookingState } from "@/lib/booking";
-import type { Placement } from "@/lib/attribution";
+import type { BookingState, Bookable } from "@/lib/booking";
+import { buildPartnerUrl, type Placement } from "@/lib/attribution";
 import { pathFor } from "@/lib/pages";
 import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { BookingButton } from "@/components/BookingButton";
-
-type Bookable = Exclude<BookingState, { state: "unavailable" }>;
 
 interface Props {
   route: Route;
@@ -21,14 +19,24 @@ export function handoffHref(routeId: string, locale: Locale, placement: Placemen
   return `/go/${routeId}/?lang=${locale}&placement=${placement}`;
 }
 
-/** No-JavaScript fallback on static hosting: the partner's own link (keeps their attribution). */
-function staticFallbackHref(baseUrl: string): string {
-  return /^https?:\/\//.test(baseUrl) ? baseUrl : `${config.basePath}/${baseUrl}`;
+/**
+ * Static hosting only: href used when JavaScript is off — the route-specific partner link with
+ * referral ID and a sub-ID marked "nojs". With JavaScript, BookingButton builds a fresh sub-ID.
+ */
+function staticFallbackHref(booking: Bookable, routeId: string, locale: Locale, placement: Placement): string {
+  const placeholder = "https://static.invalid/";
+  const url = buildPartnerUrl({
+    partner: booking.partner,
+    offer: booking.offer,
+    ctx: { routeId, locale, placement, clickId: "nojs" },
+    origin: placeholder,
+  }).toString();
+  return url.startsWith(placeholder) ? `${config.basePath}/${url.slice(placeholder.length)}` : url;
 }
 
 /**
- * The tracked booking action. Label depends on the offer:
- * confirmed starting fare → "Check price and book"; live quote only → "See the price with our partner".
+ * The tracked booking action for ONE route direction. Label depends on the offer:
+ * confirmed starting fare → "Check price and book"; live quote → "See the price with our partner".
  */
 export function BookingCta({
   route,
@@ -38,12 +46,12 @@ export function BookingCta({
   placement,
 }: Omit<Props, "booking"> & { booking: Bookable }) {
   const ui = UI[locale].booking;
-  const { partner } = booking;
+  const { partner, offer } = booking;
   return (
     <BookingButton
-      href={config.staticExport ? staticFallbackHref(partner.handoff.baseUrl) : handoffHref(route.id, locale, placement)}
-      staticHandoff={config.staticExport ? { partner, routeParams: booking.routeParams } : undefined}
-      label={booking.offer === "live_quote" ? ui.ctaLiveQuote : ui.cta}
+      href={config.staticExport ? staticFallbackHref(booking, route.id, locale, placement) : handoffHref(route.id, locale, placement)}
+      staticHandoff={config.staticExport ? { partner, offer: { bookingUrl: offer.bookingUrl, referral: offer.referral } } : undefined}
+      label={offer.priceMode === "live_quote" ? ui.ctaLiveQuote : ui.cta}
       routeId={route.id}
       lang={locale}
       pageType={pageType}
@@ -64,7 +72,7 @@ const TERM_KEYS: (keyof ServiceTerms)[] = [
   "extras",
 ];
 
-/** Booking action + verified terms, or an honest unavailable state. Never a fake confirmation. */
+/** Booking action + verified offer for this direction, or an honest unavailable state. */
 export function BookingPanel({ route, booking, locale, pageType, placement }: Props) {
   const ui = UI[locale].booking;
 
@@ -82,12 +90,13 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
     );
   }
 
-  const { partner, fares } = booking;
+  const { partner, offer } = booking;
   const isDemo = booking.state === "demo";
-  const priceUnit = partner.pricingModel === "per_vehicle" ? ui.perVehicle : ui.perPerson;
+  const fixed = offer.priceMode === "fixed_from";
+  const priceUnit = offer.pricingBasis === "per_vehicle" ? ui.perVehicle : ui.perPerson;
   const fmt = new Intl.NumberFormat(locale === "en" ? "en-GB" : "fr-FR", {
     style: "currency",
-    currency: partner.currency,
+    currency: offer.currency,
     maximumFractionDigits: 0,
   });
   const termLabels: Record<keyof ServiceTerms, string> = {
@@ -99,7 +108,7 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
     returnBooking: ui.returnBooking,
     extras: ui.extras,
   };
-  const hasVerifiedTerms = TERM_KEYS.some((k) => route.terms[k]);
+  const hasVerifiedTerms = TERM_KEYS.some((k) => offer.terms[k]);
 
   return (
     <div className="rounded-2xl border border-sand-200 bg-white p-5 shadow-sm">
@@ -109,22 +118,22 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
         </p>
       )}
 
-      {fares.length > 0 && (
+      {offer.vehicles.length > 0 && (
         <ul className="mb-3 grid gap-2">
-          {fares.map((f) => (
-            <li key={f.vehicle.en} className="flex flex-wrap items-baseline justify-between gap-x-4 rounded-lg bg-sand-50 px-4 py-2">
+          {offer.vehicles.map((v) => (
+            <li key={v.vehicle.en} className="flex flex-wrap items-baseline justify-between gap-x-4 rounded-lg bg-sand-50 px-4 py-2">
               <span>
-                <span className="font-semibold">{f.vehicle[locale]}</span>
-                <span className="block text-sm text-ink-soft">{ui.upTo(f.maxPassengers, f.maxSuitcases)}</span>
+                <span className="font-semibold">{v.vehicle[locale]}</span>
+                <span className="block text-sm text-ink-soft">{ui.upTo(v.maxPassengers, v.maxSuitcases)}</span>
               </span>
-              <span className="text-right">
-                <span className="text-sm text-ink-soft">{ui.from} </span>
-                <span className="text-xl font-bold">{fmt.format(f.fromPrice)}</span>
-                <span className="block text-sm text-ink-soft">{priceUnit}</span>
-                {f.status === "sample" && (
-                  <span className="mt-1 block text-xs font-bold uppercase text-warn-700">{ui.sampleLabel}</span>
-                )}
-              </span>
+              {fixed && v.fromPrice !== undefined && (
+                <span className="text-right">
+                  <span className="text-sm text-ink-soft">{ui.from} </span>
+                  <span className="text-xl font-bold">{fmt.format(v.fromPrice)}</span>
+                  <span className="block text-sm text-ink-soft">{priceUnit}</span>
+                  {isDemo && <span className="mt-1 block text-xs font-bold uppercase text-warn-700">{ui.sampleLabel}</span>}
+                </span>
+              )}
             </li>
           ))}
         </ul>
@@ -138,7 +147,7 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
       <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-ink-soft">{ui.termsTitle}</h3>
       <dl className="mt-2 grid gap-x-4 gap-y-1 text-sm sm:grid-cols-[max-content_1fr]">
         {TERM_KEYS.map((key) => {
-          const value = route.terms[key]?.[locale];
+          const value = offer.terms[key]?.[locale];
           return (
             <div key={key} className="contents">
               <dt className="font-semibold">{termLabels[key]}</dt>

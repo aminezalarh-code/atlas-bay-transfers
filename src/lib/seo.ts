@@ -1,16 +1,23 @@
 import type { Metadata } from "next";
-import type { CityId, Locale } from "@/types";
+import type { AirportCode, Locale } from "@/types";
 import { LOCALES } from "@/types";
 import { config, origin, BRAND, type SiteConfig } from "@/lib/config";
 import { getPage, pagePath, type PageDef } from "@/lib/pages";
 import { isPageIndexable } from "@/lib/indexability";
-import { getRoute } from "@/data/routes";
+import { getRoute, hubRoute } from "@/data/routes";
+import { getAirport } from "@/data/airports";
 import { UI } from "@/content/ui";
 
-export const HUB_PAGE_BY_CITY: Record<CityId, string> = {
-  agadir: "route:aga-agadir",
-  marrakech: "route:rak-marrakech",
-};
+/** Page ID of an airport hub (the airport → its own city route). */
+export function hubPageId(code: AirportCode): string {
+  return `route:${hubRoute(code).id}`;
+}
+
+/** "Agadir airport" / "Aéroport d'Agadir" — used in breadcrumbs and navigation. */
+export function airportLabel(code: AirportCode, locale: Locale): string {
+  const a = getAirport(code);
+  return locale === "en" ? `${a.city.en} airport` : `Aéroport ${a.cityOf.fr}`;
+}
 
 /** `path` starts with "/"; the base may include a sub-path (GitHub Pages). */
 export function absoluteUrl(path: string): string {
@@ -62,14 +69,8 @@ export function breadcrumbs(page: PageDef, locale: Locale, currentName: string):
   if (page.kind === "home") return crumbs;
   if (page.kind === "route") {
     const route = getRoute(page.routeId);
-    const hubId = route ? HUB_PAGE_BY_CITY[route.city] : undefined;
-    const hub = hubId && hubId !== page.id ? getPage(hubId) : undefined;
-    if (hub && route) {
-      crumbs.push({
-        name: route.city === "agadir" ? ui.nav.agadir : ui.nav.marrakech,
-        path: pagePath(hub, locale),
-      });
-    }
+    const hub = route && !route.isHub ? getPage(hubPageId(route.airport)) : undefined;
+    if (hub && route) crumbs.push({ name: airportLabel(route.airport, locale), path: pagePath(hub, locale) });
   }
   crumbs.push({ name: currentName, path: pagePath(page, locale) });
   return crumbs;

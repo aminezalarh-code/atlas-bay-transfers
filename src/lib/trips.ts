@@ -1,30 +1,39 @@
 import type { Locale } from "@/types";
 import type { TripOption } from "@/components/TripSelector";
-import { PUBLISHED_ROUTES } from "@/data/routes";
+import { AIRPORTS, DESTINATIONS } from "@/data/airports";
+import { ROUTES } from "@/data/routes";
 import { pathFor, routePath } from "@/lib/pages";
-import { HUB_PAGE_BY_CITY } from "@/lib/seo";
+import { hubPageId } from "@/lib/seo";
 import { UI } from "@/content/ui";
 
-/** Selector options built from published route data (single source of truth). */
+/** Selector options built from airport/destination data (single source of truth). */
 export function tripOptions(locale: Locale): TripOption[] {
-  const ui = UI[locale].selector;
-  const airports = [
-    { code: "AGA", city: "agadir" as const, label: ui.agadirShort },
-    { code: "RAK", city: "marrakech" as const, label: ui.marrakechShort },
-  ];
-  return airports.map((a) => ({
+  return AIRPORTS.map((a) => ({
     airport: a.code,
-    airportLabel: a.label,
-    hubHref: pathFor(HUB_PAGE_BY_CITY[a.city], locale),
-    destinations: PUBLISHED_ROUTES.filter((r) => r.airportCode === a.code && r.direction === "from_airport").map((r) => ({
-      routeId: r.id,
-      label: r.shortName[locale],
-      href: routePath(r, locale),
-    })),
+    airportLabel: `${a.city[locale]} (${a.code})`,
+    hubHref: pathFor(hubPageId(a.code), locale),
+    destinations: DESTINATIONS.filter((d) => d.airport === a.code).map((d) => {
+      const out = ROUTES.find((r) => r.airport === a.code && r.destinationId === d.id && r.direction === "from_airport")!;
+      const back = ROUTES.find((r) => r.id === out.reverseId)!;
+      return {
+        id: d.id,
+        label: out.shortName[locale],
+        href: { from_airport: routePath(out, locale), to_airport: routePath(back, locale) },
+      };
+    }),
   }));
 }
 
 export function selectorLabels(locale: Locale) {
   const ui = UI[locale].selector;
-  return { title: ui.title, airport: ui.airport, destination: ui.destination, go: ui.go, shortcuts: ui.shortcuts };
+  return {
+    title: ui.title,
+    direction: ui.direction,
+    fromAirport: ui.fromAirport,
+    toAirport: ui.toAirport,
+    airport: ui.airport,
+    destination: ui.destination,
+    go: ui.go,
+    shortcuts: ui.shortcuts,
+  };
 }

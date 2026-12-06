@@ -1,26 +1,15 @@
-import type { Fare } from "@/types";
+import type { DirectionOffer, Route, VehicleOption } from "@/types";
+import { FIXTURE_PARTNER } from "@/data/partners";
 
 /**
- * SAMPLE DATA — FOR DEMO / TESTING ONLY.
- * Applied only when DEMO_FIXTURES=true and always rendered with a visible "SAMPLE" label.
- * These numbers are invented placeholders, not Atlas Bay or partner prices.
+ * SAMPLE OFFERS — FOR DEMO / TESTING ONLY (DEMO_FIXTURES=true, always labelled, forces noindex).
+ * Prices are invented placeholders, not Atlas Bay, partner or competitor prices.
+ * Two routes show the fixed-fare mode; every other route shows the live-quote mode.
  */
-export const SAMPLE_FARES: Record<string, Fare[]> = {
+const SAMPLE_FIXED_FARES: Record<string, VehicleOption[]> = {
   "aga-agadir": [
-    {
-      vehicle: { en: "Sedan", fr: "Berline" },
-      maxPassengers: 3,
-      maxSuitcases: 3,
-      fromPrice: 99,
-      status: "sample",
-    },
-    {
-      vehicle: { en: "Minivan", fr: "Minivan" },
-      maxPassengers: 7,
-      maxSuitcases: 7,
-      fromPrice: 199,
-      status: "sample",
-    },
+    { vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3, fromPrice: 99 },
+    { vehicle: { en: "Minivan", fr: "Minivan" }, maxPassengers: 7, maxSuitcases: 7, fromPrice: 199 },
   ],
   "aga-taghazout": [
     {
@@ -28,15 +17,30 @@ export const SAMPLE_FARES: Record<string, Fare[]> = {
       maxPassengers: 7,
       maxSuitcases: 7,
       fromPrice: 299,
-      status: "sample",
     },
   ],
-  // rak-marrakech intentionally has no sample fare: it demonstrates the "live quote" offer mode.
 };
 
-/** Demo deep-link params per route (fixture partner only). */
-export const SAMPLE_ROUTE_PARAMS: Record<string, Record<string, string>> = {
-  "aga-agadir": { pickup: "AGA", dropoff: "agadir" },
-  "aga-taghazout": { pickup: "AGA", dropoff: "taghazout" },
-  "rak-marrakech": { pickup: "RAK", dropoff: "marrakech" },
-};
+const SAMPLE_CAPACITY: VehicleOption[] = [
+  { vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3 },
+  { vehicle: { en: "Minivan", fr: "Minivan" }, maxPassengers: 7, maxSuitcases: 7 },
+];
+
+export function sampleOffer(route: Route): DirectionOffer {
+  const fixed = SAMPLE_FIXED_FARES[route.id];
+  return {
+    routeId: route.id,
+    partnerId: FIXTURE_PARTNER.id,
+    status: "sample",
+    // Route-specific quote link on the local demo page; relative so it works under a sub-path.
+    bookingUrl: `demo-partner/?route=${route.id}&from=${encodeURIComponent(route.from.en)}&to=${encodeURIComponent(route.to.en)}`,
+    referral: { param: "aid", id: "ATLASBAY-DEMO" },
+    priceMode: fixed ? "fixed_from" : "live_quote",
+    pricingBasis: "per_vehicle",
+    currency: "EUR",
+    vehicles: fixed ?? SAMPLE_CAPACITY,
+    terms: {},
+    verifiedOn: null,
+    source: "Demo fixture",
+  };
+}

@@ -24,7 +24,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
     ? (placementParam as Placement)
     : "panel";
 
-  if (!route || !route.published) {
+  if (!route) {
     return noindex(NextResponse.redirect(new URL(`/${locale}/`, req.url), 302));
   }
 
@@ -37,7 +37,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
   const clickId = newClickId();
   const target = buildPartnerUrl({
     partner: booking.partner,
-    routeParams: booking.routeParams,
+    offer: booking.offer,
     ctx: { routeId: route.id, locale, placement, clickId },
     prefill: {
       date: req.nextUrl.searchParams.get("date") ?? undefined,
@@ -49,7 +49,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
 
   await logReferralClick({
     click_id: clickId,
-    sub_id: target.searchParams.get(booking.partner.handoff.subIdParam) ?? "",
+    sub_id: target.searchParams.get(booking.partner.tracking.subIdParam) ?? "",
     route_id: route.id,
     lang: locale,
     placement,

@@ -1,4 +1,4 @@
-import type { Locale, Partner } from "@/types";
+import type { DirectionOffer, Locale, Partner } from "@/types";
 
 /**
  * Attribution helpers for the partner handoff.
@@ -49,7 +49,8 @@ export function parseSubId(subId: string):
 
 export interface HandoffInput {
   partner: Partner;
-  routeParams: Record<string, string>;
+  /** The offer for this route direction: route-specific link + referral ID. */
+  offer: Pick<DirectionOffer, "bookingUrl" | "referral">;
   ctx: ClickContext;
   /** Optional prefill values, only used if the partner declares support for them. */
   prefill?: { date?: string; passengers?: string; returnTrip?: string };
@@ -58,35 +59,35 @@ export interface HandoffInput {
 }
 
 /**
- * Build the outgoing partner URL.
- * - Keeps every parameter already present in the partner's base URL (their attribution).
- * - Adds only parameters on the partner's allow-list.
- * - Never overwrites an existing partner parameter, except the sub-ID itself.
+ * Build the outgoing partner URL for one route direction.
+ * - Starts from the offer's route-specific booking/quote link.
+ * - Keeps every parameter already in that link (the partner's own attribution).
+ * - Adds the referral ID if the link does not carry it yet.
+ * - Adds only parameters on the partner's allow-list; never overwrites theirs, except our sub-ID.
  */
-export function buildPartnerUrl({ partner, routeParams, ctx, prefill, origin }: HandoffInput): URL {
-  const { handoff } = partner;
-  const url = new URL(handoff.baseUrl, origin);
-  const allowed = new Set(handoff.permittedParams);
+export function buildPartnerUrl({ partner, offer, ctx, prefill, origin }: HandoffInput): URL {
+  const { tracking } = partner;
+  const url = new URL(offer.bookingUrl, origin);
+  const allowed = new Set(tracking.permittedParams);
   const existing = new Set(url.searchParams.keys());
+
+  if (!existing.has(offer.referral.param)) url.searchParams.set(offer.referral.param, offer.referral.id);
 
   const add = (key: string, value: string | undefined) => {
     if (!value || !allowed.has(key) || existing.has(key)) return;
     url.searchParams.set(key, value);
   };
-
-  for (const [key, value] of Object.entries(routeParams)) add(key, value);
   add("lang", ctx.locale);
 
-  if (prefill && handoff.prefill) {
-    if (handoff.prefill.date && isIsoDate(prefill.date)) add(handoff.prefill.date, prefill.date);
-    if (handoff.prefill.passengers && isPassengerCount(prefill.passengers))
-      add(handoff.prefill.passengers, prefill.passengers);
-    if (handoff.prefill.returnTrip && prefill.returnTrip === "1")
-      add(handoff.prefill.returnTrip, "1");
+  if (prefill && tracking.prefill) {
+    if (tracking.prefill.date && isIsoDate(prefill.date)) add(tracking.prefill.date, prefill.date);
+    if (tracking.prefill.passengers && isPassengerCount(prefill.passengers))
+      add(tracking.prefill.passengers, prefill.passengers);
+    if (tracking.prefill.returnTrip && prefill.returnTrip === "1") add(tracking.prefill.returnTrip, "1");
   }
 
-  // The sub-ID is ours: always set it (even if the base URL carried a placeholder).
-  url.searchParams.set(handoff.subIdParam, buildSubId(ctx, handoff.subIdMaxLength));
+  // The sub-ID is ours: always set it (even if the link carried a placeholder).
+  url.searchParams.set(tracking.subIdParam, buildSubId(ctx, tracking.subIdMaxLength));
   return url;
 }
 

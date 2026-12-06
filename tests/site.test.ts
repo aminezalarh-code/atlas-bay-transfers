@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { readConfig, type SiteConfig } from "@/lib/config";
-import { resolveBooking } from "@/lib/booking";
+import { readFileSync, readdirSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { readConfig } from "@/lib/config";
 import { isPageIndexable } from "@/lib/indexability";
 import { PAGES, getPage, pagePath } from "@/lib/pages";
 import { alternates, buildMetadata } from "@/lib/seo";
-import { ROUTES, PUBLISHED_ROUTES } from "@/data/routes";
-import { VERIFIED_PARTNERS } from "@/data/partners";
-import { SAMPLE_FARES } from "@/data/fixtures";
-import { ROUTE_CONTENT } from "@/content/routes";
+import { ROUTES, getRoute } from "@/data/routes";
+import { AIRPORTS } from "@/data/airports";
+import { routeContent } from "@/content/template";
 import { STATIC_PAGES, HOME } from "@/content/pages";
 import { LOCALES } from "@/types";
 
@@ -29,8 +29,36 @@ describe("config", () => {
   });
 });
 
-describe("route data", () => {
-  it("has unique IDs and unique slugs per language among pages", () => {
+describe("routes and URLs", () => {
+  it("keeps the launch URLs exactly", () => {
+    const expected: Record<string, [string, string]> = {
+      "aga-agadir": ["agadir-airport-transfer", "transfert-aeroport-agadir"],
+      "aga-taghazout": ["agadir-airport-to-taghazout", "transfert-aeroport-agadir-taghazout"],
+      "rak-marrakech": ["marrakech-airport-transfer", "transfert-aeroport-marrakech"],
+    };
+    for (const [id, [en, fr]] of Object.entries(expected)) {
+      expect(getRoute(id)?.slugs).toEqual({ en, fr });
+    }
+  });
+
+  it("has a hub for each of the six airports", () => {
+    expect(AIRPORTS.map((a) => a.code).sort()).toEqual(["AGA", "CMN", "FEZ", "RAK", "RBA", "TNG"]);
+    for (const a of AIRPORTS) expect(ROUTES.filter((r) => r.airport === a.code && r.isHub)).toHaveLength(1);
+    expect(getRoute("cmn-casablanca")?.slugs).toEqual({ en: "casablanca-airport-transfer", fr: "transfert-aeroport-casablanca" });
+    expect(getRoute("tng-tangier")?.slugs).toEqual({ en: "tangier-airport-transfer", fr: "transfert-aeroport-tanger" });
+  });
+
+  it("gives every route a reverse route in the opposite direction", () => {
+    for (const r of ROUTES) {
+      const rev = getRoute(r.reverseId);
+      expect(rev, r.id).toBeDefined();
+      expect(rev!.reverseId).toBe(r.id);
+      expect(rev!.direction).not.toBe(r.direction);
+      expect(rev!.airport).toBe(r.airport);
+    }
+  });
+
+  it("has unique IDs and unique slugs per language", () => {
     expect(new Set(ROUTES.map((r) => r.id)).size).toBe(ROUTES.length);
     for (const l of LOCALES) {
       const slugs = PAGES.map((p) => p.slugs[l]);
@@ -38,47 +66,15 @@ describe("route data", () => {
     }
   });
 
-  it("keeps sample data out of the verified route config", () => {
-    for (const r of ROUTES) for (const f of r.fares) expect(f.status).toBe("verified");
-    for (const fares of Object.values(SAMPLE_FARES)) for (const f of fares) expect(f.status).toBe("sample");
-  });
-
-  it("only references verified partners from routes", () => {
-    const ids = new Set(VERIFIED_PARTNERS.map((p) => p.id));
-    for (const r of ROUTES) if (r.partnerId) expect(ids.has(r.partnerId)).toBe(true);
-  });
-
-  it("has content in both languages for every published route page", () => {
-    for (const page of PAGES.filter((p) => p.kind === "route")) {
+  it("has complete content in both languages for every route", () => {
+    for (const r of ROUTES) {
       for (const l of LOCALES) {
-        const c = ROUTE_CONTENT[page.routeId!]?.[l];
-        expect(c, `${page.id} ${l}`).toBeDefined();
-        expect(c.faq.length).toBeGreaterThanOrEqual(4);
+        const c = routeContent(r, l);
+        expect(c.faq.length, `${r.id} ${l}`).toBeGreaterThanOrEqual(4);
+        expect(c.faq.some((f) => f.topic === "cost"), `${r.id} ${l}`).toBe(true);
+        expect(c.answer.length).toBeGreaterThan(150);
       }
     }
-  });
-
-  it("publishes exactly the three launch routes", () => {
-    expect(PUBLISHED_ROUTES.map((r) => r.id).sort()).toEqual(["aga-agadir", "aga-taghazout", "rak-marrakech"]);
-  });
-});
-
-describe("booking state", () => {
-  const route = ROUTES.find((r) => r.id === "aga-taghazout")!;
-  it("is unavailable without a verified partner in production", () => {
-    expect(resolveBooking(route, prod).state).toBe("unavailable");
-  });
-  it("uses the fixture partner and SAMPLE fares only in demo mode", () => {
-    const b = resolveBooking(route, demo);
-    expect(b.state).toBe("demo");
-    if (b.state === "demo") {
-      expect(b.partner.status).toBe("fixture");
-      expect(b.fares.every((f) => f.status === "sample")).toBe(true);
-    }
-  });
-  it("never resolves unpublished routes", () => {
-    const hidden = ROUTES.find((r) => r.id === "aga-tamraght")!;
-    expect(resolveBooking(hidden, demo).state).toBe("unavailable");
   });
 });
 
@@ -86,7 +82,6 @@ describe("indexability", () => {
   const home = getPage("home")!;
   const how = getPage("how")!;
   const privacy = getPage("privacy")!;
-  const taghazout = getPage("route:aga-taghazout")!;
 
   it("noindexes everything on staging and in demo mode", () => {
     for (const p of PAGES) {
@@ -94,48 +89,28 @@ describe("indexability", () => {
       expect(isPageIndexable(p, demo)).toBe(false);
     }
   });
-  it("indexes evergreen pages in production but not drafts or unbookable routes", () => {
+  it("indexes evergreen pages in production but no draft route or draft legal page", () => {
     expect(isPageIndexable(home, prod)).toBe(true);
     expect(isPageIndexable(how, prod)).toBe(true);
     expect(isPageIndexable(privacy, prod)).toBe(false);
-    expect(isPageIndexable(taghazout, prod)).toBe(false);
-  });
-  it("indexes a route once it has a verified partner", () => {
-    const route = ROUTES.find((r) => r.id === "aga-taghazout")!;
-    const original = route.partnerId;
-    VERIFIED_PARTNERS.push({
-      id: "test-verified",
-      status: "verified",
-      name: "Test Co",
-      pricingModel: "per_vehicle",
-      currency: "EUR",
-      supportsReturnTrip: true,
-      handoff: { type: "deep_link", baseUrl: "https://p.example/", subIdParam: "s", subIdMaxLength: 50, permittedParams: ["s"] },
-      source: "test",
-      verifiedOn: "2026-12-06",
-    });
-    route.partnerId = "test-verified";
-    try {
-      expect(resolveBooking(route, prod).state).toBe("live");
-      expect(isPageIndexable(taghazout, prod)).toBe(true);
-      // Demo mode still forces noindex even with a live partner.
-      expect(isPageIndexable(taghazout, demo)).toBe(false);
-    } finally {
-      route.partnerId = original;
-      VERIFIED_PARTNERS.pop();
-    }
+    for (const p of PAGES.filter((x) => x.kind === "route")) expect(isPageIndexable(p, prod)).toBe(false);
   });
 });
 
 describe("SEO metadata", () => {
-  const cfg: SiteConfig = prod;
-  it("gives every page a unique title and description per language", () => {
+  it("gives every page a unique title (≤ 70 chars) and description per language", () => {
     for (const l of LOCALES) {
-      const titles = PAGES.map((p) =>
-        p.kind === "home" ? HOME[l].title : p.kind === "route" ? ROUTE_CONTENT[p.routeId!][l].title : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l].title,
+      const texts = PAGES.map((p) =>
+        p.kind === "home"
+          ? HOME[l]
+          : p.kind === "route"
+            ? routeContent(getRoute(p.routeId)!, l)
+            : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
+      const titles = texts.map((t) => t.title);
       expect(new Set(titles).size).toBe(titles.length);
-      for (const t of titles) expect(t.length).toBeLessThanOrEqual(70);
+      expect(new Set(texts.map((t) => t.description)).size).toBe(texts.length);
+      for (const t of titles) expect(t.length, t).toBeLessThanOrEqual(70);
     }
   });
 
@@ -144,15 +119,25 @@ describe("SEO metadata", () => {
       const alt = alternates(page);
       expect(Object.keys(alt).sort()).toEqual(["en", "fr", "x-default"]);
       for (const l of LOCALES) {
-        const meta = buildMetadata(page, l, { title: "t", description: "d" }, cfg);
+        const meta = buildMetadata(page, l, { title: "t", description: "d" }, prod);
         expect(String(meta.alternates?.canonical)).toBe(alt[l]);
         expect(alt[l].endsWith(pagePath(page, l))).toBe(true);
       }
     }
   });
+});
 
-  it("marks non-indexable pages noindex in metadata", () => {
-    const meta = buildMetadata(getPage("route:aga-taghazout")!, "en", { title: "t", description: "d" }, prod);
-    expect(meta.robots).toMatchObject({ index: false });
+describe("internal data stays internal", () => {
+  it("no public page or component imports competitor benchmarks", () => {
+    const files: string[] = [];
+    const walk = (dir: string) => {
+      for (const f of readdirSync(dir)) {
+        const p = join(dir, f);
+        if (statSync(p).isDirectory()) walk(p);
+        else if (/\.(tsx?|mjs)$/.test(f)) files.push(p);
+      }
+    };
+    ["src/app", "src/components", "src/content", "src/lib"].forEach(walk);
+    for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/data\/benchmarks/);
   });
 });

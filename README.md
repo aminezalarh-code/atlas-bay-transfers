@@ -53,50 +53,71 @@ Pages are static: **rebuild after changing any environment variable.**
 | Page | EN | FR |
 |---|---|---|
 | Home | `/en/` | `/fr/` |
-| Agadir hub = AGA → Agadir hotels | `/en/agadir-airport-transfer/` | `/fr/transfert-aeroport-agadir/` |
-| AGA → Taghazout | `/en/agadir-airport-to-taghazout/` | `/fr/transfert-aeroport-agadir-taghazout/` |
-| Marrakech hub = RAK → hotels & riads | `/en/marrakech-airport-transfer/` | `/fr/transfert-aeroport-marrakech/` |
 | About | `/en/about/` | `/fr/a-propos/` |
 | How booking works (+ commission) | `/en/how-booking-works/` | `/fr/comment-fonctionne-la-reservation/` |
 | Contact | `/en/contact/` | `/fr/contact/` |
 | Privacy (draft, noindex) | `/en/privacy/` | `/fr/confidentialite/` |
 | Legal notice (draft, noindex) | `/en/legal-notice/` | `/fr/mentions-legales/` |
 
-`/` redirects to `/en/` (x-default). The language switch always links to the same page in the
-other language. Hubs serve the "airport → city" route because both would target the same search intent.
+**Route pages: 28 routes × 2 languages, generated from data.** Each destination gives two
+pages, one per direction. The launch URLs are unchanged:
 
-## Route and partner configuration
+| Pattern | EN | FR |
+|---|---|---|
+| Airport hub (airport → its city) | `/en/{city}-airport-transfer/` | `/fr/transfert-aeroport-{city}/` |
+| City → airport | `/en/{city}-hotel-to-airport-transfer/` | `/fr/transfert-hotel-{city}-aeroport/` |
+| Airport → destination | `/en/{city}-airport-to-{dest}/` | `/fr/transfert-aeroport-{city}-{dest}/` |
+| Destination → airport | `/en/{dest}-to-{city}-airport/` | `/fr/transfert-{dest}-aeroport-{city}/` |
 
-All booking data lives in three files:
+| Airport | Hub (EN) | Destinations |
+|---|---|---|
+| Agadir Al Massira (AGA) | `/en/agadir-airport-transfer/` | Agadir, Taghazout, Tamraght |
+| Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira |
+| Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Rabat |
+| Rabat-Salé (RBA) | `/en/rabat-airport-transfer/` | Rabat |
+| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes |
+| Tangier Ibn Battouta (TNG) | `/en/tangier-airport-transfer/` (FR `/fr/transfert-aeroport-tanger/`) | Tangier, Asilah, Tetouan, Chefchaouen |
 
-- **`src/data/routes.ts`** — one entry per route: ID, localized names and slugs, `landing`
-  (`hub` or `own_page`), `published`, `partnerId`, partner route params, verified `fares`,
-  verified `terms` (waiting time, delay, cancellation, extras), `facts` with sources,
-  `verifiedOn`, `source`, `returnRouteId`.
-- **`src/data/partners.ts`** — `VERIFIED_PARTNERS` (empty today) and the `FIXTURE_PARTNER`.
-  Each partner has its pricing model, currency, return-trip support, terms URL, support contact,
-  operator details and handoff: `baseUrl` (with the partner's own attribution params),
-  `subIdParam`, `subIdMaxLength`, `permittedParams`, optional `prefill` field mapping.
-- **`src/data/fixtures.ts`** — SAMPLE fares and demo params. Used only when `DEMO_FIXTURES=true`, always labelled.
+Every route page has:
+- the **reverse-trip selector** (⇄ "Reverse trip" / "Trajet inverse"), two links that switch between
+  "airport → place" and "place → airport";
+- a trip selector with a direction toggle (from / to the airport), preloaded with the current trip.
 
-Booking state per route (`src/lib/booking.ts`):
+`/` redirects to `/en/` (x-default). The language switch always links to the same page in the other language.
+
+## Route, offer and partner configuration
+
+| File | Holds | Public? |
+|---|---|---|
+| `src/data/airports.ts` | Airports (name, codes, sourced facts) and destinations per airport, with traits (`medina`, `surf`, `resort_city`) | yes |
+| `src/data/routes.ts` | Builds both directions for every destination: ID, EN/FR slugs, names, reverse link | yes |
+| `src/data/offers.ts` | **One offer per route direction**: partner, route-specific booking/quote link, referral ID, price mode, fares, currency, vehicle capacity, operator terms, verification status, evidence | yes, once verified |
+| `src/data/partners.ts` | Company-level partner data: name, operator licence, terms URL, how it reads our sub-ID | yes, once verified |
+| `src/data/fixtures.ts` | SAMPLE offers for demo mode, always labelled | demo only |
+| `src/data/benchmarks.ts` | **Competitor prices: INTERNAL ONLY.** A unit test fails if any page code imports it | never |
+| `src/content/template.ts` | Reusable EN/FR page template (direction- and trait-aware) | yes |
+| `src/content/routes.ts` | Hand-written copy that overrides the template (the 3 launch routes) | yes |
+
+Booking state for one direction (`src/lib/booking.ts`):
 
 | State | When | What the traveler sees |
 |---|---|---|
-| `live` | route published + verified partner | "Check price and book" with confirmed starting fares per vehicle — or "See the price with our partner" for a live-quote partner — plus operator-confirmed terms and operator name |
-| `demo` | no verified partner + `DEMO_FIXTURES=true` | Same layout, DEMO banners, SAMPLE prices, link to local `/demo-partner/` test page |
-| `unavailable` | otherwise | "Online booking for this route is not open yet" — no button, price or form |
+| `live` | `offers.ts` has a `status: "verified"` offer for this route ID, from a verified partner | `fixed_from`: confirmed starting fare per vehicle + "Check price and book" / "Voir le prix et réserver". `live_quote`: vehicle capacity + "See the price with our partner" / "**Voir le tarif chez notre partenaire**". Both open the route-specific link; operator-confirmed terms; operator name |
+| `demo` | no live offer + `DEMO_FIXTURES=true` | Same layout with DEMO labels; Agadir hub and AGA → Taghazout show sample fixed fares, every other route a live-quote link to `/demo-partner/?route=<id>` |
+| `unavailable` | otherwise (including `status: "unverified"`) | "Online booking for this route is not open yet": no button, price or form |
 
-Indexability (`src/lib/indexability.ts`): in production, home/about/how/contact are indexable;
-route pages only when `live`; drafts never. The sitemap lists exactly the indexable pages.
+Indexability (`src/lib/indexability.ts`): in production, home/about/how/contact are indexable.
+A route page is indexable and listed in the sitemap only when **its own direction** is `live`.
+Unverified and draft routes stay `noindex` and out of `sitemap.xml`. Draft legal pages are never indexed.
 
 ### Attribution
 
-`/go/<routeId>/?lang=en&placement=hero` →
+`/go/<routeId>/?lang=en&placement=hero` (server) — or the same logic in the browser on GitHub Pages:
 
-1. Picks the partner for the route (or sends the traveler back to the route page if there is none).
-2. Builds the partner URL: keeps every parameter already in `baseUrl` (e.g. `aid`), adds only
-   allow-listed params, sets the sub-ID `ab.<lang>.<routeId>.<placement>.<clickId>`.
+1. Loads the offer for that route direction (or sends the traveler back to the page if there is none).
+2. Builds the partner URL from the offer's **route-specific `bookingUrl`**: keeps every parameter
+   already in it, adds the **referral ID** (`referral.param=referral.id`) if missing, adds only
+   allow-listed params, and sets the sub-ID `ab.<lang>.<routeId>.<placement>.<clickId>`.
 3. Logs a referral click (stdout JSON + Supabase if configured) — no personal data.
 4. Redirects (302, `noindex`, `no-store`). Booking links carry `rel="nofollow sponsored"`; robots.txt disallows `/go/`.
 
@@ -105,38 +126,26 @@ Analytics events: `route_page_viewed` and `partner_booking_clicked` with `route_
 Bookings, completed rides, cancellations and commission come **only** from partner reports —
 see `docs/workflows.md` §3 and `supabase/schema.sql`.
 
-### Make a route bookable (replace the demo offer)
+### Make a route direction bookable
 
 1. Add the partner to `VERIFIED_PARTNERS` (template in `src/data/partners.ts`).
-2. On the route in `src/data/routes.ts` set `partnerId`, `partnerRouteParams`, `verifiedOn`, `source`, and either:
-   - **confirmed starting fares** (`fares` with `status: "verified"`, per vehicle) → button
-     "Check price and book" / "Voir le prix et réserver", and the cost FAQ answers with the real
-     starting fare per vehicle, its capacity and conditions, plus the booking link; or
-   - **no fares** (the partner only quotes live) → button "See the price with our partner" /
-     "Voir le tarif chez notre partenaire", and the cost FAQ puts that tracked link in the answer.
-3. Fill `terms` (meeting point, waiting time, flight delay, cancellation, child seats, return
-   booking, extras) **only from the operator's booking terms**, and set `termsSource`. The booking
-   panel and the meeting/delay/return FAQs then show those exact terms; empty fields say
-   "shown by the partner before you pay". The editorial copy never promises operator behaviour
-   (a unit test blocks phrases such as "name sign" or "waits in the arrivals hall").
-4. Run the attribution test in `docs/workflows.md` §2.3 on staging before publishing.
+2. Add an offer to `OFFERS` in `src/data/offers.ts` for **that route ID** (for example
+   `aga-taghazout`; the return `taghazout-aga` is a separate offer). Fill in:
+   `bookingUrl` (the partner's link for this exact trip), `referral`, `priceMode`, `pricingBasis`,
+   `currency`, `vehicles` (capacity, plus `fromPrice` for `fixed_from`), `terms` (only from the
+   operator's booking terms), `termsSource`, `source`. Start with `status: "unverified"`.
+3. Run the attribution test in `docs/workflows.md` §2.3 on staging. Then set `status: "verified"`
+   and `verifiedOn`. The page switches to live, the cost FAQ shows the real fare or the quote link,
+   and the page enters the production sitemap.
 
-With `DEMO_FIXTURES=true` you can preview both modes: Agadir and Taghazout use SAMPLE fares
-(fixed-fare mode), Marrakech has none (live-quote mode).
+### Add a destination or an airport
 
-### Add a route
-
-1. Add or update the entry in `src/data/routes.ts` (unique `id`, EN + FR slugs, `landing`).
-   If the hub already covers the same intent, use `landing: "hub"` and the hub's slugs instead of a new page.
-2. Write EN + FR copy in `src/content/routes.ts` under the same `id` (direct answer, sections, ≥4 FAQs).
-3. Add sources to `src/data/sources.ts`; set `checkedOn` only after a person checked the page.
-4. When the partner is verified (workflow §2), add it to `VERIFIED_PARTNERS`, set `partnerId`,
-   `partnerRouteParams`, verified fares and terms, `verifiedOn`, `source`.
-5. Set `published: true`. Run `npm run check` and the smoke test; preview on staging.
-6. Owner approval → deploy. The page enters the sitemap automatically once it is `live`.
-
-Prepared but unpublished today: AGA → Tamraght, Agadir hotels → AGA, Taghazout → AGA,
-Marrakech riads → RAK, Agadir → Marrakech, Marrakech → Agadir.
+- **Destination:** add one line to `DESTINATIONS` in `src/data/airports.ts` (airport, id, EN/FR name, traits).
+  This creates both directions as draft pages from the template. Optional: hand-written copy in
+  `src/content/routes.ts` under the route ID, which overrides the template.
+- **Airport:** add it to `AIRPORTS` (name, ICAO, `cityOf` for French elision, `citySlug`, sourced facts)
+  and give it a destination with `isAirportCity: true`; that route becomes its hub.
+- Run `npm run check`. Titles, reverse links, slugs and content in both languages are unit-tested.
 
 ## SEO research note
 
@@ -206,8 +215,9 @@ src/
   app/            routes: [lang]/ (home), [lang]/[slug]/ (all other pages), go/[routeId]/ (handoff),
                   demo-partner/ (fixture page), sitemap.ts, robots.ts
   components/     UI: TripSelector, BookingPanel, FactsTable, Faq, RouteView, StaticView, header/footer…
-  content/        EN/FR copy: ui.ts (labels), routes.ts (route pages), pages.ts (home, about, legal…)
-  data/           routes.ts, partners.ts, fixtures.ts (SAMPLE), sources.ts
+  content/        EN/FR copy: ui.ts (labels), template.ts (route template), routes.ts (overrides), pages.ts
+  data/           airports.ts, routes.ts, offers.ts (per direction), partners.ts, fixtures.ts (SAMPLE),
+                  sources.ts, benchmarks.ts (INTERNAL competitor prices)
   lib/            config, pages registry, booking state, attribution, indexability, seo, analytics, click log
   types/          shared types
 tests/            Vitest unit tests (attribution, indexability, hreflang, data integrity)
@@ -218,7 +228,8 @@ docs/             research note, operating workflows
 
 ## What was tested (2026-12-06)
 
-- `npm run check`: typecheck, ESLint, 24 unit tests, build (23 static pages) — all pass.
+- `npm run check`: typecheck, ESLint, unit tests (attribution, per-direction offers, reverse routes, URLs kept, titles, hreflang, benchmarks never imported by pages), build — all pass.
+- 2026-12-06 (multi-airport update): 74 static pages; smoke test passes in demo and production mode on 32 sample pages incl. new hubs and reverse trips; production sitemap lists only the 8 evergreen URLs while no offer is verified.
 - Smoke test in **demo** mode and in **production** mode (`SITE_URL=https://www.example.com`): all 18 pages
   return 200 with one H1, unique title, description, self canonical, reciprocal EN/FR hreflang +
   x-default, correct robots meta; sitemap/robots rules; `/go/` handoff and fallbacks.

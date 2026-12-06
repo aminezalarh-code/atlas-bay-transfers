@@ -1,49 +1,34 @@
-import type { Fare, Partner, Route } from "@/types";
+import type { DirectionOffer, Partner, Route } from "@/types";
 import { FIXTURE_PARTNER, getPartner } from "@/data/partners";
-import { SAMPLE_FARES, SAMPLE_ROUTE_PARAMS } from "@/data/fixtures";
+import { OFFERS, getOffer } from "@/data/offers";
+import { sampleOffer } from "@/data/fixtures";
 import type { SiteConfig } from "@/lib/config";
 
-/**
- * fixed_from → we have a confirmed starting fare per vehicle: "Check price and book".
- * live_quote → the partner only quotes live: "See the price with our partner".
- */
-export type OfferMode = "fixed_from" | "live_quote";
-
-interface Bookable {
-  partner: Partner;
-  fares: Fare[];
-  routeParams: Record<string, string>;
-  offer: OfferMode;
-}
-
 export type BookingState =
-  | ({ state: "live" } & Bookable)
-  | ({ state: "demo" } & Bookable)
+  | { state: "live"; partner: Partner; offer: DirectionOffer }
+  | { state: "demo"; partner: Partner; offer: DirectionOffer }
   | { state: "unavailable" };
 
-const offerFor = (fares: Fare[]): OfferMode => (fares.length > 0 ? "fixed_from" : "live_quote");
+export type Bookable = Exclude<BookingState, { state: "unavailable" }>;
 
 /**
- * Decide how a route can be booked.
- * live        → a verified partner covers this route.
- * demo        → no verified partner, DEMO_FIXTURES=true: fixture partner + SAMPLE fares.
- * unavailable → honest "not bookable yet" state.
+ * Decide how ONE direction of a route can be booked.
+ * live        → a verified offer for this direction from a verified partner.
+ * demo        → no live offer and DEMO_FIXTURES=true: fixture partner + SAMPLE offer.
+ * unavailable → honest "not bookable yet" state (also for "unverified" offers).
  */
-export function resolveBooking(route: Route, cfg: Pick<SiteConfig, "demoFixtures">): BookingState {
-  const partner = getPartner(route.partnerId);
-  if (partner && partner.status === "verified" && route.published) {
-    const fares = route.fares.filter((f) => f.status === "verified");
-    return { state: "live", partner, fares, routeParams: route.partnerRouteParams ?? {}, offer: offerFor(fares) };
+export function resolveBooking(
+  route: Route,
+  cfg: Pick<SiteConfig, "demoFixtures">,
+  offers: DirectionOffer[] = OFFERS,
+): BookingState {
+  const offer = getOffer(route.id, offers);
+  const partner = getPartner(offer?.partnerId);
+  if (offer && offer.status === "verified" && partner?.status === "verified") {
+    return { state: "live", partner, offer };
   }
-  if (cfg.demoFixtures && route.published) {
-    const fares = SAMPLE_FARES[route.id] ?? [];
-    return {
-      state: "demo",
-      partner: FIXTURE_PARTNER,
-      fares,
-      routeParams: SAMPLE_ROUTE_PARAMS[route.id] ?? {},
-      offer: offerFor(fares),
-    };
+  if (cfg.demoFixtures) {
+    return { state: "demo", partner: FIXTURE_PARTNER, offer: sampleOffer(route) };
   }
   return { state: "unavailable" };
 }

@@ -1,6 +1,6 @@
 import type { Locale, Localized, Route } from "@/types";
 import { LOCALES } from "@/types";
-import { PUBLISHED_ROUTES } from "@/data/routes";
+import { ROUTES } from "@/data/routes";
 
 /**
  * Page registry: every URL of the site, with localized slugs.
@@ -29,17 +29,12 @@ const STATIC_PAGES: PageDef[] = [
   { id: "legal", kind: "legal", slugs: { en: "legal-notice", fr: "mentions-legales" } },
 ];
 
-/** One page per published route with its own landing; hub routes share the hub page. */
+/**
+ * One page per route direction (all airports, both directions). Pages without a verified offer
+ * are drafts: rendered with an honest unavailable state, noindex, and left out of the sitemap.
+ */
 function routePages(): PageDef[] {
-  const seen = new Set<string>();
-  const pages: PageDef[] = [];
-  for (const route of PUBLISHED_ROUTES) {
-    const key = route.slugs.en;
-    if (seen.has(key)) continue; // a hub serves several routes with the same slug
-    seen.add(key);
-    pages.push({ id: `route:${route.id}`, kind: "route", slugs: route.slugs, routeId: route.id });
-  }
-  return pages;
+  return ROUTES.map((route) => ({ id: `route:${route.id}`, kind: "route", slugs: route.slugs, routeId: route.id }));
 }
 
 export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages()];

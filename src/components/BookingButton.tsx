@@ -1,6 +1,6 @@
 "use client";
 
-import type { Partner } from "@/types";
+import type { DirectionOffer, Partner } from "@/types";
 import { track } from "@/lib/analytics";
 import { buildPartnerUrl, newClickId, type Placement } from "@/lib/attribution";
 
@@ -17,7 +17,7 @@ interface Props {
    * Static hosting only (GitHub Pages): no /go/ server route, so the partner URL
    * and sub-ID are built here on click. Same attribution rules as the server handoff.
    */
-  staticHandoff?: { partner: Partner; routeParams: Record<string, string> };
+  staticHandoff?: { partner: Partner; offer: Pick<DirectionOffer, "bookingUrl" | "referral"> };
 }
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -42,7 +42,7 @@ export function BookingButton(props: Props) {
         e.preventDefault();
         const url = buildPartnerUrl({
           partner: staticHandoff.partner,
-          routeParams: staticHandoff.routeParams,
+          offer: staticHandoff.offer,
           ctx: { routeId, locale: lang, placement, clickId: newClickId() },
           origin: `${window.location.origin}${BASE_PATH}/`,
         });

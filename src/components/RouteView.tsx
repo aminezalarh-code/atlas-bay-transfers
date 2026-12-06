@@ -1,18 +1,20 @@
 import Link from "next/link";
-import type { Locale, Source } from "@/types";
+import type { Locale, Route, Source } from "@/types";
 import type { PageDef } from "@/lib/pages";
-import { getRoute, PUBLISHED_ROUTES } from "@/data/routes";
+import { getRoute, ROUTES } from "@/data/routes";
+import { getAirport } from "@/data/airports";
 import { getSource } from "@/data/sources";
-import { ROUTE_CONTENT } from "@/content/routes";
+import { routeContent } from "@/content/template";
 import { UI } from "@/content/ui";
 import { config } from "@/lib/config";
 import { resolveBooking } from "@/lib/booking";
-import { breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
+import { resolveFaq } from "@/lib/faq";
+import { airportLabel, breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
 import { routePath } from "@/lib/pages";
 import { tripOptions, selectorLabels } from "@/lib/trips";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BookingPanel, BookingCta } from "@/components/BookingPanel";
-import { resolveFaq } from "@/lib/faq";
+import { DirectionSwitch } from "@/components/DirectionSwitch";
 import { TripSelector } from "@/components/TripSelector";
 import { FactsTable } from "@/components/FactsTable";
 import { ContentSections } from "@/components/ContentSections";
@@ -20,19 +22,27 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { RouteViewTracker } from "@/components/RouteViewTracker";
 
+/** Reusable route template: one direction of one trip, from any airport. */
 export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
   const route = getRoute(page.routeId)!;
-  const content = ROUTE_CONTENT[route.id][locale];
+  const airport = getAirport(route.airport);
+  const content = routeContent(route, locale);
   const ui = UI[locale];
+  const en = locale === "en";
   const booking = resolveBooking(route, config);
-  const pageType = route.landing === "hub" ? "hub" : "route";
-  const hubName = route.city === "agadir" ? ui.nav.agadir : ui.nav.marrakech;
-  const crumbs = breadcrumbs(page, locale, pageType === "hub" ? hubName : route.shortName[locale]);
-  const related = PUBLISHED_ROUTES.filter((r) => r.id !== route.id && r.direction === "from_airport");
-  const sources = [...new Set(route.facts.map((f) => f.sourceId))]
-    .map((id) => getSource(id))
-    .filter((s): s is Source => s !== undefined);
-  const isEn = locale === "en";
+  const pageType = route.isHub ? "hub" : "route";
+  const crumbs = breadcrumbs(page, locale, route.isHub ? airportLabel(route.airport, locale) : route.name[locale]);
+  const facts = route.isHub || (route.direction === "to_airport" && getRoute(route.reverseId)?.isHub) ? airport.facts : [];
+  const sources = [...new Set(facts.map((f) => f.sourceId))].map((id) => getSource(id)).filter((s): s is Source => s !== undefined);
+
+  // Other trips from/to the same airport in the same direction, plus the hub.
+  const sameAirport = ROUTES.filter((r) => r.airport === route.airport && r.id !== route.id && r.id !== route.reverseId);
+  const related: Route[] = sameAirport.filter((r) => r.direction === route.direction || r.isHub);
+  const relatedTitle = route.isHub
+    ? en
+      ? `Transfers from and to ${airport.city.en} airport`
+      : `Transferts depuis et vers l'aéroport ${airport.cityOf.fr}`
+    : ui.relatedTitle;
 
   return (
     <>
@@ -40,6 +50,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
         <div className="mx-auto max-w-5xl px-4 pb-10 pt-4 sm:pt-8">
           <Breadcrumbs crumbs={crumbs} label={ui.nav.breadcrumb} />
           <h1 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">{content.h1}</h1>
+          <DirectionSwitch route={route} locale={locale} />
           <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_26rem] lg:items-start">
             {/* Direct answer comes first in the HTML; on mobile the trip + booking action is shown first. */}
             <p className="order-2 text-base leading-relaxed text-ink-soft sm:text-lg lg:order-1">{content.answer}</p>
@@ -48,7 +59,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
                 compact
                 options={tripOptions(locale)}
                 labels={selectorLabels(locale)}
-                initial={{ airport: route.airportCode, routeId: route.id }}
+                initial={{ direction: route.direction, airport: route.airport, destinationId: route.destinationId }}
               />
               <BookingPanel route={route} booking={booking} locale={locale} pageType={pageType} placement="hero" />
             </div>
@@ -59,11 +70,11 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
       <section className="bg-sand-50">
         <div className="mx-auto grid max-w-3xl gap-10 px-4 py-12">
           <FactsTable
-            facts={route.facts}
+            facts={facts}
             locale={locale}
             extraRows={[
-              [isEn ? "Pickup" : "Prise en charge", route.from[locale]],
-              [isEn ? "Drop-off" : "Dépose", route.to[locale]],
+              [en ? "Pickup" : "Prise en charge", route.from[locale]],
+              [en ? "Drop-off" : "Dépose", route.to[locale]],
             ]}
           />
           <ContentSections sections={content.sections} />
@@ -74,7 +85,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
         <div className="mx-auto max-w-3xl px-4 py-12">
           <Faq
             title={ui.faqTitle}
-            items={resolveFaq(content.faq, route, booking, locale)}
+            items={resolveFaq(content.faq, booking, locale)}
             action={
               booking.state !== "unavailable" && (
                 <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="faq" />
@@ -89,14 +100,14 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
           {related.length > 0 && (
             <nav aria-labelledby="related-title">
               <h2 id="related-title" className="font-display text-2xl font-bold">
-                {ui.relatedTitle}
+                {relatedTitle}
               </h2>
               <ul className="mt-4 grid gap-2 sm:grid-cols-2">
                 {related.map((r) => (
                   <li key={r.id}>
                     <Link
                       href={routePath(r, locale)}
-                      className="flex min-h-11 items-center justify-between rounded-lg border border-sand-200 bg-white px-4 py-2 font-semibold text-ocean-800 hover:bg-ocean-50"
+                      className="flex min-h-11 items-center justify-between gap-2 rounded-lg border border-sand-200 bg-white px-4 py-2 font-semibold text-ocean-800 hover:bg-ocean-50"
                     >
                       {r.name[locale]} <span aria-hidden="true">→</span>
                     </Link>

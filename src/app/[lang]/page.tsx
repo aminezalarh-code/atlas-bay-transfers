@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { Locale } from "@/types";
 import { getPage, pathFor } from "@/lib/pages";
-import { buildMetadata, websiteJsonLd, HUB_PAGE_BY_CITY } from "@/lib/seo";
+import { buildMetadata, websiteJsonLd, hubPageId } from "@/lib/seo";
 import { tripOptions, selectorLabels } from "@/lib/trips";
 import { HOME } from "@/content/pages";
 import { PageShell } from "@/components/PageShell";
 import { TripSelector } from "@/components/TripSelector";
 import { JsonLd } from "@/components/JsonLd";
-import { PUBLISHED_ROUTES } from "@/data/routes";
+import { ROUTES } from "@/data/routes";
+import { AIRPORTS, DESTINATIONS } from "@/data/airports";
 
 type Params = { params: Promise<{ lang: Locale }> };
 
@@ -20,10 +21,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function HomePage({ params }: Params) {
   const { lang } = await params;
   const c = HOME[lang];
-  const cities = [
-    { id: "agadir" as const, name: "Agadir", code: "AGA", blurb: c.agadirBlurb },
-    { id: "marrakech" as const, name: "Marrakech", code: "RAK", blurb: c.marrakechBlurb },
-  ];
+  const en = lang === "en";
+  const blurbs: Record<string, string> = { AGA: c.agadirBlurb, RAK: c.marrakechBlurb };
+  const cities = AIRPORTS.map((a) => {
+    const others = DESTINATIONS.filter((d) => d.airport === a.code && !d.isAirportCity).map((d) => d.name[lang]);
+    const generic = en
+      ? `${a.name.en}. Transfers to ${a.city.en} hotels${others.length ? ` and to ${others.join(", ")}` : ""}, and back to the airport.`
+      : `${a.name.fr}. Transferts vers les hôtels ${a.cityOf.fr}${others.length ? ` et vers ${others.join(", ")}` : ""}, et retour à l'aéroport.`;
+    return { code: a.code, title: en ? `${a.city.en} airport transfers` : `Transferts aéroport ${a.cityOf.fr}`, blurb: blurbs[a.code] ?? generic };
+  });
 
   return (
     <PageShell locale={lang} pageId="home">
@@ -42,13 +48,13 @@ export default async function HomePage({ params }: Params) {
           <h2 id="cities" className="font-display text-3xl font-bold">{c.citiesTitle}</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {cities.map((city) => {
-              const routes = PUBLISHED_ROUTES.filter((r) => r.city === city.id && r.direction === "from_airport");
+              const routes = ROUTES.filter((r) => r.airport === city.code && r.direction === "from_airport");
               return (
-                <article key={city.id} className="rounded-2xl border border-sand-200 bg-white p-6">
+                <article key={city.code} className="rounded-2xl border border-sand-200 bg-white p-6">
                   <p className="text-sm font-bold tracking-widest text-clay-600">{city.code}</p>
                   <h3 className="mt-1 font-display text-2xl font-bold">
-                    <Link href={pathFor(HUB_PAGE_BY_CITY[city.id], lang)} className="hover:underline">
-                      {lang === "en" ? `${city.name} airport transfers` : `Transferts aéroport de ${city.name}`}
+                    <Link href={pathFor(hubPageId(city.code), lang)} className="hover:underline">
+                      {city.title}
                     </Link>
                   </h3>
                   <p className="mt-2 leading-relaxed text-ink-soft">{city.blurb}</p>

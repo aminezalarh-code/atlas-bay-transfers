@@ -3,13 +3,13 @@ import type { Locale } from "@/types";
 import { pathFor } from "@/lib/pages";
 import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
+import { AIRPORTS } from "@/data/airports";
+import { airportLabel, hubPageId } from "@/lib/seo";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const ui = UI[locale];
   const links = [
-    { id: "route:aga-agadir", label: ui.nav.agadir },
-    { id: "route:aga-taghazout", label: locale === "en" ? "Agadir airport to Taghazout" : "Aéroport d'Agadir – Taghazout" },
-    { id: "route:rak-marrakech", label: ui.nav.marrakech },
+    ...AIRPORTS.map((a) => ({ id: hubPageId(a.code), label: airportLabel(a.code, locale) })),
     { id: "how", label: ui.nav.how },
     { id: "about", label: ui.nav.about },
     { id: "contact", label: ui.nav.contact },

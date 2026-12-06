@@ -13,13 +13,27 @@ const PAGES = [
   ["/en/agadir-airport-transfer/", "/fr/transfert-aeroport-agadir/"],
   ["/en/agadir-airport-to-taghazout/", "/fr/transfert-aeroport-agadir-taghazout/"],
   ["/en/marrakech-airport-transfer/", "/fr/transfert-aeroport-marrakech/"],
+  ["/en/casablanca-airport-transfer/", "/fr/transfert-aeroport-casablanca/"],
+  ["/en/rabat-airport-transfer/", "/fr/transfert-aeroport-rabat/"],
+  ["/en/fes-airport-transfer/", "/fr/transfert-aeroport-fes/"],
+  ["/en/tangier-airport-transfer/", "/fr/transfert-aeroport-tanger/"],
+  ["/en/taghazout-to-agadir-airport/", "/fr/transfert-taghazout-aeroport-agadir/"],
+  ["/en/agadir-hotel-to-airport-transfer/", "/fr/transfert-hotel-agadir-aeroport/"],
+  ["/en/tangier-airport-to-chefchaouen/", "/fr/transfert-aeroport-tanger-chefchaouen/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 4).flat());
+const ROUTE_PAGES = new Set(PAGES.slice(1, 11).flat());
+// Each route page links to its reverse direction in the "Reverse trip" switch.
+const REVERSE = {
+  "/en/agadir-airport-to-taghazout/": "/en/taghazout-to-agadir-airport/",
+  "/fr/transfert-taghazout-aeroport-agadir/": "/fr/transfert-aeroport-agadir-taghazout/",
+  "/en/agadir-airport-transfer/": "/en/agadir-hotel-to-airport-transfer/",
+  "/fr/transfert-aeroport-tanger/": "/fr/transfert-hotel-tanger-aeroport/",
+};
 const DRAFTS = new Set(["/en/privacy/", "/fr/confidentialite/", "/en/legal-notice/", "/fr/mentions-legales/"]);
 
 let failures = 0;
@@ -58,6 +72,8 @@ for (const pair of PAGES) {
     if (shouldIndex && robots.includes("noindex")) fail(`${path} should be indexable, robots="${robots}"`);
     if (!shouldIndex && !robots.includes("noindex")) fail(`${path} should be noindex, robots="${robots}"`);
     if (ROUTE_PAGES.has(path)) {
+      if (!/aria-label="(Reverse trip|Trajet inverse)"/.test(html)) fail(`${path} missing reverse-trip selector`);
+      if (REVERSE[path] && !html.includes(`href="${REVERSE[path]}"`)) fail(`${path} reverse switch does not link to ${REVERSE[path]}`);
       const hasCta = /href="\/go\//.test(html);
       if (mode === "demo" && !hasCta) fail(`${path} demo mode should show the booking button`);
       if (mode !== "demo" && hasCta) fail(`${path} shows a booking button without a verified partner`);
@@ -99,8 +115,8 @@ if (mode === "demo") {
   const demo = await fetch(base + "/demo-partner/");
   if (demo.status !== 404) fail(`/demo-partner/ should 404 outside demo mode, got ${demo.status}`);
 }
-const unknown = await fetch(base + "/go/aga-tamraght/?lang=en", { redirect: "manual" });
-if (!(unknown.headers.get("location") ?? "").endsWith("/en/")) fail("/go for an unpublished route should go home");
+const unknown = await fetch(base + "/go/no-such-route/?lang=en", { redirect: "manual" });
+if (!(unknown.headers.get("location") ?? "").endsWith("/en/")) fail("/go for an unknown route should go home");
 
 console.log(failures ? `\n${failures} check(s) failed (mode=${mode})` : `All smoke checks passed (mode=${mode}, ${titles.size} pages)`);
 process.exit(failures ? 1 : 0);

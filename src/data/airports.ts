@@ -1,0 +1,136 @@
+import type { Airport, AirportCode, Destination, Localized } from "@/types";
+
+/**
+ * Airports served. Facts are shown on the airport hub only when sourced (see src/data/sources.ts).
+ * `cityOf` carries French elision for generated copy: "d'Agadir", "de Fès".
+ */
+export const AIRPORTS: (Airport & { cityOf: Localized; citySlug: Localized })[] = [
+  {
+    code: "AGA",
+    icao: "GMAD",
+    city: { en: "Agadir", fr: "Agadir" },
+    cityOf: { en: "Agadir", fr: "d'Agadir" },
+    citySlug: { en: "agadir", fr: "agadir" },
+    name: { en: "Agadir Al Massira Airport", fr: "Aéroport Agadir Al Massira" },
+    facts: [
+      {
+        label: { en: "Distance airport → city", fr: "Distance aéroport → ville" },
+        value: { en: "About 25 km", fr: "Environ 25 km" },
+        status: "estimate",
+        sourceId: "onda-aga",
+      },
+      {
+        label: { en: "Airport codes", fr: "Codes aéroport" },
+        value: { en: "AGA (IATA) · GMAD (ICAO)", fr: "AGA (IATA) · GMAD (OACI)" },
+        status: "estimate",
+        sourceId: "onda-aga",
+      },
+    ],
+  },
+  {
+    code: "RAK",
+    icao: "GMMX",
+    city: { en: "Marrakech", fr: "Marrakech" },
+    cityOf: { en: "Marrakech", fr: "de Marrakech" },
+    citySlug: { en: "marrakech", fr: "marrakech" },
+    name: { en: "Marrakech Menara Airport", fr: "Aéroport Marrakech Menara" },
+    facts: [
+      {
+        label: { en: "Distance airport → city centre", fr: "Distance aéroport → centre-ville" },
+        value: { en: "About 3.5 km (official figure)", fr: "Environ 3,5 km (chiffre officiel)" },
+        status: "estimate",
+        sourceId: "onda-rak",
+      },
+      {
+        label: { en: "Airport codes", fr: "Codes aéroport" },
+        value: { en: "RAK (IATA) · GMMX (ICAO)", fr: "RAK (IATA) · GMMX (OACI)" },
+        status: "estimate",
+        sourceId: "onda-rak",
+      },
+    ],
+  },
+  {
+    code: "CMN",
+    icao: "GMMN",
+    city: { en: "Casablanca", fr: "Casablanca" },
+    cityOf: { en: "Casablanca", fr: "de Casablanca" },
+    citySlug: { en: "casablanca", fr: "casablanca" },
+    name: { en: "Casablanca Mohammed V Airport", fr: "Aéroport Mohammed V de Casablanca" },
+    facts: [],
+  },
+  {
+    code: "RBA",
+    icao: "GMME",
+    city: { en: "Rabat", fr: "Rabat" },
+    cityOf: { en: "Rabat", fr: "de Rabat" },
+    citySlug: { en: "rabat", fr: "rabat" },
+    name: { en: "Rabat-Salé Airport", fr: "Aéroport de Rabat-Salé" },
+    facts: [],
+  },
+  {
+    code: "FEZ",
+    icao: "GMFF",
+    city: { en: "Fes", fr: "Fès" },
+    cityOf: { en: "Fes", fr: "de Fès" },
+    citySlug: { en: "fes", fr: "fes" },
+    name: { en: "Fes-Saïss Airport", fr: "Aéroport Fès-Saïss" },
+    facts: [],
+  },
+  {
+    code: "TNG",
+    icao: "GMTT",
+    city: { en: "Tangier", fr: "Tanger" },
+    cityOf: { en: "Tangier", fr: "de Tanger" },
+    citySlug: { en: "tangier", fr: "tanger" },
+    name: { en: "Tangier Ibn Battouta Airport", fr: "Aéroport Tanger Ibn Battouta" },
+    facts: [],
+  },
+];
+
+const d = (
+  airport: AirportCode,
+  id: string,
+  name: Localized,
+  traits: Destination["traits"] = [],
+  slug: Localized = { en: id, fr: id },
+  isAirportCity = false,
+): Destination => ({ airport, id, name, slug, traits, isAirportCity });
+
+/**
+ * Destinations per airport. Each one produces two routes (from and to the airport).
+ * Adding a line here adds two draft pages; they stay noindex and out of the sitemap
+ * until a verified offer exists for that direction (src/data/offers.ts).
+ */
+export const DESTINATIONS: Destination[] = [
+  d("AGA", "agadir", { en: "Agadir", fr: "Agadir" }, ["resort_city"], undefined, true),
+  d("AGA", "taghazout", { en: "Taghazout", fr: "Taghazout" }, ["surf"]),
+  d("AGA", "tamraght", { en: "Tamraght", fr: "Tamraght" }, ["surf"]),
+
+  d("RAK", "marrakech", { en: "Marrakech", fr: "Marrakech" }, ["medina"], undefined, true),
+  d("RAK", "essaouira", { en: "Essaouira", fr: "Essaouira" }, ["medina"]),
+
+  d("CMN", "casablanca", { en: "Casablanca", fr: "Casablanca" }, [], undefined, true),
+  d("CMN", "rabat", { en: "Rabat", fr: "Rabat" }),
+
+  d("RBA", "rabat", { en: "Rabat", fr: "Rabat" }, [], undefined, true),
+
+  d("FEZ", "fes", { en: "Fes", fr: "Fès" }, ["medina"], { en: "fes", fr: "fes" }, true),
+  d("FEZ", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),
+
+  d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, ["medina"], { en: "tangier", fr: "tanger" }, true),
+  d("TNG", "asilah", { en: "Asilah", fr: "Asilah" }, ["medina"]),
+  d("TNG", "tetouan", { en: "Tetouan", fr: "Tétouan" }, ["medina"]),
+  d("TNG", "chefchaouen", { en: "Chefchaouen", fr: "Chefchaouen" }, ["medina"]),
+];
+
+export function getAirport(code: AirportCode) {
+  const airport = AIRPORTS.find((a) => a.code === code);
+  if (!airport) throw new Error(`Unknown airport ${code}`);
+  return airport;
+}
+
+export function getDestination(airport: AirportCode, id: string): Destination {
+  const dest = DESTINATIONS.find((x) => x.airport === airport && x.id === id);
+  if (!dest) throw new Error(`Unknown destination ${airport}/${id}`);
+  return dest;
+}

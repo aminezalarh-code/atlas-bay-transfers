@@ -38,7 +38,7 @@ Outreach (partner prospecting, link building) is a later workflow and is not cov
 2. **Verify the service promises against the operator's own booking terms** (not the partner's
    marketing page, not competitor norms). For each field, note the exact wording and where it comes from:
 
-   | Term (`route.terms`) | Question to confirm with the operator |
+   | Term (`offer.terms`, per direction) | Question to confirm with the operator |
    |---|---|
    | `meetingPoint` | Where exactly does the driver wait at AGA / RAK? Name sign? Which exit/terminal? |
    | `waitingTime` | How long is free waiting after landing? |
@@ -62,12 +62,14 @@ Outreach (partner prospecting, link building) is a later workflow and is not cov
    Record the result (date, click ID, booking ref) next to `verifiedOn`.
 4. ✅ **Approval of partner claims:** a named person checks the evidence and approves.
    Only then add the partner to `VERIFIED_PARTNERS` in `src/data/partners.ts`.
-5. **Write the page in both languages** (`src/content/routes.ts`): direct answer first, then pickup,
-   drop-off, luggage, the route's specific traveler question, FAQ. Native-quality French — not a
-   machine translation. Cite sources for airport/destination facts; set a source's `checkedOn` only
-   after someone actually opened it.
-6. **Configure the route** in `src/data/routes.ts` (`published: true`, `partnerId`, fares with
-   `status: "verified"`, terms). Run `npm run check` and the smoke test.
+5. **Review the page copy in both languages.** New routes use the template (`src/content/template.ts`).
+   For a priority route, write hand-made copy in `src/content/routes.ts` (it overrides the template):
+   direct answer first, then pickup, drop-off, luggage, the route's specific traveler question, FAQ.
+   Native-quality French, not a machine translation. Cite sources for airport/destination facts; set
+   a source's `checkedOn` only after someone actually opened it.
+6. **Configure the offer for this direction** in `src/data/offers.ts` (route ID, partner, route-specific
+   `bookingUrl`, `referral`, price mode, fares or capacity, currency, terms, evidence). The return
+   direction is a separate offer, verified separately. Run `npm run check` and the smoke test.
 7. **Preview on staging** (noindex) on mobile and desktop, in both languages. Click the booking
    button and confirm the partner receives the sub-ID.
 8. ✅ **Approval of publication:** the site owner approves the page in both languages.

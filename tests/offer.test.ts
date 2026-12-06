@@ -2,10 +2,14 @@ import { describe, expect, it } from "vitest";
 import { readConfig } from "@/lib/config";
 import { resolveBooking } from "@/lib/booking";
 import { resolveFaq } from "@/lib/faq";
-import { ROUTES } from "@/data/routes";
+import { isPageIndexable } from "@/lib/indexability";
+import { getPage } from "@/lib/pages";
+import { getRoute } from "@/data/routes";
+import { OFFERS } from "@/data/offers";
 import { VERIFIED_PARTNERS } from "@/data/partners";
 import { ROUTE_CONTENT } from "@/content/routes";
-import type { Partner, Route } from "@/types";
+import { routeContent } from "@/content/template";
+import type { DirectionOffer, Partner } from "@/types";
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });
 const demo = readConfig({ DEMO_FIXTURES: "true" });
@@ -14,91 +18,114 @@ const partner: Partner = {
   id: "verified-co",
   status: "verified",
   name: "Verified Co",
-  pricingModel: "per_vehicle",
-  currency: "EUR",
-  supportsReturnTrip: true,
   termsUrl: "https://verified.example/terms",
-  handoff: { type: "deep_link", baseUrl: "https://verified.example/book?aid=1", subIdParam: "sub", subIdMaxLength: 64, permittedParams: ["sub"] },
+  tracking: { subIdParam: "sub", subIdMaxLength: 64, permittedParams: ["sub"] },
   source: "test",
   verifiedOn: "2026-12-06",
 };
 
-function withPartner(route: Route, patch: Partial<Route>, fn: (r: Route) => void) {
-  const backup = { ...route };
+const offer = (routeId: string, patch: Partial<DirectionOffer> = {}): DirectionOffer => ({
+  routeId,
+  partnerId: partner.id,
+  status: "verified",
+  bookingUrl: `https://verified.example/quote/${routeId}`,
+  referral: { param: "aid", id: "ATLAS42" },
+  priceMode: "fixed_from",
+  pricingBasis: "per_vehicle",
+  currency: "EUR",
+  vehicles: [{ vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3, fromPrice: 25 }],
+  terms: {},
+  verifiedOn: "2026-12-06",
+  source: "test",
+  ...patch,
+});
+
+/** Temporarily register partner + offers (data modules are plain arrays). */
+function withOffers(offers: DirectionOffer[], fn: () => void) {
   VERIFIED_PARTNERS.push(partner);
-  Object.assign(route, { partnerId: partner.id, ...patch });
+  OFFERS.push(...offers);
   try {
-    fn(route);
+    fn();
   } finally {
-    Object.assign(route, backup);
+    OFFERS.splice(0, OFFERS.length);
     VERIFIED_PARTNERS.pop();
   }
 }
 
-const costQ = (r: Route, locale: "en" | "fr", b = resolveBooking(r, prod)) =>
-  resolveFaq(ROUTE_CONTENT[r.id][locale].faq, r, b, locale).find((_, i) => ROUTE_CONTENT[r.id][locale].faq[i].topic === "cost")!;
+const costAnswer = (routeId: string, locale: "en" | "fr", cfg = prod) => {
+  const r = getRoute(routeId)!;
+  return resolveFaq(routeContent(r, locale).faq, resolveBooking(r, cfg), locale).find((_, i) => routeContent(r, locale).faq[i].topic === "cost")!;
+};
 
-describe("offer mode", () => {
-  const agadir = ROUTES.find((r) => r.id === "aga-agadir")!;
-
-  it("gives a concrete per-vehicle starting fare with conditions when a fare is verified", () => {
-    withPartner(
-      agadir,
-      { fares: [{ vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3, fromPrice: 25, status: "verified" }] },
-      (r) => {
-        const b = resolveBooking(r, prod);
-        expect(b.state === "live" && b.offer).toBe("fixed_from");
-        const en = costQ(r, "en");
-        expect(en.a).toContain("from €25 per vehicle");
-        expect(en.a).toContain("up to 3 passengers");
-        expect(en.action).toBe(true);
-        expect(costQ(r, "fr").a).toContain("par véhicule");
-      },
-    );
-  });
-
-  it("puts the live-quote link in the answer when the partner only quotes live", () => {
-    withPartner(agadir, { fares: [] }, (r) => {
-      const b = resolveBooking(r, prod);
-      expect(b.state === "live" && b.offer).toBe("live_quote");
-      const en = costQ(r, "en");
-      expect(en.a).toContain("quoted live by Verified Co");
-      expect(en.action).toBe(true);
+describe("per-direction offers", () => {
+  it("stores and resolves each direction separately", () => {
+    withOffers([offer("aga-taghazout", { currency: "MAD", vehicles: [{ vehicle: { en: "Van", fr: "Van" }, maxPassengers: 7, maxSuitcases: 7, fromPrice: 300 }] })], () => {
+      const out = resolveBooking(getRoute("aga-taghazout")!, prod);
+      const back = resolveBooking(getRoute("taghazout-aga")!, prod);
+      expect(out.state).toBe("live");
+      expect(out.state === "live" && out.offer.currency).toBe("MAD");
+      expect(back.state).toBe("unavailable");
     });
   });
 
-  it("falls back to honest copy with no link when the route is not bookable", () => {
-    const en = costQ(agadir, "en");
+  it("keeps unverified offers hidden and their pages out of the index", () => {
+    withOffers([offer("cmn-casablanca", { status: "unverified" })], () => {
+      expect(resolveBooking(getRoute("cmn-casablanca")!, prod).state).toBe("unavailable");
+      expect(isPageIndexable(getPage("route:cmn-casablanca")!, prod)).toBe(false);
+    });
+  });
+
+  it("makes a verified direction indexable (and only that direction)", () => {
+    withOffers([offer("fez-fes")], () => {
+      expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(true);
+      expect(isPageIndexable(getPage("route:fes-fez")!, prod)).toBe(false);
+      expect(isPageIndexable(getPage("route:fez-fes")!, demo)).toBe(false);
+    });
+  });
+});
+
+describe("fare answer", () => {
+  it("gives the confirmed starting fare per vehicle with capacity and conditions", () => {
+    withOffers([offer("aga-agadir")], () => {
+      const en = costAnswer("aga-agadir", "en");
+      expect(en.a).toContain("from €25 per vehicle");
+      expect(en.a).toContain("up to 3 passengers");
+      expect(en.action).toBe(true);
+      expect(costAnswer("aga-agadir", "fr").a).toContain("par véhicule");
+    });
+  });
+
+  it("puts the route-specific live-quote link in the answer when the partner quotes live", () => {
+    withOffers([offer("rak-marrakech", { priceMode: "live_quote", vehicles: [{ vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3 }] })], () => {
+      const b = resolveBooking(getRoute("rak-marrakech")!, prod);
+      expect(b.state === "live" && b.offer.bookingUrl).toBe("https://verified.example/quote/rak-marrakech");
+      const fr = costAnswer("rak-marrakech", "fr");
+      expect(fr.a).toContain("Verified Co calcule le prix en direct");
+      expect(fr.action).toBe(true);
+    });
+  });
+
+  it("falls back to honest copy with no link when the direction is not bookable", () => {
+    const en = costAnswer("aga-agadir", "en");
     expect(en.action).toBe(false);
     expect(en.a).toContain("No partner fare is confirmed");
   });
 
-  it("labels demo fares as samples in the FAQ", () => {
-    const b = resolveBooking(agadir, demo);
-    expect(costQ(agadir, "en", b).a).toMatch(/^SAMPLE prices/);
-  });
-
-  it("demonstrates live-quote mode on the Marrakech demo", () => {
-    const rak = ROUTES.find((r) => r.id === "rak-marrakech")!;
-    const b = resolveBooking(rak, demo);
-    expect(b.state === "demo" && b.offer).toBe("live_quote");
+  it("labels demo fares as samples and gives every demo route a route-specific link", () => {
+    expect(costAnswer("aga-agadir", "en", demo).a).toMatch(/^SAMPLE prices/);
+    const b = resolveBooking(getRoute("chefchaouen-tng")!, demo);
+    expect(b.state === "demo" && b.offer.priceMode).toBe("live_quote");
+    expect(b.state === "demo" && b.offer.bookingUrl).toContain("route=chefchaouen-tng");
   });
 });
 
 describe("operator terms", () => {
-  const rak = ROUTES.find((r) => r.id === "rak-marrakech")!;
-
-  it("answers meeting point and delay from verified terms, citing the operator", () => {
-    withPartner(
-      rak,
-      {
-        terms: {
-          meetingPoint: { en: "Public arrivals hall, driver holds a name sign.", fr: "Hall public des arrivées, pancarte à votre nom." },
-          waitingTime: { en: "60 minutes after landing", fr: "60 minutes après l'atterrissage" },
-        },
-      },
-      (r) => {
-        const faq = resolveFaq(ROUTE_CONTENT[r.id].en.faq, r, resolveBooking(r, prod), "en");
+  it("answers the meeting point from the verified terms of that direction, citing the operator", () => {
+    withOffers(
+      [offer("rak-marrakech", { terms: { meetingPoint: { en: "Public arrivals hall, driver holds a name sign.", fr: "Hall public des arrivées, pancarte à votre nom." } } })],
+      () => {
+        const r = getRoute("rak-marrakech")!;
+        const faq = resolveFaq(routeContent(r, "en").faq, resolveBooking(r, prod), "en");
         const meeting = faq.find((f) => f.q.startsWith("Where is the meeting point"))!;
         expect(meeting.a).toContain("driver holds a name sign");
         expect(meeting.a).toContain("operator's booking terms");
@@ -106,11 +133,12 @@ describe("operator terms", () => {
     );
   });
 
-  it("never promises operator behaviour in the editorial copy", () => {
-    const promise = /name sign|sign (with|showing) your name|pancarte|waits? (for you )?in the (public )?arrivals hall|vous attend dans le hall/i;
-    for (const [id, content] of Object.entries(ROUTE_CONTENT)) {
+  it("never promises operator behaviour in editorial or template copy", () => {
+    const promise = /name sign|sign (with|showing) your name|pancarte|waits? (for you )?in the (public )?arrivals|vous attend dans le hall/i;
+    const ids = new Set([...Object.keys(ROUTE_CONTENT), "cmn-casablanca", "casablanca-cmn", "tng-chefchaouen", "fes-fez", "aga-tamraght"]);
+    for (const id of ids) {
       for (const locale of ["en", "fr"] as const) {
-        const c = content[locale];
+        const c = routeContent(getRoute(id)!, locale);
         const text = [c.answer, ...c.sections.flatMap((s) => [...s.paragraphs, ...(s.list ?? [])]), ...c.faq.map((f) => f.a)].join(" ");
         expect(text, `${id} ${locale}`).not.toMatch(promise);
       }

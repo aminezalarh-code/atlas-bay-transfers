@@ -4,7 +4,8 @@ import type { Locale } from "@/types";
 import { LOCALES } from "@/types";
 import { PAGES, findPageBySlug, type PageDef } from "@/lib/pages";
 import { buildMetadata } from "@/lib/seo";
-import { ROUTE_CONTENT } from "@/content/routes";
+import { routeContent } from "@/content/template";
+import { getRoute } from "@/data/routes";
 import { STATIC_PAGES } from "@/content/pages";
 import { PageShell } from "@/components/PageShell";
 import { RouteView } from "@/components/RouteView";
@@ -34,7 +35,7 @@ function staticContent(page: PageDef, lang: Locale) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { lang, slug } = await params;
   const page = resolve(lang, slug);
-  const text = page.kind === "route" ? ROUTE_CONTENT[page.routeId!][lang] : staticContent(page, lang);
+  const text = page.kind === "route" ? routeContent(getRoute(page.routeId)!, lang) : staticContent(page, lang);
   return buildMetadata(page, lang, text);
 }
 
