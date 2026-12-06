@@ -59,7 +59,7 @@ Pages are static: **rebuild after changing any environment variable.**
 | Privacy (draft, noindex) | `/en/privacy/` | `/fr/confidentialite/` |
 | Legal notice (draft, noindex) | `/en/legal-notice/` | `/fr/mentions-legales/` |
 
-**Route pages: 90 routes × 2 languages, generated from data.** Each destination gives two
+**Route pages: 96 routes × 2 languages, generated from data.** Each destination gives two
 pages, one per direction. The launch URLs are unchanged:
 
 | Pattern | EN | FR |
@@ -71,11 +71,11 @@ pages, one per direction. The launch URLs are unchanged:
 
 | Airport | Hub (EN) | Destinations |
 |---|---|---|
-| Agadir Al Massira (AGA) | `/en/agadir-airport-transfer/` | Agadir, Taghazout & Tamraght (one place, URL `/en/agadir-airport-to-taghazout/`), Imsouane |
-| Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira, Imsouane |
+| Agadir Al Massira (AGA) | `/en/agadir-airport-transfer/` | Agadir, Taghazout & Tamraght (one place, URL `/en/agadir-airport-to-taghazout/`), Imsouane, Essaouira |
+| Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira, Imsouane, Taghazout & Tamraght |
 | Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Imsouane |
 | Rabat-Salé (RBA) | `/en/rabat-airport-transfer/` | Rabat |
-| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes |
+| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes, Chefchaouen |
 | Tangier Ibn Battouta (TNG) | `/en/tangier-airport-transfer/` (FR `/fr/transfert-aeroport-tanger/`) | Tangier, Asilah, Tetouan, Chefchaouen |
 
 **Big-city network:** every airport also serves the five other airport cities, both ways

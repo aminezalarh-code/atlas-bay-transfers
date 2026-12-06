@@ -112,10 +112,13 @@ const LOCAL: Destination[] = [
   // Taghazout and Tamraght are one place (same coast road, same trip). Slug kept for the launch URL.
   d("AGA", "taghazout", { en: "Taghazout & Tamraght", fr: "Taghazout et Tamraght" }, ["surf"], { en: "taghazout", fr: "taghazout" }),
   d("AGA", "imsouane", { en: "Imsouane", fr: "Imsouane" }, ["surf"]),
+  // Added from keyword research 2026-12-06 (docs/research/keyword-research-2026-12-06.md)
+  d("AGA", "essaouira", { en: "Essaouira", fr: "Essaouira" }, ["medina"]),
 
   d("RAK", "marrakech", { en: "Marrakech", fr: "Marrakech" }, CITY_TRAITS.RAK, undefined, true),
   d("RAK", "essaouira", { en: "Essaouira", fr: "Essaouira" }, ["medina"]),
   d("RAK", "imsouane", { en: "Imsouane", fr: "Imsouane" }, ["surf"]),
+  d("RAK", "taghazout", { en: "Taghazout & Tamraght", fr: "Taghazout et Tamraght" }, ["surf"], { en: "taghazout", fr: "taghazout" }),
 
   d("CMN", "casablanca", { en: "Casablanca", fr: "Casablanca" }, CITY_TRAITS.CMN, undefined, true),
   d("CMN", "imsouane", { en: "Imsouane", fr: "Imsouane" }, ["surf"]),
@@ -124,6 +127,7 @@ const LOCAL: Destination[] = [
 
   d("FEZ", "fes", { en: "Fes", fr: "Fès" }, CITY_TRAITS.FEZ, { en: "fes", fr: "fes" }, true),
   d("FEZ", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),
+  d("FEZ", "chefchaouen", { en: "Chefchaouen", fr: "Chefchaouen" }, ["medina"]),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),
   d("TNG", "asilah", { en: "Asilah", fr: "Asilah" }, ["medina"]),

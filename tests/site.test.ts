@@ -70,6 +70,18 @@ describe("routes and URLs", () => {
     }
   });
 
+  it("covers the routes found in keyword research", () => {
+    const expected: Record<string, [string, string]> = {
+      "aga-essaouira": ["agadir-airport-to-essaouira", "transfert-aeroport-agadir-essaouira"],
+      "essaouira-aga": ["essaouira-to-agadir-airport", "transfert-essaouira-aeroport-agadir"],
+      "rak-taghazout": ["marrakech-airport-to-taghazout", "transfert-aeroport-marrakech-taghazout"],
+      "taghazout-rak": ["taghazout-to-marrakech-airport", "transfert-taghazout-aeroport-marrakech"],
+      "fez-chefchaouen": ["fes-airport-to-chefchaouen", "transfert-aeroport-fes-chefchaouen"],
+      "chefchaouen-fez": ["chefchaouen-to-fes-airport", "transfert-chefchaouen-aeroport-fes"],
+    };
+    for (const [id, [en, fr]] of Object.entries(expected)) expect(getRoute(id)?.slugs, id).toEqual({ en, fr });
+  });
+
   it("gives every route a reverse route in the opposite direction", () => {
     for (const r of ROUTES) {
       const rev = getRoute(r.reverseId);

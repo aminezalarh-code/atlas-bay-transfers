@@ -12,6 +12,12 @@ export function routeContent(route: Route, locale: Locale): RouteContent {
   return ROUTE_CONTENT[route.id]?.[locale] ?? (locale === "en" ? english(route) : french(route));
 }
 
+/** Full brand suffix when it fits the 70-character title budget, short one otherwise. */
+function brand(main: string): string {
+  const full = `${main} | Atlas Bay Transfers`;
+  return full.length <= 70 ? full : `${main} | Atlas Bay`;
+}
+
 function ctx(route: Route) {
   const a = getAirport(route.airport);
   const dest = getDestination(route.airport, route.destinationId);
@@ -40,10 +46,10 @@ function english(route: Route): RouteContent {
   const title = outbound
     ? hub
       ? `${A} Airport Transfer to Your Hotel | Atlas Bay`
-      : `${A} Airport to ${D} Transfer | Atlas Bay Transfers`
+      : brand(`${A} Airport to ${D} Transfer`)
     : hub
-      ? `${A} Hotel to Airport Transfer | Atlas Bay Transfers`
-      : `${D} to ${A} Airport Transfer | Atlas Bay Transfers`;
+      ? brand(`${A} Hotel to Airport Transfer`)
+      : brand(`${D} to ${A} Airport Transfer`);
 
   const h1 = outbound
     ? hub
@@ -180,9 +186,9 @@ function french(route: Route): RouteContent {
   const title = outbound
     ? hub
       ? `Transfert aéroport ${A} vers votre hôtel | Atlas Bay`
-      : `Transfert aéroport ${A} – ${D} | Atlas Bay Transfers`
+      : brand(`Transfert aéroport ${A} – ${D}`)
     : hub
-      ? `Transfert hôtel ${A} → aéroport | Atlas Bay Transfers`
+      ? brand(`Transfert hôtel ${A} → aéroport`)
       : `Transfert ${D} → aéroport ${Ade} | Atlas Bay`;
 
   const h1 = outbound
