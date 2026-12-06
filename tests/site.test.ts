@@ -162,7 +162,8 @@ describe("SEO metadata", () => {
 });
 
 describe("internal data stays internal", () => {
-  it("no public page or component imports competitor benchmarks", () => {
+  it("keeps competitor prices out of the repo and out of site code", () => {
+    expect(readFileSync(".gitignore", "utf8")).toMatch(/^\/internal\/$/m);
     const files: string[] = [];
     const walk = (dir: string) => {
       for (const f of readdirSync(dir)) {
@@ -171,7 +172,7 @@ describe("internal data stays internal", () => {
         else if (/\.(tsx?|mjs)$/.test(f)) files.push(p);
       }
     };
-    ["src/app", "src/components", "src/content", "src/lib"].forEach(walk);
-    for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/data\/benchmarks/);
+    ["src"].forEach(walk);
+    for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/internal\/|data\/benchmarks/);
   });
 });

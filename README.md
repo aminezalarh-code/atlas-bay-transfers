@@ -98,7 +98,7 @@ Every route page has:
 | `src/data/offers.ts` | **One offer per route direction**: partner, route-specific booking/quote link, referral ID, price mode, fares, currency, vehicle capacity, operator terms, verification status, evidence | yes, once verified |
 | `src/data/partners.ts` | Company-level partner data: name, operator licence, terms URL, how it reads our sub-ID | yes, once verified |
 | `src/data/fixtures.ts` | SAMPLE offers for demo mode, always labelled | demo only |
-| `src/data/benchmarks.ts` | **Competitor prices: INTERNAL ONLY.** A unit test fails if any page code imports it | never |
+| `internal/` (git-ignored, local only) | **Competitor prices**: `competitor-prices.md` and `benchmarks.json` (shape: `CompetitorBenchmark` in `src/types`). Never committed; a unit test fails if `.gitignore` stops excluding it or if site code reads it | never |
 | `src/content/template.ts` | Reusable EN/FR page template (direction- and trait-aware) | yes |
 | `src/content/routes.ts` | Hand-written copy that overrides the template (the 3 launch routes) | yes |
 
@@ -222,7 +222,8 @@ src/
   components/     UI: TripSelector, BookingPanel, FactsTable, Faq, RouteView, StaticView, header/footer…
   content/        EN/FR copy: ui.ts (labels), template.ts (route template), routes.ts (overrides), pages.ts
   data/           airports.ts, routes.ts, offers.ts (per direction), partners.ts, fixtures.ts (SAMPLE),
-                  sources.ts, benchmarks.ts (INTERNAL competitor prices)
+                  sources.ts
+internal/         git-ignored: competitor prices (never committed, keep a private backup)
   lib/            config, pages registry, booking state, attribution, indexability, seo, analytics, click log
   types/          shared types
 tests/            Vitest unit tests (attribution, indexability, hreflang, data integrity)
@@ -233,7 +234,7 @@ docs/             research note, operating workflows
 
 ## What was tested (2026-12-06)
 
-- `npm run check`: typecheck, ESLint, unit tests (attribution, per-direction offers, reverse routes, URLs kept, titles, hreflang, benchmarks never imported by pages), build — all pass.
+- `npm run check`: typecheck, ESLint, unit tests (attribution, per-direction offers, reverse routes, URLs kept, titles, hreflang, competitor prices never imported by pages), build — all pass.
 - 2026-12-06 (multi-airport update): 74 static pages; smoke test passes in demo and production mode on 32 sample pages incl. new hubs and reverse trips; production sitemap lists only the 8 evergreen URLs while no offer is verified.
 - Smoke test in **demo** mode and in **production** mode (`SITE_URL=https://www.example.com`): all 18 pages
   return 200 with one H1, unique title, description, self canonical, reciprocal EN/FR hreflang +
