@@ -1,0 +1,51 @@
+/**
+ * Runtime/build configuration from environment variables.
+ * Pages are statically generated: rebuild after changing these values.
+ */
+export interface SiteConfig {
+  siteUrl: string | null;
+  /** True only when SITE_INDEXABLE=true, SITE_URL is set and demo fixtures are off. */
+  indexable: boolean;
+  demoFixtures: boolean;
+  googleSiteVerification: string | null;
+  plausibleDomain: string | null;
+  plausibleSrc: string;
+}
+
+export function readConfig(env: Record<string, string | undefined> = process.env): SiteConfig {
+  const siteUrl = normalizeOrigin(env.SITE_URL);
+  const demoFixtures = env.DEMO_FIXTURES === "true";
+  return {
+    siteUrl,
+    indexable: env.SITE_INDEXABLE === "true" && siteUrl !== null && !demoFixtures,
+    demoFixtures,
+    googleSiteVerification: env.GOOGLE_SITE_VERIFICATION || null,
+    plausibleDomain: env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN || null,
+    plausibleSrc: env.NEXT_PUBLIC_PLAUSIBLE_SRC || "https://plausible.io/js/script.tagged-events.js",
+  };
+}
+
+function normalizeOrigin(value: string | undefined): string | null {
+  if (!value) return null;
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+    return url.origin;
+  } catch {
+    return null;
+  }
+}
+
+export const config = readConfig();
+
+/** Origin used to build absolute URLs (canonical, hreflang, sitemap). */
+export function origin(): string {
+  return config.siteUrl ?? "http://localhost:3000";
+}
+
+export const BRAND = {
+  name: "Atlas Bay Transfers",
+  /** Public contact details — fill in only once verified. */
+  contactEmail: null as string | null,
+  contactPhone: null as string | null,
+};

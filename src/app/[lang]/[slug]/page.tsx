@@ -1,0 +1,53 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import type { Locale } from "@/types";
+import { LOCALES } from "@/types";
+import { PAGES, findPageBySlug, type PageDef } from "@/lib/pages";
+import { buildMetadata } from "@/lib/seo";
+import { ROUTE_CONTENT } from "@/content/routes";
+import { STATIC_PAGES } from "@/content/pages";
+import { PageShell } from "@/components/PageShell";
+import { RouteView } from "@/components/RouteView";
+import { StaticView } from "@/components/StaticView";
+
+export const dynamicParams = false;
+
+type Params = { params: Promise<{ lang: Locale; slug: string }> };
+type StaticKind = keyof typeof STATIC_PAGES;
+
+export function generateStaticParams() {
+  return LOCALES.flatMap((lang) =>
+    PAGES.filter((p) => p.kind !== "home").map((p) => ({ lang, slug: p.slugs[lang] })),
+  );
+}
+
+function resolve(lang: Locale, slug: string): PageDef {
+  const page = findPageBySlug(lang, slug);
+  if (!page) notFound();
+  return page;
+}
+
+function staticContent(page: PageDef, lang: Locale) {
+  return STATIC_PAGES[page.kind as StaticKind][lang];
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { lang, slug } = await params;
+  const page = resolve(lang, slug);
+  const text = page.kind === "route" ? ROUTE_CONTENT[page.routeId!][lang] : staticContent(page, lang);
+  return buildMetadata(page, lang, text);
+}
+
+export default async function Page({ params }: Params) {
+  const { lang, slug } = await params;
+  const page = resolve(lang, slug);
+  return (
+    <PageShell locale={lang} pageId={page.id}>
+      {page.kind === "route" ? (
+        <RouteView page={page} locale={lang} />
+      ) : (
+        <StaticView page={page} locale={lang} content={staticContent(page, lang)} />
+      )}
+    </PageShell>
+  );
+}

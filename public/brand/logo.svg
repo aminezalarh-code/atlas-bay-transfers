@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-labelledby="t">
+  <title id="t">Atlas Bay Transfers</title>
+  <defs><clipPath id="c"><circle cx="32" cy="32" r="30"/></clipPath></defs>
+  <circle cx="32" cy="32" r="30" fill="#0e5b63"/>
+  <g clip-path="url(#c)">
+    <circle cx="43" cy="21" r="6" fill="#f2c27b"/>
+    <path d="M2 44 L19 23 L27 32 L36 20 L62 44 Z" fill="#f6f0e4"/>
+    <path d="M0 44 H64 V64 H0 Z" fill="#0a464c"/>
+    <path d="M4 47 Q18 39 32 47 T60 47" fill="none" stroke="#e07a4a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M10 56 Q24 50 38 56 T64 56" fill="none" stroke="#f6f0e4" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+  </g>
+  <text x="76" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0a464c">Atlas Bay</text>
+  <text x="77" y="53" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="5.2" fill="#b0471f">TRANSFERS</text>
+</svg>

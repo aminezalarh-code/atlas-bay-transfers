@@ -1,0 +1,151 @@
+import type { Locale } from "@/types";
+
+const en = {
+  langName: "English",
+  switchTo: "Français",
+  switchLabel: "Lire cette page en français",
+  skip: "Skip to content",
+  nav: {
+    home: "Home",
+    agadir: "Agadir airport",
+    marrakech: "Marrakech airport",
+    how: "How booking works",
+    about: "About",
+    contact: "Contact",
+    privacy: "Privacy (draft)",
+    legal: "Legal notice (draft)",
+    menu: "Main menu",
+    breadcrumb: "Breadcrumb",
+  },
+  selector: {
+    title: "Find your transfer",
+    airport: "Arrival airport",
+    destination: "Going to",
+    go: "See transfer details",
+    shortcuts: "Quick links",
+    agadirShort: "Agadir (AGA)",
+    marrakechShort: "Marrakech (RAK)",
+  },
+  booking: {
+    cta: "Check price and book",
+    ctaNote: "Opens the partner's booking page. You enter dates, passengers and luggage there.",
+    perVehicle: "per vehicle",
+    perPerson: "per person",
+    from: "From",
+    upTo: (p: number, b: number) => `up to ${p} passengers · ${b} suitcases`,
+    liveQuote: "The partner shows the current total for your date and group before you pay.",
+    returnTrip: "Return trip available — add it in the partner's booking flow.",
+    operatedBy: (name: string) => `Rides are operated and confirmed by ${name}.`,
+    unavailableTitle: "Online booking for this route is not open yet",
+    unavailableBody:
+      "We only send travelers to partners we have checked. No partner is confirmed for this route yet, so there is no booking button, price or form here. The practical travel information below still applies.",
+    demoTitle: "DEMO MODE — test fixture, not a real partner",
+    demoBody:
+      "This button goes to a local test page to check tracking. No ride is booked, no payment is taken and no traveler details are collected.",
+    sampleLabel: "SAMPLE PRICE — placeholder, not a real fare",
+    termsTitle: "Before you book",
+    waiting: "Waiting time",
+    delay: "Flight delays",
+    cancellation: "Cancellation",
+    extras: "Extras",
+    toConfirm: "Shown by the partner before you pay",
+    disclosure: "Atlas Bay may earn a commission if you book. It does not change your price.",
+    disclosureLink: "How booking works",
+  },
+  facts: {
+    title: "Key facts",
+    estimate: "Approximate",
+    source: "Source",
+    lastChecked: "Last checked",
+  },
+  faqTitle: "Questions travelers ask",
+  sourcesTitle: "Sources",
+  relatedTitle: "Other transfers",
+  notFoundTitle: "Page not found",
+  notFoundBody: "This page does not exist or has moved.",
+  backHome: "Back to the home page",
+  footer: {
+    tagline:
+      "Atlas Bay Transfers is a referral website. Licensed partner companies operate the rides and handle booking, payment and refunds under their own terms. We may earn a commission.",
+    rights: "Atlas Bay Transfers",
+    staging: "Staging build — not indexed by search engines.",
+  },
+};
+
+export type Ui = typeof en;
+
+const fr: Ui = {
+  langName: "Français",
+  switchTo: "English",
+  switchLabel: "Read this page in English",
+  skip: "Aller au contenu",
+  nav: {
+    home: "Accueil",
+    agadir: "Aéroport d'Agadir",
+    marrakech: "Aéroport de Marrakech",
+    how: "Comment fonctionne la réservation",
+    about: "À propos",
+    contact: "Contact",
+    privacy: "Confidentialité (brouillon)",
+    legal: "Mentions légales (brouillon)",
+    menu: "Menu principal",
+    breadcrumb: "Fil d'Ariane",
+  },
+  selector: {
+    title: "Trouver votre transfert",
+    airport: "Aéroport d'arrivée",
+    destination: "Destination",
+    go: "Voir le transfert",
+    shortcuts: "Accès rapide",
+    agadirShort: "Agadir (AGA)",
+    marrakechShort: "Marrakech (RAK)",
+  },
+  booking: {
+    cta: "Voir le prix et réserver",
+    ctaNote:
+      "Ouvre la page de réservation du partenaire. Vous y indiquez la date, les passagers et les bagages.",
+    perVehicle: "par véhicule",
+    perPerson: "par personne",
+    from: "À partir de",
+    upTo: (p: number, b: number) => `jusqu'à ${p} passagers · ${b} valises`,
+    liveQuote: "Le partenaire affiche le prix total pour votre date et votre groupe avant le paiement.",
+    returnTrip: "Trajet retour possible — ajoutez-le dans la réservation du partenaire.",
+    operatedBy: (name: string) => `Les trajets sont assurés et confirmés par ${name}.`,
+    unavailableTitle: "La réservation en ligne n'est pas encore ouverte pour ce trajet",
+    unavailableBody:
+      "Nous n'orientons les voyageurs que vers des partenaires vérifiés. Aucun partenaire n'est encore confirmé pour ce trajet : il n'y a donc ni bouton de réservation, ni prix, ni formulaire ici. Les informations pratiques ci-dessous restent valables.",
+    demoTitle: "MODE DÉMO — partenaire fictif de test",
+    demoBody:
+      "Ce bouton mène à une page de test locale pour vérifier le suivi. Aucun trajet n'est réservé, aucun paiement n'est pris et aucune donnée voyageur n'est collectée.",
+    sampleLabel: "PRIX D'EXEMPLE — valeur fictive, pas un vrai tarif",
+    termsTitle: "Avant de réserver",
+    waiting: "Temps d'attente",
+    delay: "Retard de vol",
+    cancellation: "Annulation",
+    extras: "Options",
+    toConfirm: "Indiqué par le partenaire avant le paiement",
+    disclosure:
+      "Atlas Bay peut percevoir une commission si vous réservez. Cela ne change pas votre prix.",
+    disclosureLink: "Comment fonctionne la réservation",
+  },
+  facts: {
+    title: "En bref",
+    estimate: "Approximatif",
+    source: "Source",
+    lastChecked: "Dernière vérification",
+  },
+  faqTitle: "Questions fréquentes",
+  sourcesTitle: "Sources",
+  relatedTitle: "Autres transferts",
+  notFoundTitle: "Page introuvable",
+  notFoundBody: "Cette page n'existe pas ou a été déplacée.",
+  backHome: "Retour à l'accueil",
+  footer: {
+    tagline:
+      "Atlas Bay Transfers est un site de mise en relation. Des sociétés partenaires agréées assurent les trajets et gèrent la réservation, le paiement et les remboursements selon leurs propres conditions. Nous pouvons percevoir une commission.",
+    rights: "Atlas Bay Transfers",
+    staging: "Version de test — non indexée par les moteurs de recherche.",
+  },
+};
+
+export const UI: Record<Locale, Ui> = { en, fr };
