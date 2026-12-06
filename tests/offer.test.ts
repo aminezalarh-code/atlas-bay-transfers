@@ -135,7 +135,7 @@ describe("operator terms", () => {
 
   it("never promises operator behaviour in editorial or template copy", () => {
     const promise = /name sign|sign (with|showing) your name|pancarte|waits? (for you )?in the (public )?arrivals|vous attend dans le hall/i;
-    const ids = new Set([...Object.keys(ROUTE_CONTENT), "cmn-casablanca", "casablanca-cmn", "tng-chefchaouen", "fes-fez", "aga-tamraght"]);
+    const ids = new Set([...Object.keys(ROUTE_CONTENT), "cmn-casablanca", "casablanca-cmn", "tng-chefchaouen", "fes-fez", "cmn-agadir", "agadir-rba", "rak-imsouane"]);
     for (const id of ids) {
       for (const locale of ["en", "fr"] as const) {
         const c = routeContent(getRoute(id)!, locale);

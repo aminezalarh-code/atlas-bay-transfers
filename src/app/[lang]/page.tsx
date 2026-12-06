@@ -24,10 +24,10 @@ export default async function HomePage({ params }: Params) {
   const en = lang === "en";
   const blurbs: Record<string, string> = { AGA: c.agadirBlurb, RAK: c.marrakechBlurb };
   const cities = AIRPORTS.map((a) => {
-    const others = DESTINATIONS.filter((d) => d.airport === a.code && !d.isAirportCity).map((d) => d.name[lang]);
+    const others = DESTINATIONS.filter((d) => d.airport === a.code && !d.isAirportCity && !d.traits.includes("big_city")).map((d) => d.name[lang]);
     const generic = en
-      ? `${a.name.en}. Transfers to ${a.city.en} hotels${others.length ? ` and to ${others.join(", ")}` : ""}, and back to the airport.`
-      : `${a.name.fr}. Transferts vers les hôtels ${a.cityOf.fr}${others.length ? ` et vers ${others.join(", ")}` : ""}, et retour à l'aéroport.`;
+      ? `${a.name.en}. Transfers to ${a.city.en} hotels${others.length ? `, ${others.join(", ")}` : ""} and Morocco's other big cities, and back to the airport.`
+      : `${a.name.fr}. Transferts vers les hôtels ${a.cityOf.fr}${others.length ? `, ${others.join(", ")}` : ""} et les autres grandes villes du Maroc, et retour à l'aéroport.`;
     return { code: a.code, title: en ? `${a.city.en} airport transfers` : `Transferts aéroport ${a.cityOf.fr}`, blurb: blurbs[a.code] ?? generic };
   });
 
@@ -48,7 +48,10 @@ export default async function HomePage({ params }: Params) {
           <h2 id="cities" className="font-display text-3xl font-bold">{c.citiesTitle}</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {cities.map((city) => {
-              const routes = ROUTES.filter((r) => r.airport === city.code && r.direction === "from_airport");
+              const outbound = ROUTES.filter((r) => r.airport === city.code && r.direction === "from_airport");
+              const isCity = (id: string) => DESTINATIONS.some((d) => d.airport === city.code && d.id === id && d.traits.includes("big_city"));
+              const local = outbound.filter((r) => !isCity(r.destinationId));
+              const cityRoutes = outbound.filter((r) => isCity(r.destinationId));
               return (
                 <article key={city.code} className="rounded-2xl border border-sand-200 bg-white p-6">
                   <p className="text-sm font-bold tracking-widest text-clay-600">{city.code}</p>
@@ -59,7 +62,7 @@ export default async function HomePage({ params }: Params) {
                   </h3>
                   <p className="mt-2 leading-relaxed text-ink-soft">{city.blurb}</p>
                   <ul className="mt-4 grid gap-2">
-                    {routes.map((r) => (
+                    {local.map((r) => (
                       <li key={r.id}>
                         <Link
                           href={`/${lang}/${r.slugs[lang]}/`}
@@ -70,6 +73,25 @@ export default async function HomePage({ params }: Params) {
                       </li>
                     ))}
                   </ul>
+                  {cityRoutes.length > 0 && (
+                    <>
+                      <p className="mt-4 text-xs font-bold uppercase tracking-wider text-ink-soft">
+                        {en ? "To other big cities" : "Vers les autres grandes villes"}
+                      </p>
+                      <ul className="mt-2 flex flex-wrap gap-2">
+                        {cityRoutes.map((r) => (
+                          <li key={r.id}>
+                            <Link
+                              href={`/${lang}/${r.slugs[lang]}/`}
+                              className="inline-flex min-h-11 items-center rounded-full border border-sand-200 px-4 text-sm font-semibold text-ocean-800 hover:bg-ocean-50"
+                            >
+                              {r.shortName[lang]}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
                 </article>
               );
             })}

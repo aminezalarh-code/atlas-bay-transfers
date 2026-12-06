@@ -48,6 +48,28 @@ describe("routes and URLs", () => {
     expect(getRoute("tng-tangier")?.slugs).toEqual({ en: "tangier-airport-transfer", fr: "transfert-aeroport-tanger" });
   });
 
+  it("links every airport to every other big city, both ways", () => {
+    for (const a of AIRPORTS) {
+      for (const city of AIRPORTS.filter((c) => c.code !== a.code)) {
+        const cityId = ROUTES.find((r) => r.airport === city.code && r.isHub)!.destinationId;
+        const out = ROUTES.find((r) => r.airport === a.code && r.destinationId === cityId && r.direction === "from_airport");
+        expect(out, `${a.code} → ${cityId}`).toBeDefined();
+        expect(getRoute(out!.reverseId)).toBeDefined();
+      }
+    }
+    expect(getRoute("cmn-agadir")?.slugs).toEqual({ en: "casablanca-airport-to-agadir", fr: "transfert-aeroport-casablanca-agadir" });
+    expect(getRoute("agadir-rba")?.slugs).toEqual({ en: "agadir-to-rabat-airport", fr: "transfert-agadir-aeroport-rabat" });
+  });
+
+  it("treats Taghazout and Tamraght as one place and serves Imsouane from AGA, RAK and CMN", () => {
+    expect(ROUTES.some((r) => r.destinationId === "tamraght")).toBe(false);
+    expect(getRoute("aga-taghazout")?.shortName.en).toBe("Taghazout & Tamraght");
+    for (const code of ["aga", "rak", "cmn"]) {
+      expect(getRoute(`${code}-imsouane`), code).toBeDefined();
+      expect(getRoute(`imsouane-${code}`), code).toBeDefined();
+    }
+  });
+
   it("gives every route a reverse route in the opposite direction", () => {
     for (const r of ROUTES) {
       const rev = getRoute(r.reverseId);

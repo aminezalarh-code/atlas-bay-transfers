@@ -18,7 +18,7 @@ export interface Airport {
 }
 
 /** Traits that switch on extra guidance in the route template. */
-export type DestinationTrait = "medina" | "surf" | "resort_city";
+export type DestinationTrait = "medina" | "surf" | "resort_city" | "big_city";
 
 export interface Destination {
   /** Unique per airport, used in route IDs: `${airport}-${id}` / `${id}-${airport}`. */

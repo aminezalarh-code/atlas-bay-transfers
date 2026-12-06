@@ -175,12 +175,12 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-taghazout": {
     en: {
-      title: "Agadir Airport to Taghazout Transfer | Atlas Bay Transfers",
+      title: "Agadir Airport to Taghazout & Tamraght | Atlas Bay Transfers",
       description:
-        "Private transfer from Agadir airport (AGA) to Taghazout hotels and surf camps: meeting point, surfboards and bulky luggage, village drop-off and return trips.",
-      h1: "Agadir airport to Taghazout transfer",
+        "Private transfer from Agadir airport (AGA) to hotels and surf camps in Taghazout and Tamraght: meeting point, surfboards, village drop-off and return trips.",
+      h1: "Agadir airport to Taghazout & Tamraght transfer",
       answer:
-        "Taghazout is a surf village on the coast north of Agadir. A private transfer picks you up at Agadir Al Massira Airport (AGA), drives through Agadir and up the coast road, and drops you at your hotel, surf camp or apartment. The airport is on the far side of Agadir, so this is a longer ride than a city transfer. Prices are usually per vehicle; tell the partner about surfboards when you book.",
+        "Taghazout and Tamraght are neighbouring surf villages on the coast road north of Agadir, Tamraght first and Taghazout a little further on. A private transfer picks you up at Agadir Al Massira Airport (AGA), drives through Agadir and up the coast road, and drops you at your hotel, surf camp or apartment in either village. The airport is on the far side of Agadir, so this is a longer ride than a city transfer. Prices are usually per vehicle; tell the partner about surfboards when you book.",
       sections: [
         {
           heading: "Surfboards and bulky luggage",
@@ -211,7 +211,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
       faq: [
         {
-          q: "How much is a transfer from Agadir airport to Taghazout?",
+          q: "How much is a transfer from Agadir airport to Taghazout or Tamraght?",
           topic: "cost",
           a: "No partner fare is confirmed for this route yet, so we do not show a price. Surfboards can change the vehicle and the price. Once a fare is confirmed, this answer gives the starting price per vehicle and what it includes.",
         },
@@ -225,7 +225,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Is Tamraght covered too?",
-          a: "Tamraght is on the same coast road, between Agadir and Taghazout. We are preparing a separate page and will publish it once a partner confirms the route.",
+          a: "Yes. Tamraght is on the same coast road, between Agadir and Taghazout, so this page covers both villages. Enter your exact address in Tamraght or Taghazout when you book.",
         },
         {
           q: "Who operates the ride?",
@@ -234,12 +234,12 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Taghazout | Atlas Bay Transfers",
+      title: "Transfert aéroport Agadir – Taghazout et Tamraght | Atlas Bay",
       description:
-        "Transfert privé de l'aéroport d'Agadir (AGA) vers les hôtels et surf camps de Taghazout : rendez-vous, planches de surf, dépose dans le village et retour.",
-      h1: "Transfert de l'aéroport d'Agadir à Taghazout",
+        "Transfert privé de l'aéroport d'Agadir (AGA) vers les hôtels et surf camps de Taghazout et Tamraght : rendez-vous, planches de surf, dépose et retour.",
+      h1: "Transfert de l'aéroport d'Agadir à Taghazout et Tamraght",
       answer:
-        "Taghazout est un village de surf sur la côte, au nord d'Agadir. Le transfert privé vous prend en charge à l'aéroport Agadir Al Massira (AGA), traverse Agadir puis longe la côte jusqu'à votre hôtel, surf camp ou appartement. L'aéroport est de l'autre côté d'Agadir : le trajet est donc plus long qu'un transfert en ville. Le prix est en général par véhicule ; signalez vos planches de surf à la réservation.",
+        "Taghazout et Tamraght sont deux villages de surf voisins sur la route côtière au nord d'Agadir : Tamraght d'abord, Taghazout un peu plus loin. Le transfert privé vous prend en charge à l'aéroport Agadir Al Massira (AGA), traverse Agadir puis longe la côte jusqu'à votre hôtel, surf camp ou appartement dans l'un ou l'autre village. L'aéroport est de l'autre côté d'Agadir : le trajet est donc plus long qu'un transfert en ville. Le prix est en général par véhicule ; signalez vos planches de surf à la réservation.",
       sections: [
         {
           heading: "Planches de surf et bagages encombrants",
@@ -270,7 +270,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
       faq: [
         {
-          q: "Combien coûte un transfert de l'aéroport d'Agadir à Taghazout ?",
+          q: "Combien coûte un transfert de l'aéroport d'Agadir à Taghazout ou Tamraght ?",
           topic: "cost",
           a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Les planches de surf peuvent changer le véhicule et le prix. Dès qu'un tarif sera confirmé, cette réponse donnera le prix de départ par véhicule et ce qu'il comprend.",
         },
@@ -284,7 +284,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Tamraght est-il desservi ?",
-          a: "Tamraght se trouve sur la même route côtière, entre Agadir et Taghazout. Nous préparons une page dédiée, publiée dès qu'un partenaire aura confirmé ce trajet.",
+          a: "Oui. Tamraght se trouve sur la même route côtière, entre Agadir et Taghazout : cette page couvre les deux villages. Indiquez votre adresse exacte à Tamraght ou Taghazout lors de la réservation.",
         },
         {
           q: "Qui assure le trajet ?",

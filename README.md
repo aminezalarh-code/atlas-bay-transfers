@@ -59,7 +59,7 @@ Pages are static: **rebuild after changing any environment variable.**
 | Privacy (draft, noindex) | `/en/privacy/` | `/fr/confidentialite/` |
 | Legal notice (draft, noindex) | `/en/legal-notice/` | `/fr/mentions-legales/` |
 
-**Route pages: 28 routes × 2 languages, generated from data.** Each destination gives two
+**Route pages: 90 routes × 2 languages, generated from data.** Each destination gives two
 pages, one per direction. The launch URLs are unchanged:
 
 | Pattern | EN | FR |
@@ -71,12 +71,16 @@ pages, one per direction. The launch URLs are unchanged:
 
 | Airport | Hub (EN) | Destinations |
 |---|---|---|
-| Agadir Al Massira (AGA) | `/en/agadir-airport-transfer/` | Agadir, Taghazout, Tamraght |
-| Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira |
-| Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Rabat |
+| Agadir Al Massira (AGA) | `/en/agadir-airport-transfer/` | Agadir, Taghazout & Tamraght (one place, URL `/en/agadir-airport-to-taghazout/`), Imsouane |
+| Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira, Imsouane |
+| Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Imsouane |
 | Rabat-Salé (RBA) | `/en/rabat-airport-transfer/` | Rabat |
 | Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes |
 | Tangier Ibn Battouta (TNG) | `/en/tangier-airport-transfer/` (FR `/fr/transfert-aeroport-tanger/`) | Tangier, Asilah, Tetouan, Chefchaouen |
+
+**Big-city network:** every airport also serves the five other airport cities, both ways
+(e.g. `/en/casablanca-airport-to-agadir/`, `/en/agadir-to-rabat-airport/`). These are generated in
+`src/data/airports.ts` (`BIG_CITIES`) and get an extra "road transfer between two cities" section.
 
 Every route page has:
 - the **reverse-trip selector** (⇄ "Reverse trip" / "Trajet inverse"), two links that switch between
@@ -89,7 +93,7 @@ Every route page has:
 
 | File | Holds | Public? |
 |---|---|---|
-| `src/data/airports.ts` | Airports (name, codes, sourced facts) and destinations per airport, with traits (`medina`, `surf`, `resort_city`) | yes |
+| `src/data/airports.ts` | Airports (name, codes, sourced facts), local destinations per airport, and the generated big-city network; traits (`medina`, `surf`, `resort_city`, `big_city`) | yes |
 | `src/data/routes.ts` | Builds both directions for every destination: ID, EN/FR slugs, names, reverse link | yes |
 | `src/data/offers.ts` | **One offer per route direction**: partner, route-specific booking/quote link, referral ID, price mode, fares, currency, vehicle capacity, operator terms, verification status, evidence | yes, once verified |
 | `src/data/partners.ts` | Company-level partner data: name, operator licence, terms URL, how it reads our sub-ID | yes, once verified |
@@ -140,11 +144,12 @@ see `docs/workflows.md` §3 and `supabase/schema.sql`.
 
 ### Add a destination or an airport
 
-- **Destination:** add one line to `DESTINATIONS` in `src/data/airports.ts` (airport, id, EN/FR name, traits).
+- **Destination:** add one line to `LOCAL` in `src/data/airports.ts` (airport, id, EN/FR name, traits).
   This creates both directions as draft pages from the template. Optional: hand-written copy in
   `src/content/routes.ts` under the route ID, which overrides the template.
 - **Airport:** add it to `AIRPORTS` (name, ICAO, `cityOf` for French elision, `citySlug`, sourced facts)
-  and give it a destination with `isAirportCity: true`; that route becomes its hub.
+  and give it a destination with `isAirportCity: true`; that route becomes its hub. Its city is added
+  automatically to the big-city network of every other airport.
 - Run `npm run check`. Titles, reverse links, slugs and content in both languages are unit-tested.
 
 ## SEO research note

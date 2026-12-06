@@ -21,6 +21,7 @@ function ctx(route: Route) {
     code: a.code,
     medina: dest.traits.includes("medina"),
     surf: dest.traits.includes("surf"),
+    bigCity: dest.traits.includes("big_city"),
     hub: dest.isAirportCity,
     outbound: route.direction === "from_airport",
   };
@@ -29,7 +30,7 @@ function ctx(route: Route) {
 /* ──────────────────────────────── English ──────────────────────────────── */
 
 function english(route: Route): RouteContent {
-  const { a, dest, code, medina, surf, hub, outbound } = ctx(route);
+  const { a, dest, code, medina, surf, bigCity, hub, outbound } = ctx(route);
   const A = a.city.en;
   const AN = `${a.name.en} (${code})`;
   const D = dest.name.en;
@@ -84,6 +85,17 @@ function english(route: Route): RouteContent {
       paragraphs: [
         `Many lanes in the old town (medina) of ${place} are too narrow for cars or are pedestrian only. ${outbound ? "The driver stops" : "The driver waits"} at the nearest point a car can reach, often a gate, a square or a main street.`,
         `Ask your riad where cars ${outbound ? "drop" : "collect"} guests and whether someone can help with luggage between the riad and the car. Put the riad's name and phone number in your booking.`,
+      ],
+    });
+  }
+  if (bigCity) {
+    sections.push({
+      heading: "A road transfer between two cities",
+      paragraphs: [
+        outbound
+          ? `The drive from ${A} airport to ${D} is a long-distance road transfer, not a city ride. The partner shows the expected journey time and the price for the whole vehicle before you pay.`
+          : `The drive from ${D} to ${A} airport is a long-distance road transfer. Allow a generous margin before your flight: the partner shows the expected journey time when you book, and traffic can add to it.`,
+        "If you want a stop on the way (a meal, a viewpoint, another pickup), ask when you book. Whether stops are possible, and at what cost, is the operator's decision and is shown in its terms.",
       ],
     });
   }
@@ -156,7 +168,7 @@ function english(route: Route): RouteContent {
 /* ──────────────────────────────── Français ──────────────────────────────── */
 
 function french(route: Route): RouteContent {
-  const { a, dest, code, medina, surf, hub, outbound } = ctx(route);
+  const { a, dest, code, medina, surf, bigCity, hub, outbound } = ctx(route);
   const A = a.city.fr;
   const Ade = a.cityOf.fr; // "d'Agadir", "de Fès"
   const AN = `${a.name.fr} (${code})`;
@@ -213,6 +225,17 @@ function french(route: Route): RouteContent {
       paragraphs: [
         `Beaucoup de ruelles de la médina de ${place} sont trop étroites pour les voitures ou réservées aux piétons. Le chauffeur ${outbound ? "s'arrête" : "vous attend"} au point le plus proche accessible en voiture : souvent une porte, une place ou une rue principale.`,
         `Demandez à votre riad où les voitures ${outbound ? "déposent" : "prennent"} les clients et si quelqu'un peut aider pour les bagages entre le riad et la voiture. Indiquez le nom et le téléphone du riad dans la réservation.`,
+      ],
+    });
+  }
+  if (bigCity) {
+    sections.push({
+      heading: "Un transfert routier entre deux villes",
+      paragraphs: [
+        outbound
+          ? `Le trajet de l'aéroport ${Ade} à ${D} est un transfert routier longue distance, pas une course en ville. Le partenaire affiche la durée prévue et le prix pour tout le véhicule avant le paiement.`
+          : `Le trajet de ${D} à l'aéroport ${Ade} est un transfert routier longue distance. Gardez une large marge avant votre vol : le partenaire indique la durée prévue à la réservation, et la circulation peut l'allonger.`,
+        "Si vous souhaitez une pause en route (repas, point de vue, autre prise en charge), demandez-le à la réservation. La possibilité de s'arrêter, et son coût éventuel, relèvent de l'opérateur et figurent dans ses conditions.",
       ],
     });
   }

@@ -20,19 +20,23 @@ const PAGES = [
   ["/en/taghazout-to-agadir-airport/", "/fr/transfert-taghazout-aeroport-agadir/"],
   ["/en/agadir-hotel-to-airport-transfer/", "/fr/transfert-hotel-agadir-aeroport/"],
   ["/en/tangier-airport-to-chefchaouen/", "/fr/transfert-aeroport-tanger-chefchaouen/"],
+  ["/en/casablanca-airport-to-agadir/", "/fr/transfert-aeroport-casablanca-agadir/"],
+  ["/en/agadir-to-rabat-airport/", "/fr/transfert-agadir-aeroport-rabat/"],
+  ["/en/marrakech-airport-to-imsouane/", "/fr/transfert-aeroport-marrakech-imsouane/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 11).flat());
+const ROUTE_PAGES = new Set(PAGES.slice(1, 14).flat());
 // Each route page links to its reverse direction in the "Reverse trip" switch.
 const REVERSE = {
   "/en/agadir-airport-to-taghazout/": "/en/taghazout-to-agadir-airport/",
   "/fr/transfert-taghazout-aeroport-agadir/": "/fr/transfert-aeroport-agadir-taghazout/",
   "/en/agadir-airport-transfer/": "/en/agadir-hotel-to-airport-transfer/",
   "/fr/transfert-aeroport-tanger/": "/fr/transfert-hotel-tanger-aeroport/",
+  "/en/casablanca-airport-to-agadir/": "/en/agadir-to-casablanca-airport/",
 };
 const DRAFTS = new Set(["/en/privacy/", "/fr/confidentialite/", "/en/legal-notice/", "/fr/mentions-legales/"]);
 
