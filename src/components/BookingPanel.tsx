@@ -50,7 +50,12 @@ export function BookingCta({
   return (
     <BookingButton
       href={config.staticExport ? staticFallbackHref(booking, route.id, locale, placement) : handoffHref(route.id, locale, placement)}
-      staticHandoff={config.staticExport ? { partner, offer: { bookingUrl: offer.bookingUrl, referral: offer.referral } } : undefined}
+      staticHandoff={
+        config.staticExport
+          ? { partner, offer: { bookingUrl: offer.bookingUrl, referral: offer.referral, currency: offer.currency } }
+          : undefined
+      }
+      tracking={{ subIdMaxLength: partner.tracking.subIdMaxLength, subIdFormat: partner.tracking.subIdFormat }}
       label={offer.priceMode === "live_quote" ? ui.ctaLiveQuote : ui.cta}
       routeId={route.id}
       lang={locale}

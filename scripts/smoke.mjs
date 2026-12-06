@@ -25,13 +25,16 @@ const PAGES = [
   ["/en/marrakech-airport-to-imsouane/", "/fr/transfert-aeroport-marrakech-imsouane/"],
   ["/en/marrakech-airport-to-taghazout/", "/fr/transfert-aeroport-marrakech-taghazout/"],
   ["/en/agadir-airport-to-essaouira/", "/fr/transfert-aeroport-agadir-essaouira/"],
+  ["/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 16).flat());
+const ROUTE_PAGES = new Set(PAGES.slice(1, 17).flat());
+// Draft-only routes: never bookable, not even in demo mode, until both directions are confirmed.
+const DRAFT_ONLY = new Set(["/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"]);
 // Each route page links to its reverse direction in the "Reverse trip" switch.
 const REVERSE = {
   "/en/agadir-airport-to-taghazout/": "/en/taghazout-to-agadir-airport/",
@@ -77,11 +80,15 @@ for (const pair of PAGES) {
     // In production without verified partners, route pages are noindex (honest unavailable state).
     if (shouldIndex && robots.includes("noindex")) fail(`${path} should be indexable, robots="${robots}"`);
     if (!shouldIndex && !robots.includes("noindex")) fail(`${path} should be noindex, robots="${robots}"`);
+    // Production: the trip selector lists only live, verified directions (none yet → "not open yet").
+    if (mode === "production" && /<select/.test(html)) fail(`${path} production trip selector lists trips without a verified offer`);
     if (ROUTE_PAGES.has(path)) {
       if (!/aria-label="(Reverse trip|Trajet inverse)"/.test(html)) fail(`${path} missing reverse-trip selector`);
       if (REVERSE[path] && !html.includes(`href="${REVERSE[path]}"`)) fail(`${path} reverse switch does not link to ${REVERSE[path]}`);
       const hasCta = /href="\/go\//.test(html);
-      if (mode === "demo" && !hasCta) fail(`${path} demo mode should show the booking button`);
+      if (DRAFT_ONLY.has(path)) {
+        if (hasCta || !/role="status"/.test(html)) fail(`${path} draft-only route must show the unavailable state`);
+      } else if (mode === "demo" && !hasCta) fail(`${path} demo mode should show the booking button`);
       if (mode !== "demo" && hasCta) fail(`${path} shows a booking button without a verified partner`);
       if (mode !== "demo" && !/role="status"/.test(html)) fail(`${path} missing unavailable state`);
       if (/SAMPLE|EXEMPLE/.test(html) && mode !== "demo") fail(`${path} shows sample data outside demo mode`);
@@ -116,11 +123,17 @@ if (mode === "demo") {
   if (u.pathname !== "/demo-partner/") fail(`/go demo should land on fixture, got ${loc}`);
   if (u.searchParams.get("aid") !== "ATLASBAY-DEMO") fail("/go dropped the partner's existing aid parameter");
   if (!/^ab\.fr\.aga-taghazout\.hero\.[a-z0-9]{10}$/.test(u.searchParams.get("sub_id") ?? "")) fail(`bad sub_id in ${loc}`);
+  // The click ID from the booking button (cid) must reach the partner sub-ID unchanged (analytics join key).
+  const withCid = await fetch(base + "/go/aga-taghazout/?lang=fr&placement=hero&cid=qa0000cid1", { redirect: "manual" });
+  const cidSub = new URL(withCid.headers.get("location") ?? "", base).searchParams.get("sub_id");
+  if (cidSub !== "ab.fr.aga-taghazout.hero.qa0000cid1") fail(`/go did not keep the button click ID, got ${cidSub}`);
 } else {
   if (!loc.endsWith("/fr/transfert-aeroport-agadir-taghazout/")) fail(`/go without partner should return to the route page, got ${loc}`);
   const demo = await fetch(base + "/demo-partner/");
   if (demo.status !== 404) fail(`/demo-partner/ should 404 outside demo mode, got ${demo.status}`);
 }
+const draftGo = await fetch(base + "/go/fez-ifrane/?lang=en&placement=hero", { redirect: "manual" });
+if (!(draftGo.headers.get("location") ?? "").endsWith("/en/fes-airport-to-ifrane/")) fail("/go for a draft-only route should return to its page");
 const unknown = await fetch(base + "/go/no-such-route/?lang=en", { redirect: "manual" });
 if (!(unknown.headers.get("location") ?? "").endsWith("/en/")) fail("/go for an unknown route should go home");
 

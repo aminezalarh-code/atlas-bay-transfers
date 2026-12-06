@@ -59,7 +59,7 @@ Pages are static: **rebuild after changing any environment variable.**
 | Privacy (draft, noindex) | `/en/privacy/` | `/fr/confidentialite/` |
 | Legal notice (draft, noindex) | `/en/legal-notice/` | `/fr/mentions-legales/` |
 
-**Route pages: 96 routes × 2 languages, generated from data.** Each destination gives two
+**Route pages: 98 routes × 2 languages, generated from data.** Each destination gives two
 pages, one per direction. The launch URLs are unchanged:
 
 | Pattern | EN | FR |
@@ -75,7 +75,7 @@ pages, one per direction. The launch URLs are unchanged:
 | Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira, Imsouane, Taghazout & Tamraght |
 | Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Imsouane |
 | Rabat-Salé (RBA) | `/en/rabat-airport-transfer/` | Rabat |
-| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes, Chefchaouen |
+| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes, Chefchaouen, Ifrane (**draft only**: `/en/fes-airport-to-ifrane/`, `/fr/transfert-aeroport-fes-ifrane/` + return; never bookable, not even in demo, until a licensed FEZ operator confirms both directions) |
 | Tangier Ibn Battouta (TNG) | `/en/tangier-airport-transfer/` (FR `/fr/transfert-aeroport-tanger/`) | Tangier, Asilah, Tetouan, Chefchaouen |
 
 **Big-city network:** every airport also serves the five other airport cities, both ways
@@ -86,6 +86,8 @@ Every route page has:
 - the **reverse-trip selector** (⇄ "Reverse trip" / "Trajet inverse"), two links that switch between
   "airport → place" and "place → airport";
 - a trip selector with a direction toggle (from / to the airport), preloaded with the current trip.
+  **In production (`SITE_INDEXABLE=true`) it lists only directions with a live, verified offer**
+  (`src/lib/trips.ts`); with none it shows "Online booking is not open yet" and no link. Demo and staging list every route.
 
 `/` redirects to `/en/` (x-default). The language switch always links to the same page in the other language.
 
@@ -97,7 +99,8 @@ Every route page has:
 | `src/data/routes.ts` | Builds both directions for every destination: ID, EN/FR slugs, names, reverse link | yes |
 | `src/data/offers.ts` | **One offer per route direction**: partner, route-specific booking/quote link, referral ID, price mode, fares, currency, vehicle capacity, operator terms, verification status, evidence | yes, once verified |
 | `src/data/partners.ts` | Company-level partner data: name, operator licence, terms URL, how it reads our sub-ID | yes, once verified |
-| `src/data/fixtures.ts` | SAMPLE offers for demo mode, always labelled | demo only |
+| `src/data/fixtures.ts` | SAMPLE offers for demo mode, always labelled, with absurd 9999 fares; `DRAFT_ONLY_ROUTES` (Ifrane) never get one | demo only |
+| `src/data/search-targets.ts` | Live directions held `noindex` until they have their own verified content (now: `agadir-aga`, `marrakech-rak`). They keep a self-canonical and stay bookable | yes |
 | `internal/` (git-ignored, local only) | **Competitor prices**: `competitor-prices.md` and `benchmarks.json` (shape: `CompetitorBenchmark` in `src/types`). Never committed; a unit test fails if `.gitignore` stops excluding it or if site code reads it | never |
 | `src/content/template.ts` | Reusable EN/FR page template (direction- and trait-aware) | yes |
 | `src/content/routes.ts` | Hand-written copy that overrides the template (the 3 launch routes) | yes |
@@ -113,20 +116,28 @@ Booking state for one direction (`src/lib/booking.ts`):
 Indexability (`src/lib/indexability.ts`): in production, home/about/how/contact are indexable.
 A route page is indexable and listed in the sitemap only when **its own direction** is `live`.
 Unverified and draft routes stay `noindex` and out of `sitemap.xml`. Draft legal pages are never indexed.
+A live direction listed in `src/data/search-targets.ts` also stays `noindex` (self-canonical, never a canonical to the hub).
 
 ### Attribution
 
-`/go/<routeId>/?lang=en&placement=hero` (server) — or the same logic in the browser on GitHub Pages:
+`/go/<routeId>/?lang=en&placement=hero[&cid=<clickId>]` (server) — or the same logic in the browser on GitHub Pages:
 
 1. Loads the offer for that route direction (or sends the traveler back to the page if there is none).
 2. Builds the partner URL from the offer's **route-specific `bookingUrl`**: keeps every parameter
    already in it, adds the **referral ID** (`referral.param=referral.id`) if missing, adds only
-   allow-listed params, and sets the sub-ID `ab.<lang>.<routeId>.<placement>.<clickId>`.
+   allow-listed params (plus `<currencyParam>=<offer.currency>` if the partner declares one, e.g. `cur=EUR`;
+   a currency already in the link is kept), and sets the sub-ID in the partner's format
+   (`Partner.tracking.subIdFormat`):
+   - `dotted` (default, demo partner): `ab.<lang>.<routeId>.<placement>.<clickId>`
+   - `alnum_underscore` (networks that accept only letters, digits and `_`):
+     `ab_<lang>_<route_id>_<placement>_<clickId>` (hyphens → underscores). `parseSubId` reverses both.
 3. Logs a referral click (stdout JSON + Supabase if configured) — no personal data.
 4. Redirects (302, `noindex`, `no-store`). Booking links carry `rel="nofollow sponsored"`; robots.txt disallows `/go/`.
 
 Analytics events: `route_page_viewed` and `partner_booking_clicked` with `route_id`, `lang`,
-`page_type`, `partner_id`, `placement`, `booking_state` — never personal data.
+`page_type`, `partner_id`, `placement`, `booking_state`; `partner_booking_clicked` also carries `click_id` and
+`sub_id` — the **same** values the partner receives (the button creates the click ID and passes it to `/go/` as `cid`),
+so partner reports, the click log and analytics join on one key. Never personal data.
 Bookings, completed rides, cancellations and commission come **only** from partner reports —
 see `docs/workflows.md` §3 and `supabase/schema.sql`.
 
@@ -235,6 +246,7 @@ docs/             research note, operating workflows
 ## What was tested (2026-12-06)
 
 - `npm run check`: typecheck, ESLint, unit tests (attribution, per-direction offers, reverse routes, URLs kept, titles, hreflang, competitor prices never imported by pages), build — all pass.
+- 2026-12-06 (launch-prep engineering): `npm run check` passes (53 unit tests incl. underscore sub-ID round-trip, `cur=EUR` survives `buildPartnerUrl`, slug-URL live-quote QA fixture in `tests/fixtures/slug-partner.ts`, Ifrane draft-only, production selector, search-target hold); build 214 static pages; smoke passes in demo and production mode on 44 pages (port 3025), production sitemap = 8 evergreen URLs.
 - 2026-12-06 (multi-airport update): 74 static pages; smoke test passes in demo and production mode on 32 sample pages incl. new hubs and reverse trips; production sitemap lists only the 8 evergreen URLs while no offer is verified.
 - Smoke test in **demo** mode and in **production** mode (`SITE_URL=https://www.example.com`): all 18 pages
   return 200 with one H1, unique title, description, self canonical, reciprocal EN/FR hreflang +

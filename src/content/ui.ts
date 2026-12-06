@@ -28,6 +28,7 @@ const en = {
     toAirport: "To the airport",
     reverse: "Reverse trip",
     allAirports: "All airports",
+    notOpen: "Online booking is not open yet. A trip appears here only once a partner company can operate it.",
   },
   booking: {
     cta: "Check price and book",
@@ -109,6 +110,7 @@ const fr: Ui = {
     toAirport: "Vers l'aéroport",
     reverse: "Trajet inverse",
     allAirports: "Tous les aéroports",
+    notOpen: "La réservation en ligne n'est pas encore ouverte. Un trajet apparaît ici seulement quand une société partenaire peut l'assurer.",
   },
   booking: {
     cta: "Voir le prix et réserver",

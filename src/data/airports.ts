@@ -128,6 +128,10 @@ const LOCAL: Destination[] = [
   d("FEZ", "fes", { en: "Fes", fr: "Fès" }, CITY_TRAITS.FEZ, { en: "fes", fr: "fes" }, true),
   d("FEZ", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),
   d("FEZ", "chefchaouen", { en: "Chefchaouen", fr: "Chefchaouen" }, ["medina"]),
+  // Ifrane: Middle Atlas mountain town (no medina, no surf → no extra trait). DRAFT ONLY: noindex,
+  // no demo offer and out of the production selector until a licensed FEZ operator confirms both
+  // directions in writing (see DRAFT_ONLY_ROUTES in src/data/fixtures.ts).
+  d("FEZ", "ifrane", { en: "Ifrane", fr: "Ifrane" }, []),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),
   d("TNG", "asilah", { en: "Asilah", fr: "Asilah" }, ["medina"]),

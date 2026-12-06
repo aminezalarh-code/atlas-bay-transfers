@@ -59,6 +59,8 @@ export interface Route {
  * A partner company that operates rides. Atlas Bay only refers travelers.
  * `status: "fixture"` = test double for the handoff; never used in production.
  */
+export type SubIdFormat = "dotted" | "alnum_underscore";
+
 export interface Partner {
   id: string;
   status: "verified" | "fixture";
@@ -75,6 +77,20 @@ export interface Partner {
     subIdParam: string;
     /** Max sub-ID length the partner accepts (truncated safely). */
     subIdMaxLength: number;
+    /**
+     * Characters the partner accepts in the sub-ID (default "dotted").
+     * dotted           → ab.<lang>.<routeId>.<placement>.<clickId>   (letters, digits, "-" and ".")
+     * alnum_underscore → ab_<lang>_<route_id>_<placement>_<clickId>  (letters, digits and "_" only;
+     *                    hyphens in the route ID become underscores). For networks such as
+     *                    networks whose sub_id accepts only letters, digits and underscores.
+     */
+    subIdFormat?: SubIdFormat;
+    /**
+     * Optional query parameter the partner reads as display currency (e.g. "cur").
+     * Added as `<currencyParam>=<offer.currency>` only when it is also in permittedParams
+     * and the booking link does not already carry it.
+     */
+    currencyParam?: string;
     /** Allow-list of parameters we may add. Anything not listed is dropped. */
     permittedParams: string[];
     /** Optional fields the partner flow can pre-fill. Only these may be asked on our site. */

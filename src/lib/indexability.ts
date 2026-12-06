@@ -1,12 +1,14 @@
 import type { PageDef } from "@/lib/pages";
 import type { SiteConfig } from "@/lib/config";
 import { getRoute } from "@/data/routes";
+import { isSearchTarget } from "@/data/search-targets";
 import { resolveBooking } from "@/lib/booking";
 
 /**
  * Indexability rules (one place, unit-tested):
  * 1. Staging (SITE_INDEXABLE≠true, no SITE_URL, or DEMO_FIXTURES=true) → nothing is indexable.
- * 2. Route pages are indexable only when the route is bookable through a verified partner.
+ * 2. Route pages are indexable only when THEIR OWN direction is bookable through a verified partner,
+ *    and the direction is not held back as "not a search target yet" (src/data/search-targets.ts).
  * 3. Draft legal pages stay noindex until the business details are confirmed.
  * 4. Everything else (home, about, how booking works, contact) is indexable in production.
  * The sitemap lists exactly the indexable pages.
@@ -19,7 +21,7 @@ export function isPageIndexable(page: PageDef, cfg: SiteConfig): boolean {
   if (page.kind === "route") {
     const route = getRoute(page.routeId);
     if (!route) return false;
-    return resolveBooking(route, cfg).state === "live";
+    return resolveBooking(route, cfg).state === "live" && isSearchTarget(route.id);
   }
   return true;
 }

@@ -3,20 +3,21 @@ import { FIXTURE_PARTNER } from "@/data/partners";
 
 /**
  * SAMPLE OFFERS — FOR DEMO / TESTING ONLY (DEMO_FIXTURES=true, always labelled, forces noindex).
- * Prices are invented placeholders, not Atlas Bay, partner or competitor prices.
+ * Prices are deliberately absurd placeholders (9999) so no screenshot can be mistaken for a real
+ * fare. They are not Atlas Bay, partner or competitor prices.
  * Two routes show the fixed-fare mode; every other route shows the live-quote mode.
  */
 const SAMPLE_FIXED_FARES: Record<string, VehicleOption[]> = {
   "aga-agadir": [
-    { vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3, fromPrice: 99 },
-    { vehicle: { en: "Minivan", fr: "Minivan" }, maxPassengers: 7, maxSuitcases: 7, fromPrice: 199 },
+    { vehicle: { en: "Sedan", fr: "Berline" }, maxPassengers: 3, maxSuitcases: 3, fromPrice: 9999 },
+    { vehicle: { en: "Minivan", fr: "Minivan" }, maxPassengers: 7, maxSuitcases: 7, fromPrice: 9999 },
   ],
   "aga-taghazout": [
     {
       vehicle: { en: "Minivan (surfboards on request)", fr: "Minivan (planches sur demande)" },
       maxPassengers: 7,
       maxSuitcases: 7,
-      fromPrice: 299,
+      fromPrice: 9999,
     },
   ],
 };
@@ -44,3 +45,10 @@ export function sampleOffer(route: Route): DirectionOffer {
     source: "Demo fixture",
   };
 }
+
+/**
+ * Draft-only routes: never given a demo offer, so even the demo/staging preview shows the honest
+ * "not open yet" state. Ifrane stays here until a licensed FEZ operator confirms BOTH directions
+ * in writing (Launch Lead decision, 2026-12-06).
+ */
+export const DRAFT_ONLY_ROUTES: ReadonlySet<string> = new Set(["fez-ifrane", "ifrane-fez"]);

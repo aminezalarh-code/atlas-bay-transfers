@@ -12,6 +12,10 @@ export interface EventProps {
   partner_id?: string;
   placement?: string;
   booking_state?: string;
+  /** partner_booking_clicked only: random click ID, the same one sent to the partner inside sub_id. */
+  click_id?: string;
+  /** partner_booking_clicked only: the exact sub-ID the partner receives (joins partner reports to clicks). */
+  sub_id?: string;
 }
 
 declare global {

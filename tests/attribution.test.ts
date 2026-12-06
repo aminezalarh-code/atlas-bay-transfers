@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { buildPartnerUrl, buildSubId, newClickId, parseSubId } from "@/lib/attribution";
+import { buildPartnerUrl, buildSubId, isClickId, newClickId, parseSubId, partnerSubId, PLACEMENTS } from "@/lib/attribution";
+import { SLUG_OFFER_URL, SLUG_PARTNER, slugOffer } from "./fixtures/slug-partner";
 import { FIXTURE_PARTNER } from "@/data/partners";
 import type { Partner } from "@/types";
 
@@ -83,5 +84,97 @@ describe("partner URL for one route direction", () => {
     expect(url.pathname).toBe("/atlas-bay-transfers/demo-partner/");
     expect(url.searchParams.get("route")).toBe("aga-taghazout");
     expect(url.searchParams.get("aid")).toBe("ATLASBAY-DEMO");
+  });
+});
+
+describe("sub-ID format per partner (letters, digits and underscores only)", () => {
+  it("encodes ab_<lang>_<route_id>_<placement>_<clickId> and parses back to the real route ID", () => {
+    const subId = buildSubId(ctx, 64, "alnum_underscore");
+    expect(subId).toBe("ab_fr_aga_taghazout_hero_abc123xyz0");
+    expect(subId).toMatch(/^[A-Za-z0-9_]+$/);
+    expect(parseSubId(subId)).toEqual({ locale: "fr", routeId: "aga-taghazout", placement: "hero", clickId: "abc123xyz0" });
+  });
+
+  it("round-trips every placement, including hub_list which itself contains an underscore", () => {
+    for (const placement of PLACEMENTS) {
+      for (const routeId of ["aga-agadir", "taghazout-aga", "marrakech-rak", "fez-ifrane", "cmn-marrakech"]) {
+        const c = { ...ctx, routeId, placement, locale: "en" as const };
+        expect(parseSubId(buildSubId(c, 64, "alnum_underscore")), `${routeId} ${placement}`).toEqual({
+          locale: "en",
+          routeId,
+          placement,
+          clickId: "abc123xyz0",
+        });
+      }
+    }
+  });
+
+  it("truncates the route part only, keeping language, placement and click ID parsable", () => {
+    const subId = buildSubId({ ...ctx, routeId: "a-very-long-route-identifier-for-testing" }, 32, "alnum_underscore");
+    expect(subId.length).toBeLessThanOrEqual(32);
+    expect(subId).toMatch(/^[A-Za-z0-9_]+$/);
+    expect(parseSubId(subId)).toMatchObject({ locale: "fr", placement: "hero", clickId: "abc123xyz0" });
+  });
+
+  it("strips anything that is not a letter, digit or underscore", () => {
+    expect(buildSubId({ ...ctx, routeId: "AGA Taghazout?email=x@y.z" }, 64, "alnum_underscore")).toBe(
+      "ab_fr_agataghazoutemailxyz_hero_abc123xyz0",
+    );
+  });
+
+  it("keeps the dotted format for the demo partner and rejects malformed values", () => {
+    expect(FIXTURE_PARTNER.tracking.subIdFormat ?? "dotted").toBe("dotted");
+    expect(partnerSubId(FIXTURE_PARTNER.tracking, ctx)).toBe("ab.fr.aga-taghazout.hero.abc123xyz0");
+    expect(parseSubId("ab_fr_aga_taghazout_nowhere_abc")).toBeNull();
+    expect(parseSubId("xx_fr_aga_hero_abc")).toBeNull();
+  });
+
+  it("accepts only well-formed click IDs from the browser", () => {
+    expect(isClickId("abc123xyz0")).toBe(true);
+    expect(isClickId("ABC123XYZ0")).toBe(false);
+    expect(isClickId("abc")).toBe(false);
+    expect(isClickId("a@b.c/defgh")).toBe(false);
+    expect(isClickId(null)).toBe(false);
+  });
+});
+
+describe("live-quote deep link to a route page (slug in the path)", () => {
+  const offer = slugOffer();
+
+  it("keeps the exact route page, adds referral, currency and the underscore sub-ID", () => {
+    const url = buildPartnerUrl({ partner: SLUG_PARTNER, offer, ctx, origin: "http://localhost:3000/" });
+    expect(url.origin + url.pathname).toBe(SLUG_OFFER_URL);
+    expect(url.searchParams.get("marker")).toBe("QA-MARKER");
+    expect(url.searchParams.get("cur")).toBe("EUR");
+    expect(url.searchParams.get("sub_id")).toBe("ab_fr_aga_taghazout_hero_abc123xyz0");
+    expect(url.searchParams.has("lang")).toBe(false); // not on this partner's allow-list
+  });
+
+  it("keeps a currency already written in the booking link (cur=EUR survives)", () => {
+    const url = buildPartnerUrl({
+      partner: { ...SLUG_PARTNER, tracking: { ...SLUG_PARTNER.tracking, currencyParam: undefined, permittedParams: ["sub_id"] } },
+      offer: { ...offer, bookingUrl: `${SLUG_OFFER_URL}?cur=EUR` },
+      ctx,
+      origin: "x:/",
+    });
+    expect(url.searchParams.get("cur")).toBe("EUR");
+    expect(url.searchParams.getAll("cur")).toHaveLength(1);
+  });
+
+  it("never overwrites the link's own currency and only adds one if allow-listed", () => {
+    const own = buildPartnerUrl({ partner: SLUG_PARTNER, offer: { ...offer, bookingUrl: `${SLUG_OFFER_URL}?cur=MAD` }, ctx, origin: "x:/" });
+    expect(own.searchParams.getAll("cur")).toEqual(["MAD"]);
+    const notAllowed = buildPartnerUrl({
+      partner: { ...SLUG_PARTNER, tracking: { ...SLUG_PARTNER.tracking, permittedParams: ["sub_id"] } },
+      offer,
+      ctx,
+      origin: "x:/",
+    });
+    expect(notAllowed.searchParams.has("cur")).toBe(false);
+  });
+
+  it("gives the analytics event the same sub-ID as the partner link", () => {
+    const url = buildPartnerUrl({ partner: SLUG_PARTNER, offer, ctx, origin: "x:/" });
+    expect(partnerSubId(SLUG_PARTNER.tracking, ctx)).toBe(url.searchParams.get(SLUG_PARTNER.tracking.subIdParam));
   });
 });

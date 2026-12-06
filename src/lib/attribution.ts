@@ -1,4 +1,4 @@
-import type { DirectionOffer, Locale, Partner } from "@/types";
+import type { DirectionOffer, Locale, Partner, SubIdFormat } from "@/types";
 
 /**
  * Attribution helpers for the partner handoff.
@@ -22,25 +22,49 @@ export function newClickId(random: () => number = Math.random): string {
   return id;
 }
 
-/**
- * Sub-ID format: ab.<lang>.<routeId>.<placement>.<clickId>
- * Parsable in partner reports to recover route + language (= which page earned money).
- */
-export function buildSubId(ctx: ClickContext, maxLength = 64): string {
-  const clean = (s: string) => s.toLowerCase().replace(/[^a-z0-9-]/g, "");
-  const full = ["ab", ctx.locale, clean(ctx.routeId), ctx.placement, clean(ctx.clickId)].join(".");
-  if (full.length <= maxLength) return full;
-  // Keep lang + clickId (needed for reconciliation); shorten the route part.
-  const fixed = ["ab", ctx.locale, "", ctx.placement, clean(ctx.clickId)].join(".").length;
-  const room = Math.max(0, maxLength - fixed);
-  return ["ab", ctx.locale, clean(ctx.routeId).slice(0, room), ctx.placement, clean(ctx.clickId)]
-    .join(".")
-    .slice(0, maxLength);
+/** A click ID we accept from the browser (same shape as newClickId). */
+export function isClickId(value: string | null | undefined): value is string {
+  return !!value && /^[a-z0-9]{10}$/.test(value);
 }
 
-export function parseSubId(subId: string):
-  | { locale: string; routeId: string; placement: string; clickId: string }
-  | null {
+/**
+ * Sub-ID formats (per partner, `Partner.tracking.subIdFormat`):
+ *   dotted (default)  ab.<lang>.<routeId>.<placement>.<clickId>      e.g. ab.fr.aga-taghazout.hero.abc123xyz0
+ *   alnum_underscore  ab_<lang>_<route_id>_<placement>_<clickId>     e.g. ab_fr_aga_taghazout_hero_abc123xyz0
+ * Both are parsable in partner reports to recover route + language (= which page earned money)
+ * and the click ID (= join key with our click log and analytics event).
+ */
+export function buildSubId(ctx: ClickContext, maxLength = 64, format: SubIdFormat = "dotted"): string {
+  const underscore = format === "alnum_underscore";
+  const sep = underscore ? "_" : ".";
+  const cleanRoute = (s: string) =>
+    underscore ? s.toLowerCase().replace(/-/g, "_").replace(/[^a-z0-9_]/g, "") : s.toLowerCase().replace(/[^a-z0-9-]/g, "");
+  const cleanId = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const parts = (route: string) => ["ab", ctx.locale, route, ctx.placement, cleanId(ctx.clickId)].join(sep);
+  const full = parts(cleanRoute(ctx.routeId));
+  if (full.length <= maxLength) return full;
+  // Keep lang + clickId (needed for reconciliation); shorten the route part.
+  const room = Math.max(0, maxLength - parts("").length);
+  return parts(cleanRoute(ctx.routeId).slice(0, room).replace(/[_-]+$/, "")).slice(0, maxLength);
+}
+
+export interface ParsedSubId {
+  locale: string;
+  routeId: string;
+  placement: string;
+  clickId: string;
+}
+
+const UNDERSCORE_RE = new RegExp(`^ab_([a-z]{2})_([a-z0-9_]*)_(${PLACEMENTS.join("|")})_([a-z0-9]+)$`);
+
+/** Reverses buildSubId for both formats. Route IDs never contain "_", so "_" → "-" is lossless. */
+export function parseSubId(subId: string): ParsedSubId | null {
+  if (subId.startsWith("ab_")) {
+    const m = UNDERSCORE_RE.exec(subId);
+    if (!m) return null;
+    const [, locale, route, placement, clickId] = m;
+    return { locale, routeId: route.replace(/_/g, "-"), placement, clickId };
+  }
   const parts = subId.split(".");
   if (parts.length !== 5 || parts[0] !== "ab") return null;
   const [, locale, routeId, placement, clickId] = parts;
@@ -49,8 +73,8 @@ export function parseSubId(subId: string):
 
 export interface HandoffInput {
   partner: Partner;
-  /** The offer for this route direction: route-specific link + referral ID. */
-  offer: Pick<DirectionOffer, "bookingUrl" | "referral">;
+  /** The offer for this route direction: route-specific link + referral ID (+ currency, optional). */
+  offer: Pick<DirectionOffer, "bookingUrl" | "referral"> & Partial<Pick<DirectionOffer, "currency">>;
   ctx: ClickContext;
   /** Optional prefill values, only used if the partner declares support for them. */
   prefill?: { date?: string; passengers?: string; returnTrip?: string };
@@ -58,10 +82,15 @@ export interface HandoffInput {
   origin: string;
 }
 
+/** The sub-ID this partner receives for a click (same value as in the outgoing link). */
+export function partnerSubId(tracking: Pick<Partner["tracking"], "subIdMaxLength" | "subIdFormat">, ctx: ClickContext): string {
+  return buildSubId(ctx, tracking.subIdMaxLength, tracking.subIdFormat);
+}
+
 /**
  * Build the outgoing partner URL for one route direction.
- * - Starts from the offer's route-specific booking/quote link.
- * - Keeps every parameter already in that link (the partner's own attribution).
+ * - Starts from the offer's route-specific booking/quote link (path and slug kept exactly).
+ * - Keeps every parameter already in that link (the partner's own attribution, currency…).
  * - Adds the referral ID if the link does not carry it yet.
  * - Adds only parameters on the partner's allow-list; never overwrites theirs, except our sub-ID.
  */
@@ -78,6 +107,7 @@ export function buildPartnerUrl({ partner, offer, ctx, prefill, origin }: Handof
     url.searchParams.set(key, value);
   };
   add("lang", ctx.locale);
+  if (tracking.currencyParam && offer.currency && /^[A-Z]{3}$/.test(offer.currency)) add(tracking.currencyParam, offer.currency);
 
   if (prefill && tracking.prefill) {
     if (tracking.prefill.date && isIsoDate(prefill.date)) add(tracking.prefill.date, prefill.date);
@@ -87,7 +117,7 @@ export function buildPartnerUrl({ partner, offer, ctx, prefill, origin }: Handof
   }
 
   // The sub-ID is ours: always set it (even if the link carried a placeholder).
-  url.searchParams.set(tracking.subIdParam, buildSubId(ctx, tracking.subIdMaxLength));
+  url.searchParams.set(tracking.subIdParam, partnerSubId(tracking, ctx));
   return url;
 }
 
