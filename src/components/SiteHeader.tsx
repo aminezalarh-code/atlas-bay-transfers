@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/types";
 import { pathFor } from "@/lib/pages";
+import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
@@ -22,7 +23,7 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
         <Link href={pathFor("home", locale)} className="flex items-center gap-2.5" aria-label="Atlas Bay Transfers">
           {/* eslint-disable-next-line @next/next/no-img-element -- tiny static SVG, no optimisation needed */}
-          <img src="/brand/logo-mark.svg" alt="" width={40} height={40} className="h-10 w-10" />
+          <img src={`${config.basePath}/brand/logo-mark.svg`} alt="" width={40} height={40} className="h-10 w-10" />
           <span className="leading-none">
             <span className="block font-display text-xl font-bold tracking-tight text-ocean-800">Atlas Bay</span>
             <span className="block text-[0.65rem] font-bold uppercase tracking-[0.3em] text-clay-600">Transfers</span>

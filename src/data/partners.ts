@@ -25,7 +25,8 @@ export const FIXTURE_PARTNER: Partner = {
   handoff: {
     type: "deep_link",
     // Existing partner attribution (aid) must survive the handoff — tested in tests/attribution.test.ts
-    baseUrl: "/demo-partner/?aid=ATLASBAY-DEMO",
+    // Relative (no leading slash) so it resolves under a sub-path on GitHub Pages too.
+    baseUrl: "demo-partner/?aid=ATLASBAY-DEMO",
     subIdParam: "sub_id",
     subIdMaxLength: 64,
     permittedParams: ["sub_id", "pickup", "dropoff", "lang", "date", "passengers", "return"],

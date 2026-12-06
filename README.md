@@ -127,6 +127,26 @@ priorities are hypotheses. ONDA airport figures (AGA "25 km from the city", RAK 
 city centre") come from search previews of the official pages; they are shown as "approximate"
 with the source and no "last checked" date until someone opens the pages.
 
+## Staging on GitHub Pages
+
+Every push to `main` runs `.github/workflows/pages.yml`: unit tests, then a **static export**
+(`npm run build:pages` → `./out`) published at
+<https://aminezalarh-code.github.io/atlas-bay-transfers/>. It is always noindex with demo fixtures on.
+
+Static mode (`STATIC_EXPORT=true`, `BASE_PATH=/atlas-bay-transfers`) differs from the server build:
+
+- No `/go/` route: the booking button builds the partner URL and sub-ID **in the browser**
+  (same `buildPartnerUrl` rules). Clicks are counted by analytics only — there is no server click log.
+- `/demo-partner/` is a static copy (`scripts/demo-partner.html`); `/` is a small redirect page to `/en/`.
+- No HTTP headers (X-Robots-Tag) — noindex comes from the robots meta tag and robots.txt.
+- Route handlers are named `*.server.ts` and only exist in server builds.
+
+Test the static build locally (PowerShell):
+
+```powershell
+$env:STATIC_EXPORT="true"; $env:BASE_PATH="/atlas-bay-transfers"; $env:SITE_URL="https://aminezalarh-code.github.io/atlas-bay-transfers"; $env:DEMO_FIXTURES="true"; npm run build:pages
+```
+
 ## Deployment (Hostinger VPS)
 
 1. Node 20.9+ on the VPS; clone the client repository; `npm ci`.

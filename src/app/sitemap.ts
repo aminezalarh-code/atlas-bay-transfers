@@ -5,6 +5,8 @@ import { isPageIndexable } from "@/lib/indexability";
 import { readConfig } from "@/lib/config";
 import { absoluteUrl, alternates } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 /** Lists exactly the indexable pages, with reciprocal hreflang alternates. Empty on staging. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const cfg = readConfig();

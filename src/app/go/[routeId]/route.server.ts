@@ -44,7 +44,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
       passengers: req.nextUrl.searchParams.get("passengers") ?? undefined,
       returnTrip: req.nextUrl.searchParams.get("return") ?? undefined,
     },
-    origin: req.nextUrl.origin,
+    origin: `${req.nextUrl.origin}/`,
   });
 
   await logReferralClick({

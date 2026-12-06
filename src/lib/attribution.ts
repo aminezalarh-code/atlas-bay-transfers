@@ -53,7 +53,7 @@ export interface HandoffInput {
   ctx: ClickContext;
   /** Optional prefill values, only used if the partner declares support for them. */
   prefill?: { date?: string; passengers?: string; returnTrip?: string };
-  /** Origin used to resolve relative fixture URLs. */
+  /** Base URL ending in "/" used to resolve relative (fixture) URLs; may include a sub-path. */
   origin: string;
 }
 

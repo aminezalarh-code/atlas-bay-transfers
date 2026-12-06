@@ -12,8 +12,9 @@ export const HUB_PAGE_BY_CITY: Record<CityId, string> = {
   marrakech: "route:rak-marrakech",
 };
 
+/** `path` starts with "/"; the base may include a sub-path (GitHub Pages). */
 export function absoluteUrl(path: string): string {
-  return new URL(path, origin()).toString();
+  return origin() + path;
 }
 
 /** hreflang map: every locale + x-default (English). */

@@ -23,8 +23,9 @@ describe("config", () => {
     expect(readConfig({ SITE_INDEXABLE: "true" }).indexable).toBe(false);
     expect(readConfig({ SITE_URL: "not a url", SITE_INDEXABLE: "true" }).indexable).toBe(false);
   });
-  it("normalises the origin", () => {
-    expect(readConfig({ SITE_URL: "https://www.example.com/some/path/" }).siteUrl).toBe("https://www.example.com");
+  it("normalises the base URL and keeps a sub-path", () => {
+    expect(readConfig({ SITE_URL: "https://www.example.com/" }).siteUrl).toBe("https://www.example.com");
+    expect(readConfig({ SITE_URL: "https://user.github.io/repo/" }).siteUrl).toBe("https://user.github.io/repo");
   });
 });
 

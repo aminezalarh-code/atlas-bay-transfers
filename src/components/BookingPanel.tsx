@@ -3,6 +3,7 @@ import type { Locale, Route } from "@/types";
 import type { BookingState } from "@/lib/booking";
 import type { Placement } from "@/lib/attribution";
 import { pathFor } from "@/lib/pages";
+import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { BookingButton } from "@/components/BookingButton";
 
@@ -16,6 +17,11 @@ interface Props {
 
 export function handoffHref(routeId: string, locale: Locale, placement: Placement): string {
   return `/go/${routeId}/?lang=${locale}&placement=${placement}`;
+}
+
+/** No-JavaScript fallback on static hosting: the partner's own link (keeps their attribution). */
+function staticFallbackHref(baseUrl: string): string {
+  return /^https?:\/\//.test(baseUrl) ? baseUrl : `${config.basePath}/${baseUrl}`;
 }
 
 /** Booking action + verified terms, or an honest unavailable state. Never a fake confirmation. */
@@ -81,7 +87,8 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
       )}
 
       <BookingButton
-        href={handoffHref(route.id, locale, placement)}
+        href={config.staticExport ? staticFallbackHref(partner.handoff.baseUrl) : handoffHref(route.id, locale, placement)}
+        staticHandoff={config.staticExport ? { partner, routeParams: booking.routeParams } : undefined}
         label={ui.cta}
         routeId={route.id}
         lang={locale}
