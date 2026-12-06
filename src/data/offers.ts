@@ -1,4 +1,6 @@
 import type { DirectionOffer } from "@/types";
+import { config } from "@/lib/config";
+import { QA_FIXTURE_OFFERS } from "@/data/qa-fixture";
 
 /**
  * PARTNER OFFERS — one entry per route DIRECTION (keyed by route ID).
@@ -31,7 +33,10 @@ import type { DirectionOffer } from "@/types";
  *
  * Currently empty: no partner offer has been confirmed yet.
  */
-export const OFFERS: DirectionOffer[] = [];
+const REAL_OFFERS: DirectionOffer[] = [];
+
+/** QA fixture offers load only in a QA_FIXTURE_LAUNCH build on a reserved test domain (src/data/qa-fixture.ts). */
+export const OFFERS: DirectionOffer[] = [...REAL_OFFERS, ...(config.qaFixtureLaunch ? QA_FIXTURE_OFFERS : [])];
 
 export function getOffer(routeId: string, offers: DirectionOffer[] = OFFERS): DirectionOffer | undefined {
   return offers.find((o) => o.routeId === routeId);

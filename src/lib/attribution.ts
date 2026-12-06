@@ -61,9 +61,9 @@ const UNDERSCORE_RE = new RegExp(`^ab_([a-z]{2})_([a-z0-9_]*)_(${PLACEMENTS.join
 export function parseSubId(raw: string): ParsedSubId | null {
   // Partner reports may prefix our value with their own marker, e.g. "12345.ab_fr_aga_taghazout_hero_x".
   // Keep only the part starting at our "ab" prefix.
-  // Partners may also upper-case it or join their code with "_" (e.g. "12345_AB_FR_…").
+  // Partners may also upper-case it or join their code with "_" or "-" (e.g. "12345_AB_FR_…", "AWIN-AB_…").
   const lower = raw.trim().toLowerCase();
-  const start = lower.search(/(?:^|[._])ab[._]/);
+  const start = lower.search(/(?:^|[._-])ab[._]/);
   if (start < 0) return null;
   const subId = start === 0 && lower.startsWith("ab") ? lower : lower.slice(start + 1);
   if (subId.startsWith("ab_")) {

@@ -5,8 +5,9 @@
  *   npx tsx scripts/revenue/reconcile.ts \
  *     --clicks  clicks.jsonl            (server log lines {"type":"referral_click",...} or a JSON array)
  *     --report  partner-report.csv      (partner report mapped to the standard columns, see README)
- *     [--search search-console.csv]     (columns: page,impressions,clicks)
- *     [--visits organic-visits.csv]     (columns: page,visits)
+ *     [--search search-console.csv]     (columns: page,date,impressions,clicks[,query]) — Search Console export
+ *     [--visits organic-visits.csv]     (columns: page,date,visits)
+ *     [--from 2027-01-01 --to 2027-01-31] (inclusive date range for traffic and clicks)
  *     [--out    report.md]
  *
  * Keep real exports in internal/ (git-ignored). Never commit partner reports.
@@ -66,13 +67,14 @@ const report: ReportRow[] = csv(reportPath).map((r) => ({
   commission_status: (r.commission_status || "none") as ReportRow["commission_status"],
   report_period: r.report_period,
   is_test: r.is_test === "true" || r.is_test === "1",
+  click_id: r.click_id || undefined,
 }));
 const search: SearchRow[] | undefined = arg("search")
-  ? csv(arg("search")!).map((r) => ({ page: r.page, impressions: Number(r.impressions || 0), clicks: Number(r.clicks || 0) }))
+  ? csv(arg("search")!).map((r) => ({ page: r.page, date: r.date || undefined, query: r.query || undefined, impressions: Number(r.impressions || 0), clicks: Number(r.clicks || 0) }))
   : undefined;
-const visits: VisitRow[] | undefined = arg("visits") ? csv(arg("visits")!).map((r) => ({ page: r.page, visits: Number(r.visits || 0) })) : undefined;
+const visits: VisitRow[] | undefined = arg("visits") ? csv(arg("visits")!).map((r) => ({ page: r.page, date: r.date || undefined, visits: Number(r.visits || 0) })) : undefined;
 
-const result = reconcile({ clicks: clicks(clicksPath), report, search, visits });
+const result = reconcile({ clicks: clicks(clicksPath), report, search, visits, from: arg("from"), to: arg("to") });
 const md = toMarkdown(result, `Atlas Bay revenue funnel — ${reportPath}`);
 const out = arg("out");
 if (out) writeFileSync(out, md);

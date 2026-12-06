@@ -1,4 +1,6 @@
 import type { Partner } from "@/types";
+import { config } from "@/lib/config";
+import { QA_FIXTURE_PARTNER } from "@/data/qa-fixture";
 
 /**
  * VERIFIED PARTNERS (company-level data only).
@@ -23,7 +25,10 @@ import type { Partner } from "@/types";
  *
  * Currently empty: no partner agreement has been confirmed yet.
  */
-export const VERIFIED_PARTNERS: Partner[] = [];
+const REAL_PARTNERS: Partner[] = [];
+
+/** The QA fixture partner loads only in a QA_FIXTURE_LAUNCH build on a reserved test domain. */
+export const VERIFIED_PARTNERS: Partner[] = [...REAL_PARTNERS, ...(config.qaFixtureLaunch ? [QA_FIXTURE_PARTNER] : [])];
 
 /**
  * TEST FIXTURE — NOT A REAL COMPANY.

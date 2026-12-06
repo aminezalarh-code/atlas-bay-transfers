@@ -1,4 +1,5 @@
 # FIXTURE — invented data for tests.
-page,visits
-/en/agadir-airport-to-taghazout/,51
-/fr/transfert-taghazout-aeroport-agadir/,10
+page,date,visits
+/en/agadir-airport-to-taghazout/,2027-01-05,30
+/en/agadir-airport-to-taghazout/,2027-01-06,21
+/fr/transfert-taghazout-aeroport-agadir/,2027-01-06,10

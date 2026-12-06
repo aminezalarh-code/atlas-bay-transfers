@@ -12,7 +12,8 @@ const basePath = staticExport ? (process.env.BASE_PATH ?? "") : "";
 const siteIndexable =
   process.env.SITE_INDEXABLE === "true" &&
   Boolean(process.env.SITE_URL) &&
-  process.env.DEMO_FIXTURES !== "true";
+  process.env.DEMO_FIXTURES !== "true" &&
+  process.env.TESTING_OFFERS !== "true";
 
 const nextConfig: NextConfig = {
   trailingSlash: true,

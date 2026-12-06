@@ -45,6 +45,7 @@ const en = {
     unavailableBody:
       "We only send travelers to partners we have checked. No partner is confirmed for this route yet, so there is no booking button, price or form here. The practical travel information below still applies.",
     demoTitle: "DEMO MODE — test fixture, not a real partner",
+    testingTitle: "TEST LINK — internal attribution test, not open to the public yet",
     demoBody:
       "This button goes to a local test page to check tracking. No ride is booked, no payment is taken and no traveler details are collected.",
     sampleLabel: "SAMPLE PRICE — placeholder, not a real fare",
@@ -131,6 +132,7 @@ const fr: Ui = {
     unavailableBody:
       "Nous n'orientons les voyageurs que vers des partenaires vérifiés. Aucun partenaire n'est encore confirmé pour ce trajet : il n'y a donc ni bouton de réservation, ni prix, ni formulaire ici. Les informations pratiques ci-dessous restent valables.",
     demoTitle: "MODE DÉMO — partenaire fictif de test",
+    testingTitle: "LIEN DE TEST — test interne de suivi, pas encore ouvert au public",
     demoBody:
       "Ce bouton mène à une page de test locale pour vérifier le suivi. Aucun trajet n'est réservé, aucun paiement n'est pris et aucune donnée voyageur n'est collectée.",
     sampleLabel: "PRIX D'EXEMPLE — valeur fictive, pas un vrai tarif",

@@ -44,6 +44,8 @@ Pages are static: **rebuild after changing any environment variable.**
 | `SITE_URL` | Production origin, e.g. `https://www.atlasbaytransfers.com` (domain not confirmed yet). Used for canonical, hreflang, sitemap. |
 | `SITE_INDEXABLE` | `true` only on production. Anything else → every page `noindex`, `X-Robots-Tag`, robots.txt `Disallow: /`, empty sitemap. |
 | `DEMO_FIXTURES` | `true` attaches the DEMO partner and SAMPLE fares to launch routes. Forces noindex. Must be `false` in production. |
+| `TESTING_OFFERS` | `true` only on a private test build for the attribution test: offers with status `testing` become bookable. Forces noindex. Never on the public production build. |
+| `QA_FIXTURE_LAUNCH` | `true` loads the labelled QA fixture of the approved Taghazout state. Ignored unless `SITE_URL` is a reserved test domain (example.com, *.test…). |
 | `GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag verification value (optional). |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` / `NEXT_PUBLIC_PLAUSIBLE_SRC` | Cookieless analytics (optional). Events are also pushed to `window.dataLayer`. |
 | `SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` | Server-only click log. Never prefix with `NEXT_PUBLIC_`. |
@@ -191,45 +193,71 @@ Test the static build locally (PowerShell):
 $env:STATIC_EXPORT="true"; $env:BASE_PATH="/atlas-bay-transfers"; $env:SITE_URL="https://aminezalarh-code.github.io/atlas-bay-transfers"; $env:DEMO_FIXTURES="true"; npm run build:pages
 ```
 
-## Launch approval (five proofs)
+## Launch sequence (five proofs, no circular step)
 
-A route direction goes live in production — indexable, in `sitemap.xml`, and linked from the home
-page, footer, related trips, the reverse-trip switch and the trip selector — only when BOTH:
+A route direction goes live in production — indexable, in `sitemap.xml`, and linked from the home page,
+the trip selector, related trips and the reverse-trip switch (the menu, footer and breadcrumbs link the airport
+hub pages, once the hub itself is launched) — only when it has
+a `verified` offer (`src/data/offers.ts`) AND a launch approval with five evidence references
+(`src/data/launch.ts`). Each step below can be completed without the next one:
 
-1. `src/data/offers.ts` has a `status: "verified"` offer for it from a verified partner, and
-2. `src/data/launch.ts` has a Launch Lead approval with evidence for all five proofs:
-   partner covers the direction · fare or live quote works · EN/FR content verified ·
-   attribution test seen in the partner's report · production page checked (Google access + mobile booking).
+| Step | What changes | Build | Visible to Google? |
+|---|---|---|---|
+| 1. Test link | Offer `status: "testing"` with the real tracked links | `TESTING_OFFERS=true` (staging or the server before launch; always noindex, banner "Test build") | No |
+| 2. Attribution test | Amana books + cancels through the site's `/go/` handoff; partner report shows our sub-ID → evidence `attributionTested` | same | No |
+| 3. Verified | Offer `status: "verified"`, terms filled | production build | No: page bookable but noindex, out of sitemap and navigation |
+| 4. Preflight | On the real domain: page 200, canonical/hreflang use `SITE_URL`, robots.txt, mobile handoff, `/go/` never localhost → evidence `productionPreflight` | production | No |
+| 5. Approval | Add the entry to `REAL_APPROVALS` with the five evidence references, redeploy | production | Yes: indexable, in sitemap, linked |
+| 6. After launch | Submit the sitemap; record Google's actual status (URL Inspection) in `googleIndexing` — a record, not a gate | — | — |
 
 Evidence values are short references to private records in `internal/launch/` (never commission rates,
-partner terms or competitor prices: this file is public). An approval with any proof missing does not count.
-Until then a direction is a draft: noindex, out of the sitemap, not linked from production pages, and
-its page shows "online booking is not open yet". Demo and staging builds still show the whole network.
+partner terms or competitor prices: the file is public). An approval with any proof missing does not count.
+
+**QA fixture of the approved state.** `QA_FIXTURE_LAUNCH=true` loads a labelled fake partner, offers and
+approvals for the Taghazout pair (`src/data/qa-fixture.ts`, links to `partner.example`). It is honoured only
+when `SITE_URL` is a reserved test domain (`example.com`, `*.example`, `*.test`, `localhost`), never on a real
+domain. Check both production states:
+
+```powershell
+$env:SITE_URL="https://www.example.com"; $env:SITE_INDEXABLE="true"; $env:DEMO_FIXTURES="false"; npm run build; npm run start
+node scripts/smoke.mjs http://localhost:3000 --expect=production
+$env:QA_FIXTURE_LAUNCH="true"; npm run build; npm run start
+node scripts/smoke.mjs http://localhost:3000 --expect=production --approved=aga-taghazout,taghazout-aga
+```
 
 ## Revenue reconciliation
 
-The success metric is commission from completed rides attributed to organic landing pages. Six numbers
-are kept separate per route direction and language:
+The success metric is commission from completed rides attributed to organic landing pages. These numbers
+stay separate, per route direction and language (and traffic also per day):
 
 | Metric | Source |
 |---|---|
-| Google impressions | Search Console → Performance → Pages export (`page,impressions,clicks`) |
-| Organic visits | Analytics (Plausible) → pages, filtered to search-engine referrers (`page,visits`) |
-| Partner clicks | `/go/` click log (stdout JSON lines or Supabase `referral_clicks`); demo clicks ignored |
-| Bookings | Partner report, matched on our sub-ID (`ab_<lang>_<route>_<placement>_<clickId>` or the dotted format), even when the partner prefixes it with its marker |
-| Completed rides | Partner report, latest status per booking |
+| Google impressions and Google clicks | Search Console → Performance export by page and date (`page,date,impressions,clicks[,query]`) |
+| Organic visits | Analytics (Plausible) → pages by date, search-engine referrers only (`page,date,visits`) |
+| Partner clicks | `/go/` click log (stdout JSON lines or Supabase `referral_clicks`) |
+| Bookings, cancellations, completed rides | Partner report, joined on our sub-ID (the partner's referral field) or on our click ID |
 | Commission | Partner report: approved + paid on completed rides, per currency; paid shown separately |
 
+Rules (each one has a test in `tests/revenue-audit.test.ts`):
+
+- Search Console rows are de-duplicated on page + date + query, then summed per landing page and date.
+- A click is counted once per click ID, even if it appears twice in the logs. Only clicks from the live site
+  count: demo builds, `TESTING_OFFERS` builds and the clicks of agreed test bookings never do.
+- A partner line is joined on our sub-ID (also when the partner prefixes it with its marker or upper-cases it),
+  or, if the partner returns our click ID in its own field, on that click ID. Anything else stays in
+  "unattributed" — never guessed.
+- One line per booking: the latest report period wins; within one period the most advanced status wins.
+  Re-imported, repeated or re-reported rows never count a ride or a commission twice.
+- Test bookings (`is_test=true`) are listed separately and never count as revenue.
+
 ```powershell
-npm run revenue -- --clicks clicks.jsonl --report partner-report.csv --search search-console.csv --visits organic-visits.csv --out internal/reports/2027-01.md
+npm run revenue -- --clicks clicks.jsonl --report partner-report.csv --search search-console.csv --visits organic-visits.csv --from 2027-01-01 --to 2027-01-31 --out internal/reports/2027-01.md
 ```
 
-Partner report columns (map the partner's export to these): `partner_id, partner_booking_ref,
-raw_sub_id, status (booked|confirmed|completed|cancelled|refunded|no_show), commission_amount,
-commission_currency, commission_status (none|pending|approved|paid|reversed), report_period, is_test`.
-Rows without our sub-ID are listed as unattributed, never guessed. Agreed attribution test bookings
-(`is_test=true`) are listed separately and never counted as revenue. Keep real exports and reports in
-`internal/` — never commit them. Fixture examples: `tests/fixtures/revenue/` (invented data).
+Partner report columns (map the partner's export to these): `partner_id, partner_booking_ref, raw_sub_id,
+status (booked|confirmed|completed|cancelled|refunded|no_show), commission_amount, commission_currency,
+commission_status (none|pending|approved|paid|reversed), report_period, is_test, click_id (optional)`.
+Keep real exports and reports in `internal/` — never commit them. Fixture examples: `tests/fixtures/revenue/`.
 
 ## Production indexing runbook (final .com)
 

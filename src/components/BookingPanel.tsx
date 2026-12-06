@@ -133,6 +133,11 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
 
   return (
     <div className="rounded-2xl border border-sand-200 bg-white p-5 shadow-sm">
+      {booking.state === "testing" && (
+        <p role="note" className="mb-3 rounded-md border-2 border-dashed border-warn-700 bg-warn-50 px-3 py-1.5 text-xs font-bold text-warn-700">
+          {ui.testingTitle}
+        </p>
+      )}
       {isDemo && (
         <p role="note" className="mb-3 rounded-md border-2 border-dashed border-warn-700 bg-warn-50 px-3 py-1.5 text-xs font-bold text-warn-700">
           {ui.demoTitle}

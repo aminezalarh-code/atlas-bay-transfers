@@ -4,6 +4,7 @@ import { LOCALES } from "@/types";
 import { config, origin, BRAND, type SiteConfig } from "@/lib/config";
 import { getPage, pagePath, type PageDef } from "@/lib/pages";
 import { isPageIndexable } from "@/lib/indexability";
+import { isLinkable } from "@/lib/launch";
 import { getRoute, hubRoute } from "@/data/routes";
 import { getAirport } from "@/data/airports";
 import { UI } from "@/content/ui";
@@ -69,7 +70,9 @@ export function breadcrumbs(page: PageDef, locale: Locale, currentName: string):
   if (page.kind === "home") return crumbs;
   if (page.kind === "route") {
     const route = getRoute(page.routeId);
-    const hub = route && !route.isHub ? getPage(hubPageId(route.airport)) : undefined;
+    // Production breadcrumbs skip an airport hub that is not launched (no links to unproven pages).
+    const hubLinkable = route ? isLinkable(hubRoute(route.airport), config) : false;
+    const hub = route && !route.isHub && hubLinkable ? getPage(hubPageId(route.airport)) : undefined;
     if (hub && route) crumbs.push({ name: airportLabel(route.airport, locale), path: pagePath(hub, locale) });
   }
   crumbs.push({ name: currentName, path: pagePath(page, locale) });

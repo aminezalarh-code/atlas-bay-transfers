@@ -13,7 +13,7 @@ export interface ReferralClick {
   lang: string;
   placement: string;
   partner_id: string;
-  booking_state: "live" | "demo";
+  booking_state: "live" | "demo" | "testing" | "fixture";
   created_at: string;
 }
 

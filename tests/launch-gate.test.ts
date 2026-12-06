@@ -44,7 +44,7 @@ const approval = (routeId: string, evidence: Partial<LaunchApproval["evidence"]>
     fareOrQuoteWorks: "e2",
     contentVerified: "e3",
     attributionTested: "e4",
-    productionChecked: "e5",
+    productionPreflight: "e5",
     ...evidence,
   },
 });

@@ -25,7 +25,7 @@ const approve = (routeId: string): LaunchApproval => ({
   routeId,
   approvedOn: "2026-12-06",
   approvedBy: "test",
-  evidence: { partnerCoversDirection: "t", fareOrQuoteWorks: "t", contentVerified: "t", attributionTested: "t", productionChecked: "t" },
+  evidence: { partnerCoversDirection: "t", fareOrQuoteWorks: "t", contentVerified: "t", attributionTested: "t", productionPreflight: "t" },
 });
 
 /** Verified offers are also launch-approved unless approved=false. */

@@ -60,7 +60,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
     lang: locale,
     placement,
     partner_id: booking.partner.id,
-    booking_state: booking.state,
+    booking_state: cfg.qaFixtureLaunch ? "fixture" : booking.state,
     created_at: new Date().toISOString(),
   });
 

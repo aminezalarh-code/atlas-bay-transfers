@@ -7,6 +7,7 @@ import type { SiteConfig } from "@/lib/config";
 export type BookingState =
   | { state: "live"; partner: Partner; offer: DirectionOffer }
   | { state: "demo"; partner: Partner; offer: DirectionOffer }
+  | { state: "testing"; partner: Partner; offer: DirectionOffer }
   | { state: "unavailable" };
 
 export type Bookable = Exclude<BookingState, { state: "unavailable" }>;
@@ -16,12 +17,13 @@ export type Bookable = Exclude<BookingState, { state: "unavailable" }>;
  * live        → a verified offer for this direction from a verified partner.
  * demo        → no live offer and DEMO_FIXTURES=true: fixture partner + SAMPLE offer
  *               (except draft-only routes, see DRAFT_ONLY_ROUTES).
+ * testing     → TESTING_OFFERS build only: an offer with status "testing" (attribution test).
  * unavailable → honest "not bookable yet" state (also for "unverified" offers).
  * Draft-only routes (DRAFT_ONLY_ROUTES) become live only when both directions are verified.
  */
 export function resolveBooking(
   route: Route,
-  cfg: Pick<SiteConfig, "demoFixtures">,
+  cfg: Pick<SiteConfig, "demoFixtures"> & Partial<Pick<SiteConfig, "testingOffers">>,
   offers: DirectionOffer[] = OFFERS,
 ): BookingState {
   const live = liveOffer(route.id, offers);
@@ -29,10 +31,22 @@ export function resolveBooking(
   if (live && (!DRAFT_ONLY_ROUTES.has(route.id) || liveOffer(route.reverseId, offers))) {
     return { state: "live", ...live };
   }
+  // Attribution-test build only (TESTING_OFFERS=true, always noindex): real tracked links, labelled as a test.
+  if (cfg.testingOffers) {
+    const testing = testingOffer(route.id, offers);
+    if (testing) return { state: "testing", ...testing };
+  }
   if (cfg.demoFixtures && !DRAFT_ONLY_ROUTES.has(route.id)) {
     return { state: "demo", partner: FIXTURE_PARTNER, offer: sampleOffer(route) };
   }
   return { state: "unavailable" };
+}
+
+function testingOffer(routeId: string, offers: DirectionOffer[]): { partner: Partner; offer: DirectionOffer } | null {
+  const offer = getOffer(routeId, offers);
+  const partner = getPartner(offer?.partnerId);
+  const partnerOk = partner?.status === "verified" || partner?.status === "testing";
+  return offer && offer.status === "testing" && partnerOk ? { partner, offer } : null;
 }
 
 function liveOffer(routeId: string, offers: DirectionOffer[]): { partner: Partner; offer: DirectionOffer } | null {

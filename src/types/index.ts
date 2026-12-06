@@ -63,7 +63,8 @@ export type SubIdFormat = "dotted" | "alnum_underscore";
 
 export interface Partner {
   id: string;
-  status: "verified" | "fixture";
+  /** verified = approved partner · testing = account approved, attribution test running · fixture = demo/QA double. */
+  status: "verified" | "testing" | "fixture";
   /** Public brand name, shown on pages once confirmed. */
   name: string;
   /** Legal operator / licence details, only when confirmed in writing. */
@@ -136,7 +137,13 @@ export interface DirectionOffer {
   routeId: string;
   partnerId: string;
   /** verified = checked by a person · unverified = entered, not yet checked · sample = demo fixture. */
-  status: "verified" | "unverified" | "sample";
+  /**
+   * unverified = entered, not checked (never shown) ·
+   * testing    = real tracked links, shown ONLY in a TESTING_OFFERS build (noindex) for the attribution test ·
+   * verified   = partner terms + attribution confirmed: bookable in production ·
+   * sample     = demo fixture.
+   */
+  status: "verified" | "testing" | "unverified" | "sample";
   /** Route-specific booking or quote link from the partner (may already contain their params). */
   bookingUrl: string;
   /**
