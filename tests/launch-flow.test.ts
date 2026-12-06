@@ -62,6 +62,15 @@ function setup(p: Partner, offers: DirectionOffer[], approvals: LaunchApproval[]
 
 afterEach(() => vi.unstubAllEnvs());
 
+/** A production environment, independent of the shell that runs the tests (CI sets preview/demo variables). */
+function stubProduction() {
+  vi.stubEnv("SITE_URL", "https://www.example.com");
+  vi.stubEnv("SITE_INDEXABLE", "true");
+  vi.stubEnv("DEMO_FIXTURES", "false");
+  vi.stubEnv("TESTING_OFFERS", "false");
+  vi.stubEnv("QA_FIXTURE_LAUNCH", "false");
+}
+
 const out = getRoute("aga-taghazout")!;
 const page = getPage("route:aga-taghazout")!;
 
@@ -83,8 +92,7 @@ describe("step 2–3 — verified offer, production preflight before approval", 
       expect(resolveBooking(out, prod).state).toBe("live"); // preflight can test the real handoff
       expect(isPageIndexable(page, prod)).toBe(false);
       expect(isLinkable(out, prod)).toBe(false);
-      vi.stubEnv("SITE_URL", "https://www.example.com");
-      vi.stubEnv("SITE_INDEXABLE", "true");
+      stubProduction();
       expect(sitemap().some((e) => e.url.endsWith("/en/agadir-airport-to-taghazout/"))).toBe(false);
     });
   });
@@ -107,8 +115,7 @@ describe("step 4–5 — approval, then Google status recorded afterwards", () =
     setup(verified, [offer("aga-taghazout", "verified")], [approval("aga-taghazout")], () => {
       expect(isPageIndexable(page, prod)).toBe(true);
       expect(isLinkable(out, prod)).toBe(true);
-      vi.stubEnv("SITE_URL", "https://www.example.com");
-      vi.stubEnv("SITE_INDEXABLE", "true");
+      stubProduction();
       const entries = sitemap().filter((e) => /agadir-airport-to-taghazout|transfert-aeroport-agadir-taghazout/.test(e.url));
       expect(entries).toHaveLength(2);
       for (const e of entries) {
