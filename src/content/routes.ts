@@ -10,7 +10,7 @@ export interface FaqItem {
   /** For a `topic` item this is the fallback, used until verified data exists (see src/lib/faq.ts). */
   a: string;
   /** Answers built from verified offer/terms data when available. */
-  topic?: "cost" | "meeting" | "delay" | "return";
+  topic?: "cost" | "meeting" | "delay" | "return" | "coverage" | "boards";
 }
 export interface RouteContent {
   title: string;
@@ -177,7 +177,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     en: {
       title: "Agadir Airport to Taghazout & Tamraght | Atlas Bay Transfers",
       description:
-        "Private transfer from Agadir airport (AGA) to hotels and surf camps in Taghazout and Tamraght: meeting point, surfboards, village drop-off and return trips.",
+        "Private taxi transfer from Agadir airport (AGA) to Taghazout, Taghazout Bay and Tamraght: price per car, surfboards, late arrivals, bus and Uber options, return trip.",
       h1: "Agadir airport to Taghazout & Tamraght transfer",
       answer:
         "Taghazout and Tamraght are neighbouring surf villages on the coast road north of Agadir, Tamraght first and Taghazout a little further on. A private transfer picks you up at Agadir Al Massira Airport (AGA), drives through Agadir and up the coast road, and drops you at your hotel, surf camp or apartment in either village. The airport is on the far side of Agadir, so this is a longer ride than a city transfer. Prices are usually per vehicle; tell the partner about surfboards when you book.",
@@ -193,13 +193,21 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           heading: "Drop-off at hotels, surf camps and apartments",
           paragraphs: [
             "Taghazout village has narrow lanes and steps down to the beach, so cars cannot reach every door. The driver stops at the nearest point a car can reach. Many surf camps send someone to meet arrivals; tell your camp your arrival time and pass on the driver's contact.",
-            "Hotels in the newer resort area south of the village are reached by car up to the entrance.",
+            "Hotels in the Taghazout Bay resort area, on the coast road near the village, are reached by car up to the entrance.",
           ],
         },
         {
           heading: "The road from the airport",
           paragraphs: [
             "The route goes from the airport through Agadir, then north along the coast past the beaches of Aourir and Tamraght. Journey time depends on traffic in Agadir, especially at rush hour and in summer. The partner confirms the expected time when you book.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or Uber?",
+          paragraphs: [
+            "There is no direct public bus from the airport to Taghazout. Travel guides describe taking the airport bus into Agadir and changing to a local bus or a grand taxi there: at least one change, which is awkward with board bags. Agadir's bus network is changing operator in 2026, so check times locally.",
+            "Uber launched in Agadir on 1 July 2026 (UberX and UberXL, as reported in the Moroccan press). We have not verified that it picks up at the airport or drives to Taghazout, or takes surfboards: check the app before you rely on it.",
+            "Taxis wait outside arrivals; agree the price before you set off. A pre-booked car is the simplest choice late at night, for a group, or with boards.",
           ],
         },
         {
@@ -217,6 +225,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Can I bring my surfboard?",
+          topic: "boards",
           a: "Board limits and any surcharge depend on the operator. Declare the number of boards and their length when you book so a suitable vehicle is sent. We show the operator's board policy next to the booking button once confirmed.",
         },
         {
@@ -224,8 +233,13 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           a: "Not always. Many lanes in Taghazout village are too narrow for cars, so the driver stops at the nearest accessible point. Ask your surf camp to meet you there.",
         },
         {
-          q: "Is Tamraght covered too?",
-          a: "Yes. Tamraght is on the same coast road, between Agadir and Taghazout, so this page covers both villages. Enter your exact address in Tamraght or Taghazout when you book.",
+          q: "Which hotels and surf camps are covered: Taghazout, Taghazout Bay, Tamraght?",
+          topic: "coverage",
+          a: "This page is for trips to Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, which sit on the same coast road north of Agadir. Whether your exact hotel or surf camp is served at the advertised fare is confirmed by the partner: enter the full address when you book and check the price shown before you pay.",
+        },
+        {
+          q: "Which airport is closest to Taghazout?",
+          a: "Agadir Al Massira Airport (AGA). Taghazout and Tamraght are on the coast road north of Agadir, so you cross the city on the way.",
         },
         {
           q: "Who operates the ride?",
@@ -234,9 +248,9 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Taghazout et Tamraght | Atlas Bay",
+      title: "Taxi aéroport Agadir – Taghazout et Tamraght : prix | Atlas Bay",
       description:
-        "Transfert privé de l'aéroport d'Agadir (AGA) vers les hôtels et surf camps de Taghazout et Tamraght : rendez-vous, planches de surf, dépose et retour.",
+        "Taxi privé de l'aéroport d'Agadir (AGA) vers Taghazout, Taghazout Bay et Tamraght : prix par véhicule, planches de surf, navette, bus ou Uber, retour.",
       h1: "Transfert de l'aéroport d'Agadir à Taghazout et Tamraght",
       answer:
         "Taghazout et Tamraght sont deux villages de surf voisins sur la route côtière au nord d'Agadir : Tamraght d'abord, Taghazout un peu plus loin. Le transfert privé vous prend en charge à l'aéroport Agadir Al Massira (AGA), traverse Agadir puis longe la côte jusqu'à votre hôtel, surf camp ou appartement dans l'un ou l'autre village. L'aéroport est de l'autre côté d'Agadir : le trajet est donc plus long qu'un transfert en ville. Le prix est en général par véhicule ; signalez vos planches de surf à la réservation.",
@@ -252,13 +266,21 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           heading: "Dépose aux hôtels, surf camps et appartements",
           paragraphs: [
             "Le village de Taghazout a des ruelles étroites et des escaliers vers la plage : une voiture n'accède pas à toutes les portes. Le chauffeur s'arrête au point le plus proche accessible. Beaucoup de surf camps viennent chercher les arrivants : donnez votre heure d'arrivée à votre camp.",
-            "Les hôtels de la zone touristique récente, au sud du village, sont accessibles en voiture jusqu'à l'entrée.",
+            "Les hôtels de la station de Taghazout Bay, sur la route côtière près du village, sont accessibles en voiture jusqu'à l'entrée.",
           ],
         },
         {
           heading: "La route depuis l'aéroport",
           paragraphs: [
             "Le trajet traverse Agadir, puis remonte la côte vers le nord en passant par les plages d'Aourir et de Tamraght. La durée dépend de la circulation dans Agadir, surtout aux heures de pointe et en été. Le partenaire indique la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Taxi, navette, bus ou Uber ?",
+          paragraphs: [
+            "Il n'y a pas de bus direct de l'aéroport à Taghazout. Les guides de voyage décrivent le bus de l'aéroport jusqu'à Agadir, puis un bus local ou un grand taxi : au moins une correspondance, peu pratique avec des housses de surf. Le réseau de bus d'Agadir change d'exploitant en 2026 : vérifiez les horaires sur place.",
+            "Uber est arrivé à Agadir le 1er juillet 2026 (UberX et UberXL, selon la presse marocaine). Nous n'avons pas vérifié qu'il prend des clients à l'aéroport, qu'il va jusqu'à Taghazout ou qu'il accepte les planches : vérifiez dans l'application avant de compter dessus.",
+            "Des taxis attendent devant les arrivées ; fixez le prix avant de partir. Une voiture réservée reste la solution la plus simple tard le soir, en groupe ou avec des planches.",
           ],
         },
         {
@@ -276,6 +298,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
           a: "Le nombre de planches accepté et un éventuel supplément dépendent de l'opérateur. Indiquez le nombre et la longueur de vos planches à la réservation pour qu'un véhicule adapté soit prévu. Nous affichons la politique de l'opérateur à côté du bouton de réservation une fois confirmée.",
         },
         {
@@ -283,8 +306,13 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           a: "Pas toujours. Beaucoup de ruelles du village sont trop étroites pour les voitures : le chauffeur s'arrête au point accessible le plus proche. Demandez à votre surf camp de vous y attendre.",
         },
         {
-          q: "Tamraght est-il desservi ?",
-          a: "Oui. Tamraght se trouve sur la même route côtière, entre Agadir et Taghazout : cette page couvre les deux villages. Indiquez votre adresse exacte à Tamraght ou Taghazout lors de la réservation.",
+          q: "Quels hôtels et surf camps sont desservis : Taghazout, Taghazout Bay, Tamraght ?",
+          topic: "coverage",
+          a: "Cette page concerne les trajets vers le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière au nord d'Agadir. La prise en charge de votre hôtel ou surf camp au tarif affiché est confirmée par le partenaire : indiquez l'adresse complète à la réservation et vérifiez le prix avant de payer.",
+        },
+        {
+          q: "Quel aéroport pour Taghazout ?",
+          a: "L'aéroport Agadir Al Massira (AGA). Taghazout et Tamraght sont sur la route côtière au nord d'Agadir : on traverse la ville en chemin.",
         },
         {
           q: "Qui assure le trajet ?",
@@ -450,7 +478,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           heading: "Pickup in the village",
           paragraphs: [
             "Many lanes in Taghazout village are narrow or stepped, so a car cannot reach every door. Ask your surf camp or host where cars usually collect guests (often the main road through the village) and put that point, with a phone number, in your booking.",
-            "Hotels in the newer resort area south of the village, and most places in Tamraght along the main road, can usually be reached by car up to the entrance. Check with your accommodation if you are unsure.",
+            "Hotels in the Taghazout Bay resort area, and most places in Tamraght along the main road, can usually be reached by car up to the entrance. Check with your accommodation if you are unsure.",
           ],
         },
         {
@@ -478,8 +506,9 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           a: "It depends on your flight and on traffic in Agadir, which the route crosses. You choose or confirm the pickup time when you book; the operator confirms the time and the exact pickup point. We add the operator's pickup rules here once confirmed.",
         },
         {
-          q: "Can the driver collect me from Tamraght too?",
-          a: "Yes, this page covers both villages: Tamraght is on the same coast road, between Taghazout and Agadir. Enter your exact address or the nearest point on the main road.",
+          q: "Can the driver collect me from Tamraght or a Taghazout Bay hotel too?",
+          topic: "coverage",
+          a: "This page is for pickups in Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, on the same coast road. Whether your exact address is served at the advertised fare is confirmed by the partner: enter your hotel, surf camp or the nearest point on the main road when you book, and check the price shown before you pay.",
         },
         {
           q: "Can I book the trip from the airport at the same time?",
@@ -488,7 +517,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Is there Uber in Taghazout?",
-          a: "Uber announced its launch in Agadir on 1 July 2026. We have not verified whether it accepts pickups in Taghazout or Tamraght, or trips with surfboards; check the app at your pickup point before relying on it.",
+          a: "Uber launched in Agadir on 1 July 2026, as reported in the Moroccan press. We have not verified whether it accepts pickups in Taghazout or Tamraght, or trips with surfboards; check the app at your pickup point before relying on it.",
         },
         {
           q: "Do I pay Atlas Bay Transfers?",
@@ -497,7 +526,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Taghazout – aéroport d'Agadir : transfert privé | Atlas Bay",
+      title: "Taxi Taghazout – aéroport d'Agadir : prix, transfert privé | Atlas Bay",
       description:
         "Transfert privé de votre hôtel, surf camp ou appartement à Taghazout ou Tamraght vers l'aéroport Agadir Al Massira (AGA) : horaire, planches de surf, prix.",
       h1: "Transfert de Taghazout et Tamraght à l'aéroport d'Agadir",
@@ -515,7 +544,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           heading: "Prise en charge dans le village",
           paragraphs: [
             "Beaucoup de ruelles de Taghazout sont étroites ou en escaliers : une voiture n'accède pas à toutes les portes. Demandez à votre surf camp ou à votre hôte où les voitures prennent habituellement les clients (souvent la route principale) et indiquez ce point, avec un numéro de téléphone, dans la réservation.",
-            "Les hôtels de la zone touristique au sud du village, et la plupart des adresses de Tamraght le long de la route principale, sont en général accessibles en voiture jusqu'à l'entrée. En cas de doute, vérifiez avec votre hébergement.",
+            "Les hôtels de la station de Taghazout Bay, et la plupart des adresses de Tamraght le long de la route principale, sont en général accessibles en voiture jusqu'à l'entrée. En cas de doute, vérifiez avec votre hébergement.",
           ],
         },
         {
@@ -527,7 +556,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Taxi, bus ou transfert réservé ?",
           paragraphs: [
-            "Des bus locaux relient Taghazout au centre d'Agadir, et une autre ligne relie Agadir à l'aérogare : en transport public, il faut donc au moins une correspondance, peu pratique avec des planches. On trouve des taxis au village ; fixez le prix avant de partir. Pour un vol tôt le matin, un groupe ou des bagages encombrants, la voiture réservée reste la solution la plus simple.",
+            "Des bus locaux relient Taghazout au centre d'Agadir, et une autre ligne relie Agadir à l'aérogare : en transport public, il faut donc au moins une correspondance, peu pratique avec des planches. On trouve des taxis au village ; fixez le prix avant de partir. Pas de navette publique tôt le matin : pour un vol à l'aube, un groupe ou des bagages encombrants, la voiture réservée reste la solution la plus simple.",
           ],
         },
       ],
@@ -543,13 +572,18 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           a: "Cela dépend de votre vol et de la circulation dans Agadir, que le trajet traverse. Vous choisissez ou confirmez l'heure de prise en charge à la réservation ; l'opérateur confirme l'heure et le lieu exact. Nous ajouterons ses règles ici une fois confirmées.",
         },
         {
-          q: "Le chauffeur peut-il me prendre à Tamraght ?",
-          a: "Oui, cette page couvre les deux villages : Tamraght est sur la même route côtière, entre Taghazout et Agadir. Indiquez votre adresse exacte ou le point le plus proche sur la route principale.",
+          q: "Le chauffeur peut-il me prendre à Tamraght ou dans un hôtel de Taghazout Bay ?",
+          topic: "coverage",
+          a: "Cette page concerne les prises en charge dans le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière. La prise en charge à votre adresse au tarif affiché est confirmée par le partenaire : indiquez votre hôtel, surf camp ou le point le plus proche sur la route principale à la réservation, et vérifiez le prix avant de payer.",
         },
         {
           q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",
           topic: "return",
           a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »). La possibilité de réserver les deux trajets ensemble dépend de l'opérateur ; nous l'indiquerons ici une fois confirmée.",
+        },
+        {
+          q: "Y a-t-il Uber à Taghazout ?",
+          a: "Uber est arrivé à Agadir le 1er juillet 2026 (selon la presse marocaine). Nous n'avons pas vérifié qu'il prend des clients à Taghazout ou Tamraght, qu'il dépose à l'aéroport ou qu'il accepte les planches : vérifiez dans l'application à votre point de départ avant de compter dessus.",
         },
         {
           q: "Est-ce que je paie Atlas Bay Transfers ?",

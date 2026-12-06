@@ -86,8 +86,8 @@ project computer. They are research only and are never shown on Atlas Bay pages.
 - [ ] **RAK → medina distance:** ONDA says 3.5 km (to the "city center"), others say 6–7 km, and Hoppa says ~9 km. Pick one wording ("about 6–7 km / 15–20 min to the medina gates") only after measuring a route in Google Maps, and cite it.
 - [ ] **AGA → Agadir distance:** ONDA says 25 km (snippet), commercial sources 22–26 km. Confirm on the ONDA page in a browser.
 - [ ] **AGA → Taghazout and Tamraght:** distances and times come only from operators. Measure them with a map tool.
-- [ ] **Official taxi counter fares** (AGA ~200–250 MAD; RAK grand taxi tariff dated Jan 2024; the night rate of +50%) all come from forums or competitors. Do not publish numbers without an official or recent source.
-- [ ] **ALSA airport bus lines and fares:** RAK line 19 fare is reported as 4 MAD, ~30 MAD and "low flat fare" by different sources. AGA Aerobus is reported at 50 MAD. Check alsa.ma.
+- [ ] **Official taxi counter fares** (AGA and RAK, day and night rates): the figures seen come from forums or competitors and are kept in the private research files. Do not publish numbers without an official or recent source.
+- [ ] **ALSA airport bus lines and fares:** sources disagree on the RAK line 19 and AGA Aerobus fares (figures kept in the private research files). Check alsa.ma.
 - [ ] **RAK terminals:** Hoppa says most international flights use T1. Confirm with ONDA.
 - [ ] **Each partner's own terms:** waiting time, delay policy, surfboard limits, child seats, night fee, payment, cancellation, licensing. Atlas Bay pages must show partner-confirmed terms, not competitor norms.
 - [ ] **SERP features and real rankings for gl=uk / gl=fr:** re-run with Serper once `SERPER_API_KEY` is set (max 14 calls), or manually.

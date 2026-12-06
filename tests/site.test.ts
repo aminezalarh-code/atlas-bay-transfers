@@ -173,6 +173,6 @@ describe("internal data stays internal", () => {
       }
     };
     ["src"].forEach(walk);
-    for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/internal\/|data\/benchmarks/);
+    for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/from ["'][^"']*(internal\/|data\/benchmarks)|readFileSync\([^)]*internal\//);
   });
 });

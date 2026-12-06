@@ -1,15 +1,18 @@
 import Link from "next/link";
 import type { Locale } from "@/types";
 import { pathFor } from "@/lib/pages";
+import { getRoute } from "@/data/routes";
+import { isLinkable } from "@/lib/launch";
 import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
 export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string }) {
   const ui = UI[locale];
+  // Production links only to launched airport hubs; demo/staging link to both.
   const links = [
-    { href: pathFor("route:aga-agadir", locale), label: ui.nav.agadir },
-    { href: pathFor("route:rak-marrakech", locale), label: ui.nav.marrakech },
+    ...(isLinkable(getRoute("aga-agadir")!, config) ? [{ href: pathFor("route:aga-agadir", locale), label: ui.nav.agadir }] : []),
+    ...(isLinkable(getRoute("rak-marrakech")!, config) ? [{ href: pathFor("route:rak-marrakech", locale), label: ui.nav.marrakech }] : []),
     { href: pathFor("how", locale), label: ui.nav.how },
   ];
   return (

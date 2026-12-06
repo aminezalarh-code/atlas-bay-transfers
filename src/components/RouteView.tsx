@@ -9,6 +9,7 @@ import { UI } from "@/content/ui";
 import { config } from "@/lib/config";
 import { resolveBooking } from "@/lib/booking";
 import { resolveFaq } from "@/lib/faq";
+import { isLinkable } from "@/lib/launch";
 import { airportLabel, breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
 import { routePath } from "@/lib/pages";
 import { tripOptions, selectorLabels } from "@/lib/trips";
@@ -30,6 +31,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
   const ui = UI[locale];
   const en = locale === "en";
   const booking = resolveBooking(route, config);
+  const faq = resolveFaq(content.faq, booking, locale);
   const pageType = route.isHub ? "hub" : "route";
   const crumbs = breadcrumbs(page, locale, route.isHub ? airportLabel(route.airport, locale) : route.name[locale]);
   const facts = route.isHub || (route.direction === "to_airport" && getRoute(route.reverseId)?.isHub) ? airport.facts : [];
@@ -37,7 +39,8 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
 
   // Other trips from/to the same airport in the same direction, plus the hub.
   const sameAirport = ROUTES.filter((r) => r.airport === route.airport && r.id !== route.id && r.id !== route.reverseId);
-  const related: Route[] = sameAirport.filter((r) => r.direction === route.direction || r.isHub);
+  // Production links only to launched directions (src/lib/launch.ts); demo/staging link to all.
+  const related: Route[] = sameAirport.filter((r) => (r.direction === route.direction || r.isHub) && isLinkable(r, config));
   const relatedTitle = route.isHub
     ? en
       ? `Transfers from and to ${airport.city.en} airport`
@@ -54,14 +57,16 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
           <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_26rem] lg:items-start">
             {/* Direct answer comes first in the HTML; on mobile the trip + booking action is shown first. */}
             <p className="order-2 text-base leading-relaxed text-ink-soft sm:text-lg lg:order-1">{content.answer}</p>
+            {/* The booking action comes first so it is visible on a phone without scrolling;
+                the trip is already preloaded here, so changing it is secondary. */}
             <div className="order-1 grid gap-3 lg:order-2">
+              <BookingPanel route={route} booking={booking} locale={locale} pageType={pageType} placement="hero" />
               <TripSelector
                 compact
                 options={tripOptions(locale)}
                 labels={selectorLabels(locale)}
                 initial={{ direction: route.direction, airport: route.airport, destinationId: route.destinationId }}
               />
-              <BookingPanel route={route} booking={booking} locale={locale} pageType={pageType} placement="hero" />
             </div>
           </div>
         </div>
@@ -85,7 +90,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
         <div className="mx-auto max-w-3xl px-4 py-12">
           <Faq
             title={ui.faqTitle}
-            items={resolveFaq(content.faq, booking, locale)}
+            items={faq}
             action={
               booking.state !== "unavailable" && (
                 <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="faq" />
@@ -133,7 +138,27 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
         </div>
       </section>
 
+      {/* Mobile: the booking action stays on screen (tracked as placement "sticky"). Only when bookable. */}
+      {booking.state !== "unavailable" && (
+        <>
+          <div className="h-24 lg:hidden" aria-hidden="true" />
+          <div
+            className="fixed inset-x-0 bottom-0 z-20 border-t border-sand-200 bg-white/95 px-4 pt-2 backdrop-blur lg:hidden"
+            style={{ paddingBottom: "calc(env(safe-area-inset-bottom, 0px) + 0.5rem)" }}
+          >
+            <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="sticky" />
+          </div>
+        </>
+      )}
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
+      {/* Mirrors the visible FAQ text exactly (no extra claims). */}
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }}
+      />
       <RouteViewTracker routeId={route.id} lang={locale} pageType={pageType} bookingState={booking.state} />
     </>
   );

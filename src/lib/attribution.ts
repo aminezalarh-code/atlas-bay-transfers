@@ -58,7 +58,14 @@ export interface ParsedSubId {
 const UNDERSCORE_RE = new RegExp(`^ab_([a-z]{2})_([a-z0-9_]*)_(${PLACEMENTS.join("|")})_([a-z0-9]+)$`);
 
 /** Reverses buildSubId for both formats. Route IDs never contain "_", so "_" → "-" is lossless. */
-export function parseSubId(subId: string): ParsedSubId | null {
+export function parseSubId(raw: string): ParsedSubId | null {
+  // Partner reports may prefix our value with their own marker, e.g. "12345.ab_fr_aga_taghazout_hero_x".
+  // Keep only the part starting at our "ab" prefix.
+  // Partners may also upper-case it or join their code with "_" (e.g. "12345_AB_FR_…").
+  const lower = raw.trim().toLowerCase();
+  const start = lower.search(/(?:^|[._])ab[._]/);
+  if (start < 0) return null;
+  const subId = start === 0 && lower.startsWith("ab") ? lower : lower.slice(start + 1);
   if (subId.startsWith("ab_")) {
     const m = UNDERSCORE_RE.exec(subId);
     if (!m) return null;
@@ -74,7 +81,7 @@ export function parseSubId(subId: string): ParsedSubId | null {
 export interface HandoffInput {
   partner: Partner;
   /** The offer for this route direction: route-specific link + referral ID (+ currency, optional). */
-  offer: Pick<DirectionOffer, "bookingUrl" | "referral"> & Partial<Pick<DirectionOffer, "currency">>;
+  offer: Pick<DirectionOffer, "bookingUrl"> & Partial<Pick<DirectionOffer, "referral" | "currency" | "bookingUrlByLocale">>;
   ctx: ClickContext;
   /** Optional prefill values, only used if the partner declares support for them. */
   prefill?: { date?: string; passengers?: string; returnTrip?: string };
@@ -96,11 +103,12 @@ export function partnerSubId(tracking: Pick<Partner["tracking"], "subIdMaxLength
  */
 export function buildPartnerUrl({ partner, offer, ctx, prefill, origin }: HandoffInput): URL {
   const { tracking } = partner;
-  const url = new URL(offer.bookingUrl, origin);
+  // The page language picks the partner link when the partner has one per language.
+  const url = new URL(offer.bookingUrlByLocale?.[ctx.locale] ?? offer.bookingUrl, origin);
   const allowed = new Set(tracking.permittedParams);
   const existing = new Set(url.searchParams.keys());
 
-  if (!existing.has(offer.referral.param)) url.searchParams.set(offer.referral.param, offer.referral.id);
+  if (offer.referral && !existing.has(offer.referral.param)) url.searchParams.set(offer.referral.param, offer.referral.id);
 
   const add = (key: string, value: string | undefined) => {
     if (!value || !allowed.has(key) || existing.has(key)) return;

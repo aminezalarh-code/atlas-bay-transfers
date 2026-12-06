@@ -129,6 +129,15 @@ describe("sub-ID format per partner (letters, digits and underscores only)", () 
     expect(parseSubId("xx_fr_aga_hero_abc")).toBeNull();
   });
 
+  it("reads our sub-ID when the partner report prefixes it with their marker", () => {
+    const expected = { locale: "fr", routeId: "aga-taghazout", placement: "hero", clickId: "abc123xyz0" };
+    expect(parseSubId("12345.ab_fr_aga_taghazout_hero_abc123xyz0")).toEqual(expected);
+    expect(parseSubId("12345.ab.fr.aga-taghazout.hero.abc123xyz0")).toEqual(expected);
+    expect(parseSubId("12345.notours")).toBeNull();
+    expect(parseSubId("12345_AB_FR_AGA_TAGHAZOUT_HERO_ABC123XYZ0")).toEqual(expected);
+    expect(parseSubId("  AB.FR.AGA-TAGHAZOUT.HERO.ABC123XYZ0 ")).toEqual(expected);
+  });
+
   it("accepts only well-formed click IDs from the browser", () => {
     expect(isClickId("abc123xyz0")).toBe(true);
     expect(isClickId("ABC123XYZ0")).toBe(false);
@@ -176,5 +185,34 @@ describe("live-quote deep link to a route page (slug in the path)", () => {
   it("gives the analytics event the same sub-ID as the partner link", () => {
     const url = buildPartnerUrl({ partner: SLUG_PARTNER, offer, ctx, origin: "x:/" });
     expect(partnerSubId(SLUG_PARTNER.tracking, ctx)).toBe(url.searchParams.get(SLUG_PARTNER.tracking.subIdParam));
+  });
+});
+
+describe("affiliate short link per language (referral already embedded)", () => {
+  // FIXTURE: placeholder short links, shaped like an affiliate network's tracking links.
+  const partner: Partner = {
+    ...FIXTURE_PARTNER,
+    status: "verified",
+    tracking: { subIdParam: "sub_id", subIdMaxLength: 4096, subIdFormat: "alnum_underscore", permittedParams: ["sub_id"] },
+  };
+  const offer = {
+    bookingUrl: "https://short.example/EN-OUT",
+    bookingUrlByLocale: { en: "https://short.example/EN-OUT", fr: "https://short.example/FR-OUT" },
+  };
+
+  it("uses the link of the page language and adds only our sub-ID", () => {
+    const fr = buildPartnerUrl({ partner, offer, ctx, origin: "x:/" });
+    expect(fr.origin + fr.pathname).toBe("https://short.example/FR-OUT");
+    expect([...fr.searchParams.keys()]).toEqual(["sub_id"]);
+    expect(fr.searchParams.get("sub_id")).toBe("ab_fr_aga_taghazout_hero_abc123xyz0");
+    const en = buildPartnerUrl({ partner, offer, ctx: { ...ctx, locale: "en" }, origin: "x:/" });
+    expect(en.origin + en.pathname).toBe("https://short.example/EN-OUT");
+    expect(en.searchParams.get("sub_id")).toBe("ab_en_aga_taghazout_hero_abc123xyz0");
+  });
+
+  it("falls back to the main link when a language has none", () => {
+    const url = buildPartnerUrl({ partner, offer: { bookingUrl: "https://short.example/ANY" }, ctx, origin: "x:/" });
+    expect(url.origin + url.pathname).toBe("https://short.example/ANY");
+    expect(url.searchParams.has("marker")).toBe(false);
   });
 });

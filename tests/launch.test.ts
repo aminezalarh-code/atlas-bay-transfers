@@ -7,6 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 import { tripOptions } from "@/lib/trips";
 import { getRoute } from "@/data/routes";
 import { OFFERS } from "@/data/offers";
+import { LAUNCH_APPROVALS, type LaunchApproval } from "@/data/launch";
 import { VERIFIED_PARTNERS } from "@/data/partners";
 import { sampleOffer } from "@/data/fixtures";
 import { NOT_SEARCH_TARGETS } from "@/data/search-targets";
@@ -19,14 +20,25 @@ const demo = readConfig({ DEMO_FIXTURES: "true" });
 const staging = readConfig({ SITE_URL: "https://staging.example.com", SITE_INDEXABLE: "false" });
 
 /** Temporarily register a partner + offers (data modules are plain arrays). */
-function withOffers(partner: Partner, offers: DirectionOffer[], fn: () => void) {
+/** Launch Lead sign-off with evidence for the five proofs (test double). */
+const approve = (routeId: string): LaunchApproval => ({
+  routeId,
+  approvedOn: "2026-12-06",
+  approvedBy: "test",
+  evidence: { partnerCoversDirection: "t", fareOrQuoteWorks: "t", contentVerified: "t", attributionTested: "t", productionChecked: "t" },
+});
+
+/** Verified offers are also launch-approved unless approved=false. */
+function withOffers(partner: Partner, offers: DirectionOffer[], fn: () => void, approved = true) {
   VERIFIED_PARTNERS.push(partner);
   OFFERS.push(...offers);
+  if (approved) LAUNCH_APPROVALS.push(...offers.filter((o) => o.status === "verified").map((o) => approve(o.routeId)));
   try {
     fn();
   } finally {
     OFFERS.splice(0, OFFERS.length);
     VERIFIED_PARTNERS.splice(VERIFIED_PARTNERS.indexOf(partner), 1);
+    LAUNCH_APPROVALS.splice(0, LAUNCH_APPROVALS.length);
   }
 }
 

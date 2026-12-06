@@ -191,6 +191,46 @@ Test the static build locally (PowerShell):
 $env:STATIC_EXPORT="true"; $env:BASE_PATH="/atlas-bay-transfers"; $env:SITE_URL="https://aminezalarh-code.github.io/atlas-bay-transfers"; $env:DEMO_FIXTURES="true"; npm run build:pages
 ```
 
+## Launch approval (five proofs)
+
+A route direction goes live in production — indexable, in `sitemap.xml`, and linked from the home
+page, footer, related trips, the reverse-trip switch and the trip selector — only when BOTH:
+
+1. `src/data/offers.ts` has a `status: "verified"` offer for it from a verified partner, and
+2. `src/data/launch.ts` has a Launch Lead approval with evidence for all five proofs:
+   partner covers the direction · fare or live quote works · EN/FR content verified ·
+   attribution test seen in the partner's report · production page checked (Google access + mobile booking).
+
+Evidence values are short references to private records in `internal/launch/` (never commission rates,
+partner terms or competitor prices: this file is public). An approval with any proof missing does not count.
+Until then a direction is a draft: noindex, out of the sitemap, not linked from production pages, and
+its page shows "online booking is not open yet". Demo and staging builds still show the whole network.
+
+## Revenue reconciliation
+
+The success metric is commission from completed rides attributed to organic landing pages. Six numbers
+are kept separate per route direction and language:
+
+| Metric | Source |
+|---|---|
+| Google impressions | Search Console → Performance → Pages export (`page,impressions,clicks`) |
+| Organic visits | Analytics (Plausible) → pages, filtered to search-engine referrers (`page,visits`) |
+| Partner clicks | `/go/` click log (stdout JSON lines or Supabase `referral_clicks`); demo clicks ignored |
+| Bookings | Partner report, matched on our sub-ID (`ab_<lang>_<route>_<placement>_<clickId>` or the dotted format), even when the partner prefixes it with its marker |
+| Completed rides | Partner report, latest status per booking |
+| Commission | Partner report: approved + paid on completed rides, per currency; paid shown separately |
+
+```powershell
+npm run revenue -- --clicks clicks.jsonl --report partner-report.csv --search search-console.csv --visits organic-visits.csv --out internal/reports/2027-01.md
+```
+
+Partner report columns (map the partner's export to these): `partner_id, partner_booking_ref,
+raw_sub_id, status (booked|confirmed|completed|cancelled|refunded|no_show), commission_amount,
+commission_currency, commission_status (none|pending|approved|paid|reversed), report_period, is_test`.
+Rows without our sub-ID are listed as unattributed, never guessed. Agreed attribution test bookings
+(`is_test=true`) are listed separately and never counted as revenue. Keep real exports and reports in
+`internal/` — never commit them. Fixture examples: `tests/fixtures/revenue/` (invented data).
+
 ## Production indexing runbook (final .com)
 
 Indexing is controlled only by environment variables, so the GitHub demo and production never mix:

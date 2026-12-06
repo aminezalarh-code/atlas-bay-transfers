@@ -1,0 +1,9 @@
+# FIXTURE — invented data for tests. Not a real partner report.
+partner_id,partner_booking_ref,raw_sub_id,status,commission_amount,commission_currency,commission_status,report_period,is_test
+fixture-partner,B-100,12345.ab_en_aga_taghazout_hero_k3j9x0abcd,confirmed,0,EUR,pending,2027-01
+fixture-partner,B-100,12345.ab_en_aga_taghazout_hero_k3j9x0abcd,completed,4.20,EUR,approved,2027-02
+fixture-partner,B-101,12345.ab_fr_taghazout_aga_hero_p0q9r8s7t6,cancelled,0,EUR,reversed,2027-01
+fixture-partner,B-102,12345.ab_en_aga_taghazout_faq_z1y2x3w4v5,completed,3.80,EUR,paid,2027-02
+fixture-partner,B-103,,completed,5.00,EUR,approved,2027-02
+fixture-partner,B-104,12345.ab_en_aga_taghazout_hero_n0click000,booked,0,EUR,pending,2027-02
+fixture-partner,T-1,12345.ab_fr_taghazout_aga_hero_t3st000001,cancelled,0,EUR,none,2027-01,true

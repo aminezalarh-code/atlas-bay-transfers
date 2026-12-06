@@ -5,11 +5,14 @@ import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { AIRPORTS } from "@/data/airports";
 import { airportLabel, hubPageId } from "@/lib/seo";
+import { hubRoute } from "@/data/routes";
+import { isLinkable } from "@/lib/launch";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const ui = UI[locale];
   const links = [
-    ...AIRPORTS.map((a) => ({ id: hubPageId(a.code), label: airportLabel(a.code, locale) })),
+    // Production links only to launched airport hubs; demo/staging link to all.
+    ...AIRPORTS.filter((a) => isLinkable(hubRoute(a.code), config)).map((a) => ({ id: hubPageId(a.code), label: airportLabel(a.code, locale) })),
     { id: "how", label: ui.nav.how },
     { id: "about", label: ui.nav.about },
     { id: "contact", label: ui.nav.contact },

@@ -19,7 +19,7 @@ interface Props {
    * Static hosting only (GitHub Pages): no /go/ server route, so the partner URL
    * and sub-ID are built here on click. Same attribution rules as the server handoff.
    */
-  staticHandoff?: { partner: Partner; offer: Pick<DirectionOffer, "bookingUrl" | "referral" | "currency"> };
+  staticHandoff?: { partner: Partner; offer: Pick<DirectionOffer, "bookingUrl" | "referral" | "currency" | "bookingUrlByLocale"> };
 }
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";

@@ -8,7 +8,9 @@ import { HOME } from "@/content/pages";
 import { PageShell } from "@/components/PageShell";
 import { TripSelector } from "@/components/TripSelector";
 import { JsonLd } from "@/components/JsonLd";
-import { ROUTES } from "@/data/routes";
+import { ROUTES, hubRoute } from "@/data/routes";
+import { config } from "@/lib/config";
+import { isLinkable } from "@/lib/launch";
 import { AIRPORTS, DESTINATIONS } from "@/data/airports";
 
 type Params = { params: Promise<{ lang: Locale }> };
@@ -48,7 +50,9 @@ export default async function HomePage({ params }: Params) {
           <h2 id="cities" className="font-display text-3xl font-bold">{c.citiesTitle}</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {cities.map((city) => {
-              const outbound = ROUTES.filter((r) => r.airport === city.code && r.direction === "from_airport");
+              // Production links only to launched directions; demo/staging show the whole network.
+              const outbound = ROUTES.filter((r) => r.airport === city.code && r.direction === "from_airport" && isLinkable(r, config));
+              const hubOpen = isLinkable(hubRoute(city.code), config);
               const isCity = (id: string) => DESTINATIONS.some((d) => d.airport === city.code && d.id === id && d.traits.includes("big_city"));
               const local = outbound.filter((r) => !isCity(r.destinationId));
               const cityRoutes = outbound.filter((r) => isCity(r.destinationId));
@@ -56,9 +60,13 @@ export default async function HomePage({ params }: Params) {
                 <article key={city.code} className="rounded-2xl border border-sand-200 bg-white p-6">
                   <p className="text-sm font-bold tracking-widest text-clay-600">{city.code}</p>
                   <h3 className="mt-1 font-display text-2xl font-bold">
-                    <Link href={pathFor(hubPageId(city.code), lang)} className="hover:underline">
-                      {city.title}
-                    </Link>
+                    {hubOpen ? (
+                      <Link href={pathFor(hubPageId(city.code), lang)} className="hover:underline">
+                        {city.title}
+                      </Link>
+                    ) : (
+                      city.title
+                    )}
                   </h3>
                   <p className="mt-2 leading-relaxed text-ink-soft">{city.blurb}</p>
                   <ul className="mt-4 grid gap-2">

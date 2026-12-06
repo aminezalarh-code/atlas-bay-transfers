@@ -39,6 +39,10 @@ function topicAnswer(topic: NonNullable<FaqItem["topic"]>, booking: Bookable, lo
       ].filter(Boolean);
       return parts.length ? { a: `${parts.join(". ")}. ${cite}`, action: false } : null;
     }
+    case "coverage":
+      return t.coverage ? { a: `${t.coverage[locale]} ${cite}`, action: false } : null;
+    case "boards":
+      return t.surfboards ? { a: `${t.surfboards[locale]} ${cite}`, action: false } : null;
     case "return":
       return t.returnBooking ? { a: `${t.returnBooking[locale]} ${cite}`, action: false } : null;
   }

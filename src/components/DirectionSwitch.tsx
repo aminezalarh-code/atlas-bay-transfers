@@ -4,10 +4,14 @@ import { getRoute } from "@/data/routes";
 import { routePath } from "@/lib/pages";
 import { airportLabel } from "@/lib/seo";
 import { UI } from "@/content/ui";
+import { config } from "@/lib/config";
+import { isLinkable } from "@/lib/launch";
 
 /**
  * Reverse-trip selector shown on every route page: two links, airport → place and
  * place → airport. Works without JavaScript; the current direction is marked aria-current.
+ * In production the other direction is a link only once it is launched; otherwise it is shown as
+ * "not open yet" so the site never sends travelers to an unproven trip.
  */
 export function DirectionSwitch({ route, locale }: { route: Route; locale: Locale }) {
   const reverse = getRoute(route.reverseId);
@@ -26,6 +30,16 @@ export function DirectionSwitch({ route, locale }: { route: Route; locale: Local
       <ul className="grid grid-cols-1 gap-1 rounded-xl bg-white p-1 shadow-sm sm:inline-grid sm:grid-cols-2">
         {items.map(({ r, label }) => {
           const current = r.id === route.id;
+          if (!current && !isLinkable(r, config)) {
+            return (
+              <li key={r.id}>
+                <span className="flex min-h-11 flex-col items-center justify-center rounded-lg px-4 text-center text-sm text-ink-soft">
+                  {label}
+                  <span className="text-xs">{UI[locale].selector.notOpenShort}</span>
+                </span>
+              </li>
+            );
+          }
           return (
             <li key={r.id}>
               <Link

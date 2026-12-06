@@ -4,22 +4,21 @@ import { AIRPORTS, DESTINATIONS } from "@/data/airports";
 import { ROUTES } from "@/data/routes";
 import { pathFor, routePath } from "@/lib/pages";
 import { hubPageId } from "@/lib/seo";
-import { hasLiveOffer } from "@/lib/booking";
+import { isLinkable } from "@/lib/launch";
 import { config, type SiteConfig } from "@/lib/config";
 import { UI } from "@/content/ui";
 
 /**
  * Selector options built from airport/destination data (single source of truth).
  *
- * Production (cfg.indexable): only directions with a live, verified offer get a link. A destination
+ * Production (cfg.indexable): only LAUNCHED directions (verified offer + launch approval) get a link. A destination
  * with no live direction is left out, an airport with no live destination is left out, and the hub
  * shortcut is shown only when the hub itself is live. With no live offer at all the selector shows
  * "not open yet" and no link. This keeps the site from advertising trips no partner fulfils.
  * Demo and staging list every route (as before), so the preview can show the whole network.
  */
 export function tripOptions(locale: Locale, cfg: Pick<SiteConfig, "indexable"> = config): TripOption[] {
-  const liveOnly = cfg.indexable;
-  const open = (r: (typeof ROUTES)[number]) => !liveOnly || hasLiveOffer(r);
+  const open = (r: (typeof ROUTES)[number]) => isLinkable(r, cfg);
   return AIRPORTS.map((a) => {
     const hub = ROUTES.find((r) => r.airport === a.code && r.isHub)!;
     return {

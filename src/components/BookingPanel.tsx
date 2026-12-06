@@ -5,6 +5,7 @@ import { buildPartnerUrl, type Placement } from "@/lib/attribution";
 import { pathFor } from "@/lib/pages";
 import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
+import { getDestination } from "@/data/airports";
 import { BookingButton } from "@/components/BookingButton";
 
 interface Props {
@@ -52,7 +53,7 @@ export function BookingCta({
       href={config.staticExport ? staticFallbackHref(booking, route.id, locale, placement) : handoffHref(route.id, locale, placement)}
       staticHandoff={
         config.staticExport
-          ? { partner, offer: { bookingUrl: offer.bookingUrl, referral: offer.referral, currency: offer.currency } }
+          ? { partner, offer: { bookingUrl: offer.bookingUrl, bookingUrlByLocale: offer.bookingUrlByLocale, referral: offer.referral, currency: offer.currency } }
           : undefined
       }
       tracking={{ subIdMaxLength: partner.tracking.subIdMaxLength, subIdFormat: partner.tracking.subIdFormat }}
@@ -74,8 +75,21 @@ const TERM_KEYS: (keyof ServiceTerms)[] = [
   "cancellation",
   "childSeats",
   "returnBooking",
+  "coverage",
+  "surfboards",
   "extras",
 ];
+
+/**
+ * Rows always shown (with "shown by the partner before you pay" until confirmed), plus optional rows:
+ * areas served only once confirmed, surfboards on surf destinations or once confirmed.
+ */
+function shownTerm(key: keyof ServiceTerms, route: Route, terms: ServiceTerms): boolean {
+  if (terms[key]) return true;
+  if (key === "coverage") return false;
+  if (key === "surfboards") return getDestination(route.airport, route.destinationId).traits.includes("surf");
+  return true;
+}
 
 /** Booking action + verified offer for this direction, or an honest unavailable state. */
 export function BookingPanel({ route, booking, locale, pageType, placement }: Props) {
@@ -112,6 +126,8 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
     childSeats: ui.childSeats,
     returnBooking: ui.returnBooking,
     extras: ui.extras,
+    coverage: ui.coverage,
+    surfboards: ui.surfboards,
   };
   const hasVerifiedTerms = TERM_KEYS.some((k) => offer.terms[k]);
 
@@ -151,7 +167,7 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
 
       <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-ink-soft">{ui.termsTitle}</h3>
       <dl className="mt-2 grid gap-x-4 gap-y-1 text-sm sm:grid-cols-[max-content_1fr]">
-        {TERM_KEYS.map((key) => {
+        {TERM_KEYS.filter((key) => shownTerm(key, route, offer.terms)).map((key) => {
           const value = offer.terms[key]?.[locale];
           return (
             <div key={key} className="contents">

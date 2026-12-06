@@ -84,7 +84,11 @@ for (const pair of PAGES) {
     if (mode === "production" && /<select/.test(html)) fail(`${path} production trip selector lists trips without a verified offer`);
     if (ROUTE_PAGES.has(path)) {
       if (!/aria-label="(Reverse trip|Trajet inverse)"/.test(html)) fail(`${path} missing reverse-trip selector`);
-      if (REVERSE[path] && !html.includes(`href="${REVERSE[path]}"`)) fail(`${path} reverse switch does not link to ${REVERSE[path]}`);
+      // Demo: the reverse switch links to the other direction. Production: unlaunched directions are
+      // shown as "not open yet" and never linked (src/lib/launch.ts).
+      if (REVERSE[path] && mode === "demo" && !html.includes(`href="${REVERSE[path]}"`)) fail(`${path} reverse switch does not link to ${REVERSE[path]}`);
+      if (REVERSE[path] && mode !== "demo" && html.includes(`href="${REVERSE[path]}"`)) fail(`${path} links to unlaunched ${REVERSE[path]} in production`);
+      if (REVERSE[path] && mode !== "demo" && !/not open yet|pas encore ouvert/.test(html)) fail(`${path} reverse switch should say not open yet`);
       const hasCta = /href="\/go\//.test(html);
       if (DRAFT_ONLY.has(path)) {
         if (hasCta || !/role="status"/.test(html)) fail(`${path} draft-only route must show the unavailable state`);
@@ -134,6 +138,15 @@ if (mode === "demo") {
 }
 const draftGo = await fetch(base + "/go/fez-ifrane/?lang=en&placement=hero", { redirect: "manual" });
 if (!(draftGo.headers.get("location") ?? "").endsWith("/en/fes-airport-to-ifrane/")) fail("/go for a draft-only route should return to its page");
+// Production: every /go/ redirect must use the configured public origin, never localhost.
+if (mode === "production" && process.env.SITE_URL) {
+  for (const path of ["/go/aga-taghazout/?lang=en&placement=hero", "/go/taghazout-aga/?lang=fr&placement=hero", "/go/no-such-route/?lang=en"]) {
+    const r = await fetch(base + path, { redirect: "manual" });
+    const location = r.headers.get("location") ?? "";
+    if (!location.startsWith(process.env.SITE_URL.replace(/\/$/, ""))) fail(`${path} redirects to ${location}, not to SITE_URL`);
+    if (/localhost|127\.0\.0\.1/.test(location)) fail(`${path} redirects to a local address: ${location}`);
+  }
+}
 const unknown = await fetch(base + "/go/no-such-route/?lang=en", { redirect: "manual" });
 if (!(unknown.headers.get("location") ?? "").endsWith("/en/")) fail("/go for an unknown route should go home");
 

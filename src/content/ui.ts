@@ -28,6 +28,7 @@ const en = {
     toAirport: "To the airport",
     reverse: "Reverse trip",
     allAirports: "All airports",
+    notOpenShort: "not open yet",
     notOpen: "Online booking is not open yet. A trip appears here only once a partner company can operate it.",
   },
   booking: {
@@ -55,6 +56,8 @@ const en = {
     childSeats: "Child seats",
     returnBooking: "Return trip",
     extras: "Extras",
+    coverage: "Areas served",
+    surfboards: "Surfboards",
     termsSource: "From the operator's booking terms",
     toConfirm: "Shown by the partner before you pay",
     disclosure: "Atlas Bay may earn a commission if you book. It does not change your price.",
@@ -110,6 +113,7 @@ const fr: Ui = {
     toAirport: "Vers l'aéroport",
     reverse: "Trajet inverse",
     allAirports: "Tous les aéroports",
+    notOpenShort: "pas encore ouvert",
     notOpen: "La réservation en ligne n'est pas encore ouverte. Un trajet apparaît ici seulement quand une société partenaire peut l'assurer.",
   },
   booking: {
@@ -138,6 +142,8 @@ const fr: Ui = {
     childSeats: "Sièges enfant",
     returnBooking: "Trajet retour",
     extras: "Options",
+    coverage: "Zones desservies",
+    surfboards: "Planches de surf",
     termsSource: "Selon les conditions de réservation de l'opérateur",
     toConfirm: "Indiqué par le partenaire avant le paiement",
     disclosure:

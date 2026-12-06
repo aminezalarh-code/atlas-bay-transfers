@@ -12,7 +12,8 @@
     "test": "vitest run",
     "smoke": "node scripts/smoke.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build",
-    "build:pages": "node scripts/build-pages.mjs"
+    "build:pages": "node scripts/build-pages.mjs",
+    "revenue": "tsx scripts/revenue/reconcile.ts"
   },
   "engines": {
     "node": ">=20.9"
@@ -32,6 +33,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^15.5.29",
     "tailwindcss": "4.1",
+    "tsx": "^4.23.15",
     "typescript": "5.9",
     "vitest": "^5.1.2"
   },

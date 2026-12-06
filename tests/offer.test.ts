@@ -6,6 +6,7 @@ import { isPageIndexable } from "@/lib/indexability";
 import { getPage } from "@/lib/pages";
 import { getRoute } from "@/data/routes";
 import { OFFERS } from "@/data/offers";
+import { LAUNCH_APPROVALS, type LaunchApproval } from "@/data/launch";
 import { VERIFIED_PARTNERS } from "@/data/partners";
 import { ROUTE_CONTENT } from "@/content/routes";
 import { routeContent } from "@/content/template";
@@ -41,14 +42,25 @@ const offer = (routeId: string, patch: Partial<DirectionOffer> = {}): DirectionO
 });
 
 /** Temporarily register partner + offers (data modules are plain arrays). */
-function withOffers(offers: DirectionOffer[], fn: () => void) {
+/** Launch Lead sign-off with evidence for the five proofs (test double). */
+const approve = (routeId: string): LaunchApproval => ({
+  routeId,
+  approvedOn: "2026-12-06",
+  approvedBy: "test",
+  evidence: { partnerCoversDirection: "t", fareOrQuoteWorks: "t", contentVerified: "t", attributionTested: "t", productionChecked: "t" },
+});
+
+/** Verified offers are also launch-approved unless approved=false. */
+function withOffers(offers: DirectionOffer[], fn: () => void, approved = true) {
   VERIFIED_PARTNERS.push(partner);
   OFFERS.push(...offers);
+  if (approved) LAUNCH_APPROVALS.push(...offers.filter((o) => o.status === "verified").map((o) => approve(o.routeId)));
   try {
     fn();
   } finally {
     OFFERS.splice(0, OFFERS.length);
     VERIFIED_PARTNERS.pop();
+    LAUNCH_APPROVALS.splice(0, LAUNCH_APPROVALS.length);
   }
 }
 
@@ -129,6 +141,29 @@ describe("operator terms", () => {
         const meeting = faq.find((f) => f.q.startsWith("Where is the meeting point"))!;
         expect(meeting.a).toContain("driver holds a name sign");
         expect(meeting.a).toContain("operator's booking terms");
+      },
+    );
+  });
+
+  it("answers Taghazout coverage and surfboard questions from the operator terms of that direction", () => {
+    withOffers(
+      [
+        offer("aga-taghazout", {
+          terms: {
+            coverage: { en: "Taghazout village, Taghazout Bay and Tamraght at one fare.", fr: "Village de Taghazout, Taghazout Bay et Tamraght au même tarif." },
+            surfboards: { en: "Up to 2 boards free in a minivan.", fr: "Jusqu'à 2 planches gratuites en minivan." },
+          },
+        }),
+      ],
+      () => {
+        const r = getRoute("aga-taghazout")!;
+        const fr = resolveFaq(routeContent(r, "fr").faq, resolveBooking(r, prod), "fr");
+        expect(fr.find((f) => f.q.startsWith("Quels hôtels"))!.a).toContain("au même tarif. (Selon les conditions");
+        expect(fr.find((f) => f.q.startsWith("Puis-je emporter"))!.a).toContain("2 planches gratuites");
+        // The return direction has no terms: honest fallback, no promise.
+        const back = getRoute("taghazout-aga")!;
+        const en = resolveFaq(routeContent(back, "en").faq, resolveBooking(back, prod), "en");
+        expect(en.find((f) => f.q.startsWith("Can the driver collect me"))!.a).toContain("confirmed by the partner");
       },
     );
   });

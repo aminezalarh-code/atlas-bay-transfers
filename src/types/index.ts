@@ -121,6 +121,10 @@ export interface ServiceTerms {
   returnBooking?: Localized;
   /** Other extras (surfboards, night fee, extra stops...). */
   extras?: Localized;
+  /** Areas, hotels or surf camps served at this fare (e.g. Taghazout village, Taghazout Bay, Tamraght). */
+  coverage?: Localized;
+  /** Surfboard rules: allowed, how many per vehicle, fee, vehicle needed. */
+  surfboards?: Localized;
 }
 
 /**
@@ -135,8 +139,17 @@ export interface DirectionOffer {
   status: "verified" | "unverified" | "sample";
   /** Route-specific booking or quote link from the partner (may already contain their params). */
   bookingUrl: string;
-  /** Partner referral / affiliate ID, added as `param=id` if the link does not already carry it. */
-  referral: { param: string; id: string };
+  /**
+   * Optional link per page language when the partner's booking pages differ by language
+   * (e.g. /en/… and /fr/… quote pages, each turned into its own tracking short link).
+   * Falls back to bookingUrl.
+   */
+  bookingUrlByLocale?: Partial<Localized>;
+  /**
+   * Partner referral / affiliate ID, added as `param=id` if the link does not already carry it.
+   * Leave it out when the booking link already embeds the referral (e.g. an affiliate short link).
+   */
+  referral?: { param: string; id: string };
   /** fixed_from → confirmed starting fares · live_quote → the partner prices each trip live. */
   priceMode: "fixed_from" | "live_quote";
   pricingBasis: "per_vehicle" | "per_person";
