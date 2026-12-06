@@ -83,7 +83,7 @@ Booking state per route (`src/lib/booking.ts`):
 
 | State | When | What the traveler sees |
 |---|---|---|
-| `live` | route published + verified partner | "Check price and book", confirmed starting prices, verified terms, operator name |
+| `live` | route published + verified partner | "Check price and book" with confirmed starting fares per vehicle — or "See the price with our partner" for a live-quote partner — plus operator-confirmed terms and operator name |
 | `demo` | no verified partner + `DEMO_FIXTURES=true` | Same layout, DEMO banners, SAMPLE prices, link to local `/demo-partner/` test page |
 | `unavailable` | otherwise | "Online booking for this route is not open yet" — no button, price or form |
 
@@ -104,6 +104,25 @@ Analytics events: `route_page_viewed` and `partner_booking_clicked` with `route_
 `page_type`, `partner_id`, `placement`, `booking_state` — never personal data.
 Bookings, completed rides, cancellations and commission come **only** from partner reports —
 see `docs/workflows.md` §3 and `supabase/schema.sql`.
+
+### Make a route bookable (replace the demo offer)
+
+1. Add the partner to `VERIFIED_PARTNERS` (template in `src/data/partners.ts`).
+2. On the route in `src/data/routes.ts` set `partnerId`, `partnerRouteParams`, `verifiedOn`, `source`, and either:
+   - **confirmed starting fares** (`fares` with `status: "verified"`, per vehicle) → button
+     "Check price and book" / "Voir le prix et réserver", and the cost FAQ answers with the real
+     starting fare per vehicle, its capacity and conditions, plus the booking link; or
+   - **no fares** (the partner only quotes live) → button "See the price with our partner" /
+     "Voir le tarif chez notre partenaire", and the cost FAQ puts that tracked link in the answer.
+3. Fill `terms` (meeting point, waiting time, flight delay, cancellation, child seats, return
+   booking, extras) **only from the operator's booking terms**, and set `termsSource`. The booking
+   panel and the meeting/delay/return FAQs then show those exact terms; empty fields say
+   "shown by the partner before you pay". The editorial copy never promises operator behaviour
+   (a unit test blocks phrases such as "name sign" or "waits in the arrivals hall").
+4. Run the attribution test in `docs/workflows.md` §2.3 on staging before publishing.
+
+With `DEMO_FIXTURES=true` you can preview both modes: Agadir and Taghazout use SAMPLE fares
+(fixed-fare mode), Marrakech has none (live-quote mode).
 
 ### Add a route
 
@@ -146,6 +165,30 @@ Test the static build locally (PowerShell):
 ```powershell
 $env:STATIC_EXPORT="true"; $env:BASE_PATH="/atlas-bay-transfers"; $env:SITE_URL="https://aminezalarh-code.github.io/atlas-bay-transfers"; $env:DEMO_FIXTURES="true"; npm run build:pages
 ```
+
+## Production indexing runbook (final .com)
+
+Indexing is controlled only by environment variables, so the GitHub demo and production never mix:
+
+| | GitHub Pages demo | Production (.com) |
+|---|---|---|
+| `SITE_URL` | `https://aminezalarh-code.github.io/atlas-bay-transfers` | `https://www.<final-domain>.com` |
+| `SITE_INDEXABLE` | `false` (fixed in `.github/workflows/pages.yml`) | `true` |
+| `DEMO_FIXTURES` | `true` | `false` |
+| Result | every page has a `noindex, nofollow` meta tag, empty sitemap (a robots.txt in a github.io subfolder is not read by crawlers, so the meta tag is what keeps it out) | verified pages `index, follow`, robots.txt + sitemap of verified pages |
+
+Steps on launch day:
+
+1. Set the three variables above (plus `GOOGLE_SITE_VERIFICATION`) on the VPS and rebuild.
+   Canonicals and the EN/FR/x-default `hreflang` links then use the production `.com` URLs automatically.
+2. Check: `node scripts/smoke.mjs https://www.<final-domain>.com --expect=production`.
+   Route pages become indexable only once they are bookable with a verified partner;
+   until then they stay `noindex` and out of the sitemap by design. Draft legal pages stay noindex.
+3. Search Console: add the domain property, verify (HTML tag), submit `https://www.<final-domain>.com/sitemap.xml`,
+   and use URL Inspection on the three route pages in both languages.
+4. Keep the GitHub demo out of the index: never set `SITE_INDEXABLE=true` in the Pages workflow.
+   Its pages carry `noindex`; if a demo URL ever appears in Google, remove it with the Search Console
+   Removals tool for the github.io property, or turn GitHub Pages off once production is live.
 
 ## Deployment (Hostinger VPS)
 

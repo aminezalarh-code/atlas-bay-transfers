@@ -11,7 +11,8 @@ import { breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
 import { routePath } from "@/lib/pages";
 import { tripOptions, selectorLabels } from "@/lib/trips";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { BookingPanel } from "@/components/BookingPanel";
+import { BookingPanel, BookingCta } from "@/components/BookingPanel";
+import { resolveFaq } from "@/lib/faq";
 import { TripSelector } from "@/components/TripSelector";
 import { FactsTable } from "@/components/FactsTable";
 import { ContentSections } from "@/components/ContentSections";
@@ -71,7 +72,15 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
 
       <section className="bg-sand-100">
         <div className="mx-auto max-w-3xl px-4 py-12">
-          <Faq title={ui.faqTitle} items={content.faq} />
+          <Faq
+            title={ui.faqTitle}
+            items={resolveFaq(content.faq, route, booking, locale)}
+            action={
+              booking.state !== "unavailable" && (
+                <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="faq" />
+              )
+            }
+          />
         </div>
       </section>
 

@@ -35,21 +35,44 @@ Outreach (partner prospecting, link building) is a later workflow and is not cov
    pricing model (per vehicle / per person) and confirmed starting prices, waiting time,
    flight delay policy, cancellation terms, extras (child seats, surfboards), return-trip support,
    operator legal name and licence, public support contact, permission to use photos/reviews.
-2. **Verify.** Test the deep link by hand (does it open the right route? does the sub-ID survive?).
-   Record `verifiedOn` and `source` (e.g. "Email from partner, 2027-01-12").
-3. ✅ **Approval of partner claims:** a named person checks the evidence and approves.
+2. **Verify the service promises against the operator's own booking terms** (not the partner's
+   marketing page, not competitor norms). For each field, note the exact wording and where it comes from:
+
+   | Term (`route.terms`) | Question to confirm with the operator |
+   |---|---|
+   | `meetingPoint` | Where exactly does the driver wait at AGA / RAK? Name sign? Which exit/terminal? |
+   | `waitingTime` | How long is free waiting after landing? |
+   | `flightDelay` | Do they track the flight? What if it lands hours late or is diverted? |
+   | `cancellation` | Free cancellation until when? Refund method? |
+   | `childSeats` | Available? Free or paid? Must be requested in advance? |
+   | `returnBooking` | Can the return be added in the same booking? |
+   | `extras` | Surfboards (limit, fee), night surcharge, extra stops, medina porter help |
+
+   Anything not confirmed stays empty: the page then says "shown by the partner before you pay"
+   instead of promising it. Airport facts (distance, codes) come from ONDA; service details only
+   from the operator. Set `termsSource` (e.g. the terms URL + date).
+3. **Attribution test (before publishing).** Deploy to staging with the partner configured, then:
+   1. Click "Check price and book" (or "See the price with our partner") on the route page.
+   2. Confirm the partner page opens on the right route and the URL contains their affiliate ID
+      *and* our sub-ID (`ab.<lang>.<route>.<placement>.<clickId>`). Note the click ID.
+   3. Make one test booking the partner agrees to (or ask them to create one with that sub-ID),
+      then cancel it under their terms.
+   4. Ask the partner to show that booking in their affiliate report **with the same sub-ID**.
+      If the sub-ID is missing or truncated, fix `subIdParam` / `subIdMaxLength` and repeat.
+   Record the result (date, click ID, booking ref) next to `verifiedOn`.
+4. ✅ **Approval of partner claims:** a named person checks the evidence and approves.
    Only then add the partner to `VERIFIED_PARTNERS` in `src/data/partners.ts`.
-4. **Write the page in both languages** (`src/content/routes.ts`): direct answer first, then pickup,
+5. **Write the page in both languages** (`src/content/routes.ts`): direct answer first, then pickup,
    drop-off, luggage, the route's specific traveler question, FAQ. Native-quality French — not a
    machine translation. Cite sources for airport/destination facts; set a source's `checkedOn` only
    after someone actually opened it.
-5. **Configure the route** in `src/data/routes.ts` (`published: true`, `partnerId`, fares with
+6. **Configure the route** in `src/data/routes.ts` (`published: true`, `partnerId`, fares with
    `status: "verified"`, terms). Run `npm run check` and the smoke test.
-6. **Preview on staging** (noindex) on mobile and desktop, in both languages. Click the booking
+7. **Preview on staging** (noindex) on mobile and desktop, in both languages. Click the booking
    button and confirm the partner receives the sub-ID.
-7. ✅ **Approval of publication:** the site owner approves the page in both languages.
+8. ✅ **Approval of publication:** the site owner approves the page in both languages.
    Deploy to production. The page becomes indexable and enters the sitemap automatically.
-8. **Re-verify** partner terms and prices every quarter, or whenever the partner announces a change.
+9. **Re-verify** partner terms and prices every quarter, or whenever the partner announces a change.
    If a partner stops covering a route, set `partnerId: null`: the page switches to the
    honest unavailable state and drops out of the sitemap.
 

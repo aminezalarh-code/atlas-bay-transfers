@@ -7,7 +7,10 @@ export interface Section {
 }
 export interface FaqItem {
   q: string;
+  /** For a `topic` item this is the fallback, used until verified data exists (see src/lib/faq.ts). */
   a: string;
+  /** Answers built from verified offer/terms data when available. */
+  topic?: "cost" | "meeting" | "delay" | "return";
 }
 export interface RouteContent {
   title: string;
@@ -32,13 +35,13 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Private transfer from Agadir Al Massira Airport (AGA) to your Agadir hotel: where to meet the driver, per-vehicle pricing, luggage, delays and the return trip.",
       h1: "Agadir airport transfer to your hotel",
       answer:
-        "A private transfer from Agadir Al Massira Airport (AGA) is a car booked in advance for your group only. The driver meets you in the arrivals hall and takes you straight to your hotel or apartment. The airport is about 25 km from the city, so expect around half an hour on the road depending on traffic and where you are staying. Fares are usually set per vehicle, not per person, and the partner shows the total before you pay.",
+        "A private transfer from Agadir Al Massira Airport (AGA) is a car booked in advance for your group only. A driver collects you at the airport and takes you straight to your hotel or apartment; the operator confirms the exact meeting point with your booking. The airport is about 25 km from the city, so expect around half an hour on the road depending on traffic and where you are staying. Fares are usually set per vehicle, not per person, and the partner shows the total before you pay.",
       sections: [
         {
           heading: "How the airport pickup works",
           paragraphs: [
-            "After passport control and baggage claim, walk out into the public arrivals hall. Your driver waits there with a sign showing your name. The partner sends the exact meeting instructions and a contact number with your booking confirmation.",
-            "Give your flight number when you book, not just your landing time. It lets the operator follow your arrival. Check the partner's waiting time and delay policy before you pay; we show them next to the booking button once they are confirmed.",
+            "After passport control and baggage claim, you come out into the public arrivals hall. Where exactly the driver waits, and how you recognise them, is set by the operator: we show the confirmed meeting point next to the booking button, and the operator repeats it with a contact number in your booking confirmation.",
+            "Give your flight number when you book, not just your landing time, so the operator can follow your arrival. Waiting time and the flight delay policy are the operator's own; we list them next to the booking button once confirmed. Until then, check them on the partner's page before you pay.",
           ],
         },
         {
@@ -51,7 +54,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Airport taxi or pre-booked transfer?",
           paragraphs: [
-            "You can also take a taxi from the rank outside arrivals. Agree the fare before you set off, and expect to pay in Moroccan dirhams. A pre-booked transfer costs more planning but gives you a fixed price in advance, a driver waiting in the hall and one vehicle for your whole group and luggage.",
+            "You can also take a taxi from the rank outside arrivals. Agree the fare before you set off, and expect to pay in Moroccan dirhams. A pre-booked transfer costs more planning but gives you a price agreed in advance, a pickup arranged before you land and one vehicle for your whole group and luggage.",
           ],
           list: [
             "Late-night arrivals, families and groups usually find a pre-booked car simpler.",
@@ -61,28 +64,31 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Luggage, child seats and groups",
           paragraphs: [
-            "Because the price is per vehicle, a family of four often pays the same as a couple in the same car. Check the passenger and suitcase capacity of each vehicle, and choose a larger one for golf bags, pushchairs or surfboards. Ask for child seats in the partner's booking flow; availability depends on the operator.",
+            "When the price is per vehicle, as on most private transfers, a family of four often pays the same as a couple in the same car. Check the passenger and suitcase capacity of each vehicle, and choose a larger one for golf bags, pushchairs or surfboards. Ask for child seats in the partner's booking flow; availability depends on the operator.",
           ],
         },
         {
           heading: "Going back to the airport",
           paragraphs: [
-            "You can usually add the return trip in the same booking. Most travelers plan to reach the airport about two to three hours before an international departure; your airline's advice comes first.",
+            "Whether the return trip can go in the same booking depends on the operator; we show it next to the booking button once confirmed. Most travelers plan to reach the airport about two to three hours before an international departure; your airline's advice comes first.",
           ],
         },
       ],
       faq: [
         {
           q: "How much is a transfer from Agadir airport to my hotel?",
-          a: "It depends on the vehicle, the time of day and your exact address. Prices are normally per vehicle. We show a starting price only when the partner has confirmed it; otherwise the partner shows the current total for your date before you pay.",
+          topic: "cost",
+          a: "No partner fare is confirmed for this route yet, so we do not show a price. As soon as one is, this answer gives the starting price per vehicle and what it includes.",
         },
         {
           q: "Where do I meet the driver at Agadir airport?",
-          a: "In the public arrivals hall, after baggage claim. The driver holds a sign with your name. Your booking confirmation from the partner includes the meeting details and a phone number.",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. The exact meeting point is set by the operator and given in your booking confirmation, with a contact number. We add it here once the operator confirms it.",
         },
         {
           q: "What happens if my flight is delayed?",
-          a: "Delay and waiting rules belong to the partner who operates the ride. Book with your flight number and read the delay policy shown before payment.",
+          topic: "delay",
+          a: "Delay and waiting rules belong to the operator who runs the ride. Book with your flight number and read the delay policy shown before payment.",
         },
         {
           q: "Can the driver take me to an apartment or holiday rental?",
@@ -100,13 +106,13 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel : point de rencontre, prix par véhicule, bagages, retards de vol et trajet retour.",
       h1: "Transfert aéroport d'Agadir vers votre hôtel",
       answer:
-        "Un transfert privé depuis l'aéroport Agadir Al Massira (AGA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend dans le hall des arrivées et vous conduit directement à votre hôtel ou à votre location. L'aéroport se trouve à environ 25 km de la ville : comptez une demi-heure de route environ, selon la circulation et votre quartier. Le prix est en général fixé par véhicule, et non par personne ; le partenaire affiche le total avant le paiement.",
+        "Un transfert privé depuis l'aéroport Agadir Al Massira (AGA), c'est une voiture réservée à l'avance pour votre seul groupe. Un chauffeur vous prend en charge à l'aéroport et vous conduit directement à votre hôtel ou à votre location ; l'opérateur confirme le point de rencontre exact avec la réservation. L'aéroport se trouve à environ 25 km de la ville : comptez une demi-heure de route environ, selon la circulation et votre quartier. Le prix est en général fixé par véhicule, et non par personne ; le partenaire affiche le total avant le paiement.",
       sections: [
         {
           heading: "Comment se passe la prise en charge",
           paragraphs: [
-            "Après le contrôle des passeports et la récupération des bagages, sortez dans le hall public des arrivées. Votre chauffeur vous y attend avec une pancarte à votre nom. Le partenaire vous envoie les consignes exactes et un numéro de contact avec la confirmation.",
-            "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage : l'opérateur peut ainsi suivre votre arrivée. Vérifiez le temps d'attente et la politique en cas de retard avant de payer ; nous les affichons à côté du bouton de réservation dès qu'ils sont confirmés.",
+            "Après le contrôle des passeports et la récupération des bagages, vous sortez dans le hall public des arrivées. L'endroit exact où attend le chauffeur, et la façon de le reconnaître, sont fixés par l'opérateur : nous affichons le point de rencontre confirmé à côté du bouton de réservation, et l'opérateur le rappelle avec un numéro de contact dans votre confirmation.",
+            "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que l'opérateur suive votre arrivée. Le temps d'attente et la politique en cas de retard sont ceux de l'opérateur ; nous les indiquons à côté du bouton de réservation une fois confirmés. En attendant, vérifiez-les sur la page du partenaire avant de payer.",
           ],
         },
         {
@@ -119,7 +125,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Taxi de l'aéroport ou transfert réservé ?",
           paragraphs: [
-            "Vous pouvez aussi prendre un taxi à la station devant les arrivées. Mettez-vous d'accord sur le prix avant de partir et prévoyez des dirhams. Le transfert réservé demande un peu d'anticipation, mais vous connaissez le prix à l'avance, le chauffeur vous attend dans le hall et un seul véhicule prend tout le groupe et les bagages.",
+            "Vous pouvez aussi prendre un taxi à la station devant les arrivées. Mettez-vous d'accord sur le prix avant de partir et prévoyez des dirhams. Le transfert réservé demande un peu d'anticipation, mais le prix est convenu à l'avance, la prise en charge est organisée avant l'atterrissage et un seul véhicule prend tout le groupe et les bagages.",
           ],
           list: [
             "Arrivée tardive, famille ou groupe : la voiture réservée est souvent plus simple.",
@@ -129,28 +135,31 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Bagages, sièges enfant et groupes",
           paragraphs: [
-            "Comme le prix est par véhicule, une famille de quatre paie souvent le même tarif qu'un couple dans la même voiture. Vérifiez le nombre de passagers et de valises de chaque véhicule, et choisissez-en un plus grand pour un sac de golf, une poussette ou des planches de surf. Les sièges enfant se demandent dans la réservation du partenaire, selon les disponibilités de l'opérateur.",
+            "Lorsque le prix est par véhicule, comme pour la plupart des transferts privés, une famille de quatre paie souvent le même tarif qu'un couple dans la même voiture. Vérifiez le nombre de passagers et de valises de chaque véhicule, et choisissez-en un plus grand pour un sac de golf, une poussette ou des planches de surf. Les sièges enfant se demandent dans la réservation du partenaire, selon les disponibilités de l'opérateur.",
           ],
         },
         {
           heading: "Le retour vers l'aéroport",
           paragraphs: [
-            "Le trajet retour peut en général s'ajouter dans la même réservation. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+            "La possibilité d'ajouter le retour dans la même réservation dépend de l'opérateur ; nous l'indiquons à côté du bouton de réservation une fois confirmée. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
           ],
         },
       ],
       faq: [
         {
           q: "Combien coûte un transfert de l'aéroport d'Agadir à mon hôtel ?",
-          a: "Cela dépend du véhicule, de l'heure et de votre adresse exacte. Le prix est normalement par véhicule. Nous n'affichons un prix « à partir de » que s'il a été confirmé par le partenaire ; sinon, le partenaire affiche le total du jour avant le paiement.",
+          topic: "cost",
+          a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Dès qu'il le sera, cette réponse donnera le prix de départ par véhicule et ce qu'il comprend.",
         },
         {
           q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
-          a: "Dans le hall public des arrivées, après la récupération des bagages. Le chauffeur tient une pancarte à votre nom. La confirmation du partenaire précise le point de rencontre et donne un numéro de téléphone.",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Le point de rencontre exact est fixé par l'opérateur et indiqué dans votre confirmation, avec un numéro de contact. Nous l'ajouterons ici dès que l'opérateur l'aura confirmé.",
         },
         {
           q: "Que se passe-t-il si mon vol est en retard ?",
-          a: "Les règles d'attente et de retard sont celles du partenaire qui assure le trajet. Réservez avec votre numéro de vol et lisez la politique affichée avant le paiement.",
+          topic: "delay",
+          a: "Les règles d'attente et de retard sont celles de l'opérateur qui assure le trajet. Réservez avec votre numéro de vol et lisez la politique affichée avant le paiement.",
         },
         {
           q: "Le chauffeur peut-il me déposer dans un appartement ou une location ?",
@@ -171,7 +180,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Private transfer from Agadir airport (AGA) to Taghazout hotels and surf camps: meeting point, surfboards and bulky luggage, village drop-off and return trips.",
       h1: "Agadir airport to Taghazout transfer",
       answer:
-        "Taghazout is a surf village on the coast north of Agadir. A private transfer picks you up in the arrivals hall at Agadir Al Massira Airport (AGA), drives through Agadir and up the coast road, and drops you at your hotel, surf camp or apartment. The airport is on the far side of Agadir, so this is a longer ride than a city transfer. Prices are usually per vehicle; tell the partner about surfboards when you book.",
+        "Taghazout is a surf village on the coast north of Agadir. A private transfer picks you up at Agadir Al Massira Airport (AGA), drives through Agadir and up the coast road, and drops you at your hotel, surf camp or apartment. The airport is on the far side of Agadir, so this is a longer ride than a city transfer. Prices are usually per vehicle; tell the partner about surfboards when you book.",
       sections: [
         {
           heading: "Surfboards and bulky luggage",
@@ -196,18 +205,19 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Going back for an early flight",
           paragraphs: [
-            "Early departures are common for surf trips. Book the return at the same time, give the exact pickup point in the village and leave extra margin: the drive back crosses Agadir.",
+            "Early departures are common for surf trips. If the operator offers return bookings, book the return at the same time, give the exact pickup point in the village and leave extra margin: the drive back crosses Agadir.",
           ],
         },
       ],
       faq: [
         {
           q: "How much is a transfer from Agadir airport to Taghazout?",
-          a: "It depends on the vehicle you need, especially if you carry surfboards. Prices are usually per vehicle. We show a starting price only once a partner has confirmed it; otherwise the partner shows the current total before you pay.",
+          topic: "cost",
+          a: "No partner fare is confirmed for this route yet, so we do not show a price. Surfboards can change the vehicle and the price. Once a fare is confirmed, this answer gives the starting price per vehicle and what it includes.",
         },
         {
           q: "Can I bring my surfboard?",
-          a: "Usually yes, but declare the number of boards and their length when you book so the partner sends a suitable vehicle. Limits and any extra charge are the partner's.",
+          a: "Board limits and any surcharge depend on the operator. Declare the number of boards and their length when you book so a suitable vehicle is sent. We show the operator's board policy next to the booking button once confirmed.",
         },
         {
           q: "Will the driver reach my surf camp door?",
@@ -229,7 +239,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Transfert privé de l'aéroport d'Agadir (AGA) vers les hôtels et surf camps de Taghazout : rendez-vous, planches de surf, dépose dans le village et retour.",
       h1: "Transfert de l'aéroport d'Agadir à Taghazout",
       answer:
-        "Taghazout est un village de surf sur la côte, au nord d'Agadir. Le transfert privé vous prend dans le hall des arrivées de l'aéroport Agadir Al Massira (AGA), traverse Agadir puis longe la côte jusqu'à votre hôtel, surf camp ou appartement. L'aéroport est de l'autre côté d'Agadir : le trajet est donc plus long qu'un transfert en ville. Le prix est en général par véhicule ; signalez vos planches de surf à la réservation.",
+        "Taghazout est un village de surf sur la côte, au nord d'Agadir. Le transfert privé vous prend en charge à l'aéroport Agadir Al Massira (AGA), traverse Agadir puis longe la côte jusqu'à votre hôtel, surf camp ou appartement. L'aéroport est de l'autre côté d'Agadir : le trajet est donc plus long qu'un transfert en ville. Le prix est en général par véhicule ; signalez vos planches de surf à la réservation.",
       sections: [
         {
           heading: "Planches de surf et bagages encombrants",
@@ -254,18 +264,19 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Le retour pour un vol tôt le matin",
           paragraphs: [
-            "Les départs matinaux sont fréquents après un séjour surf. Réservez le retour en même temps, précisez le point de prise en charge dans le village et gardez de la marge : le trajet traverse Agadir.",
+            "Les départs matinaux sont fréquents après un séjour surf. Si l'opérateur propose le retour, réservez-le en même temps, précisez le point de prise en charge dans le village et gardez de la marge : le trajet traverse Agadir.",
           ],
         },
       ],
       faq: [
         {
           q: "Combien coûte un transfert de l'aéroport d'Agadir à Taghazout ?",
-          a: "Cela dépend du véhicule nécessaire, surtout avec des planches de surf. Le prix est en général par véhicule. Nous n'affichons un prix « à partir de » qu'une fois confirmé par un partenaire ; sinon, le partenaire affiche le total avant le paiement.",
+          topic: "cost",
+          a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Les planches de surf peuvent changer le véhicule et le prix. Dès qu'un tarif sera confirmé, cette réponse donnera le prix de départ par véhicule et ce qu'il comprend.",
         },
         {
           q: "Puis-je emporter ma planche de surf ?",
-          a: "En général oui, mais indiquez le nombre de planches et leur longueur à la réservation pour que le partenaire prévoie le bon véhicule. Les limites et suppléments sont ceux du partenaire.",
+          a: "Le nombre de planches accepté et un éventuel supplément dépendent de l'opérateur. Indiquez le nombre et la longueur de vos planches à la réservation pour qu'un véhicule adapté soit prévu. Nous affichons la politique de l'opérateur à côté du bouton de réservation une fois confirmée.",
         },
         {
           q: "Le chauffeur peut-il me déposer devant mon surf camp ?",
@@ -290,12 +301,12 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Private transfer from Marrakech Menara Airport (RAK) to your hotel or medina riad: driver meeting point, what happens on pedestrian lanes, luggage and prices.",
       h1: "Marrakech airport transfer to your hotel or riad",
       answer:
-        "Marrakech Menara Airport (RAK) is close to the city: the official figure is about 3.5 km from the centre, so the drive is short. A private transfer means a driver waits for you in the arrivals hall and takes you to your hotel door. For a riad in the medina, the car usually stops at the nearest street open to traffic and someone walks you and your luggage the last stretch. Fares are usually per vehicle, and the partner shows the total before you pay.",
+        "Marrakech Menara Airport (RAK) is close to the city: the official figure is about 3.5 km from the centre, so the drive is short. With a private transfer, a driver collects you at a meeting point the operator confirms with your booking and takes you to your hotel door. For a riad in the medina, the car usually stops at the nearest street open to traffic and someone walks you and your luggage the last stretch. Fares are usually per vehicle, and the partner shows the total before you pay.",
       sections: [
         {
           heading: "Meeting your driver at Marrakech airport",
           paragraphs: [
-            "After passport control and baggage claim, go out to the public arrivals hall. Your driver waits there holding a sign with your name. The partner's confirmation gives the meeting details and a phone number to call if you cannot see the driver.",
+            "After passport control and baggage claim, you come out into the public arrivals hall. The exact meeting point, and how to recognise your driver, are set by the operator: we show the confirmed meeting point next to the booking button, and the operator's confirmation repeats it with a phone number to call if you cannot find the driver.",
             "Passport queues at Marrakech can be long at busy times. Book with your flight number and check the partner's waiting time and delay policy before you pay.",
           ],
         },
@@ -320,14 +331,15 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Airport taxi or pre-booked transfer?",
           paragraphs: [
-            "Taxis wait outside the terminal. Agree the fare before getting in and have dirhams ready. A pre-booked transfer gives you a fixed price in advance, a driver waiting in the hall and a clear plan for the walk to your riad, which helps most on a first visit to Marrakesh or late at night.",
+            "Taxis wait outside the terminal. Agree the fare before getting in and have dirhams ready. A pre-booked transfer gives you a price agreed in advance, a pickup arranged before you land and a clear plan for the walk to your riad, which helps most on a first visit to Marrakesh or late at night.",
           ],
         },
       ],
       faq: [
         {
           q: "How much is a transfer from Marrakech airport to the medina?",
-          a: "It depends on the vehicle, the time and the drop-off point. Prices are usually per vehicle. We show a starting price only when the partner has confirmed it; otherwise the partner shows the current total before you pay.",
+          topic: "cost",
+          a: "No partner fare is confirmed for this route yet, so we do not show a price. Once a fare or a live-quote partner is confirmed, this answer gives the starting price per vehicle or a direct link to the current price.",
         },
         {
           q: "Can the car drive to my riad door?",
@@ -339,7 +351,8 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Where is the meeting point at Marrakech Menara Airport?",
-          a: "In the public arrivals hall after baggage claim. The driver holds a sign with your name. The partner's confirmation gives the details and a contact number.",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. The exact meeting point is set by the operator and given in your booking confirmation, with a contact number. We add it here once the operator confirms it.",
         },
         {
           q: "Is it Marrakech or Marrakesh?",
@@ -353,12 +366,12 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à votre hôtel ou riad : point de rencontre, accès aux ruelles piétonnes de la médina, bagages et prix.",
       h1: "Transfert aéroport de Marrakech vers votre hôtel ou riad",
       answer:
-        "L'aéroport Marrakech Menara (RAK) est proche de la ville : le chiffre officiel est d'environ 3,5 km du centre, le trajet est donc court. Avec un transfert privé, un chauffeur vous attend dans le hall des arrivées et vous conduit à la porte de votre hôtel. Pour un riad de la médina, la voiture s'arrête en général à la rue carrossable la plus proche et quelqu'un vous accompagne à pied avec vos bagages. Le prix est en général par véhicule ; le partenaire affiche le total avant le paiement.",
+        "L'aéroport Marrakech Menara (RAK) est proche de la ville : le chiffre officiel est d'environ 3,5 km du centre, le trajet est donc court. Avec un transfert privé, un chauffeur vous prend en charge à un point de rencontre confirmé par l'opérateur avec la réservation, et vous conduit à la porte de votre hôtel. Pour un riad de la médina, la voiture s'arrête en général à la rue carrossable la plus proche et quelqu'un vous accompagne à pied avec vos bagages. Le prix est en général par véhicule ; le partenaire affiche le total avant le paiement.",
       sections: [
         {
           heading: "Retrouver votre chauffeur à l'aéroport de Marrakech",
           paragraphs: [
-            "Après le contrôle des passeports et la récupération des bagages, sortez dans le hall public des arrivées. Votre chauffeur vous y attend avec une pancarte à votre nom. La confirmation du partenaire précise le point de rencontre et un numéro à appeler si vous ne le voyez pas.",
+            "Après le contrôle des passeports et la récupération des bagages, vous sortez dans le hall public des arrivées. Le point de rencontre exact, et la façon de reconnaître le chauffeur, sont fixés par l'opérateur : nous affichons le point de rencontre confirmé à côté du bouton de réservation, et la confirmation de l'opérateur le rappelle avec un numéro à appeler si vous ne trouvez pas le chauffeur.",
             "L'attente aux contrôles peut être longue aux heures chargées. Réservez avec votre numéro de vol et vérifiez le temps d'attente et la politique de retard avant de payer.",
           ],
         },
@@ -383,14 +396,15 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Taxi de l'aéroport ou transfert réservé ?",
           paragraphs: [
-            "Des taxis attendent devant le terminal. Mettez-vous d'accord sur le prix avant de monter et prévoyez des dirhams. Le transfert réservé vous donne un prix fixé à l'avance, un chauffeur qui attend dans le hall et un plan clair pour rejoindre votre riad à pied : un vrai confort pour une première visite ou une arrivée tardive.",
+            "Des taxis attendent devant le terminal. Mettez-vous d'accord sur le prix avant de monter et prévoyez des dirhams. Le transfert réservé vous donne un prix convenu à l'avance, une prise en charge organisée avant l'atterrissage et un plan clair pour rejoindre votre riad à pied : un vrai confort pour une première visite ou une arrivée tardive.",
           ],
         },
       ],
       faq: [
         {
           q: "Combien coûte un transfert de l'aéroport de Marrakech à la médina ?",
-          a: "Cela dépend du véhicule, de l'heure et du point de dépose. Le prix est en général par véhicule. Nous n'affichons un prix « à partir de » que s'il a été confirmé par le partenaire ; sinon, le partenaire affiche le total avant le paiement.",
+          topic: "cost",
+          a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Dès qu'un tarif ou un partenaire à devis en direct sera confirmé, cette réponse donnera le prix de départ par véhicule ou un lien direct vers le tarif du jour.",
         },
         {
           q: "La voiture peut-elle aller jusqu'à la porte de mon riad ?",
@@ -402,11 +416,13 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Où est le point de rencontre à l'aéroport Marrakech Menara ?",
-          a: "Dans le hall public des arrivées, après les bagages. Le chauffeur tient une pancarte à votre nom. La confirmation du partenaire donne les détails et un numéro de contact.",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Le point de rencontre exact est fixé par l'opérateur et indiqué dans votre confirmation, avec un numéro de contact. Nous l'ajouterons ici dès que l'opérateur l'aura confirmé.",
         },
         {
           q: "Peut-on réserver le retour vers l'aéroport ?",
-          a: "Oui, lorsque le partenaire le propose : ajoutez-le dans la même réservation et indiquez le point de prise en charge le plus proche de votre riad.",
+          topic: "return",
+          a: "Cela dépend de l'opérateur. S'il le propose, ajoutez le retour dans la même réservation et indiquez le point de prise en charge le plus proche de votre riad. Nous l'indiquerons ici une fois confirmé.",
         },
       ],
     },

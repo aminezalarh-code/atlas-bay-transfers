@@ -31,15 +31,7 @@ export const SAMPLE_FARES: Record<string, Fare[]> = {
       status: "sample",
     },
   ],
-  "rak-marrakech": [
-    {
-      vehicle: { en: "Sedan", fr: "Berline" },
-      maxPassengers: 3,
-      maxSuitcases: 3,
-      fromPrice: 99,
-      status: "sample",
-    },
-  ],
+  // rak-marrakech intentionally has no sample fare: it demonstrates the "live quote" offer mode.
 };
 
 /** Demo deep-link params per route (fixture partner only). */

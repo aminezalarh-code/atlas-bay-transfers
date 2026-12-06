@@ -89,18 +89,34 @@ export interface Route {
   /** Extra params for a route-specific deep link (must be in partner.permittedParams). */
   partnerRouteParams?: Record<string, string>;
   fares: Fare[];
-  /** Verified service terms. Unverified terms are left undefined, never guessed. */
-  terms: {
-    waitingTime?: Localized;
-    flightDelay?: Localized;
-    cancellation?: Localized;
-    extras?: Localized;
-  };
+  /**
+   * Operator service terms, copied from the operator's own booking terms.
+   * Leave a field undefined until it is confirmed: the site then says
+   * "shown by the partner before you pay" instead of making a promise.
+   */
+  terms: ServiceTerms;
+  /** Where the terms come from (e.g. the operator's terms URL or a dated email) — required once any term is set. */
+  termsSource?: string;
   facts: Fact[];
   verifiedOn: string | null;
   source: string;
   /** Opposite-direction route, if any. */
   returnRouteId?: string;
+}
+
+export interface ServiceTerms {
+  /** Exact meeting point, e.g. "Public arrivals hall, driver holds a name sign". */
+  meetingPoint?: Localized;
+  /** Free waiting time after landing, e.g. "60 minutes after landing". */
+  waitingTime?: Localized;
+  /** What happens if the flight is late. */
+  flightDelay?: Localized;
+  cancellation?: Localized;
+  childSeats?: Localized;
+  /** Whether and how a return trip can be booked. */
+  returnBooking?: Localized;
+  /** Other extras (surfboards, night fee, extra stops...). */
+  extras?: Localized;
 }
 
 export interface Source {

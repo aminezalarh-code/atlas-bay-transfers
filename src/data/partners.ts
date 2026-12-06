@@ -7,6 +7,30 @@ import type { Partner } from "@/types";
  * operator terms and public support contact. See docs/workflows.md.
  *
  * Currently empty: no partner agreement has been confirmed yet.
+ *
+ * Template (copy, fill with confirmed values only):
+ * {
+ *   id: "partner-slug",
+ *   status: "verified",
+ *   name: "Brand name shown to travelers",
+ *   operator: { legalName: "Legal operator name", licence: "Licence no.", country: "MA" },
+ *   pricingModel: "per_vehicle",
+ *   currency: "EUR",
+ *   supportsReturnTrip: true,
+ *   termsUrl: "https://partner.example/terms",          // operator's booking terms (source for route.terms)
+ *   supportContact: { email: "support@partner.example" },
+ *   handoff: {
+ *     type: "deep_link",
+ *     baseUrl: "https://partner.example/book?aid=OUR_AFFILIATE_ID",   // keeps their attribution
+ *     subIdParam: "subid",                                           // the param their reports return
+ *     subIdMaxLength: 64,
+ *     permittedParams: ["subid", "from", "to", "lang"],
+ *   },
+ *   source: "Partner agreement + email from <name>, 2027-01-12",
+ *   verifiedOn: "2027-01-12",
+ * }
+ * Then on each route: partnerId, partnerRouteParams, fares (status "verified") — or no fares
+ * for a live-quote partner — terms + termsSource, verifiedOn, source. See README "Make a route bookable".
  */
 export const VERIFIED_PARTNERS: Partner[] = [];
 
