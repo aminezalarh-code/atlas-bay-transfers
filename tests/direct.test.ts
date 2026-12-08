@@ -35,9 +35,13 @@ describe("direct booking with Atlas Bay", () => {
 
   it("indexes hand-written pages only; template pages stay bookable but out of search", () => {
     expect(isPageIndexable(getPage("route:aga-taghazout")!, prod)).toBe(true);
-    const tpl = getRoute("cmn-casablanca")!;
+    const tpl = getRoute("rba-rabat")!;
     expect(resolveBooking(tpl, prod).state).toBe("direct");
-    expect(isPageIndexable(getPage("route:cmn-casablanca")!, prod)).toBe(false);
+    expect(isPageIndexable(getPage("route:rba-rabat")!, prod)).toBe(false);
+    // Casablanca hub: hand-written (indexable); its return page has no search demand of its own.
+    expect(isPageIndexable(getPage("route:cmn-casablanca")!, prod)).toBe(true);
+    expect(isPageIndexable(getPage("route:casablanca-cmn")!, prod)).toBe(false);
+    expect(resolveBooking(getRoute("casablanca-cmn")!, prod).state).toBe("direct");
   });
 
   it("builds a WhatsApp link to the company number with the trip prefilled", () => {

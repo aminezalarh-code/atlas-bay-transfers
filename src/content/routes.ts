@@ -80,7 +80,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Agadir airport to my hotel?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "Where do I meet the driver at Agadir airport?",
@@ -167,7 +167,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de l'aéroport d'Agadir au centre-ville ou à mon hôtel ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
@@ -246,7 +246,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from my Agadir hotel to the airport?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "What time will the driver collect me?",
@@ -309,7 +309,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Combien coûte un transfert de mon hôtel d'Agadir à l'aéroport ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "À quelle heure le chauffeur vient-il me chercher ?",
@@ -382,7 +382,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Agadir airport to Taghazout or Tamraght?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "Can I bring my surfboard?",
@@ -455,7 +455,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Combien coûte un transfert de l'aéroport d'Agadir à Taghazout ou Tamraght ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "Puis-je emporter ma planche de surf ?",
@@ -528,7 +528,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Marrakech airport to the medina?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "Can the car drive to my riad door?",
@@ -593,7 +593,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Combien coûte un transfert de l'aéroport de Marrakech à la médina ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "La voiture peut-elle aller jusqu'à la porte de mon riad ?",
@@ -659,7 +659,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Taghazout to Agadir airport?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "What time should I leave Taghazout for my flight?",
@@ -725,7 +725,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de Taghazout à l'aéroport d'Agadir ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "À quelle heure partir de Taghazout pour mon vol ?",
@@ -800,7 +800,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a taxi or transfer from Agadir airport to Imsouane?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address; surfboards can change the vehicle type. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "How far is Imsouane from Agadir airport?",
@@ -871,7 +871,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de l'aéroport d'Agadir à Imsouane ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte ; les planches de surf peuvent changer le type de véhicule. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "Quelle distance entre l'aéroport d'Agadir et Imsouane ?",
@@ -939,7 +939,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a taxi or transfer from Marrakech airport to Essaouira?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "How long is the drive from Marrakech airport to Essaouira?",
@@ -1004,7 +1004,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de l'aéroport de Marrakech à Essaouira ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "Combien de temps dure le trajet de l'aéroport de Marrakech à Essaouira ?",
@@ -1065,7 +1065,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Essaouira to Marrakech airport?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "What time should I leave Essaouira for my flight?",
@@ -1119,7 +1119,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi d'Essaouira à l'aéroport de Marrakech ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "À quelle heure partir d'Essaouira pour mon vol ?",
@@ -1138,6 +1138,288 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Comment réserver ?",
           a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-casablanca": {
+    en: {
+      title: "Casablanca Airport Transfer & Taxi to the City | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to your hotel in the city: meeting point, train or taxi, how the price is set, return trip. Book on WhatsApp.",
+      h1: "Casablanca airport transfer to your hotel",
+      answer:
+        "Casablanca Mohammed V Airport (CMN) is about 30 km south of the city, according to the airport operator ONDA. A private transfer is a car booked in advance for your group only: one of our drivers meets you at arrivals and drives you straight to your hotel or apartment in Casablanca, whether you stay in the centre, Maârif, Anfa or on the Corniche. Journey time depends on traffic, which can be heavy at rush hour. The price depends on the vehicle type (sedan or SUV, minivan, van), and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Meeting your driver at Mohammed V airport",
+          paragraphs: [
+            "After passport control and baggage claim, you come out into the public arrivals hall. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+            "Give your flight number when you book, not just your landing time, so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
+          ],
+        },
+        {
+          heading: "Drop-off in Casablanca",
+          paragraphs: [
+            "Most visitors stay in the city centre, Maârif, the Anfa and Racine districts, near the Hassan II Mosque, or on the Corniche at Aïn Diab. Business travelers often stay around Sidi Maârouf, on the way in from the airport. The driver takes you to the hotel entrance.",
+            "For an apartment, enter the full address and the host's phone number. In the old medina near the port, many lanes are too narrow for cars: the driver stops at the nearest point a car can reach.",
+          ],
+        },
+        {
+          heading: "Train, taxi or private transfer?",
+          paragraphs: [
+            "The airport has its own railway station, run by ONCF, with trains into Casablanca's main stations. It is the cheapest option for light luggage, but you still need a taxi from the station to your hotel. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+            "Taxis wait outside arrivals; agree the fare before you set off. A pre-booked transfer gives you a price confirmed in advance, a driver waiting when you land and one vehicle for your whole group and luggage.",
+          ],
+          list: [
+            "Late arrivals, families and groups usually find a pre-booked car simpler.",
+            "Solo travelers with light luggage often take the train.",
+          ],
+        },
+        {
+          heading: "Luggage, child seats and groups",
+          paragraphs: [
+            "The price is for the vehicle, so a family or group often pays the same as a couple in the same vehicle type. Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+        {
+          heading: "Going back to the airport",
+          paragraphs: [
+            "The return trip has its own page (use the Reverse trip switch), or ask for it in the same WhatsApp message. Most travelers plan to reach the airport two to three hours before an international departure, and leave extra time at rush hour; your airline's advice comes first.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Casablanca airport to the city centre?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How do I get from Casablanca airport to the train station?",
+          a: "The airport has its own ONCF station, with trains into Casablanca's main stations. Timetables changed in 2026 because of rail works: check the ONCF website. If you would rather go straight to your hotel, we can drive you there from arrivals.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+        },
+        {
+          q: "What happens if my flight is delayed?",
+          topic: "delay",
+          a: "Send your flight number when you book so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
+        },
+        {
+          q: "Which areas of Casablanca do you cover?",
+          topic: "coverage",
+          a: "This page is for hotels, apartments and rentals in Casablanca: the centre, Maârif, Anfa and Racine, the Hassan II Mosque area, the Corniche at Aïn Diab and Sidi Maârouf. Tell us your exact address when you book; we confirm the pickup point and the price before the ride. Trips to Rabat, Marrakech and other cities have their own pages.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Casablanca – centre-ville et hôtels | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel : point de rencontre, train ou taxi, comment le prix est fixé, retour. Réservation WhatsApp.",
+      h1: "Transfert de l'aéroport de Casablanca à votre hôtel",
+      answer:
+        "Selon l'ONDA, gestionnaire de l'aéroport, l'aéroport Mohammed V (CMN) se trouve à environ 30 km au sud de Casablanca. Un transfert privé, c'est une voiture réservée à l'avance pour votre seul groupe : l'un de nos chauffeurs vous attend aux arrivées et vous conduit directement à votre hôtel ou appartement, au centre-ville, à Maârif, à Anfa ou sur la Corniche. La durée dépend de la circulation, souvent dense aux heures de pointe. Le prix dépend du type de véhicule (berline ou SUV, minivan, van), et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Retrouver votre chauffeur à l'aéroport Mohammed V",
+          paragraphs: [
+            "Après le contrôle des passeports et la récupération des bagages, vous sortez dans le hall public des arrivées. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+            "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Dépose à Casablanca",
+          paragraphs: [
+            "La plupart des visiteurs séjournent au centre-ville, à Maârif, dans les quartiers d'Anfa et du Racine, près de la mosquée Hassan II ou sur la Corniche à Aïn Diab. Les voyageurs d'affaires logent souvent à Sidi Maârouf, sur la route de l'aéroport. Le chauffeur vous dépose à l'entrée de l'hôtel.",
+            "Pour un appartement, indiquez l'adresse complète et le téléphone de votre hôte. Dans l'ancienne médina, près du port, beaucoup de ruelles sont trop étroites pour les voitures : le chauffeur s'arrête au point accessible le plus proche.",
+          ],
+        },
+        {
+          heading: "Train, taxi ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport a sa propre gare ONCF, avec des trains vers les gares principales de Casablanca. C'est la solution la moins chère avec peu de bagages, mais il faut ensuite un taxi de la gare à l'hôtel. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires en vigueur sur le site de l'ONCF.",
+            "Des taxis attendent devant les arrivées ; fixez le prix avant de partir. Le transfert réservé vous donne un prix confirmé à l'avance, un chauffeur qui vous attend à l'atterrissage et un seul véhicule pour tout le groupe et les bagages.",
+          ],
+          list: [
+            "Arrivée tardive, famille ou groupe : la voiture réservée est souvent plus simple.",
+            "Voyageur seul avec peu de bagages : le train suffit souvent.",
+          ],
+        },
+        {
+          heading: "Bagages, sièges enfant et groupes",
+          paragraphs: [
+            "Le prix est celui du véhicule : une famille ou un groupe paie souvent le même tarif qu'un couple dans le même type de véhicule. Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport",
+          paragraphs: [
+            "Le trajet retour a sa propre page (bouton « Trajet inverse »), ou demandez-le dans le même message WhatsApp. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, avec de la marge aux heures de pointe ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Casablanca au centre-ville ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Comment aller de l'aéroport de Casablanca à la gare ?",
+          a: "L'aéroport a sa propre gare ONCF, avec des trains vers les gares principales de Casablanca. Les horaires ont changé en 2026 à cause des travaux : vérifiez sur le site de l'ONCF. Si vous préférez aller directement à votre hôtel, nous vous y conduisons depuis les arrivées.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+        },
+        {
+          q: "Que se passe-t-il si mon vol est en retard ?",
+          topic: "delay",
+          a: "Indiquez votre numéro de vol à la réservation pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
+        },
+        {
+          q: "Quels quartiers de Casablanca desservez-vous ?",
+          topic: "coverage",
+          a: "Cette page concerne les hôtels, appartements et locations de Casablanca : centre-ville, Maârif, Anfa et Racine, quartier de la mosquée Hassan II, Corniche d'Aïn Diab et Sidi Maârouf. Indiquez votre adresse exacte à la réservation ; nous vous confirmons le lieu de prise en charge et le prix avant le trajet. Les trajets vers Rabat, Marrakech et les autres villes ont leur propre page.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-cmn": {
+    en: {
+      title: "Casablanca Hotel to Airport Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from your Casablanca hotel or apartment to Mohammed V Airport (CMN): pickup time, rush-hour traffic, luggage and how the price is set. Book on WhatsApp.",
+      h1: "Casablanca hotel to airport transfer",
+      answer:
+        "A private transfer from your Casablanca hotel or apartment to Mohammed V Airport (CMN) is a car booked in advance for your group only. Our driver collects you at your hotel entrance or address and drives you to the terminal, about 30 km south of the city according to the airport operator ONDA. Traffic leaving Casablanca can be heavy, so plan a generous margin before your flight. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book; we suggest a pickup time based on your address and the time of day. Most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first.",
+            "Rush hour in Casablanca can add a lot to the drive, especially from the centre and the Corniche. Leave extra margin on weekday mornings and evenings.",
+          ],
+        },
+        {
+          heading: "Pickup at hotels and apartments",
+          paragraphs: [
+            "At a hotel, the driver usually waits at the entrance; we confirm the exact point with your booking. For an apartment, enter the full address and a phone number. In the old medina, the driver waits at the nearest point a car can reach.",
+          ],
+        },
+        {
+          heading: "Luggage and groups",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+        {
+          heading: "Train or private car?",
+          paragraphs: [
+            "ONCF trains run from Casablanca's main stations to the airport station. ONCF changed its timetables in 2026 because of rail works, so check current times before you rely on them. A pre-booked car takes you from your door to the terminal, which is simpler for an early flight, a group or heavy luggage.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my Casablanca hotel to the airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "What time will the driver collect me?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, based on your flight and the traffic at that time of day, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can you collect me from an apartment or a hotel outside the centre?",
+          topic: "coverage",
+          a: "Yes, from addresses in Casablanca, including Maârif, Anfa, the Corniche at Aïn Diab and Sidi Maârouf. Tell us your exact address when you book; we confirm the pickup point and the price before the ride.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight time, address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert hôtel Casablanca – aéroport Mohammed V | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou appartement à Casablanca vers l'aéroport Mohammed V (CMN) : heure de départ, circulation, bagages, comment le prix est fixé.",
+      h1: "Transfert de votre hôtel à Casablanca vers l'aéroport",
+      answer:
+        "Un transfert privé de votre hôtel ou appartement à Casablanca vers l'aéroport Mohammed V (CMN), c'est une voiture réservée à l'avance pour votre seul groupe. Notre chauffeur vous prend en charge à l'entrée de l'hôtel ou à votre adresse et vous conduit à l'aérogare, à environ 30 km au sud de la ville selon l'ONDA, gestionnaire de l'aéroport. La circulation à la sortie de Casablanca peut être dense : gardez une large marge avant votre vol. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation ; nous vous proposons une heure de départ selon votre adresse et le moment de la journée. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+            "Aux heures de pointe, la traversée de Casablanca peut allonger nettement le trajet, surtout depuis le centre et la Corniche. Gardez de la marge en semaine, le matin et le soir.",
+          ],
+        },
+        {
+          heading: "Prise en charge à l'hôtel ou en appartement",
+          paragraphs: [
+            "À l'hôtel, le chauffeur attend en général à l'entrée ; nous confirmons le lieu exact avec la réservation. Pour un appartement, indiquez l'adresse complète et un numéro de téléphone. Dans l'ancienne médina, le chauffeur attend au point accessible le plus proche.",
+          ],
+        },
+        {
+          heading: "Bagages et groupes",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Train ou voiture réservée ?",
+          paragraphs: [
+            "Des trains ONCF relient les gares principales de Casablanca à la gare de l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires en vigueur avant de compter dessus. La voiture réservée vous conduit de votre porte à l'aérogare, plus simple pour un vol tôt le matin, un groupe ou des bagages lourds.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon hôtel à Casablanca vers l'aéroport ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure de prise en charge à la réservation, selon votre vol et la circulation à ce moment-là, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Pouvez-vous me prendre dans un appartement ou un hôtel hors du centre ?",
+          topic: "coverage",
+          a: "Oui, à Casablanca, y compris à Maârif, Anfa, sur la Corniche d'Aïn Diab et à Sidi Maârouf. Indiquez votre adresse exacte à la réservation ; nous vous confirmons le lieu de prise en charge et le prix avant le trajet.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, heure du vol, adresse, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
         },
       ],
     },
@@ -1180,7 +1462,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Casablanca airport to Marrakech?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "How long is the drive from Casablanca airport to Marrakech?",
@@ -1242,7 +1524,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de l'aéroport de Casablanca à Marrakech ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "Combien de temps de l'aéroport de Casablanca à Marrakech ?",
@@ -1302,7 +1584,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "How much is a transfer from Marrakech to Casablanca airport?",
           topic: "cost",
-          a: "The price depends on the vehicle type, your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
         },
         {
           q: "How early should I leave Marrakech for a flight from Casablanca?",
@@ -1355,7 +1637,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quel est le prix d'un taxi de Marrakech à l'aéroport de Casablanca ?",
           topic: "cost",
-          a: "Le prix dépend du type de véhicule, de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
         },
         {
           q: "À quelle heure partir de Marrakech pour un vol à Casablanca ?",
