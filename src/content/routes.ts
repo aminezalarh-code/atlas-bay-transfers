@@ -117,7 +117,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – centre-ville et hôtels : prix | Atlas Bay",
+      title: "Taxi aéroport Agadir – centre-ville et hôtels | Atlas Bay",
       description:
         "Taxi privé de l'aéroport Agadir Al Massira (AGA) au centre-ville et à votre hôtel : prix par véhicule, point de rencontre, bagages, retards, bus ou Uber, retour.",
       h1: "Transfert aéroport d'Agadir vers votre hôtel",
@@ -409,7 +409,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – Taghazout et Tamraght : prix | Atlas Bay",
+      title: "Taxi aéroport Agadir – Taghazout et Tamraght | Atlas Bay",
       description:
         "Taxi privé de l'aéroport d'Agadir (AGA) vers Taghazout, Taghazout Bay et Tamraght : prix par véhicule, planches de surf, navette, bus ou Uber, retour.",
       h1: "Transfert de l'aéroport d'Agadir à Taghazout et Tamraght",
@@ -687,7 +687,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Taghazout – aéroport d'Agadir : prix, transfert privé | Atlas Bay",
+      title: "Taxi Taghazout – aéroport d'Agadir : transfert privé | Atlas Bay",
       description:
         "Transfert privé de votre hôtel, surf camp ou appartement à Taghazout ou Tamraght vers l'aéroport Agadir Al Massira (AGA) : horaire, planches de surf, prix.",
       h1: "Transfert de Taghazout et Tamraght à l'aéroport d'Agadir",
@@ -827,7 +827,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – Imsouane : transfert privé et prix",
+      title: "Taxi aéroport Agadir – Imsouane : transfert privé",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à Imsouane : route côtière par Taghazout et Tamri, descente vers la baie, planches de surf et prix.",
       h1: "Transfert de l'aéroport d'Agadir à Imsouane",
@@ -966,7 +966,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Essaouira : taxi privé et prix",
+      title: "Transfert aéroport Marrakech – Essaouira : taxi privé",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à Essaouira : environ trois heures de route, dépose aux portes de la médina, riads, bagages et prix.",
       h1: "Transfert de l'aéroport de Marrakech à Essaouira",
@@ -1207,7 +1207,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Casablanca – Marrakech : taxi privé et prix",
+      title: "Transfert aéroport Casablanca – Marrakech : taxi privé",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel ou riad à Marrakech : autoroute, sans changement de train, prix par véhicule.",
       h1: "Transfert de l'aéroport de Casablanca à Marrakech",
