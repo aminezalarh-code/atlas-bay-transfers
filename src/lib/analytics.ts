@@ -3,7 +3,7 @@
  * never put names, emails, phone numbers, flight numbers or free text here.
  * Works with Plausible (if configured) and pushes to window.dataLayer for any tag manager.
  */
-export type AnalyticsEvent = "route_page_viewed" | "partner_booking_clicked";
+export type AnalyticsEvent = "route_page_viewed" | "partner_booking_clicked" | "whatsapp_booking_clicked" | "phone_booking_clicked";
 
 export interface EventProps {
   route_id: string;

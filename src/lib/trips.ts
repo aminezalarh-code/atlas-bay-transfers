@@ -14,7 +14,7 @@ import { UI } from "@/content/ui";
  * Production (cfg.indexable): only LAUNCHED directions (verified offer + launch approval) get a link. A destination
  * with no live direction is left out, an airport with no live destination is left out, and the hub
  * shortcut is shown only when the hub itself is live. With no live offer at all the selector shows
- * "not open yet" and no link. This keeps the site from advertising trips no partner fulfils.
+ * "not open yet" and no link. This keeps the site from advertising trips nobody runs.
  * Demo and staging list every route (as before), so the preview can show the whole network.
  */
 export function tripOptions(locale: Locale, cfg: Pick<SiteConfig, "indexable"> = config): TripOption[] {

@@ -1,6 +1,6 @@
 import type { Locale, ServiceTerms } from "@/types";
 import type { FaqItem } from "@/content/routes";
-import type { BookingState, Bookable } from "@/lib/booking";
+import type { BookingState, PartnerBooking } from "@/lib/booking";
 
 export interface ResolvedFaq {
   q: string;
@@ -10,19 +10,22 @@ export interface ResolvedFaq {
 }
 
 /**
- * FAQ answers on operator topics come from the verified offer of THIS direction:
+ * Atlas Bay's own routes (state "direct"): the hand-written answers already speak as the operator;
+ * the price question gets the WhatsApp booking action.
+ * Partner routes: FAQ answers on operator topics come from the verified offer of THIS direction:
  * - cost: confirmed starting fare per vehicle (with capacity and conditions) or the live-quote link;
  * - meeting / delay / return: the operator's confirmed terms.
  * Without verified data the honest fallback copy is used.
  */
 export function resolveFaq(items: FaqItem[], booking: BookingState, locale: Locale): ResolvedFaq[] {
   return items.map((item) => {
+    if (booking.state === "direct") return { q: item.q, a: item.a, action: item.topic === "cost" };
     const answer = item.topic && booking.state !== "unavailable" ? topicAnswer(item.topic, booking, locale) : null;
     return { q: item.q, ...(answer ?? { a: item.a, action: false }) };
   });
 }
 
-function topicAnswer(topic: NonNullable<FaqItem["topic"]>, booking: Bookable, locale: Locale): Omit<ResolvedFaq, "q"> | null {
+function topicAnswer(topic: NonNullable<FaqItem["topic"]>, booking: PartnerBooking, locale: Locale): Omit<ResolvedFaq, "q"> | null {
   const en = locale === "en";
   const t: ServiceTerms = booking.offer.terms;
   const cite = en ? "(From the operator's booking terms.)" : "(Selon les conditions de réservation de l'opérateur.)";
@@ -48,7 +51,7 @@ function topicAnswer(topic: NonNullable<FaqItem["topic"]>, booking: Bookable, lo
   }
 }
 
-function costAnswer({ state, partner, offer }: Bookable, locale: Locale): Omit<ResolvedFaq, "q"> {
+function costAnswer({ state, partner, offer }: PartnerBooking, locale: Locale): Omit<ResolvedFaq, "q"> {
   const en = locale === "en";
   const sample = state === "demo";
   const perVehicle = offer.pricingBasis === "per_vehicle";

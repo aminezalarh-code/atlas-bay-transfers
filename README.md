@@ -1,12 +1,24 @@
 # Atlas Bay Transfers
 
-Bilingual (English / French) referral website for private airport transfers in **Agadir** and
-**Marrakech**, Morocco. Licensed partner companies operate the rides and handle booking,
-payment and refunds. Atlas Bay sends travelers to them with a tracked link and may earn a commission.
+Bilingual (English / French) website of **Atlas Bay Transfers**, a tourist-transport company with bases near the
+airports of **Agadir, Marrakech, Casablanca, Rabat and Tangier**. Atlas Bay runs the rides with its own drivers,
+24/7. Travelers book on **WhatsApp or by phone** (prefilled trip message); Atlas Bay confirms the vehicle type
+(sedan/SUV, minivan, van) and the price before the ride.
 
-> **Status (2026-12-06): staging only.** No partner, domain, contact or analytics account is
-> confirmed yet. The site runs in demo mode with a clearly marked test partner. Do not deploy
-> to a public domain until the launch checklist below is done.
+> **Status (2026-12-08): staging only.** The GitHub preview stays noindex. Production needs the domain, the
+> confirmed WhatsApp number, the legal details and the owner's approval to publish.
+
+## Operator model (2026-12-08)
+
+- `src/data/company.ts`: phone/WhatsApp, bases (`SERVED_AIRPORTS`), vehicle types with example models.
+- A route that starts or ends at a base airport is booked **directly** (`resolveBooking` → `direct`): the page shows
+  "Book on WhatsApp" and "Call", with no price and no partner link. It is launched and linked in production.
+- **Indexing:** a direct route page is indexable only when it has hand-written EN/FR copy in `src/content/routes.ts`
+  and is a search target (`src/data/search-targets.ts`). Pages on the generic template stay bookable and linked but
+  noindex until their own copy is written.
+- **Fès** has no base: its routes are unavailable in production. The partner path below (offers, launch approvals,
+  `/go/`, revenue reconciliation) is kept only for routes Atlas Bay does not run.
+- Analytics events: `whatsapp_booking_clicked`, `phone_booking_clicked` (route, language, placement; no personal data).
 
 ## Stack
 

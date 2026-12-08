@@ -120,7 +120,7 @@ export default async function HomePage({ params }: Params) {
             ))}
           </ol>
           <Link href={pathFor("how", lang)} className="mt-6 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
-            {lang === "en" ? "Read how booking and commission work" : "Lire comment fonctionnent la réservation et la commission"}
+            {lang === "en" ? "Read how booking works" : "Lire comment fonctionne la réservation"}
           </Link>
         </div>
       </section>

@@ -14,6 +14,10 @@ import { NOT_SEARCH_TARGETS } from "@/data/search-targets";
 import { routeContent } from "@/content/template";
 import type { DirectionOffer, Partner } from "@/types";
 import { SLUG_PARTNER, slugOffer } from "./fixtures/slug-partner";
+import { withPartnerMode } from "./helpers/partner-mode";
+
+// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+withPartnerMode();
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true", DEMO_FIXTURES: "false" });
 const demo = readConfig({ DEMO_FIXTURES: "true" });

@@ -9,6 +9,10 @@ import { OFFERS } from "@/data/offers";
 import { VERIFIED_PARTNERS } from "@/data/partners";
 import { LAUNCH_APPROVALS, isLaunchApproved, type LaunchApproval } from "@/data/launch";
 import type { DirectionOffer, Partner } from "@/types";
+import { withPartnerMode } from "./helpers/partner-mode";
+
+// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+withPartnerMode();
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });
 const staging = readConfig({ SITE_URL: "https://staging.example.com", SITE_INDEXABLE: "false" });

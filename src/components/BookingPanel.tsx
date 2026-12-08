@@ -1,12 +1,14 @@
 import Link from "next/link";
 import type { Locale, Route, ServiceTerms } from "@/types";
-import type { BookingState, Bookable } from "@/lib/booking";
+import type { BookingState, Bookable, PartnerBooking } from "@/lib/booking";
 import { buildPartnerUrl, type Placement } from "@/lib/attribution";
 import { pathFor } from "@/lib/pages";
 import { config } from "@/lib/config";
 import { UI } from "@/content/ui";
 import { getDestination } from "@/data/airports";
 import { BookingButton } from "@/components/BookingButton";
+import { DirectBooking } from "@/components/DirectBooking";
+import { COMPANY, VEHICLE_TYPES, telHref, whatsappHref } from "@/data/company";
 
 interface Props {
   route: Route;
@@ -24,7 +26,7 @@ export function handoffHref(routeId: string, locale: Locale, placement: Placemen
  * Static hosting only: href used when JavaScript is off — the route-specific partner link with
  * referral ID and a sub-ID marked "nojs". With JavaScript, BookingButton builds a fresh sub-ID.
  */
-function staticFallbackHref(booking: Bookable, routeId: string, locale: Locale, placement: Placement): string {
+function staticFallbackHref(booking: PartnerBooking, routeId: string, locale: Locale, placement: Placement): string {
   const placeholder = "https://static.invalid/";
   const url = buildPartnerUrl({
     partner: booking.partner,
@@ -45,8 +47,25 @@ export function BookingCta({
   locale,
   pageType,
   placement,
-}: Omit<Props, "booking"> & { booking: Bookable }) {
+  compact,
+}: Omit<Props, "booking"> & { booking: Bookable; compact?: boolean }) {
   const ui = UI[locale].booking;
+  if (booking.state === "direct") {
+    const d = UI[locale].direct;
+    return (
+      <DirectBooking
+        whatsappHref={whatsappHref(d.message(route.from[locale], route.to[locale]))}
+        telHref={telHref}
+        whatsappLabel={d.whatsapp}
+        callLabel={d.call}
+        routeId={route.id}
+        lang={locale}
+        pageType={pageType}
+        placement={placement}
+        compact={compact}
+      />
+    );
+  }
   const { partner, offer } = booking;
   return (
     <BookingButton
@@ -95,11 +114,50 @@ function shownTerm(key: keyof ServiceTerms, route: Route, terms: ServiceTerms): 
 export function BookingPanel({ route, booking, locale, pageType, placement }: Props) {
   const ui = UI[locale].booking;
 
+  if (booking.state === "direct") {
+    const d = UI[locale].direct;
+    return (
+      <div className="rounded-2xl border border-sand-200 bg-white p-5 shadow-sm">
+        <p className="font-bold text-ink">{d.title}</p>
+        <p className="mt-1 text-sm text-ink-soft">
+          {COMPANY.openingHours[locale]} · {COMPANY.phoneDisplay}
+        </p>
+        <div className="mt-4">
+          <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement={placement} />
+        </div>
+        <p className="mt-2 text-sm text-ink-soft">{d.note}</p>
+        <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-ink-soft">{d.vehiclesTitle}</h3>
+        <ul className="mt-2 grid gap-2">
+          {VEHICLE_TYPES.map((v) => (
+            <li key={v.id} className="rounded-lg bg-sand-50 px-4 py-2">
+              <span className="font-semibold">{v.name[locale]}</span>
+              <span className="block text-sm text-ink-soft">{v.forWhom[locale]}</span>
+              <span className="block text-xs text-ink-soft">{d.examples(v.examples)}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-2 text-sm text-ink-soft">{d.vehicleNote}</p>
+        <p className="mt-4 border-t border-sand-200 pt-3 text-xs text-ink-soft">
+          {d.operated}{" "}
+          <Link href={pathFor("how", locale)} className="underline underline-offset-2">
+            {ui.disclosureLink}
+          </Link>
+        </p>
+      </div>
+    );
+  }
+
   if (booking.state === "unavailable") {
     return (
       <div className="rounded-2xl border border-sand-200 bg-sand-100 p-5" role="status">
         <p className="font-bold text-ink">{ui.unavailableTitle}</p>
         <p className="mt-2 text-sm leading-relaxed text-ink-soft">{ui.unavailableBody}</p>
+        <p className="mt-2 text-sm">
+          <a href={telHref} className="font-semibold text-ocean-700 underline underline-offset-4">
+            {COMPANY.phoneDisplay}
+          </a>{" "}
+          <span className="text-ink-soft">({COMPANY.openingHours[locale]})</span>
+        </p>
         <p className="mt-3 text-sm">
           <Link href={pathFor("how", locale)} className="font-semibold text-ocean-700 underline underline-offset-4">
             {ui.disclosureLink}

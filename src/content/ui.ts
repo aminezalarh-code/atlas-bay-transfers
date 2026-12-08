@@ -29,7 +29,7 @@ const en = {
     reverse: "Reverse trip",
     allAirports: "All airports",
     notOpenShort: "not open yet",
-    notOpen: "Online booking is not open yet. A trip appears here only once a partner company can operate it.",
+    notOpen: "This trip is not open for booking yet. Call or message us on WhatsApp: we tell you what we can arrange.",
   },
   booking: {
     cta: "Check price and book",
@@ -41,9 +41,9 @@ const en = {
     upTo: (p: number, b: number) => `up to ${p} passengers · ${b} suitcases`,
     liveQuote: "The partner shows the current total for your date and group before you pay.",
     operatedBy: (name: string) => `Rides are operated and confirmed by ${name}.`,
-    unavailableTitle: "Online booking for this route is not open yet",
+    unavailableTitle: "Booking for this trip is not open yet",
     unavailableBody:
-      "We only send travelers to partners we have checked. No partner is confirmed for this route yet, so there is no booking button, price or form here. The practical travel information below still applies.",
+      "We do not run this trip from one of our bases yet, so there is no booking button here. Call or message us on WhatsApp and we tell you what we can arrange. The practical travel information below still applies.",
     demoTitle: "DEMO MODE — test fixture, not a real partner",
     testingTitle: "TEST LINK — internal attribution test, not open to the public yet",
     demoBody:
@@ -61,8 +61,26 @@ const en = {
     surfboards: "Surfboards",
     termsSource: "From the operator's booking terms",
     toConfirm: "Shown by the partner before you pay",
-    disclosure: "Atlas Bay may earn a commission if you book. It does not change your price.",
+    disclosure: "Partner trips: Atlas Bay may earn a commission if you book. It does not change your price.",
     disclosureLink: "How booking works",
+  },
+  direct: {
+    title: "Book with Atlas Bay Transfers",
+    whatsapp: "Book on WhatsApp",
+    call: "Call",
+    note: "Send your date, time, flight number, address, passengers and luggage. We confirm the vehicle type and the price before the ride.",
+    vehiclesTitle: "Vehicle types",
+    examples: (models: string) => `For example ${models}, or similar`,
+    vehicleNote: "You book the vehicle type, not the model: the model depends on which of our drivers is available.",
+    operated: "Atlas Bay Transfers runs this ride with its own drivers.",
+    message: (from: string, to: string) =>
+      `Hello Atlas Bay Transfers, I would like a transfer: ${from} → ${to}.
+Date and time: 
+Flight number: 
+Pickup or drop-off address: 
+Passengers: 
+Luggage: 
+Vehicle type (sedan/SUV, minivan or van): `,
   },
   facts: {
     title: "Key facts",
@@ -78,7 +96,7 @@ const en = {
   backHome: "Back to the home page",
   footer: {
     tagline:
-      "Atlas Bay Transfers is a referral website. Licensed partner companies operate the rides and handle booking, payment and refunds under their own terms. We may earn a commission.",
+      "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Private transfers with our own drivers, 24/7.",
     rights: "Atlas Bay Transfers",
     staging: "Staging build — not indexed by search engines.",
   },
@@ -115,7 +133,7 @@ const fr: Ui = {
     reverse: "Trajet inverse",
     allAirports: "Tous les aéroports",
     notOpenShort: "pas encore ouvert",
-    notOpen: "La réservation en ligne n'est pas encore ouverte. Un trajet apparaît ici seulement quand une société partenaire peut l'assurer.",
+    notOpen: "Ce trajet n'est pas encore ouvert à la réservation. Appelez-nous ou écrivez-nous sur WhatsApp : nous vous disons ce que nous pouvons organiser.",
   },
   booking: {
     cta: "Voir le prix et réserver",
@@ -128,9 +146,9 @@ const fr: Ui = {
     upTo: (p: number, b: number) => `jusqu'à ${p} passagers · ${b} valises`,
     liveQuote: "Le partenaire affiche le prix total pour votre date et votre groupe avant le paiement.",
     operatedBy: (name: string) => `Les trajets sont assurés et confirmés par ${name}.`,
-    unavailableTitle: "La réservation en ligne n'est pas encore ouverte pour ce trajet",
+    unavailableTitle: "La réservation de ce trajet n'est pas encore ouverte",
     unavailableBody:
-      "Nous n'orientons les voyageurs que vers des partenaires vérifiés. Aucun partenaire n'est encore confirmé pour ce trajet : il n'y a donc ni bouton de réservation, ni prix, ni formulaire ici. Les informations pratiques ci-dessous restent valables.",
+      "Nous n'assurons pas encore ce trajet depuis l'une de nos bases : il n'y a donc pas de bouton de réservation ici. Appelez-nous ou écrivez-nous sur WhatsApp, nous vous dirons ce que nous pouvons organiser. Les informations pratiques ci-dessous restent valables.",
     demoTitle: "MODE DÉMO — partenaire fictif de test",
     testingTitle: "LIEN DE TEST — test interne de suivi, pas encore ouvert au public",
     demoBody:
@@ -149,8 +167,26 @@ const fr: Ui = {
     termsSource: "Selon les conditions de réservation de l'opérateur",
     toConfirm: "Indiqué par le partenaire avant le paiement",
     disclosure:
-      "Atlas Bay peut percevoir une commission si vous réservez. Cela ne change pas votre prix.",
+      "Trajets partenaires : Atlas Bay peut percevoir une commission si vous réservez. Cela ne change pas votre prix.",
     disclosureLink: "Comment fonctionne la réservation",
+  },
+  direct: {
+    title: "Réserver avec Atlas Bay Transfers",
+    whatsapp: "Réserver sur WhatsApp",
+    call: "Appeler",
+    note: "Envoyez la date, l'heure, le numéro de vol, l'adresse, le nombre de passagers et les bagages. Nous confirmons le type de véhicule et le prix avant le trajet.",
+    vehiclesTitle: "Types de véhicules",
+    examples: (models: string) => `Par exemple ${models}, ou similaire`,
+    vehicleNote: "Vous réservez un type de véhicule, pas un modèle : le modèle dépend du chauffeur disponible.",
+    operated: "Atlas Bay Transfers assure ce trajet avec ses propres chauffeurs.",
+    message: (from: string, to: string) =>
+      `Bonjour Atlas Bay Transfers, je souhaite un transfert : ${from} → ${to}.
+Date et heure : 
+Numéro de vol : 
+Adresse de prise en charge ou de dépose : 
+Passagers : 
+Bagages : 
+Type de véhicule (berline/SUV, minivan ou van) : `,
   },
   facts: {
     title: "En bref",
@@ -166,7 +202,7 @@ const fr: Ui = {
   backHome: "Retour à l'accueil",
   footer: {
     tagline:
-      "Atlas Bay Transfers est un site de mise en relation. Des sociétés partenaires agréées assurent les trajets et gèrent la réservation, le paiement et les remboursements selon leurs propres conditions. Nous pouvons percevoir une commission.",
+      "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Transferts privés avec nos propres chauffeurs, 24h/24 et 7j/7.",
     rights: "Atlas Bay Transfers",
     staging: "Version de test — non indexée par les moteurs de recherche.",
   },

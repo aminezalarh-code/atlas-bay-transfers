@@ -123,11 +123,17 @@ describe("indexability", () => {
       expect(isPageIndexable(p, demo)).toBe(false);
     }
   });
-  it("indexes evergreen pages in production but no draft route or draft legal page", () => {
+  it("indexes evergreen pages, and only hand-written route pages Atlas Bay runs, in production", () => {
     expect(isPageIndexable(home, prod)).toBe(true);
     expect(isPageIndexable(how, prod)).toBe(true);
     expect(isPageIndexable(privacy, prod)).toBe(false);
-    for (const p of PAGES.filter((x) => x.kind === "route")) expect(isPageIndexable(p, prod)).toBe(false);
+    const indexed = PAGES.filter((x) => x.kind === "route" && isPageIndexable(x, prod)).map((x) => x.routeId).sort();
+    expect(indexed).toEqual(
+      ["aga-agadir", "aga-imsouane", "aga-taghazout", "cmn-marrakech", "essaouira-rak", "marrakech-cmn", "rak-essaouira", "rak-marrakech", "taghazout-aga"].sort(),
+    );
+    // Not indexed: the Agadir return page (no search demand), template pages, and Fès (no base).
+    expect(isPageIndexable(getPage("route:agadir-aga")!, prod)).toBe(false);
+    expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(false);
   });
 });
 

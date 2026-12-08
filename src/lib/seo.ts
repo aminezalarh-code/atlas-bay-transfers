@@ -8,6 +8,7 @@ import { isLinkable } from "@/lib/launch";
 import { getRoute, hubRoute } from "@/data/routes";
 import { getAirport } from "@/data/airports";
 import { UI } from "@/content/ui";
+import { COMPANY } from "@/data/company";
 
 /** Page ID of an airport hub (the airport → its own city route). */
 export function hubPageId(code: AirportCode): string {
@@ -92,18 +93,27 @@ export function breadcrumbJsonLd(crumbs: Crumb[]) {
   };
 }
 
-/** Only facts visible on the site: no address, rating or credentials until confirmed. */
+/** Only facts confirmed by the owner and shown on the site and the Google Business Profile (no rating or price). */
 export function organizationJsonLd(locale: Locale) {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "LocalBusiness",
     "@id": absoluteUrl("/#organization"),
     name: BRAND.name,
     url: absoluteUrl(`/${locale}/`),
+    telephone: COMPANY.phoneE164,
     description:
       locale === "en"
-        ? "Referral website for private airport transfers in Agadir and Marrakech, Morocco. Rides are operated by licensed partner companies."
-        : "Site de mise en relation pour les transferts aéroport privés à Agadir et Marrakech (Maroc). Les trajets sont assurés par des sociétés partenaires agréées.",
+        ? "Tourist-transport company: private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat and Tangier airports."
+        : "Société de transport touristique : transferts aéroport privés avec nos chauffeurs depuis les aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger.",
+    address: { "@type": "PostalAddress", streetAddress: "Bloc G1 B5 Dakhla", addressLocality: "Agadir", postalCode: "80000", addressCountry: "MA" },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "00:00",
+      closes: "23:59",
+    },
+    areaServed: ["Agadir", "Marrakech", "Casablanca", "Rabat", "Tangier"],
     ...(BRAND.contactEmail ? { email: BRAND.contactEmail } : {}),
   };
 }

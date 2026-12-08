@@ -5,12 +5,17 @@ import { resolveFaq } from "@/lib/faq";
 import { isPageIndexable } from "@/lib/indexability";
 import { getPage } from "@/lib/pages";
 import { getRoute } from "@/data/routes";
+import { isLinkable } from "@/lib/launch";
 import { OFFERS } from "@/data/offers";
 import { LAUNCH_APPROVALS, type LaunchApproval } from "@/data/launch";
 import { VERIFIED_PARTNERS } from "@/data/partners";
 import { ROUTE_CONTENT } from "@/content/routes";
 import { routeContent } from "@/content/template";
 import type { DirectionOffer, Partner } from "@/types";
+import { withPartnerMode } from "./helpers/partner-mode";
+
+// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+withPartnerMode();
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });
 const demo = readConfig({ DEMO_FIXTURES: "true" });
@@ -88,10 +93,17 @@ describe("per-direction offers", () => {
   });
 
   it("makes a verified direction indexable (and only that direction)", () => {
+    withOffers([offer("rak-essaouira")], () => {
+      expect(isPageIndexable(getPage("route:rak-essaouira")!, prod)).toBe(true);
+      expect(isPageIndexable(getPage("route:essaouira-rak")!, prod)).toBe(false);
+      expect(isPageIndexable(getPage("route:rak-essaouira")!, demo)).toBe(false);
+    });
+  });
+
+  it("keeps a launched page on the generic template out of search until its own copy is written", () => {
     withOffers([offer("fez-fes")], () => {
-      expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(true);
-      expect(isPageIndexable(getPage("route:fes-fez")!, prod)).toBe(false);
-      expect(isPageIndexable(getPage("route:fez-fes")!, demo)).toBe(false);
+      expect(isLinkable(getRoute("fez-fes")!, prod)).toBe(true);
+      expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(false);
     });
   });
 });
@@ -120,7 +132,7 @@ describe("fare answer", () => {
   it("falls back to honest copy with no link when the direction is not bookable", () => {
     const en = costAnswer("aga-agadir", "en");
     expect(en.action).toBe(false);
-    expect(en.a).toContain("No partner fare is confirmed");
+    expect(en.a).toContain("we confirm a fixed price before the ride");
   });
 
   it("labels demo fares as samples and gives every demo route a route-specific link", () => {
@@ -163,7 +175,7 @@ describe("operator terms", () => {
         // The return direction has no terms: honest fallback, no promise.
         const back = getRoute("taghazout-aga")!;
         const en = resolveFaq(routeContent(back, "en").faq, resolveBooking(back, prod), "en");
-        expect(en.find((f) => f.q.startsWith("Can the driver collect me"))!.a).toContain("confirmed by the partner");
+        expect(en.find((f) => f.q.startsWith("Can the driver collect me"))!.a).toContain("we confirm the pickup point and the price");
       },
     );
   });

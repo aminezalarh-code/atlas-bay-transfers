@@ -29,9 +29,9 @@ export const HOME: Localized<HomeContent> = {
   en: {
     title: "Morocco Airport Transfers: Agadir, Marrakech & more | Atlas Bay",
     description:
-      "Private transfers to and from Agadir, Marrakech, Casablanca, Rabat-Salé, Fes and Tangier airports: hotels, riads, surf towns. Clear pickup, per-vehicle prices.",
+      "Private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat and Tangier airports: hotels, riads, surf towns. Book on WhatsApp, 24/7.",
     h1: "Private airport transfers in Morocco",
-    lead: "Pick your airport and direction, see how the pickup works on your exact route, then book with a licensed local partner.",
+    lead: "We are a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Pick your trip, then book with us on WhatsApp or by phone.",
     citiesTitle: "Choose your airport",
     agadirBlurb:
       "Al Massira Airport (AGA), about 25 km from the city. Transfers to Agadir hotels and to the surf coast at Taghazout.",
@@ -40,31 +40,31 @@ export const HOME: Localized<HomeContent> = {
     howTitle: "How it works",
     howSteps: [
       {
-        title: "Find your route",
-        body: "Each route page explains the meeting point, the drop-off, luggage and what the price covers.",
+        title: "Find your trip",
+        body: "Each route page explains the pickup, the drop-off, luggage and the vehicle types.",
       },
       {
-        title: "Book with the partner",
-        body: "“Check price and book” opens the partner's own booking page. You enter your dates and pay there.",
+        title: "Send it on WhatsApp",
+        body: "“Book on WhatsApp” opens a message with your trip filled in. Add the date, flight, address, passengers and luggage, or call us.",
       },
       {
-        title: "Meet your driver",
-        body: "The partner confirms your booking and operates the ride. Changes and refunds follow the partner's terms.",
+        title: "We confirm, our driver meets you",
+        body: "We confirm the vehicle type, the price and the meeting point before the ride. One of our drivers takes you door to door.",
       },
     ],
     trustTitle: "What we promise",
     trustPoints: [
-      "We only link to partners we have checked. Routes without a confirmed partner say so plainly.",
-      "Prices shown here are confirmed starting prices for the whole vehicle, never invented.",
-      "We may earn a commission when you book. It does not change your price.",
+      "A price confirmed before the ride, for the vehicle type you book.",
+      "Our own drivers, 24 hours a day, 7 days a week.",
+      "Clear information on every page: we never publish a price or a policy we have not confirmed.",
     ],
   },
   fr: {
     title: "Transferts aéroport au Maroc : Agadir, Marrakech… | Atlas Bay",
     description:
-      "Transferts privés depuis et vers les aéroports d'Agadir, Marrakech, Casablanca, Rabat-Salé, Fès et Tanger : hôtels, riads, spots de surf. Prix par véhicule.",
+      "Transferts aéroport privés avec nos chauffeurs depuis Agadir, Marrakech, Casablanca, Rabat et Tanger : hôtels, riads, spots de surf. Réservation WhatsApp 24h/24.",
     h1: "Transferts aéroport privés au Maroc",
-    lead: "Choisissez votre aéroport et votre sens de trajet, découvrez comment se passe la prise en charge, puis réservez auprès d'un partenaire local agréé.",
+    lead: "Nous sommes une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Choisissez votre trajet, puis réservez avec nous sur WhatsApp ou par téléphone.",
     citiesTitle: "Choisissez votre aéroport",
     agadirBlurb:
       "Aéroport Al Massira (AGA), à environ 25 km de la ville. Transferts vers les hôtels d'Agadir et la côte surf de Taghazout.",
@@ -74,22 +74,22 @@ export const HOME: Localized<HomeContent> = {
     howSteps: [
       {
         title: "Trouvez votre trajet",
-        body: "Chaque page trajet explique le point de rencontre, la dépose, les bagages et ce que comprend le prix.",
+        body: "Chaque page trajet explique la prise en charge, la dépose, les bagages et les types de véhicules.",
       },
       {
-        title: "Réservez chez le partenaire",
-        body: "« Voir le prix et réserver » ouvre la page de réservation du partenaire. Vous y indiquez vos dates et payez.",
+        title: "Envoyez-le sur WhatsApp",
+        body: "« Réserver sur WhatsApp » ouvre un message avec votre trajet déjà rempli. Ajoutez la date, le vol, l'adresse, les passagers et les bagages, ou appelez-nous.",
       },
       {
-        title: "Retrouvez votre chauffeur",
-        body: "Le partenaire confirme la réservation et assure le trajet. Modifications et remboursements suivent ses conditions.",
+        title: "Nous confirmons, notre chauffeur vous attend",
+        body: "Nous confirmons le type de véhicule, le prix et le point de rencontre avant le trajet. L'un de nos chauffeurs vous conduit de porte à porte.",
       },
     ],
     trustTitle: "Nos engagements",
     trustPoints: [
-      "Nous ne renvoyons que vers des partenaires vérifiés. Un trajet sans partenaire confirmé l'indique clairement.",
-      "Les prix affichés ici sont des prix de départ confirmés, pour tout le véhicule, jamais inventés.",
-      "Nous pouvons percevoir une commission si vous réservez. Cela ne change pas votre prix.",
+      "Un prix confirmé avant le trajet, pour le type de véhicule réservé.",
+      "Nos propres chauffeurs, 24h/24 et 7j/7.",
+      "Des informations claires : nous ne publions jamais un prix ou une règle que nous n'avons pas confirmés.",
     ],
   },
 };
@@ -97,67 +97,65 @@ export const HOME: Localized<HomeContent> = {
 export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "legal", Localized<StaticContent>> = {
   about: {
     en: {
-      title: "About Atlas Bay Transfers | Airport Transfer Referrals",
+      title: "About Atlas Bay Transfers | Private Airport Transfers in Morocco",
       description:
-        "Atlas Bay Transfers is a referral website for airport transfers in Agadir and Marrakech. Who we are, what we check and how we choose partners.",
+        "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Our drivers, our vehicles.",
       h1: "About Atlas Bay Transfers",
       intro:
-        "Atlas Bay Transfers helps travelers arriving in Agadir and Marrakech find a private airport transfer that fits their trip. We are a referral website: we do not own vehicles or employ drivers.",
+        "Atlas Bay Transfers is a tourist-transport company. We run private transfers with our own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier, 24 hours a day.",
       sections: [
         {
           heading: "What we do",
           paragraphs: [
-            "We publish one clear page per route, written for travelers from the UK and France, in English and French. Each page explains where you meet the driver, how the drop-off works at your hotel, riad or surf camp, and what to check before you pay.",
-            "When a licensed partner company covers a route, we link to its booking page. The partner confirms the booking, takes the payment, operates the ride and handles changes and refunds under its own terms.",
+            "Airport transfers to and from hotels, riads, apartments and surf towns, and trips between cities. Most of our travelers land in Agadir, Marrakech and Casablanca.",
+            "We publish one clear page per route, in English and French. Each page explains where you meet the driver, how the drop-off works at your hotel, riad or surf camp, and what to tell us when you book.",
           ],
         },
         {
-          heading: "What we check before linking to a partner",
-          paragraphs: ["A route gets a booking button only after we have confirmed, in writing:"],
-          list: [
-            "that the partner covers the route and is allowed to operate it;",
-            "its prices and how they are calculated (per vehicle or per person);",
-            "its waiting time, flight delay and cancellation terms;",
-            "a public support contact for travelers.",
-          ],
-        },
-        {
-          heading: "How we are paid",
+          heading: "Our vehicles",
           paragraphs: [
-            "We may receive a commission from the partner when a booking made through our link is completed. You pay the partner's normal price. Read more on the How booking works page.",
+            "Three vehicle types: sedan or SUV (the most requested), minivan, and van for groups. You book the type, not the model: the model depends on which of our drivers is available.",
+          ],
+        },
+        {
+          heading: "Why travelers book with us",
+          paragraphs: ["Travelers choose a pre-booked transfer with us for:"],
+          list: [
+            "a price confirmed before the ride, often cheaper than ride-hailing apps for the same trip;",
+            "a driver who knows the airport and the drop-off at your hotel or riad;",
+            "one vehicle for your whole group and luggage.",
           ],
         },
       ],
     },
     fr: {
-      title: "À propos d'Atlas Bay Transfers | Mise en relation transferts",
+      title: "À propos d'Atlas Bay Transfers | Transferts aéroport au Maroc",
       description:
-        "Atlas Bay Transfers est un site de mise en relation pour les transferts aéroport à Agadir et Marrakech. Qui nous sommes, ce que nous vérifions, nos partenaires.",
+        "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Nos chauffeurs, nos véhicules.",
       h1: "À propos d'Atlas Bay Transfers",
       intro:
-        "Atlas Bay Transfers aide les voyageurs qui arrivent à Agadir et à Marrakech à trouver un transfert aéroport privé adapté à leur séjour. Nous sommes un site de mise en relation : nous ne possédons pas de véhicules et n'employons pas de chauffeurs.",
+        "Atlas Bay Transfers est une société de transport touristique. Nous assurons des transferts privés avec nos propres chauffeurs, depuis nos bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger, 24h/24.",
       sections: [
         {
           heading: "Ce que nous faisons",
           paragraphs: [
-            "Nous publions une page claire par trajet, en français et en anglais, pour les voyageurs venant de France et du Royaume-Uni. Chaque page explique où retrouver le chauffeur, comment se passe la dépose à l'hôtel, au riad ou au surf camp, et ce qu'il faut vérifier avant de payer.",
-            "Lorsqu'une société partenaire agréée dessert un trajet, nous renvoyons vers sa page de réservation. Le partenaire confirme la réservation, encaisse le paiement, assure le trajet et gère les modifications et remboursements selon ses propres conditions.",
+            "Des transferts entre l'aéroport et votre hôtel, riad, appartement ou spot de surf, et des trajets entre villes. La plupart de nos voyageurs arrivent à Agadir, Marrakech et Casablanca.",
+            "Nous publions une page claire par trajet, en français et en anglais. Chaque page explique où retrouver le chauffeur, comment se passe la dépose à l'hôtel, au riad ou au surf camp, et ce qu'il faut nous indiquer à la réservation.",
           ],
         },
         {
-          heading: "Ce que nous vérifions avant de recommander un partenaire",
-          paragraphs: ["Un trajet n'a de bouton de réservation qu'après confirmation écrite :"],
-          list: [
-            "que le partenaire dessert le trajet et est autorisé à l'exploiter ;",
-            "de ses prix et de leur mode de calcul (par véhicule ou par personne) ;",
-            "de ses conditions d'attente, de retard de vol et d'annulation ;",
-            "d'un contact d'assistance public pour les voyageurs.",
-          ],
-        },
-        {
-          heading: "Notre rémunération",
+          heading: "Nos véhicules",
           paragraphs: [
-            "Nous pouvons recevoir une commission du partenaire lorsqu'une réservation faite via notre lien est réalisée. Vous payez le prix normal du partenaire. Plus de détails sur la page Comment fonctionne la réservation.",
+            "Trois types de véhicules : berline ou SUV (le plus demandé), minivan, et van pour les groupes. Vous réservez le type, pas le modèle : le modèle dépend du chauffeur disponible.",
+          ],
+        },
+        {
+          heading: "Pourquoi les voyageurs nous choisissent",
+          paragraphs: ["Les voyageurs réservent leur transfert avec nous pour :"],
+          list: [
+            "un prix confirmé avant le trajet, souvent moins cher qu'une application de VTC pour le même trajet ;",
+            "un chauffeur qui connaît l'aéroport et l'accès à votre hôtel ou riad ;",
+            "un seul véhicule pour tout le groupe et les bagages.",
           ],
         },
       ],
@@ -165,73 +163,68 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
   },
   how: {
     en: {
-      title: "How Booking Works & How We Earn Commission | Atlas Bay",
+      title: "How Booking Works | Atlas Bay Transfers",
       description:
-        "Who you book with, who you pay, who operates your airport transfer and how Atlas Bay Transfers earns a commission. Plain answers, no small print.",
+        "How to book a private airport transfer with Atlas Bay Transfers: send your trip on WhatsApp or call, we confirm the vehicle type, price and meeting point.",
       h1: "How booking works",
-      intro:
-        "You book and pay with a licensed partner company, not with Atlas Bay Transfers. Here is what happens at each step and how we are paid.",
+      intro: "You book directly with Atlas Bay Transfers, on WhatsApp or by phone. Here is what happens at each step.",
       sections: [
         {
-          heading: "1. You choose your route on our site",
+          heading: "1. Send us your trip",
           paragraphs: [
-            "Our route pages explain the trip: meeting point, drop-off, luggage and the partner's terms when they are confirmed. We do not ask for your name, email, flight or payment details.",
+            "On any route page, “Book on WhatsApp” opens a message with the trip already filled in. Add the date and time, your flight number, the address, the number of passengers, your luggage and the vehicle type you prefer. You can also call us.",
           ],
         },
         {
-          heading: "2. “Check price and book” takes you to the partner",
+          heading: "2. We confirm before the ride",
           paragraphs: [
-            "The button opens the partner's own booking page. The link carries a short reference (for example the route and language of the page you came from) so the partner can tell that you came from Atlas Bay. It contains no personal information.",
-            "On the partner's page you choose the date, passengers, luggage and options, and see the full price before paying.",
+            "We reply with the vehicle type, the price and the meeting point. Nothing is booked until we have confirmed it with you. Ask for the return trip in the same message if you need it.",
           ],
         },
         {
-          heading: "3. The partner confirms and operates your ride",
+          heading: "3. Our driver meets you",
           paragraphs: [
-            "The partner sends your booking confirmation, the driver's meeting details and its support contact. Payment, changes, cancellations and refunds are handled by the partner under its terms.",
+            "One of our drivers collects you at the airport or at your address and takes you to your destination. If your plans change, message us on WhatsApp.",
           ],
         },
         {
-          heading: "How Atlas Bay earns money",
+          heading: "What this website records",
           paragraphs: [
-            "When a booking made through our link is completed, the partner may pay us a commission. The commission comes out of the partner's revenue: you pay the same price as if you had gone to the partner directly.",
-            "The commission does not decide which information we publish. A route only gets a booking button when its partner meets the checks described on our About page.",
+            "The website has no booking form. When you click a WhatsApp or call button, we count the click with the page and route, without any personal data. What you write to us on WhatsApp stays in that conversation.",
           ],
         },
       ],
     },
     fr: {
-      title: "Comment fonctionne la réservation et notre commission | Atlas Bay",
+      title: "Comment fonctionne la réservation | Atlas Bay Transfers",
       description:
-        "Avec qui vous réservez, qui vous payez, qui assure votre transfert aéroport et comment Atlas Bay Transfers perçoit une commission. Des réponses claires.",
+        "Comment réserver un transfert aéroport privé avec Atlas Bay Transfers : envoyez votre trajet sur WhatsApp ou appelez, nous confirmons véhicule, prix et rendez-vous.",
       h1: "Comment fonctionne la réservation",
       intro:
-        "Vous réservez et payez auprès d'une société partenaire agréée, et non auprès d'Atlas Bay Transfers. Voici ce qui se passe à chaque étape et comment nous sommes rémunérés.",
+        "Vous réservez directement avec Atlas Bay Transfers, sur WhatsApp ou par téléphone. Voici ce qui se passe à chaque étape.",
       sections: [
         {
-          heading: "1. Vous choisissez votre trajet sur notre site",
+          heading: "1. Envoyez-nous votre trajet",
           paragraphs: [
-            "Nos pages trajet expliquent le voyage : point de rencontre, dépose, bagages et conditions du partenaire lorsqu'elles sont confirmées. Nous ne vous demandons ni nom, ni e-mail, ni vol, ni données de paiement.",
+            "Sur chaque page trajet, « Réserver sur WhatsApp » ouvre un message avec le trajet déjà rempli. Ajoutez la date et l'heure, votre numéro de vol, l'adresse, le nombre de passagers, vos bagages et le type de véhicule souhaité. Vous pouvez aussi nous appeler.",
           ],
         },
         {
-          heading: "2. « Voir le prix et réserver » vous mène chez le partenaire",
+          heading: "2. Nous confirmons avant le trajet",
           paragraphs: [
-            "Le bouton ouvre la page de réservation du partenaire. Le lien contient une courte référence (par exemple le trajet et la langue de la page d'origine) pour que le partenaire sache que vous venez d'Atlas Bay. Elle ne contient aucune donnée personnelle.",
-            "Sur la page du partenaire, vous choisissez la date, les passagers, les bagages et les options, et voyez le prix total avant de payer.",
+            "Nous vous répondons avec le type de véhicule, le prix et le point de rencontre. Rien n'est réservé tant que nous ne l'avons pas confirmé avec vous. Demandez le retour dans le même message si besoin.",
           ],
         },
         {
-          heading: "3. Le partenaire confirme et assure le trajet",
+          heading: "3. Notre chauffeur vous attend",
           paragraphs: [
-            "Le partenaire envoie la confirmation, les consignes de rendez-vous avec le chauffeur et son contact d'assistance. Paiement, modifications, annulations et remboursements relèvent du partenaire, selon ses conditions.",
+            "L'un de nos chauffeurs vous prend en charge à l'aéroport ou à votre adresse et vous conduit à destination. Si vos plans changent, écrivez-nous sur WhatsApp.",
           ],
         },
         {
-          heading: "Comment Atlas Bay est rémunéré",
+          heading: "Ce que le site enregistre",
           paragraphs: [
-            "Lorsqu'une réservation faite via notre lien est réalisée, le partenaire peut nous verser une commission. Elle est prise sur le chiffre d'affaires du partenaire : vous payez le même prix qu'en passant directement par lui.",
-            "La commission ne décide pas des informations que nous publions. Un trajet n'obtient un bouton de réservation que si son partenaire remplit les vérifications décrites sur notre page À propos.",
+            "Le site n'a pas de formulaire de réservation. Quand vous cliquez sur un bouton WhatsApp ou d'appel, nous comptons le clic avec la page et le trajet, sans donnée personnelle. Ce que vous nous écrivez sur WhatsApp reste dans cette conversation.",
           ],
         },
       ],
@@ -241,32 +234,36 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
     en: {
       title: "Contact Atlas Bay Transfers",
       description:
-        "How to reach Atlas Bay Transfers, and who to contact about an existing airport transfer booking in Agadir or Marrakech.",
+        "Contact Atlas Bay Transfers 24/7 by phone or WhatsApp to book or change an airport transfer in Agadir, Marrakech, Casablanca, Rabat or Tangier.",
       h1: "Contact",
       intro:
-        "For a question about an existing booking, a change or a refund, contact the partner company that confirmed your ride: its contact details are in your booking confirmation. Atlas Bay cannot change bookings or take payments.",
+        "To book, change or ask about a transfer, call us or write on WhatsApp. We answer 24 hours a day, 7 days a week.",
       sections: [
         {
-          heading: "Contacting Atlas Bay",
-          paragraphs: [
-            "Our public contact address is being set up and will appear here once it is active. We will not publish a phone number or email address that nobody answers.",
-          ],
+          heading: "Phone and WhatsApp",
+          paragraphs: ["06 88 84 41 48 (from abroad: +212 6 88 84 41 48)."],
+        },
+        {
+          heading: "Agadir base",
+          paragraphs: ["Bloc G1 B5 Dakhla, Agadir 80000, Morocco, next to Agadir Al Massira Airport."],
         },
       ],
     },
     fr: {
       title: "Contacter Atlas Bay Transfers",
       description:
-        "Comment joindre Atlas Bay Transfers, et qui contacter pour une réservation de transfert aéroport existante à Agadir ou Marrakech.",
+        "Contactez Atlas Bay Transfers 24h/24 par téléphone ou WhatsApp pour réserver ou modifier un transfert aéroport à Agadir, Marrakech, Casablanca, Rabat ou Tanger.",
       h1: "Contact",
       intro:
-        "Pour une question sur une réservation, une modification ou un remboursement, contactez la société partenaire qui a confirmé votre trajet : ses coordonnées figurent dans votre confirmation. Atlas Bay ne peut ni modifier une réservation ni encaisser de paiement.",
+        "Pour réserver, modifier ou poser une question sur un transfert, appelez-nous ou écrivez-nous sur WhatsApp. Nous répondons 24h/24 et 7j/7.",
       sections: [
         {
-          heading: "Joindre Atlas Bay",
-          paragraphs: [
-            "Notre adresse de contact publique est en cours de mise en place et apparaîtra ici dès qu'elle sera active. Nous ne publierons pas de numéro ou d'adresse sans personne pour y répondre.",
-          ],
+          heading: "Téléphone et WhatsApp",
+          paragraphs: ["06 88 84 41 48 (depuis l'étranger : +212 6 88 84 41 48)."],
+        },
+        {
+          heading: "Base d'Agadir",
+          paragraphs: ["Bloc G1 B5 Dakhla, Agadir 80000, Maroc, à côté de l'aéroport Agadir Al Massira."],
         },
       ],
     },
@@ -281,15 +278,15 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         "DRAFT — to be completed with the legal entity, address and final analytics choice before launch, and reviewed by a qualified person.",
       sections: [
         {
-          heading: "What we do not collect",
+          heading: "What the website does not collect",
           paragraphs: [
-            "This site has no booking form, account or payment page. We do not ask for your name, email, phone, flight or payment details. Bookings happen on the partner's site under the partner's privacy policy.",
+            "This site has no booking form, account or payment page. It does not ask for your name, email, phone, flight or payment details. When you book, you send those details to us yourself on WhatsApp or by phone, and we use them only to organise your transfer.",
           ],
         },
         {
-          heading: "Referral links",
+          heading: "Booking clicks",
           paragraphs: [
-            "When you click a booking button, we record a referral click: the page, language, route, button position, time and a random reference. It contains no personal data. The same reference is added to the partner link so commissions can be matched to pages.",
+            "When you click a WhatsApp or call button, we count the click with the page, language, route and button position. It contains no personal data.",
           ],
         },
         {
@@ -313,15 +310,15 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         "BROUILLON — à compléter avec l'entité juridique, l'adresse et le choix définitif de l'outil de mesure avant le lancement, puis à faire relire par une personne qualifiée.",
       sections: [
         {
-          heading: "Ce que nous ne collectons pas",
+          heading: "Ce que le site ne collecte pas",
           paragraphs: [
-            "Ce site n'a ni formulaire de réservation, ni compte, ni page de paiement. Nous ne demandons ni nom, ni e-mail, ni téléphone, ni vol, ni données bancaires. La réservation se fait sur le site du partenaire, selon sa propre politique de confidentialité.",
+            "Ce site n'a ni formulaire de réservation, ni compte, ni page de paiement. Il ne demande ni nom, ni e-mail, ni téléphone, ni vol, ni données bancaires. Pour réserver, vous nous envoyez vous-même ces informations sur WhatsApp ou par téléphone, et nous les utilisons uniquement pour organiser votre transfert.",
           ],
         },
         {
-          heading: "Liens de mise en relation",
+          heading: "Clics de réservation",
           paragraphs: [
-            "Lorsque vous cliquez sur un bouton de réservation, nous enregistrons un clic de mise en relation : la page, la langue, le trajet, l'emplacement du bouton, l'heure et une référence aléatoire. Il ne contient aucune donnée personnelle. La même référence est ajoutée au lien du partenaire pour rapprocher les commissions des pages.",
+            "Quand vous cliquez sur un bouton WhatsApp ou d'appel, nous comptons le clic avec la page, la langue, le trajet et l'emplacement du bouton. Il ne contient aucune donnée personnelle.",
           ],
         },
         {
@@ -340,15 +337,16 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
   legal: {
     en: {
       title: "Legal Notice (Draft) | Atlas Bay Transfers",
-      description: "Draft legal notice for Atlas Bay Transfers, a referral website for airport transfers in Morocco.",
+      description: "Draft legal notice for Atlas Bay Transfers, a tourist-transport company for airport transfers in Morocco.",
       h1: "Legal notice (draft)",
       draft: true,
-      intro:
-        "DRAFT — the publisher details below must be completed and checked before the site goes live.",
+      intro: "DRAFT — the company details below must be completed and checked before the site goes live.",
       sections: [
         {
           heading: "Publisher",
-          paragraphs: ["[To complete] Legal name, legal form, registered address, registration number, publication director."],
+          paragraphs: [
+            "[To complete] Legal name, legal form, registered address, registration number, tourist-transport licence, publication director.",
+          ],
         },
         {
           heading: "Hosting",
@@ -357,22 +355,23 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         {
           heading: "Nature of the service",
           paragraphs: [
-            "Atlas Bay Transfers is a referral website. It does not sell, operate or guarantee transport services. Rides are operated by independent partner companies under their own terms and licences.",
+            "Atlas Bay Transfers is a tourist-transport company. It operates private transfers with its own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier.",
           ],
         },
       ],
     },
     fr: {
       title: "Mentions légales (brouillon) | Atlas Bay Transfers",
-      description: "Projet de mentions légales d'Atlas Bay Transfers, site de mise en relation pour les transferts aéroport au Maroc.",
+      description: "Projet de mentions légales d'Atlas Bay Transfers, société de transport touristique pour les transferts aéroport au Maroc.",
       h1: "Mentions légales (brouillon)",
       draft: true,
-      intro:
-        "BROUILLON — les informations sur l'éditeur ci-dessous doivent être complétées et vérifiées avant la mise en ligne.",
+      intro: "BROUILLON — les informations sur la société ci-dessous doivent être complétées et vérifiées avant la mise en ligne.",
       sections: [
         {
           heading: "Éditeur",
-          paragraphs: ["[À compléter] Raison sociale, forme juridique, adresse du siège, numéro d'immatriculation, directeur de la publication."],
+          paragraphs: [
+            "[À compléter] Raison sociale, forme juridique, adresse du siège, numéro d'immatriculation, autorisation de transport touristique, directeur de la publication.",
+          ],
         },
         {
           heading: "Hébergement",
@@ -381,7 +380,7 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         {
           heading: "Nature du service",
           paragraphs: [
-            "Atlas Bay Transfers est un site de mise en relation. Il ne vend, n'exploite ni ne garantit aucun service de transport. Les trajets sont assurés par des sociétés partenaires indépendantes, selon leurs propres conditions et autorisations.",
+            "Atlas Bay Transfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger.",
           ],
         },
       ],

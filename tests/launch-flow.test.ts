@@ -10,6 +10,10 @@ import { VERIFIED_PARTNERS } from "@/data/partners";
 import { LAUNCH_APPROVALS, isLaunchApproved, type LaunchApproval } from "@/data/launch";
 import sitemap from "@/app/sitemap";
 import type { DirectionOffer, Partner } from "@/types";
+import { withPartnerMode } from "./helpers/partner-mode";
+
+// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+withPartnerMode();
 
 /**
  * The launch sequence must have no circular step:

@@ -60,28 +60,28 @@ function english(route: Route): RouteContent {
       : `${D} to ${A} airport transfer`;
 
   const description = outbound
-    ? `Private transfer from ${AN} to your ${stay} in ${place}: meeting point, per-vehicle prices, luggage${medina ? ", medina access" : surf ? ", surfboards" : ""} and the return trip.`
-    : `Private transfer from your ${stay} in ${place} to ${AN}: pickup time, per-vehicle prices, luggage${medina ? ", medina pickup points" : ""} and what to check before you book.`;
+    ? `Private transfer from ${AN} to your ${stay} in ${place}: meeting point, how the price is set, luggage${medina ? ", medina access" : surf ? ", surfboards" : ""} and the return trip.`
+    : `Private transfer from your ${stay} in ${place} to ${AN}: pickup time, how the price is set, luggage${medina ? ", medina pickup points" : ""} and what to check before you book.`;
 
   const answer = outbound
-    ? `A private transfer from ${AN}${hub ? "" : ` to ${D}`} is a car booked in advance for your group only. A driver collects you at the airport, at a meeting point the operator confirms with your booking, and drives you to your ${stay}${hub ? ` in ${A}` : ` in ${D}`}. Prices are usually set per vehicle, not per person, and the partner shows the total before you pay.`
-    : `A private transfer from your ${stay} in ${place} to ${AN} is a car booked in advance for your group only. The driver picks you up at the time agreed with the operator and drives you to the departures area. Book with your flight time so the pickup leaves enough margin for check-in and security. Prices are usually per vehicle, and the partner shows the total before you pay.`;
+    ? `A private transfer from ${AN}${hub ? "" : ` to ${D}`} is a car booked in advance for your group only. One of our drivers collects you at the airport, at a meeting point we confirm with your booking, and drives you to your ${stay}${hub ? ` in ${A}` : ` in ${D}`}. The price depends on the vehicle type (sedan or SUV, minivan, van), not on the number of people, and we confirm it before the ride.`
+    : `A private transfer from your ${stay} in ${place} to ${AN} is a car booked in advance for your group only. Our driver picks you up at the time we agree with you and drives you to the departures area. Book with your flight time so the pickup leaves enough margin for check-in and security. The price depends on the vehicle type, and we confirm it before the ride.`;
 
   const sections: Section[] = [];
   if (outbound) {
     sections.push({
       heading: `Meeting your driver at ${A} airport`,
       paragraphs: [
-        "After passport control and baggage claim, you come out into the public arrivals area. The exact meeting point, and how to recognise your driver, are set by the operator: we show the confirmed meeting point next to the booking button, and the operator's confirmation repeats it with a contact number.",
-        "Give your flight number when you book, not just your landing time, so the operator can follow your arrival. Waiting time and the flight delay policy are the operator's own; check them before you pay.",
+        "After passport control and baggage claim, you come out into the public arrivals area. We confirm the exact meeting point, and how to recognise your driver, on WhatsApp with the driver's phone number.",
+        "Give your flight number when you book, not just your landing time, so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
       ],
     });
   } else {
     sections.push({
       heading: `Pickup at your ${stay}`,
       paragraphs: [
-        `Enter the exact address and name of your accommodation in ${place}, plus a phone number the driver can reach. The operator confirms the pickup time and place with your booking.`,
-        "Most travelers plan to reach the airport two to three hours before an international departure. Your airline's advice comes first, and the operator can suggest a pickup time based on the distance and the time of day.",
+        `Enter the exact address and name of your accommodation in ${place}, plus a phone number the driver can reach. We confirm the pickup time and place with your booking.`,
+        "Most travelers plan to reach the airport two to three hours before an international departure. Your airline's advice comes first, and we suggest a pickup time based on the distance and the time of day.",
       ],
     });
   }
@@ -99,9 +99,9 @@ function english(route: Route): RouteContent {
       heading: "A road transfer between two cities",
       paragraphs: [
         outbound
-          ? `The drive from ${A} airport to ${D} is a long-distance road transfer, not a city ride. The partner shows the expected journey time and the price for the whole vehicle before you pay.`
-          : `The drive from ${D} to ${A} airport is a long-distance road transfer. Allow a generous margin before your flight: the partner shows the expected journey time when you book, and traffic can add to it.`,
-        "If you want a stop on the way (a meal, a viewpoint, another pickup), ask when you book. Whether stops are possible, and at what cost, is the operator's decision and is shown in its terms.",
+          ? `The drive from ${A} airport to ${D} is a long-distance road transfer, not a city ride. We confirm the expected journey time and the price for the whole vehicle before the ride.`
+          : `The drive from ${D} to ${A} airport is a long-distance road transfer. Allow a generous margin before your flight: we give you the expected journey time when you book, and traffic can add to it.`,
+        "If you want a stop on the way (a meal, a viewpoint, another pickup), ask when you book. We tell you whether it is possible and confirm any extra cost before the ride.",
       ],
     });
   }
@@ -109,22 +109,22 @@ function english(route: Route): RouteContent {
     sections.push({
       heading: "Surfboards and bulky luggage",
       paragraphs: [
-        "Declare the number of boards and their length when you book: they decide the vehicle, and a board bag rarely fits in a standard sedan. Board limits and any surcharge are set by the operator and shown next to the booking button once confirmed.",
+        "Declare the number of boards and their length when you book: they decide the vehicle type, and a board bag rarely fits in a standard sedan. We confirm whether and how we can carry them before the ride.",
       ],
     });
   }
   sections.push({
     heading: "Luggage, child seats and groups",
     paragraphs: [
-      "When the price is per vehicle, as on most private transfers, a family or group often pays the same as a couple in the same car. Check the passenger and suitcase capacity of each vehicle and choose a larger one for pushchairs, golf bags or extra luggage. Child seats depend on the operator: request them in the partner's booking flow.",
+      "The price is for the vehicle, so a family or group often pays the same as a couple in the same vehicle type. Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
     ],
   });
   sections.push({
     heading: outbound ? "Going back to the airport" : "Arriving in Morocco",
     paragraphs: [
       outbound
-        ? `The reverse trip, from ${place} to ${A} airport, has its own page and its own offer: use the "Reverse trip" switch at the top of this page.`
-        : `Landing at ${A} airport? The transfer from the airport to ${place} has its own page and its own offer: use the "Reverse trip" switch at the top of this page.`,
+        ? `The reverse trip, from ${place} to ${A} airport, has its own page: use the "Reverse trip" switch at the top of this page, or ask for the return in the same WhatsApp message.`
+        : `Landing at ${A} airport? The transfer from the airport to ${place} has its own page: use the "Reverse trip" switch at the top of this page, or ask for both trips in the same WhatsApp message.`,
     ],
   });
 
@@ -132,33 +132,33 @@ function english(route: Route): RouteContent {
     {
       q: outbound ? `How much is a transfer from ${A} airport to ${hub ? "my hotel" : D}?` : `How much is a transfer from ${place} to ${A} airport?`,
       topic: "cost",
-      a: "No partner fare is confirmed for this route yet, so we do not show a price. Once a fare or a live-quote partner is confirmed, this answer gives the starting price per vehicle or a direct link to the current price.",
+      a: "The price depends on the vehicle type and your address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
     },
     outbound
       ? {
           q: `Where do I meet the driver at ${A} airport?`,
           topic: "meeting",
-          a: "You come out into the public arrivals area after baggage claim. The exact meeting point is set by the operator and given in your booking confirmation, with a contact number. We add it here once the operator confirms it.",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
         }
       : {
           q: "What time will the driver pick me up?",
           topic: "meeting",
-          a: "You choose or confirm the pickup time when you book, based on your flight. The operator confirms the time and the exact pickup point; we add their pickup rules here once confirmed.",
+          a: "We agree the pickup time with you when you book, based on your flight and the time of day, and confirm the exact pickup point on WhatsApp.",
         },
     outbound
       ? {
           q: "What happens if my flight is delayed?",
           topic: "delay",
-          a: "Delay and waiting rules belong to the operator who runs the ride. Book with your flight number and read the delay policy shown before payment.",
+          a: "Send your flight number when you book so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
         }
       : {
           q: "Can I book the trip from the airport too?",
           topic: "return",
-          a: "The arrival trip has its own page (use the Reverse trip switch). Whether both legs can go in one booking depends on the operator; we show it here once confirmed.",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
         },
     {
-      q: "Do I pay Atlas Bay Transfers?",
-      a: "No. You book and pay on the partner's site, under the partner's terms. Atlas Bay may receive a commission from the partner; it does not change your price.",
+      q: "How do I book?",
+      a: "Send your trip on WhatsApp or call us: date and time, flight number, address, passengers, luggage and the vehicle type you prefer. We confirm the vehicle type and the price before the ride.",
     },
   ];
   if (medina) {
@@ -182,6 +182,8 @@ function french(route: Route): RouteContent {
   const D = dest.name.fr;
   const stay = medina ? "hôtel, riad ou appartement" : surf ? "hôtel, surf camp ou appartement" : "hôtel ou appartement";
   const place = hub ? A : D;
+  // French elision: "d'Agadir", "d'Essaouira", "de Rabat".
+  const de = (x: string) => (/^[aeiouyhâàéèêîïôû]/i.test(x) ? `d'${x}` : `de ${x}`);
 
   const title = outbound
     ? hub
@@ -197,39 +199,39 @@ function french(route: Route): RouteContent {
       : `Transfert de l'aéroport ${Ade} à ${D}`
     : hub
       ? `Transfert de votre hôtel à l'aéroport ${Ade}`
-      : `Transfert de ${D} à l'aéroport ${Ade}`;
+      : `Transfert ${de(D)} à l'aéroport ${Ade}`;
 
   const description = outbound
-    ? `Transfert privé de ${lAN} vers votre ${stay} à ${place} : point de rencontre, prix par véhicule, bagages${medina ? ", accès à la médina" : surf ? ", planches de surf" : ""} et retour.`
-    : `Transfert privé de votre ${stay} à ${place} vers ${lAN} : heure de prise en charge, prix par véhicule, bagages${medina ? ", médina" : ""} et points à vérifier.`;
+    ? `Transfert privé de ${lAN} vers votre ${stay} à ${place} : point de rencontre, comment le prix est fixé, bagages${medina ? ", accès à la médina" : surf ? ", planches de surf" : ""} et retour.`
+    : `Transfert privé de votre ${stay} à ${place} vers ${lAN} : heure de prise en charge, comment le prix est fixé, bagages${medina ? ", médina" : ""} et points à vérifier.`;
 
   const answer = outbound
-    ? `Un transfert privé depuis ${lAN}${hub ? "" : ` vers ${D}`}, c'est une voiture réservée à l'avance pour votre seul groupe. Un chauffeur vous prend en charge à l'aéroport, à un point de rencontre confirmé par l'opérateur avec la réservation, et vous conduit à votre ${stay} à ${place}. Le prix est en général fixé par véhicule, et non par personne ; le partenaire affiche le total avant le paiement.`
-    : `Un transfert privé de votre ${stay} à ${place} vers ${lAN}, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend en charge à l'heure convenue avec l'opérateur et vous dépose aux départs. Réservez avec l'heure de votre vol pour garder assez de marge pour l'enregistrement et les contrôles. Le prix est en général par véhicule ; le partenaire affiche le total avant le paiement.`;
+    ? `Un transfert privé depuis ${lAN}${hub ? "" : ` vers ${D}`}, c'est une voiture réservée à l'avance pour votre seul groupe. L'un de nos chauffeurs vous prend en charge à l'aéroport, à un point de rencontre que nous confirmons avec la réservation, et vous conduit à votre ${stay} à ${place}. Le prix dépend du type de véhicule (berline ou SUV, minivan, van), pas du nombre de personnes, et nous le confirmons avant le trajet.`
+    : `Un transfert privé de votre ${stay} à ${place} vers ${lAN}, c'est une voiture réservée à l'avance pour votre seul groupe. Notre chauffeur vous prend en charge à l'heure convenue avec vous et vous dépose aux départs. Réservez avec l'heure de votre vol pour garder assez de marge pour l'enregistrement et les contrôles. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.`;
 
   const sections: Section[] = [];
   if (outbound) {
     sections.push({
       heading: `Retrouver votre chauffeur à l'aéroport ${Ade}`,
       paragraphs: [
-        "Après le contrôle des passeports et la récupération des bagages, vous sortez dans la zone publique des arrivées. Le point de rencontre exact, et la façon de reconnaître le chauffeur, sont fixés par l'opérateur : nous affichons le point de rencontre confirmé à côté du bouton de réservation, et la confirmation de l'opérateur le rappelle avec un numéro de contact.",
-        "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que l'opérateur suive votre arrivée. Le temps d'attente et la politique en cas de retard sont ceux de l'opérateur ; vérifiez-les avant de payer.",
+        "Après le contrôle des passeports et la récupération des bagages, vous sortez dans la zone publique des arrivées. Nous vous confirmons sur WhatsApp le point de rencontre exact, la façon de reconnaître le chauffeur et son numéro.",
+        "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
       ],
     });
   } else {
     sections.push({
       heading: `Prise en charge à votre ${stay}`,
       paragraphs: [
-        `Indiquez l'adresse exacte et le nom de votre hébergement à ${place}, ainsi qu'un numéro de téléphone joignable. L'opérateur confirme l'heure et le lieu de prise en charge avec la réservation.`,
-        "Pour un vol international, on prévoit souvent d'arriver à l'aéroport deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie ; l'opérateur peut proposer une heure de départ selon la distance et le moment de la journée.",
+        `Indiquez l'adresse exacte et le nom de votre hébergement à ${place}, ainsi qu'un numéro de téléphone joignable. Nous confirmons l'heure et le lieu de prise en charge avec la réservation.`,
+        "Pour un vol international, on prévoit souvent d'arriver à l'aéroport deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie ; nous vous proposons une heure de départ selon la distance et le moment de la journée.",
       ],
     });
   }
   if (medina) {
     sections.push({
-      heading: outbound ? `Rejoindre un riad dans la médina de ${place}` : `Quitter un riad dans la médina de ${place}`,
+      heading: outbound ? `Rejoindre un riad dans la médina ${de(place)}` : `Quitter un riad dans la médina ${de(place)}`,
       paragraphs: [
-        `Beaucoup de ruelles de la médina de ${place} sont trop étroites pour les voitures ou réservées aux piétons. Le chauffeur ${outbound ? "s'arrête" : "vous attend"} au point le plus proche accessible en voiture : souvent une porte, une place ou une rue principale.`,
+        `Beaucoup de ruelles de la médina ${de(place)} sont trop étroites pour les voitures ou réservées aux piétons. Le chauffeur ${outbound ? "s'arrête" : "vous attend"} au point le plus proche accessible en voiture : souvent une porte, une place ou une rue principale.`,
         `Demandez à votre riad où les voitures ${outbound ? "déposent" : "prennent"} les clients et si quelqu'un peut aider pour les bagages entre le riad et la voiture. Indiquez le nom et le téléphone du riad dans la réservation.`,
       ],
     });
@@ -239,9 +241,9 @@ function french(route: Route): RouteContent {
       heading: "Un transfert routier entre deux villes",
       paragraphs: [
         outbound
-          ? `Le trajet de l'aéroport ${Ade} à ${D} est un transfert routier longue distance, pas une course en ville. Le partenaire affiche la durée prévue et le prix pour tout le véhicule avant le paiement.`
-          : `Le trajet de ${D} à l'aéroport ${Ade} est un transfert routier longue distance. Gardez une large marge avant votre vol : le partenaire indique la durée prévue à la réservation, et la circulation peut l'allonger.`,
-        "Si vous souhaitez une pause en route (repas, point de vue, autre prise en charge), demandez-le à la réservation. La possibilité de s'arrêter, et son coût éventuel, relèvent de l'opérateur et figurent dans ses conditions.",
+          ? `Le trajet de l'aéroport ${Ade} à ${D} est un transfert routier longue distance, pas une course en ville. Nous confirmons la durée prévue et le prix pour tout le véhicule avant le trajet.`
+          : `Le trajet ${de(D)} à l'aéroport ${Ade} est un transfert routier longue distance. Gardez une large marge avant votre vol : nous vous indiquons la durée prévue à la réservation, et la circulation peut l'allonger.`,
+        "Si vous souhaitez une pause en route (repas, point de vue, autre prise en charge), demandez-le à la réservation. Nous vous disons si c'est possible et confirmons un éventuel supplément avant le trajet.",
       ],
     });
   }
@@ -249,61 +251,61 @@ function french(route: Route): RouteContent {
     sections.push({
       heading: "Planches de surf et bagages encombrants",
       paragraphs: [
-        "Indiquez le nombre et la longueur de vos planches à la réservation : elles déterminent le véhicule, et une housse de surf entre rarement dans une berline. Les limites et un éventuel supplément sont fixés par l'opérateur et affichés près du bouton de réservation une fois confirmés.",
+        "Indiquez le nombre et la longueur de vos planches à la réservation : elles déterminent le type de véhicule, et une housse de surf entre rarement dans une berline. Nous vous confirmons avant le trajet si et comment nous pouvons les transporter.",
       ],
     });
   }
   sections.push({
     heading: "Bagages, sièges enfant et groupes",
     paragraphs: [
-      "Lorsque le prix est par véhicule, comme pour la plupart des transferts privés, une famille ou un groupe paie souvent le même tarif qu'un couple dans la même voiture. Vérifiez le nombre de passagers et de valises de chaque véhicule, et choisissez-en un plus grand pour une poussette, un sac de golf ou des bagages en plus. Les sièges enfant dépendent de l'opérateur : demandez-les dans la réservation du partenaire.",
+      "Le prix est celui du véhicule : une famille ou un groupe paie souvent le même tarif qu'un couple dans le même type de véhicule. Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
     ],
   });
   sections.push({
     heading: outbound ? "Le retour vers l'aéroport" : "À l'arrivée au Maroc",
     paragraphs: [
       outbound
-        ? `Le trajet inverse, de ${place} à l'aéroport ${Ade}, a sa propre page et sa propre offre : utilisez le bouton « Trajet inverse » en haut de cette page.`
-        : `Vous atterrissez à l'aéroport ${Ade} ? Le transfert de l'aéroport vers ${place} a sa propre page et sa propre offre : utilisez le bouton « Trajet inverse » en haut de cette page.`,
+        ? `Le trajet inverse, ${de(place)} à l'aéroport ${Ade}, a sa propre page : utilisez le bouton « Trajet inverse » en haut de cette page, ou demandez le retour dans le même message WhatsApp.`
+        : `Vous atterrissez à l'aéroport ${Ade} ? Le transfert de l'aéroport vers ${place} a sa propre page : utilisez le bouton « Trajet inverse » en haut de cette page, ou demandez les deux trajets dans le même message WhatsApp.`,
     ],
   });
 
   const faq: FaqItem[] = [
     {
-      q: outbound ? `Combien coûte un transfert de l'aéroport ${Ade} à ${hub ? "mon hôtel" : D} ?` : `Combien coûte un transfert de ${place} à l'aéroport ${Ade} ?`,
+      q: outbound ? `Combien coûte un transfert de l'aéroport ${Ade} à ${hub ? "mon hôtel" : D} ?` : `Combien coûte un transfert ${de(place)} à l'aéroport ${Ade} ?`,
       topic: "cost",
-      a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Dès qu'un tarif ou un partenaire à devis en direct sera confirmé, cette réponse donnera le prix de départ par véhicule ou un lien direct vers le tarif du jour.",
+      a: "Le prix dépend du type de véhicule et de votre adresse. Envoyez votre trajet sur WhatsApp : nous confirmons un prix fixe avant le trajet.",
     },
     outbound
       ? {
           q: `Où retrouver le chauffeur à l'aéroport ${Ade} ?`,
           topic: "meeting",
-          a: "Vous sortez dans la zone publique des arrivées après les bagages. Le point de rencontre exact est fixé par l'opérateur et indiqué dans votre confirmation, avec un numéro de contact. Nous l'ajouterons ici dès que l'opérateur l'aura confirmé.",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
         }
       : {
           q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
           topic: "meeting",
-          a: "Vous choisissez ou confirmez l'heure de prise en charge à la réservation, selon votre vol. L'opérateur confirme l'heure et le lieu exact ; nous ajouterons ses règles ici une fois confirmées.",
+          a: "Nous convenons avec vous de l'heure de prise en charge à la réservation, selon votre vol et le moment de la journée, et confirmons le lieu exact sur WhatsApp.",
         },
     outbound
       ? {
           q: "Que se passe-t-il si mon vol est en retard ?",
           topic: "delay",
-          a: "Les règles d'attente et de retard sont celles de l'opérateur qui assure le trajet. Réservez avec votre numéro de vol et lisez la politique affichée avant le paiement.",
+          a: "Indiquez votre numéro de vol à la réservation pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
         }
       : {
           q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
           topic: "return",
-          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »). La possibilité de réserver les deux trajets ensemble dépend de l'opérateur ; nous l'indiquerons ici une fois confirmée.",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
         },
     {
-      q: "Est-ce que je paie Atlas Bay Transfers ?",
-      a: "Non. Vous réservez et payez sur le site du partenaire, selon ses conditions. Atlas Bay peut recevoir une commission du partenaire ; cela ne change pas votre prix.",
+      q: "Comment réserver ?",
+      a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, passagers, bagages et type de véhicule souhaité. Nous confirmons le type de véhicule et le prix avant le trajet.",
     },
   ];
   if (medina) {
     faq.splice(3, 0, {
-      q: `La voiture peut-elle aller jusqu'à mon riad dans la médina de ${place} ?`,
+      q: `La voiture peut-elle aller jusqu'à mon riad dans la médina ${de(place)} ?`,
       a: "Souvent non : beaucoup de ruelles de la médina sont fermées aux voitures. Le chauffeur utilise le point accessible le plus proche ; demandez à votre riad de vous y attendre.",
     });
   }

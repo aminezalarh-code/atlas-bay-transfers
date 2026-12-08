@@ -146,7 +146,7 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
             className="fixed inset-x-0 bottom-0 z-20 border-t border-sand-200 bg-white/95 px-4 pt-2 backdrop-blur lg:hidden"
             style={{ paddingBottom: "calc(env(safe-area-inset-bottom, 0px) + 0.5rem)" }}
           >
-            <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="sticky" />
+            <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="sticky" compact />
           </div>
         </>
       )}
