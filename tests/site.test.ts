@@ -129,7 +129,7 @@ describe("indexability", () => {
     expect(isPageIndexable(privacy, prod)).toBe(false);
     const indexed = PAGES.filter((x) => x.kind === "route" && isPageIndexable(x, prod)).map((x) => x.routeId).sort();
     expect(indexed).toEqual(
-      ["aga-agadir", "aga-imsouane", "cmn-casablanca", "aga-taghazout", "cmn-marrakech", "essaouira-rak", "marrakech-cmn", "rak-essaouira", "rak-marrakech", "taghazout-aga"].sort(),
+      ["aga-agadir", "aga-imsouane", "cmn-casablanca", "aga-taghazout", "cmn-marrakech", "essaouira-rak", "marrakech-cmn", "rak-essaouira", "rak-marrakech", "rba-rabat", "taghazout-aga", "tng-tangier"].sort(),
     );
     // Not indexed: the Agadir return page (no search demand), template pages, and Fès (no base).
     expect(isPageIndexable(getPage("route:agadir-aga")!, prod)).toBe(false);

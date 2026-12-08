@@ -1558,6 +1558,528 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "rba-rabat": {
+    en: {
+      title: "Rabat Airport Transfer & Taxi to the City Centre | Atlas Bay",
+      description:
+        "Private transfer from Rabat-Salé Airport (RBA) to your hotel in Rabat or Salé: meeting point, shuttle bus or taxi, how the price is set, return trip. Book on WhatsApp.",
+      h1: "Rabat airport transfer to your hotel",
+      answer:
+        "Rabat-Salé Airport (RBA) is in Salé, on the other side of the Bouregreg river, about 10 km north-east of central Rabat (published figures vary from about 8 to 14 km). A private transfer is a car booked in advance for your group only: one of our drivers meets you at arrivals and drives you straight to your hotel or apartment in Rabat or Salé. The drive is usually short, but traffic on the bridges can slow it at rush hour. The price depends on the vehicle type (sedan or SUV, minivan, van), and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Meeting your driver at Rabat-Salé airport",
+          paragraphs: [
+            "After passport control and baggage claim, you come out into the public arrivals area. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+            "Give your flight number when you book, not just your landing time, so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
+          ],
+        },
+        {
+          heading: "Drop-off in Rabat and Salé",
+          paragraphs: [
+            "Most visitors stay in the Hassan city centre, Agdal, Hay Riad or Souissi, or near the Kasbah of the Udayas and the medina. The driver takes you to the hotel entrance. In the medina and the Kasbah, lanes are too narrow for cars: the driver stops at the nearest point a car can reach.",
+            "We also drive to Rabat's train stations (Rabat-Ville and Rabat-Agdal) and to addresses in Salé. For an apartment, enter the full address and the host's phone number.",
+          ],
+        },
+        {
+          heading: "Shuttle bus, taxi or private transfer?",
+          paragraphs: [
+            "Travel guides describe an airport shuttle bus into Rabat; it is cheap but runs on a timetable and does not reach every hotel, so check times on arrival. Taxis wait outside the terminal; agree the fare before you set off.",
+            "A pre-booked transfer gives you a price confirmed in advance, a driver waiting when you land and one vehicle for your whole group and luggage, door to door.",
+          ],
+          list: [
+            "Late arrivals, families and groups usually find a pre-booked car simpler.",
+            "Solo travelers with light luggage often take the shuttle bus or a taxi.",
+          ],
+        },
+        {
+          heading: "Luggage, child seats and groups",
+          paragraphs: [
+            "The price is for the vehicle, so a family or group often pays the same as a couple in the same vehicle type. Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+        {
+          heading: "Going back to the airport",
+          paragraphs: [
+            "The return trip has its own page (use the Reverse trip switch), or ask for it in the same WhatsApp message. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Rabat airport to the city centre?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Rabat-Salé airport from Rabat?",
+          a: "About 10 km north-east of central Rabat, in Salé; published figures range from about 8 to 14 km depending on where they measure. The drive is usually short outside rush hour.",
+        },
+        {
+          q: "Is there a shuttle bus from Rabat airport?",
+          a: "Travel guides describe an airport shuttle bus into Rabat. Timetables change, so check them on arrival. If you prefer to go straight to your hotel or to a train station, we drive you there from arrivals.",
+        },
+        {
+          q: "Where do I meet the driver at Rabat airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+        },
+        {
+          q: "Which areas do you cover?",
+          topic: "coverage",
+          a: "This page is for hotels, apartments and train stations in Rabat and Salé: the Hassan centre, Agdal, Hay Riad, Souissi, the medina and the Kasbah area. Tell us your exact address when you book; we confirm the pickup point and the price before the ride. Trips to Casablanca and other cities have their own pages.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Rabat – centre-ville et hôtels | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel à Rabat ou Salé : point de rencontre, navette ou taxi, comment le prix est fixé, retour. Réservation WhatsApp.",
+      h1: "Transfert de l'aéroport de Rabat-Salé à votre hôtel",
+      answer:
+        "L'aéroport de Rabat-Salé (RBA) se trouve à Salé, de l'autre côté du Bouregreg, à environ 10 km au nord-est du centre de Rabat (les chiffres publiés vont d'environ 8 à 14 km). Un transfert privé, c'est une voiture réservée à l'avance pour votre seul groupe : l'un de nos chauffeurs vous attend aux arrivées et vous conduit directement à votre hôtel ou appartement à Rabat ou Salé. Le trajet est en général court, mais la circulation sur les ponts peut le ralentir aux heures de pointe. Le prix dépend du type de véhicule (berline ou SUV, minivan, van), et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Retrouver votre chauffeur à l'aéroport de Rabat-Salé",
+          paragraphs: [
+            "Après le contrôle des passeports et la récupération des bagages, vous sortez dans la zone publique des arrivées. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+            "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Dépose à Rabat et à Salé",
+          paragraphs: [
+            "La plupart des visiteurs séjournent au centre-ville (Hassan), à l'Agdal, à Hay Riad ou à Souissi, ou près de la kasbah des Oudayas et de la médina. Le chauffeur vous dépose à l'entrée de l'hôtel. Dans la médina et la kasbah, les ruelles sont trop étroites pour les voitures : le chauffeur s'arrête au point accessible le plus proche.",
+            "Nous vous conduisons aussi aux gares de Rabat (Rabat-Ville et Rabat-Agdal) et à Salé. Pour un appartement, indiquez l'adresse complète et le téléphone de votre hôte.",
+          ],
+        },
+        {
+          heading: "Navette, taxi ou transfert privé ?",
+          paragraphs: [
+            "Les guides de voyage décrivent une navette en bus entre l'aéroport et Rabat : économique, mais elle suit des horaires et ne dessert pas tous les hôtels ; vérifiez les horaires à l'arrivée. Des taxis attendent devant l'aérogare ; fixez le prix avant de partir.",
+            "Le transfert réservé vous donne un prix confirmé à l'avance, un chauffeur qui vous attend à l'atterrissage et un seul véhicule pour tout le groupe et les bagages, de porte à porte.",
+          ],
+          list: [
+            "Arrivée tardive, famille ou groupe : la voiture réservée est souvent plus simple.",
+            "Voyageur seul avec peu de bagages : la navette ou un taxi suffit souvent.",
+          ],
+        },
+        {
+          heading: "Bagages, sièges enfant et groupes",
+          paragraphs: [
+            "Le prix est celui du véhicule : une famille ou un groupe paie souvent le même tarif qu'un couple dans le même type de véhicule. Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport",
+          paragraphs: [
+            "Le trajet retour a sa propre page (bouton « Trajet inverse »), ou demandez-le dans le même message WhatsApp. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Rabat au centre-ville ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "À quelle distance de Rabat se trouve l'aéroport de Rabat-Salé ?",
+          a: "À environ 10 km au nord-est du centre de Rabat, à Salé ; les chiffres publiés vont d'environ 8 à 14 km selon le point de mesure. Hors heures de pointe, le trajet est en général court.",
+        },
+        {
+          q: "Y a-t-il une navette entre l'aéroport de Rabat et la gare ?",
+          a: "Les guides de voyage décrivent une navette en bus vers Rabat. Les horaires changent : vérifiez-les à l'arrivée. Si vous préférez aller directement à votre hôtel ou à une gare (Rabat-Ville, Rabat-Agdal), nous vous y conduisons depuis les arrivées.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Rabat ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+        },
+        {
+          q: "Quels quartiers desservez-vous ?",
+          topic: "coverage",
+          a: "Cette page concerne les hôtels, appartements et gares de Rabat et Salé : centre-ville (Hassan), Agdal, Hay Riad, Souissi, médina et quartier de la kasbah. Indiquez votre adresse exacte à la réservation ; nous vous confirmons le lieu de prise en charge et le prix avant le trajet. Les trajets vers Casablanca et les autres villes ont leur propre page.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-rba": {
+    en: {
+      title: "Rabat Hotel to Airport Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from your Rabat or Salé hotel, apartment or train station to Rabat-Salé Airport (RBA): pickup time, luggage and how the price is set.",
+      h1: "Rabat hotel to airport transfer",
+      answer:
+        "A private transfer from your hotel or apartment in Rabat or Salé to Rabat-Salé Airport (RBA) is a car booked in advance for your group only. Our driver collects you at the hotel entrance or your address and drives you to the terminal, about 10 km north-east of central Rabat. The drive is usually short, but leave extra time at rush hour, when the bridges over the Bouregreg get busy. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we suggest a pickup time based on your address and the time of day. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first.",
+          ],
+        },
+        {
+          heading: "Pickup at hotels, apartments and stations",
+          paragraphs: [
+            "At a hotel, the driver usually waits at the entrance; we confirm the exact point with your booking. For an apartment, enter the full address and a phone number. In the medina or near the Kasbah, the driver waits at the nearest point a car can reach. Arriving by train? We can collect you at Rabat-Ville or Rabat-Agdal station.",
+          ],
+        },
+        {
+          heading: "Luggage and groups",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my Rabat hotel to the airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "What time will the driver collect me?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, based on your flight and the traffic at that time of day, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can you collect me in Salé or at a train station?",
+          topic: "coverage",
+          a: "Yes: in Rabat and Salé, including Agdal, Hay Riad, Souissi and the Rabat-Ville and Rabat-Agdal stations. Tell us the exact address when you book; we confirm the pickup point and the price before the ride.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert hôtel Rabat – aéroport de Rabat-Salé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel, appartement ou gare à Rabat ou Salé vers l'aéroport de Rabat-Salé (RBA) : heure de départ, bagages, comment le prix est fixé.",
+      h1: "Transfert de votre hôtel à Rabat vers l'aéroport",
+      answer:
+        "Un transfert privé de votre hôtel ou appartement à Rabat ou Salé vers l'aéroport de Rabat-Salé (RBA), c'est une voiture réservée à l'avance pour votre seul groupe. Notre chauffeur vous prend en charge à l'entrée de l'hôtel ou à votre adresse et vous conduit à l'aérogare, à environ 10 km au nord-est du centre de Rabat. Le trajet est en général court, mais gardez de la marge aux heures de pointe, quand les ponts sur le Bouregreg sont chargés. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous vous proposons une heure de départ selon votre adresse et le moment de la journée. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+        {
+          heading: "Prise en charge à l'hôtel, en appartement ou en gare",
+          paragraphs: [
+            "À l'hôtel, le chauffeur attend en général à l'entrée ; nous confirmons le lieu exact avec la réservation. Pour un appartement, indiquez l'adresse complète et un numéro de téléphone. Dans la médina ou près de la kasbah, le chauffeur attend au point accessible le plus proche. Vous arrivez en train ? Nous pouvons vous prendre à la gare de Rabat-Ville ou de Rabat-Agdal.",
+          ],
+        },
+        {
+          heading: "Bagages et groupes",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon hôtel à Rabat vers l'aéroport ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure de prise en charge à la réservation, selon votre vol et la circulation à ce moment-là, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Pouvez-vous me prendre à Salé ou dans une gare ?",
+          topic: "coverage",
+          a: "Oui : à Rabat et à Salé, y compris à l'Agdal, à Hay Riad, à Souissi et aux gares de Rabat-Ville et Rabat-Agdal. Indiquez l'adresse exacte à la réservation ; nous vous confirmons le lieu de prise en charge et le prix avant le trajet.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-tangier": {
+    en: {
+      title: "Tangier Airport Transfer & Taxi to the City Centre | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to your hotel, riad, the train station or the port: meeting point, taxi or bus, how the price is set. Book on WhatsApp.",
+      h1: "Tangier airport transfer to your hotel or riad",
+      answer:
+        "Tangier Ibn Battouta Airport (TNG) is at Boukhalef, south-west of the city, roughly 11 to 15 km from the centre depending on the source. A private transfer is a car booked in advance for your group only: one of our drivers meets you at arrivals and drives you to your hotel, to the nearest car-accessible point for a riad in the medina or Kasbah, to Tanger-Ville train station or to the city port. The drive usually takes under half an hour, more when the Boukhalef road is busy. The price depends on the vehicle type (sedan or SUV, minivan, van), and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Meeting your driver at Tangier airport",
+          paragraphs: [
+            "After passport control and baggage claim, you come out into the public arrivals area. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+            "Give your flight number when you book, not just your landing time, so we can follow your arrival. Ask us about waiting time when you book; we confirm it with your booking.",
+          ],
+        },
+        {
+          heading: "Getting to a riad in the medina or the Kasbah",
+          paragraphs: [
+            "Most lanes in the Tangier medina and the Kasbah are too narrow or too steep for cars. The driver stops at the nearest point a car can reach, often near the Grand Socco or a gate of the Kasbah. Ask your riad where cars drop guests and whether someone can help with luggage, and put the riad's phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Hotels, the train station and the port",
+          paragraphs: [
+            "Hotels in the city centre, on the Malabata seafront, in Marshan or out towards Cap Spartel are reached by car up to the entrance. We also drive to Tanger-Ville station (trains to Rabat and Casablanca) and to the Tanger-Ville city port. Tanger Med port, far east of the city, is a separate, longer trip: ask us when you book.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or private transfer?",
+          paragraphs: [
+            "Taxis wait outside the terminal. Travel guides mention a set fare for the trip into town; check the fare at the taxi rank before you set off. Guides also describe a bus into the city, which is cheaper but slower with luggage.",
+            "A pre-booked transfer gives you a price confirmed in advance, a driver waiting when you land and a plan for the walk to your riad, which helps most late at night or on a first visit.",
+          ],
+        },
+        {
+          heading: "Luggage, child seats and groups",
+          paragraphs: [
+            "The price is for the vehicle, so a family or group often pays the same as a couple in the same vehicle type. Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Tangier airport to the city centre?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Tangier airport from the city centre?",
+          a: "Roughly 11 to 15 km, south-west of the city at Boukhalef; sources differ depending on where they measure. The drive usually takes under half an hour, longer when traffic is heavy.",
+        },
+        {
+          q: "Can the car reach my riad in the medina or the Kasbah?",
+          a: "Often not: many lanes are closed to cars or too steep. The driver uses the nearest accessible point; ask your riad to meet you there.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's phone number on WhatsApp before you land.",
+        },
+        {
+          q: "Can you take me to the train station or the port?",
+          topic: "coverage",
+          a: "Yes: Tanger-Ville station and the city port, as well as hotels and riads in Tangier. Tanger Med port is a longer trip; tell us the exact destination when you book and we confirm the price before the ride.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Tanger – centre-ville, gare et port | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à votre hôtel, riad, la gare ou le port : point de rencontre, taxi ou bus, comment le prix est fixé. Réservation WhatsApp.",
+      h1: "Transfert de l'aéroport de Tanger à votre hôtel ou riad",
+      answer:
+        "L'aéroport Tanger Ibn Battouta (TNG) se trouve à Boukhalef, au sud-ouest de la ville, à environ 11 à 15 km du centre selon les sources. Un transfert privé, c'est une voiture réservée à l'avance pour votre seul groupe : l'un de nos chauffeurs vous attend aux arrivées et vous conduit à votre hôtel, au point accessible le plus proche pour un riad de la médina ou de la kasbah, à la gare de Tanger-Ville ou au port de la ville. Le trajet prend en général moins d'une demi-heure, davantage quand la route de Boukhalef est chargée. Le prix dépend du type de véhicule (berline ou SUV, minivan, van), et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Retrouver votre chauffeur à l'aéroport de Tanger",
+          paragraphs: [
+            "Après le contrôle des passeports et la récupération des bagages, vous sortez dans la zone publique des arrivées. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+            "Indiquez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage, pour que nous suivions votre arrivée. Demandez-nous le temps d'attente à la réservation ; nous le confirmons avec elle.",
+          ],
+        },
+        {
+          heading: "Rejoindre un riad dans la médina ou la kasbah",
+          paragraphs: [
+            "La plupart des ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop pentues pour les voitures. Le chauffeur s'arrête au point accessible le plus proche, souvent près du Grand Socco ou d'une porte de la kasbah. Demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, et indiquez le téléphone du riad dans la réservation.",
+          ],
+        },
+        {
+          heading: "Hôtels, gare et port",
+          paragraphs: [
+            "Les hôtels du centre-ville, du front de mer de Malabata, du Marshan ou de la route du cap Spartel sont accessibles en voiture jusqu'à l'entrée. Nous vous conduisons aussi à la gare de Tanger-Ville (trains vers Rabat et Casablanca) et au port de Tanger-Ville. Le port de Tanger Med, loin à l'est de la ville, est un trajet distinct et plus long : demandez-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Taxi, bus ou transfert privé ?",
+          paragraphs: [
+            "Des taxis attendent devant l'aérogare. Les guides de voyage mentionnent un tarif fixe pour aller en ville : vérifiez-le à la station de taxis avant de partir. Ils décrivent aussi un bus vers la ville, moins cher mais plus lent avec des bagages.",
+            "Le transfert réservé vous donne un prix confirmé à l'avance, un chauffeur qui vous attend à l'atterrissage et une solution pour rejoindre votre riad, surtout utile tard le soir ou lors d'une première visite.",
+          ],
+        },
+        {
+          heading: "Bagages, sièges enfant et groupes",
+          paragraphs: [
+            "Le prix est celui du véhicule : une famille ou un groupe paie souvent le même tarif qu'un couple dans le même type de véhicule. Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Tanger au centre-ville ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "À quelle distance du centre-ville se trouve l'aéroport de Tanger ?",
+          a: "À environ 11 à 15 km, au sud-ouest de la ville, à Boukhalef ; les sources diffèrent selon le point de mesure. Le trajet prend en général moins d'une demi-heure, davantage quand la circulation est dense.",
+        },
+        {
+          q: "La voiture peut-elle aller jusqu'à mon riad dans la médina ou la kasbah ?",
+          a: "Souvent non : beaucoup de ruelles sont fermées aux voitures ou trop pentues. Le chauffeur utilise le point accessible le plus proche ; demandez à votre riad de vous y attendre.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons sur WhatsApp le point de rencontre exact et le numéro du chauffeur avant votre atterrissage.",
+        },
+        {
+          q: "Pouvez-vous me conduire à la gare ou au port ?",
+          topic: "coverage",
+          a: "Oui : à la gare de Tanger-Ville et au port de la ville, ainsi qu'aux hôtels et riads de Tanger. Le port de Tanger Med est un trajet plus long ; indiquez la destination exacte à la réservation et nous vous confirmons le prix avant le trajet.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-tng": {
+    en: {
+      title: "Tangier Hotel & Riad to Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tangier hotel, riad, the train station or the port to Ibn Battouta Airport (TNG): pickup point, timing, luggage and how the price is set.",
+      h1: "Tangier hotel or riad to airport transfer",
+      answer:
+        "A private transfer from your Tangier hotel, riad or apartment to Ibn Battouta Airport (TNG) is a car booked in advance for your group only. Our driver collects you at the hotel entrance, at the nearest car-accessible point for a medina or Kasbah riad, or at Tanger-Ville station or the port, and drives you to the terminal at Boukhalef, south-west of the city. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Leaving a riad in the medina or the Kasbah",
+          paragraphs: [
+            "Cars cannot reach most riad doors in the medina and the Kasbah. Ask your riad where cars usually collect guests and whether someone can carry your luggage to the car, then put that point and the riad's phone number in your booking. Allow a few extra minutes for the walk.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we suggest a pickup time based on your address and the time of day; the Boukhalef road can be busy in the late afternoon. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first.",
+          ],
+        },
+        {
+          heading: "Luggage and groups",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my Tangier hotel to the airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "What time will the driver collect me?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, based on your flight and the traffic at that time of day, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can you collect me at the train station or the port?",
+          topic: "coverage",
+          a: "Yes: Tanger-Ville station, the city port, and hotels, riads and apartments in Tangier. Tell us the exact pickup point when you book; we confirm it and the price before the ride.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, address or pickup point, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert hôtel ou riad Tanger – aéroport | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel, riad, la gare ou le port de Tanger vers l'aéroport Ibn Battouta (TNG) : lieu de prise en charge, horaire, bagages, comment le prix est fixé.",
+      h1: "Transfert de votre hôtel ou riad à Tanger vers l'aéroport",
+      answer:
+        "Un transfert privé de votre hôtel, riad ou appartement à Tanger vers l'aéroport Ibn Battouta (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Notre chauffeur vous prend en charge à l'entrée de l'hôtel, au point accessible le plus proche pour un riad de la médina ou de la kasbah, ou à la gare de Tanger-Ville ou au port, et vous conduit à l'aérogare, à Boukhalef, au sud-ouest de la ville. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Quitter un riad de la médina ou de la kasbah",
+          paragraphs: [
+            "Les voitures n'accèdent pas à la plupart des portes de riads dans la médina et la kasbah. Demandez à votre riad où les voitures prennent habituellement les clients et si quelqu'un peut porter vos bagages jusqu'à la voiture, puis indiquez ce point et le téléphone du riad dans la réservation. Prévoyez quelques minutes de plus pour la marche.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous vous proposons une heure de départ selon votre adresse et le moment de la journée ; la route de Boukhalef peut être chargée en fin d'après-midi. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+        {
+          heading: "Bagages et groupes",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon hôtel à Tanger vers l'aéroport ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure de prise en charge à la réservation, selon votre vol et la circulation à ce moment-là, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Pouvez-vous me prendre à la gare ou au port ?",
+          topic: "coverage",
+          a: "Oui : à la gare de Tanger-Ville, au port de la ville et dans les hôtels, riads et appartements de Tanger. Indiquez le lieu exact à la réservation ; nous vous le confirmons avec le prix avant le trajet.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse ou lieu de prise en charge, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

@@ -46,6 +46,8 @@ const INDEXED_ROUTES = new Set([
   "/en/agadir-airport-to-taghazout/", "/fr/transfert-aeroport-agadir-taghazout/",
   "/en/marrakech-airport-transfer/", "/fr/transfert-aeroport-marrakech/",
   "/en/casablanca-airport-transfer/", "/fr/transfert-aeroport-casablanca/",
+  "/en/rabat-airport-transfer/", "/fr/transfert-aeroport-rabat/",
+  "/en/tangier-airport-transfer/", "/fr/transfert-aeroport-tanger/",
   "/en/taghazout-to-agadir-airport/", "/fr/transfert-taghazout-aeroport-agadir/",
 ]);
 // Each route page links to its reverse direction in the "Reverse trip" switch.
