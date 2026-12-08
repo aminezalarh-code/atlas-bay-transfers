@@ -8,6 +8,7 @@ import { getPage } from "@/lib/pages";
 import { ROUTES, getRoute } from "@/data/routes";
 import { COMPANY, SERVED_AIRPORTS, VEHICLE_TYPES, whatsappHref } from "@/data/company";
 import { routeContent } from "@/content/template";
+import { ROUTE_CONTENT } from "@/content/routes";
 import { UI } from "@/content/ui";
 import { HOME, STATIC_PAGES } from "@/content/pages";
 
@@ -42,6 +43,10 @@ describe("direct booking with Atlas Bay", () => {
     expect(isPageIndexable(getPage("route:cmn-casablanca")!, prod)).toBe(true);
     expect(isPageIndexable(getPage("route:casablanca-cmn")!, prod)).toBe(false);
     expect(resolveBooking(getRoute("casablanca-cmn")!, prod).state).toBe("direct");
+    // Marrakech riad/hotel → airport: hand-written, bookable, out of search by design.
+    expect(Object.keys(ROUTE_CONTENT)).toContain("marrakech-rak");
+    expect(isPageIndexable(getPage("route:marrakech-rak")!, prod)).toBe(false);
+    expect(isLinkable(getRoute("marrakech-rak")!, prod)).toBe(true);
   });
 
   it("builds a WhatsApp link to the company number with the trip prefilled", () => {

@@ -1143,6 +1143,139 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "marrakech-rak": {
+    en: {
+      title: "Marrakech Riad & Hotel to Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Marrakech riad or hotel to Menara Airport (RAK): pickup point outside the medina, luggage to the car, pickup time. Book on WhatsApp.",
+      h1: "Marrakech riad or hotel to airport transfer",
+      answer:
+        "A private transfer from your Marrakech riad or hotel to Menara Airport (RAK) is a car booked in advance for your group only. The airport is close to the city (the official figure is about 3.5 km from the centre), so the drive itself is short. If you stay in a medina riad, the car waits at the nearest point it can reach and you walk the last stretch with your luggage; hotels in Gueliz, Hivernage or the Palmeraie are collected at the entrance. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Leaving a riad in the medina",
+          paragraphs: [
+            "Most lanes (derbs) in the medina are too narrow for cars or are pedestrian only, so the driver cannot come to the riad door. Ask your riad where cars usually collect guests, often a gate, a square or a main street nearby, and put that point in your booking with the riad's name and phone number.",
+            "Riad staff or a porter with a cart usually carry suitcases to the car. Arrange it with your riad the day before, and allow a few extra minutes for the walk.",
+          ],
+          list: [
+            "Tell us the riad's name and the car pickup point it recommends.",
+            "Keep your phone on: the driver calls or messages you on arrival.",
+            "Keep some small change in dirhams for a porter's tip.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "The drive to the airport is short, but the walk out of the medina, traffic around the old town and queues at the airport all take time. Enter your flight time when you book and we suggest a pickup time. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first.",
+          ],
+        },
+        {
+          heading: "Hotels in Gueliz, Hivernage and the Palmeraie",
+          paragraphs: [
+            "Outside the medina, the driver collects you at the hotel entrance. For resorts further out, in the Palmeraie or along the Ourika road, the drive is longer: ask us for the journey time when you book.",
+          ],
+        },
+        {
+          heading: "Luggage and groups",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases when you book: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my riad to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "Can the driver come to my riad door?",
+          a: "Usually not: most medina lanes are closed to cars. The driver waits at the nearest point a car can reach; ask your riad which one, and arrange for someone to help with your luggage.",
+        },
+        {
+          q: "What time should I leave my riad for my flight?",
+          topic: "meeting",
+          a: "It depends on your flight and on the walk from the riad to the car. We agree the pickup time with you when you book and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel name and address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert riad ou hôtel Marrakech – aéroport Menara | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Menara (RAK) : lieu de prise en charge hors médina, bagages, heure de départ. Réservation WhatsApp.",
+      h1: "Transfert de votre riad ou hôtel à Marrakech vers l'aéroport",
+      answer:
+        "Un transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Menara (RAK), c'est une voiture réservée à l'avance pour votre seul groupe. L'aéroport est proche de la ville (environ 3,5 km du centre selon le chiffre officiel) : le trajet en voiture est court. Si vous logez dans un riad de la médina, la voiture vous attend au point accessible le plus proche et vous faites les derniers mètres à pied avec vos bagages ; dans les hôtels de Guéliz, de l'Hivernage ou de la Palmeraie, le chauffeur vous prend à l'entrée. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Quitter un riad de la médina",
+          paragraphs: [
+            "La plupart des ruelles (derbs) de la médina sont trop étroites pour les voitures ou réservées aux piétons : le chauffeur ne peut pas venir jusqu'à la porte du riad. Demandez à votre riad où les voitures prennent habituellement les clients (souvent une porte, une place ou une rue principale proche) et indiquez ce point dans la réservation, avec le nom et le téléphone du riad.",
+            "En général, le personnel du riad ou un porteur avec une charrette porte les valises jusqu'à la voiture. Organisez-le avec votre riad la veille, et prévoyez quelques minutes de plus pour la marche.",
+          ],
+          list: [
+            "Indiquez-nous le nom du riad et le point de prise en charge qu'il recommande.",
+            "Gardez votre téléphone allumé : le chauffeur vous appelle ou vous écrit à son arrivée.",
+            "Prévoyez un peu de monnaie en dirhams pour le pourboire du porteur.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Le trajet en voiture est court, mais la marche jusqu'à la voiture, la circulation autour de la médina et les files d'attente à l'aéroport prennent du temps. Indiquez l'heure de votre vol à la réservation : nous vous proposons une heure de départ. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+        {
+          heading: "Hôtels à Guéliz, à l'Hivernage et dans la Palmeraie",
+          paragraphs: [
+            "Hors de la médina, le chauffeur vous prend à l'entrée de l'hôtel. Pour les complexes plus éloignés, dans la Palmeraie ou sur la route de l'Ourika, le trajet est plus long : demandez-nous la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Bagages et groupes",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises à la réservation : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon riad à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Le chauffeur peut-il venir jusqu'à la porte de mon riad ?",
+          a: "En général non : la plupart des ruelles de la médina sont fermées aux voitures. Le chauffeur attend au point accessible le plus proche ; demandez à votre riad lequel, et prévoyez quelqu'un pour vous aider avec les bagages.",
+        },
+        {
+          q: "À quelle heure quitter mon riad pour mon vol ?",
+          topic: "meeting",
+          a: "Cela dépend de votre vol et de la marche entre le riad et la voiture. Nous convenons avec vous de l'heure de prise en charge à la réservation et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, nom et adresse du riad ou de l'hôtel, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-casablanca": {
     en: {
       title: "Casablanca Airport Transfer & Taxi to the City | Atlas Bay",

@@ -13,7 +13,7 @@ export const NOT_SEARCH_TARGETS: Readonly<Record<string, string>> = {
   // Folded into the hub for search; the page stays bookable and linked once approved.
   "agadir-aga": "No search demand of its own: folded into the Agadir hub for search (keyword research 2026-12-06).",
   "casablanca-cmn": "No search demand of its own (keyword research 2026-12-06: 0 EN, 0 FR); folded into the Casablanca hub. Copy is hand-written; bookable and linked.",
-  "marrakech-rak": "Hub return page: waiting for verified departure content (riad pickup points, timing) of its own.",
+  "marrakech-rak": "No search demand of its own (keyword research 2026-12-06: 0 EN, 0 FR; riads' own pages dominate). Copy is hand-written; bookable and linked.",
 };
 
 export function isSearchTarget(routeId: string): boolean {
