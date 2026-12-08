@@ -142,3 +142,34 @@ describe("QA fixture build guard", () => {
     expect(LAUNCH_APPROVALS).toHaveLength(0);
   });
 });
+
+describe("Agadir hub pair (aga-agadir / agadir-aga)", () => {
+  const hub = getRoute("aga-agadir")!;
+  const back = getRoute("agadir-aga")!;
+  const hubPage = getPage("route:aga-agadir")!;
+  const backPage = getPage("route:agadir-aga")!;
+  const verified = { ...partner, status: "verified" as const };
+
+  it("unapproved: hidden from Google and from production navigation", () => {
+    setup(verified, [offer("aga-agadir", "verified"), offer("agadir-aga", "verified")], [], () => {
+      expect(isPageIndexable(hubPage, prod)).toBe(false);
+      expect(isLinkable(hub, prod)).toBe(false);
+      expect(isLinkable(back, prod)).toBe(false);
+      stubProduction();
+      expect(sitemap().some((e) => /agadir-airport-transfer\/|transfert-aeroport-agadir\/|hotel-agadir|agadir-hotel/.test(e.url))).toBe(false);
+    });
+  });
+
+  it("approved: the hub is indexable and in the sitemap; the return page is linked and bookable but stays out of search", () => {
+    setup(verified, [offer("aga-agadir", "verified"), offer("agadir-aga", "verified")], [approval("aga-agadir"), approval("agadir-aga")], () => {
+      expect(isPageIndexable(hubPage, prod)).toBe(true);
+      expect(isLinkable(back, prod)).toBe(true);
+      expect(resolveBooking(back, prod).state).toBe("live");
+      expect(isPageIndexable(backPage, prod)).toBe(false); // no search demand of its own (search-targets.ts)
+      stubProduction();
+      const urls = sitemap().map((e) => e.url);
+      expect(urls.filter((u) => /\/en\/agadir-airport-transfer\/$|\/fr\/transfert-aeroport-agadir\/$/.test(u))).toHaveLength(2);
+      expect(urls.some((u) => /agadir-hotel-to-airport|transfert-hotel-agadir/.test(u))).toBe(false);
+    });
+  });
+});

@@ -52,9 +52,11 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           ],
         },
         {
-          heading: "Airport taxi or pre-booked transfer?",
+          heading: "Airport taxi, bus, Uber or pre-booked transfer?",
           paragraphs: [
             "You can also take a taxi from the rank outside arrivals. Agree the fare before you set off, and expect to pay in Moroccan dirhams. A pre-booked transfer costs more planning but gives you a price agreed in advance, a pickup arranged before you land and one vehicle for your whole group and luggage.",
+            "Travel guides describe an airport bus into central Agadir, which is cheap but slow with luggage and does not reach every hotel. Agadir's city bus network has been changing operator, so check current times on arrival.",
+            "Uber launched in Agadir on 1 July 2026 (UberX and UberXL, as reported in the Moroccan press). We have not verified that it picks up at the airport: check the app before you rely on it.",
           ],
           list: [
             "Late-night arrivals, families and groups usually find a pre-booked car simpler.",
@@ -95,15 +97,29 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           a: "Yes, as long as you give the full address. For gated residences, add the host's phone number so the driver can reach the right entrance.",
         },
         {
+          q: "Which areas and hotels does this page cover?",
+          topic: "coverage",
+          a: "This page is for trips from the airport to hotels, apartments and holiday rentals in Agadir: the city centre and seafront, Founty, the Marina, Talborjt and the hotels along the bay, such as Riu Tikida Dunas or Iberostar Founty Beach. Whether your exact address is served, and at what price, is confirmed by the partner: enter the full address when you book and check the price shown before you pay. Taghazout and Tamraght, north of the city, have their own page.",
+        },
+        {
+          q: "Is there Uber at Agadir airport?",
+          a: "Uber launched in Agadir on 1 July 2026, as reported in the Moroccan press. We have not verified whether it picks up at Al Massira Airport; check the app on arrival before relying on it. Taxis wait outside arrivals.",
+        },
+        {
+          q: "Can I book the return to the airport at the same time?",
+          topic: "return",
+          a: "The return trip has its own page (use the Reverse trip switch). Whether both legs can go in one booking depends on the operator; we show it here once confirmed.",
+        },
+        {
           q: "Do I pay Atlas Bay Transfers?",
           a: "No. You book and pay on the partner's site, under the partner's terms. Atlas Bay may receive a commission from the partner; it does not change your price.",
         },
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir : taxi privé vers votre hôtel",
+      title: "Taxi aéroport Agadir – centre-ville et hôtels : prix | Atlas Bay",
       description:
-        "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel : point de rencontre, prix par véhicule, bagages, retards de vol et trajet retour.",
+        "Taxi privé de l'aéroport Agadir Al Massira (AGA) au centre-ville et à votre hôtel : prix par véhicule, point de rencontre, bagages, retards, bus ou Uber, retour.",
       h1: "Transfert aéroport d'Agadir vers votre hôtel",
       answer:
         "Un transfert privé depuis l'aéroport Agadir Al Massira (AGA), c'est une voiture réservée à l'avance pour votre seul groupe. Un chauffeur vous prend en charge à l'aéroport et vous conduit directement à votre hôtel ou à votre location ; l'opérateur confirme le point de rencontre exact avec la réservation. L'aéroport se trouve à environ 25 km de la ville : comptez une demi-heure de route environ, selon la circulation et votre quartier. Le prix est en général fixé par véhicule, et non par personne ; le partenaire affiche le total avant le paiement.",
@@ -123,9 +139,11 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
           ],
         },
         {
-          heading: "Taxi de l'aéroport ou transfert réservé ?",
+          heading: "Taxi, bus, Uber ou transfert réservé ?",
           paragraphs: [
             "Vous pouvez aussi prendre un taxi à la station devant les arrivées. Mettez-vous d'accord sur le prix avant de partir et prévoyez des dirhams. Le transfert réservé demande un peu d'anticipation, mais le prix est convenu à l'avance, la prise en charge est organisée avant l'atterrissage et un seul véhicule prend tout le groupe et les bagages.",
+            "Les guides de voyage décrivent un bus de l'aéroport vers le centre d'Agadir : économique, mais lent avec des bagages, et il ne dessert pas tous les hôtels. Le réseau de bus d'Agadir a changé d'exploitant : vérifiez les horaires en vigueur à l'arrivée.",
+            "Uber est arrivé à Agadir le 1er juillet 2026 (UberX et UberXL, selon la presse marocaine). Nous n'avons pas vérifié qu'il prend des clients à l'aéroport : vérifiez dans l'application avant de compter dessus.",
           ],
           list: [
             "Arrivée tardive, famille ou groupe : la voiture réservée est souvent plus simple.",
@@ -147,7 +165,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
       faq: [
         {
-          q: "Combien coûte un transfert de l'aéroport d'Agadir à mon hôtel ?",
+          q: "Quel est le prix d'un taxi de l'aéroport d'Agadir au centre-ville ou à mon hôtel ?",
           topic: "cost",
           a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Dès qu'il le sera, cette réponse donnera le prix de départ par véhicule et ce qu'il comprend.",
         },
@@ -164,6 +182,149 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Le chauffeur peut-il me déposer dans un appartement ou une location ?",
           a: "Oui, si vous indiquez l'adresse complète. Pour une résidence fermée, ajoutez le téléphone de votre hôte pour que le chauffeur trouve la bonne entrée.",
+        },
+        {
+          q: "Quels quartiers et hôtels sont desservis ?",
+          topic: "coverage",
+          a: "Cette page concerne les trajets de l'aéroport vers les hôtels, appartements et locations d'Agadir : centre-ville et front de mer, Founty, la Marina, Talborjt et les hôtels de la baie, comme le Riu Tikida Dunas ou l'Iberostar Founty Beach. La prise en charge à votre adresse et son prix sont confirmés par le partenaire : indiquez l'adresse complète à la réservation et vérifiez le prix avant de payer. Taghazout et Tamraght, au nord de la ville, ont leur propre page.",
+        },
+        {
+          q: "Y a-t-il Uber à l'aéroport d'Agadir ?",
+          a: "Uber est arrivé à Agadir le 1er juillet 2026 (selon la presse marocaine). Nous n'avons pas vérifié qu'il prend des clients à l'aéroport Al Massira : vérifiez dans l'application à l'arrivée avant de compter dessus. Des taxis attendent devant les arrivées.",
+        },
+        {
+          q: "Puis-je réserver le retour vers l'aéroport en même temps ?",
+          topic: "return",
+          a: "Le trajet retour a sa propre page (bouton « Trajet inverse »). La possibilité de réserver les deux trajets ensemble dépend de l'opérateur ; nous l'indiquerons ici une fois confirmée.",
+        },
+        {
+          q: "Est-ce que je paie Atlas Bay Transfers ?",
+          a: "Non. Vous réservez et payez sur le site du partenaire, selon ses conditions. Atlas Bay peut recevoir une commission du partenaire ; cela ne change pas votre prix.",
+        },
+      ],
+    },
+  },
+
+  "agadir-aga": {
+    en: {
+      title: "Agadir Hotel to Airport Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from your Agadir hotel, apartment or holiday rental to Agadir Al Massira Airport (AGA): pickup time, pickup point, luggage and price per vehicle.",
+      h1: "Agadir hotel to airport transfer",
+      answer:
+        "A private transfer from your Agadir hotel or apartment to Agadir Al Massira Airport (AGA) is a car booked in advance for your group only. The driver collects you at your hotel entrance or the address you give and drives you to the terminal. The airport is about 25 km from the city according to the airport operator ONDA, so plan around half an hour on the road, more at rush hour or in summer. Prices are usually per vehicle, and the partner shows the total before you pay.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book. The operator confirms the pickup time; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first.",
+            "Traffic on the way out of Agadir decides most of the journey time. Leave extra margin at rush hour, in summer and on public holidays.",
+          ],
+        },
+        {
+          heading: "Pickup at hotels, apartments and residences",
+          paragraphs: [
+            "At a hotel, the driver usually waits at the entrance or reception; the operator confirms the exact point with your booking. Large resorts along the bay can have several entrances, so give the hotel's name and the entrance you will use.",
+            "For an apartment or a holiday rental, enter the full address and a phone number. Some residences in Founty and around the Marina are gated: the driver may wait at the main gate.",
+          ],
+        },
+        {
+          heading: "Luggage, child seats and groups",
+          paragraphs: [
+            "When the price is per vehicle, a family of four often pays the same as a couple in the same car. Check the passenger and suitcase capacity of each vehicle, and choose a larger one for golf bags, pushchairs or surfboards. Ask for child seats in the partner's booking flow; availability depends on the operator.",
+          ],
+        },
+        {
+          heading: "Taxi, bus, Uber or pre-booked car?",
+          paragraphs: [
+            "Your hotel reception can call a taxi; agree the fare before you set off. Travel guides describe an airport bus from central Agadir, which is cheap but slow with luggage. Uber launched in Agadir on 1 July 2026 (as reported in the Moroccan press); we have not verified that it drives to the airport, so check the app before you rely on it.",
+            "A pre-booked car is the simplest option for an early flight, a group or bulky luggage: the time and price are fixed before the day.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my Agadir hotel to the airport?",
+          topic: "cost",
+          a: "No partner fare is confirmed for this route yet, so we do not show a price. Once a fare or a live-quote partner is confirmed, this answer gives the starting price per vehicle or a direct link to the current price.",
+        },
+        {
+          q: "What time will the driver collect me?",
+          topic: "meeting",
+          a: "You choose or confirm the pickup time when you book, based on your flight; the operator confirms the time and the exact pickup point. We add the operator's pickup rules here once confirmed.",
+        },
+        {
+          q: "Can the driver collect me from an apartment or a hotel outside the centre?",
+          topic: "coverage",
+          a: "This page is for pickups at hotels, apartments and holiday rentals in Agadir: the city centre and seafront, Founty, the Marina, Talborjt and the hotels along the bay. Whether your exact address is served, and at what price, is confirmed by the partner: enter the full address when you book and check the price shown before you pay. Taghazout and Tamraght have their own page.",
+        },
+        {
+          q: "Can I book the trip from the airport at the same time?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch). Whether both legs can go in one booking depends on the operator; we show it here once confirmed.",
+        },
+        {
+          q: "Do I pay Atlas Bay Transfers?",
+          a: "No. You book and pay on the partner's site, under the partner's terms. Atlas Bay may receive a commission from the partner; it does not change your price.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert hôtel Agadir – aéroport : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel, appartement ou location à Agadir vers l'aéroport Agadir Al Massira (AGA) : heure de départ, lieu de prise en charge, bagages, prix.",
+      h1: "Transfert de votre hôtel d'Agadir à l'aéroport",
+      answer:
+        "Un transfert privé de votre hôtel ou appartement d'Agadir vers l'aéroport Agadir Al Massira (AGA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend en charge à l'entrée de l'hôtel ou à l'adresse indiquée et vous conduit à l'aérogare. Selon l'ONDA, gestionnaire de l'aéroport, celui-ci se trouve à environ 25 km de la ville : comptez une demi-heure de route environ, davantage aux heures de pointe ou en été. Le prix est en général par véhicule ; le partenaire affiche le total avant le paiement.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation. L'opérateur confirme l'heure de prise en charge ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie.",
+            "La circulation à la sortie d'Agadir fait l'essentiel de la durée. Gardez de la marge aux heures de pointe, en été et les jours fériés.",
+          ],
+        },
+        {
+          heading: "Prise en charge à l'hôtel, en appartement ou en résidence",
+          paragraphs: [
+            "À l'hôtel, le chauffeur attend en général à l'entrée ou à la réception ; l'opérateur confirme le lieu exact avec la réservation. Les grands complexes de la baie ont parfois plusieurs entrées : indiquez le nom de l'hôtel et l'entrée que vous utiliserez.",
+            "Pour un appartement ou une location, indiquez l'adresse complète et un numéro de téléphone. Certaines résidences de Founty et des environs de la Marina sont fermées : le chauffeur peut attendre au portail principal.",
+          ],
+        },
+        {
+          heading: "Bagages, sièges enfant et groupes",
+          paragraphs: [
+            "Lorsque le prix est par véhicule, une famille de quatre paie souvent le même tarif qu'un couple dans la même voiture. Vérifiez le nombre de passagers et de valises de chaque véhicule, et choisissez-en un plus grand pour un sac de golf, une poussette ou des planches de surf. Les sièges enfant se demandent dans la réservation du partenaire, selon les disponibilités de l'opérateur.",
+          ],
+        },
+        {
+          heading: "Taxi, bus, Uber ou voiture réservée ?",
+          paragraphs: [
+            "La réception de votre hôtel peut appeler un taxi ; fixez le prix avant de partir. Les guides de voyage décrivent un bus du centre d'Agadir vers l'aéroport : économique, mais lent avec des bagages. Uber est arrivé à Agadir le 1er juillet 2026 (selon la presse marocaine) ; nous n'avons pas vérifié qu'il aille jusqu'à l'aéroport. Vérifiez dans l'application avant de compter dessus.",
+            "Pour un vol tôt le matin, un groupe ou des bagages encombrants, la voiture réservée reste la solution la plus simple : l'heure et le prix sont fixés à l'avance.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon hôtel d'Agadir à l'aéroport ?",
+          topic: "cost",
+          a: "Aucun tarif partenaire n'est encore confirmé pour ce trajet : nous n'affichons donc pas de prix. Dès qu'un tarif ou un partenaire à devis en direct sera confirmé, cette réponse donnera le prix de départ par véhicule ou un lien direct vers le tarif du jour.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Vous choisissez ou confirmez l'heure de prise en charge à la réservation, selon votre vol ; l'opérateur confirme l'heure et le lieu exact. Nous ajouterons ses règles ici une fois confirmées.",
+        },
+        {
+          q: "Le chauffeur peut-il me prendre en charge dans un appartement ou un hôtel hors du centre ?",
+          topic: "coverage",
+          a: "Cette page concerne les prises en charge dans les hôtels, appartements et locations d'Agadir : centre-ville et front de mer, Founty, la Marina, Talborjt et les hôtels de la baie. La prise en charge à votre adresse et son prix sont confirmés par le partenaire : indiquez l'adresse complète à la réservation et vérifiez le prix avant de payer. Taghazout et Tamraght ont leur propre page.",
+        },
+        {
+          q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »). La possibilité de réserver les deux trajets ensemble dépend de l'opérateur ; nous l'indiquerons ici une fois confirmée.",
         },
         {
           q: "Est-ce que je paie Atlas Bay Transfers ?",
@@ -205,7 +366,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Taxi, bus or Uber?",
           paragraphs: [
-            "There is no direct public bus from the airport to Taghazout. Travel guides describe taking the airport bus into Agadir and changing to a local bus or a grand taxi there: at least one change, which is awkward with board bags. Agadir's bus network is changing operator in 2026, so check times locally.",
+            "There is no direct public bus from the airport to Taghazout. Travel guides describe taking the airport bus into Agadir and changing to a local bus or a grand taxi there: at least one change, which is awkward with board bags. Agadir's city bus network has been changing operator, so check current times locally.",
             "Uber launched in Agadir on 1 July 2026 (UberX and UberXL, as reported in the Moroccan press). We have not verified that it picks up at the airport or drives to Taghazout, or takes surfboards: check the app before you rely on it.",
             "Taxis wait outside arrivals; agree the price before you set off. A pre-booked car is the simplest choice late at night, for a group, or with boards.",
           ],
@@ -235,7 +396,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Which hotels and surf camps are covered: Taghazout, Taghazout Bay, Tamraght?",
           topic: "coverage",
-          a: "This page is for trips to Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, which sit on the same coast road north of Agadir. Whether your exact hotel or surf camp is served at the advertised fare is confirmed by the partner: enter the full address when you book and check the price shown before you pay.",
+          a: "This page is for trips to Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, which sit on the same coast road north of Agadir. Whether your exact hotel or surf camp is served, and at what price, is confirmed by the partner: enter the full address when you book and check the price shown before you pay.",
         },
         {
           q: "Which airport is closest to Taghazout?",
@@ -278,7 +439,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           heading: "Taxi, navette, bus ou Uber ?",
           paragraphs: [
-            "Il n'y a pas de bus direct de l'aéroport à Taghazout. Les guides de voyage décrivent le bus de l'aéroport jusqu'à Agadir, puis un bus local ou un grand taxi : au moins une correspondance, peu pratique avec des housses de surf. Le réseau de bus d'Agadir change d'exploitant en 2026 : vérifiez les horaires sur place.",
+            "Il n'y a pas de bus direct de l'aéroport à Taghazout. Les guides de voyage décrivent le bus de l'aéroport jusqu'à Agadir, puis un bus local ou un grand taxi : au moins une correspondance, peu pratique avec des housses de surf. Le réseau de bus d'Agadir a changé d'exploitant : vérifiez les horaires en vigueur sur place.",
             "Uber est arrivé à Agadir le 1er juillet 2026 (UberX et UberXL, selon la presse marocaine). Nous n'avons pas vérifié qu'il prend des clients à l'aéroport, qu'il va jusqu'à Taghazout ou qu'il accepte les planches : vérifiez dans l'application avant de compter dessus.",
             "Des taxis attendent devant les arrivées ; fixez le prix avant de partir. Une voiture réservée reste la solution la plus simple tard le soir, en groupe ou avec des planches.",
           ],
@@ -308,7 +469,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Quels hôtels et surf camps sont desservis : Taghazout, Taghazout Bay, Tamraght ?",
           topic: "coverage",
-          a: "Cette page concerne les trajets vers le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière au nord d'Agadir. La prise en charge de votre hôtel ou surf camp au tarif affiché est confirmée par le partenaire : indiquez l'adresse complète à la réservation et vérifiez le prix avant de payer.",
+          a: "Cette page concerne les trajets vers le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière au nord d'Agadir. La prise en charge de votre hôtel ou surf camp et son prix sont confirmés par le partenaire : indiquez l'adresse complète à la réservation et vérifiez le prix avant de payer.",
         },
         {
           q: "Quel aéroport pour Taghazout ?",
@@ -508,7 +669,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Can the driver collect me from Tamraght or a Taghazout Bay hotel too?",
           topic: "coverage",
-          a: "This page is for pickups in Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, on the same coast road. Whether your exact address is served at the advertised fare is confirmed by the partner: enter your hotel, surf camp or the nearest point on the main road when you book, and check the price shown before you pay.",
+          a: "This page is for pickups in Taghazout village, the Taghazout Bay resort (hotels such as Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach) and Tamraght, on the same coast road. Whether your exact address is served, and at what price, is confirmed by the partner: enter your hotel, surf camp or the nearest point on the main road when you book, and check the price shown before you pay.",
         },
         {
           q: "Can I book the trip from the airport at the same time?",
@@ -574,7 +735,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Le chauffeur peut-il me prendre à Tamraght ou dans un hôtel de Taghazout Bay ?",
           topic: "coverage",
-          a: "Cette page concerne les prises en charge dans le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière. La prise en charge à votre adresse au tarif affiché est confirmée par le partenaire : indiquez votre hôtel, surf camp ou le point le plus proche sur la route principale à la réservation, et vérifiez le prix avant de payer.",
+          a: "Cette page concerne les prises en charge dans le village de Taghazout, la station de Taghazout Bay (hôtels Fairmont, Hilton, Hyatt Place, Hyatt Regency, Radisson Blu, RIU Palace Tikida, White Beach…) et Tamraght, sur la même route côtière. La prise en charge à votre adresse et son prix sont confirmés par le partenaire : indiquez votre hôtel, surf camp ou le point le plus proche sur la route principale à la réservation, et vérifiez le prix avant de payer.",
         },
         {
           q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",

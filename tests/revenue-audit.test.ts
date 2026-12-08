@@ -200,3 +200,19 @@ describe("QA follow-up (FIXTURE data)", () => {
     expect(r.pages).toHaveLength(0);
   });
 });
+
+describe("Agadir hub pages (FIXTURE data)", () => {
+  it("maps the hub's Search Console URLs and joins a return-page booking by sub-ID", () => {
+    const r = reconcile({
+      clicks: [click("fffffffff6", "agadir-aga", "fr", "2027-01-09")],
+      report: [row("A1", "ab_fr_agadir_aga_sticky_fffffffff6", "completed", 3, "approved", "2027-02")],
+      search: [
+        { page: "https://www.example.com/en/agadir-airport-transfer/", date: "2027-01-09", impressions: 300, clicks: 12 },
+        { page: "https://www.example.com/fr/transfert-aeroport-agadir/", date: "2027-01-09", impressions: 200, clicks: 9 },
+      ],
+    });
+    expect(r.pages.find((p) => p.routeId === "aga-agadir" && p.lang === "en")).toMatchObject({ impressions: 300, googleClicks: 12 });
+    expect(r.pages.find((p) => p.routeId === "aga-agadir" && p.lang === "fr")).toMatchObject({ impressions: 200, googleClicks: 9 });
+    expect(r.pages.find((p) => p.routeId === "agadir-aga" && p.lang === "fr")).toMatchObject({ partnerClicks: 1, completedRides: 1 });
+  });
+});

@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /**
  * HTML smoke test against a running server (no dependencies).
- *   node scripts/smoke.mjs http://localhost:3000 [--expect=staging|demo|production] [--approved=aga-taghazout,taghazout-aga]
+ *   node scripts/smoke.mjs http://localhost:3000 [--expect=staging|demo|production] [--approved=aga-taghazout,taghazout-aga,aga-agadir,agadir-aga]
  * --approved: route IDs expected to be LAUNCHED in this production build (e.g. the QA_FIXTURE_LAUNCH build):
  * indexable, in the sitemap with hreflang, linked from navigation, booking button present, /go/ → partner link.
+ * Exception: NOT_SEARCH_TARGET pages (src/data/search-targets.ts) stay noindex and out of the sitemap even when
+ * approved; they are still bookable and linked.
  * Checks every page: 200, one H1, title, description, self canonical, reciprocal hreflang,
  * robots meta matching the mode, language switch link, sitemap/robots rules and the /go handoff.
  */
@@ -42,6 +44,9 @@ const REVERSE = {
   "/en/agadir-airport-to-taghazout/": "/en/taghazout-to-agadir-airport/",
   "/fr/transfert-taghazout-aeroport-agadir/": "/fr/transfert-aeroport-agadir-taghazout/",
   "/en/agadir-airport-transfer/": "/en/agadir-hotel-to-airport-transfer/",
+  "/fr/transfert-aeroport-agadir/": "/fr/transfert-hotel-agadir-aeroport/",
+  "/en/agadir-hotel-to-airport-transfer/": "/en/agadir-airport-transfer/",
+  "/fr/transfert-hotel-agadir-aeroport/": "/fr/transfert-aeroport-agadir/",
   "/fr/transfert-aeroport-tanger/": "/fr/transfert-hotel-tanger-aeroport/",
   "/en/casablanca-airport-to-agadir/": "/en/agadir-to-casablanca-airport/",
 };
@@ -49,10 +54,15 @@ const DRAFTS = new Set(["/en/privacy/", "/fr/confidentialite/", "/en/legal-notic
 const ROUTE_PATHS = {
   "aga-taghazout": ["/en/agadir-airport-to-taghazout/", "/fr/transfert-aeroport-agadir-taghazout/"],
   "taghazout-aga": ["/en/taghazout-to-agadir-airport/", "/fr/transfert-taghazout-aeroport-agadir/"],
+  "aga-agadir": ["/en/agadir-airport-transfer/", "/fr/transfert-aeroport-agadir/"],
+  "agadir-aga": ["/en/agadir-hotel-to-airport-transfer/", "/fr/transfert-hotel-agadir-aeroport/"],
 };
+// Bookable and linked once approved, but never indexable (no search demand of its own: src/data/search-targets.ts).
+const NOT_SEARCH_TARGET = new Set(["/en/agadir-hotel-to-airport-transfer/", "/fr/transfert-hotel-agadir-aeroport/"]);
 const approvedIds = ((process.argv.find((a) => a.startsWith("--approved=")) ?? "--approved=").split("=")[1] || "").split(",").filter(Boolean);
 for (const id of approvedIds) if (!ROUTE_PATHS[id]) throw new Error(`--approved: unknown route ${id}`);
 const APPROVED = new Set(approvedIds.flatMap((id) => ROUTE_PATHS[id]));
+const INDEXED = new Set([...APPROVED].filter((p) => !NOT_SEARCH_TARGET.has(p)));
 const SITE = (process.env.SITE_URL ?? "").replace(/\/$/, "");
 
 let failures = 0;
@@ -89,7 +99,7 @@ for (const pair of PAGES) {
     if (!/hreflang="x-default"/i.test(html)) fail(`${path} missing x-default`);
     if (!html.includes(`href="${other}"`)) fail(`${path} language switch does not point to ${other}`);
     const robots = attr(html, /<meta name="robots" content="([^"]+)"/) ?? "index, follow";
-    const shouldIndex = mode === "production" && !DRAFTS.has(path) && (!ROUTE_PAGES.has(path) || APPROVED.has(path));
+    const shouldIndex = mode === "production" && !DRAFTS.has(path) && (!ROUTE_PAGES.has(path) || INDEXED.has(path));
     // In production without verified partners, route pages are noindex (honest unavailable state).
     if (shouldIndex && robots.includes("noindex")) fail(`${path} should be indexable, robots="${robots}"`);
     if (!shouldIndex && !robots.includes("noindex")) fail(`${path} should be noindex, robots="${robots}"`);
@@ -141,9 +151,9 @@ if (mode === "production") {
     const p = new URL(url).pathname;
     listed.add(p);
     if (SITE && !url.startsWith(SITE + "/")) fail(`sitemap URL ${url} does not use SITE_URL`);
-    if ((ROUTE_PAGES.has(p) && !APPROVED.has(p)) || DRAFTS.has(p)) fail(`sitemap lists non-indexable ${p}`);
+    if ((ROUTE_PAGES.has(p) && !INDEXED.has(p)) || DRAFTS.has(p)) fail(`sitemap lists non-indexable ${p}`);
   }
-  for (const p of APPROVED) {
+  for (const p of INDEXED) {
     if (!listed.has(p)) fail(`sitemap is missing approved ${p}`);
     if (!new RegExp(`hreflang="(en|fr)" href="${SITE}${p}"`).test(sitemap)) fail(`sitemap has no hreflang alternate for ${p}`);
   }
@@ -156,7 +166,8 @@ if (mode === "production") {
       const linkedFrom = sources.filter((s) => s !== p && htmls[s].includes(`href="${p}"`));
       if (linkedFrom.length === 0) fail(`no production page links to approved ${p}`);
     }
-    if (!htmls["/en/"].includes(`href="/en/agadir-airport-to-taghazout/"`)) fail("home page does not link to the approved outbound page");
+    for (const p of ["/en/agadir-airport-to-taghazout/", "/en/agadir-airport-transfer/"])
+      if (APPROVED.has(p) && !htmls["/en/"].includes(`href="${p}"`)) fail(`home page does not link to the approved outbound page ${p}`);
   }
 } else {
   if (!/Disallow: \/$/m.test(robotsTxt)) fail("staging robots.txt should disallow everything");
@@ -193,11 +204,25 @@ if (mode === "demo") {
   const demo = await fetch(base + "/demo-partner/");
   if (demo.status !== 404) fail(`/demo-partner/ should 404 outside demo mode, got ${demo.status}`);
 }
+// FIXTURE partner: every approved route's /go/ opens its per-language fixture link with only our sub-ID.
+if (mode === "production") {
+  for (const [route, lang, placement] of [["aga-taghazout", "en", "faq"], ["taghazout-aga", "fr", "hero"], ["aga-agadir", "fr", "hero"], ["agadir-aga", "en", "sticky"]]) {
+    if (!approvedIds.includes(route)) continue;
+    const r = await fetch(base + `/go/${route}/?lang=${lang}&placement=${placement}`, { redirect: "manual" });
+    if (r.status !== 302) fail(`/go/${route} status ${r.status}`);
+    if (r.headers.get("x-robots-tag")?.includes("noindex") !== true) fail(`/go/${route} missing X-Robots-Tag`);
+    const v = new URL(r.headers.get("location") ?? "", base);
+    if (v.origin + v.pathname !== `https://partner.example/${lang}/${route}`) fail(`/go approved ${route} ${lang} should open its fixture link, got ${v}`);
+    const re = new RegExp(`^ab_${lang}_${route.replace(/-/g, "_")}_${placement}_[a-z0-9]{10}$`);
+    if (!re.test(v.searchParams.get("sub_id") ?? "")) fail(`bad approved sub_id in ${v}`);
+    if ([...v.searchParams.keys()].join() !== "sub_id") fail(`/go added unexpected parameters: ${v}`);
+  }
+}
 const draftGo = await fetch(base + "/go/fez-ifrane/?lang=en&placement=hero", { redirect: "manual" });
 if (!(draftGo.headers.get("location") ?? "").endsWith("/en/fes-airport-to-ifrane/")) fail("/go for a draft-only route should return to its page");
 // Production: every /go/ redirect must use the configured public origin, never localhost.
 if (mode === "production" && process.env.SITE_URL) {
-  const goPaths = ["/go/aga-taghazout/?lang=en&placement=hero", "/go/taghazout-aga/?lang=fr&placement=hero", "/go/no-such-route/?lang=en", "/go/rak-marrakech/?lang=en"]
+  const goPaths = ["/go/aga-taghazout/?lang=en&placement=hero", "/go/taghazout-aga/?lang=fr&placement=hero", "/go/no-such-route/?lang=en", "/go/rak-marrakech/?lang=en", "/go/aga-agadir/?lang=fr&placement=hero", "/go/agadir-aga/?lang=en&placement=sticky"]
     .filter((g) => !approvedIds.some((id) => g.startsWith(`/go/${id}/`)));
   for (const path of goPaths) {
     const r = await fetch(base + path, { redirect: "manual" });

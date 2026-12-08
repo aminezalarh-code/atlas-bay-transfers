@@ -8,7 +8,10 @@
  * verified. Reason text is for the team only; it is never rendered.
  */
 export const NOT_SEARCH_TARGETS: Readonly<Record<string, string>> = {
-  "agadir-aga": "Hub return page: waiting for verified departure content (pickup areas, timing) of its own.",
+  // Hand-written EN/FR copy exists (src/content/routes.ts), but keyword research found no query of its own
+  // (internal keyword-page-map: 0 EN, 0 FR); Google rewrites "hotel → airport" to the hub's wording.
+  // Folded into the hub for search; the page stays bookable and linked once approved.
+  "agadir-aga": "No search demand of its own: folded into the Agadir hub for search (keyword research 2026-12-06).",
   "marrakech-rak": "Hub return page: waiting for verified departure content (riad pickup points, timing) of its own.",
 };
 
