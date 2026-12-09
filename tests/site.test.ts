@@ -16,6 +16,10 @@ import { STATIC_PAGES, HOME } from "@/content/pages";
 import { airportFlightsContent } from "@/content/airport-flights";
 import { getFlightAirport, FLIGHT_AIRPORTS } from "@/data/morocco-airports";
 import { LOCALES } from "@/types";
+import { destinationContent, DESTINATIONS_HUB } from "@/content/destinations";
+import { MOROCCO_DESTINATIONS, getMoroccoDestination } from "@/data/destinations";
+import { DESTINATION_PHOTOS } from "@/data/destination-photos";
+import { existsSync } from "node:fs";
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true", DEMO_FIXTURES: "false" });
 const demo = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true", DEMO_FIXTURES: "true" });
@@ -162,7 +166,11 @@ describe("SEO metadata", () => {
               ? TOWN_CONTENT[p.townId!][l]
               : p.kind === "airport-flights"
                 ? airportFlightsContent(getFlightAirport(p.flightCode!)!, l)
-                : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
+                : p.kind === "destination"
+                  ? destinationContent(getMoroccoDestination(p.destinationId)!, l)
+                  : p.kind === "destinations"
+                    ? DESTINATIONS_HUB[l]
+                    : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
       const titles = texts.map((t) => fitTitle(t.title));
       expect(new Set(titles).size).toBe(titles.length);
@@ -231,5 +239,27 @@ describe("airport flights pages", () => {
         expect(/€|\bMAD\b|\bEUR\b|dirham|\buber\b/i.test(JSON.stringify(c))).toBe(false);
       }
     }
+  });
+});
+
+describe("places to visit pages", () => {
+  it("has 20 destinations with a credited photo, valid links and no unconfirmed claims", () => {
+    expect(MOROCCO_DESTINATIONS.length).toBe(20);
+    for (const d of MOROCCO_DESTINATIONS) {
+      expect(DESTINATION_PHOTOS[d.id], d.id).toBeDefined();
+      expect(existsSync(`public/media/destinations/${d.id}.jpg`), d.id).toBe(true);
+      expect(existsSync(`public/media/destinations/${d.id}-card.jpg`), d.id).toBe(true);
+      expect(d.places.length).toBeGreaterThanOrEqual(4);
+      for (const id of d.townIds) expect(getPage(`town:${id}`), id).toBeDefined();
+      for (const id of d.routeDestIds) expect(ROUTES.some((r) => r.destinationId === id), id).toBe(true);
+      for (const l of LOCALES) {
+        const c = destinationContent(d, l);
+        expect(c.description.length, c.description).toBeGreaterThanOrEqual(110);
+        expect(c.description.length, c.description).toBeLessThanOrEqual(175);
+        // No prices, currencies, partner wording, distances or driving times.
+        expect(/€|MAD|EUR|dirham|uber|commission|partner|partenaire|d+s?(km|h|min)/i.test(JSON.stringify(c) + JSON.stringify(d)), d.id).toBe(false);
+      }
+    }
+    expect(new Set(Object.keys(DESTINATION_PHOTOS))).toEqual(new Set(MOROCCO_DESTINATIONS.map((d) => d.id)));
   });
 });

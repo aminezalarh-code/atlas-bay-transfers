@@ -8,7 +8,7 @@ export type AnalyticsEvent = "route_page_viewed" | "partner_booking_clicked" | "
 export interface EventProps {
   route_id: string;
   lang: string;
-  page_type: "home" | "hub" | "route" | "driver" | "town";
+  page_type: "home" | "hub" | "route" | "driver" | "town" | "destination";
   partner_id?: string;
   placement?: string;
   booking_state?: string;

@@ -49,7 +49,7 @@ export function fitTitle(title: string): string {
 export function buildMetadata(
   page: PageDef,
   locale: Locale,
-  text: { title: string; description: string },
+  text: { title: string; description: string; image?: { path: string; width: number; height: number; alt: string } },
   cfg: SiteConfig = config,
 ): Metadata {
   const indexable = isPageIndexable(page, cfg);
@@ -67,7 +67,11 @@ export function buildMetadata(
       locale: locale === "en" ? "en_GB" : "fr_FR",
       alternateLocale: locale === "en" ? ["fr_FR"] : ["en_GB"],
       type: "website",
-      images: [{ url: absoluteUrl(locale === "en" ? "/media/og-image.jpg" : "/media/og-image-fr.jpg"), width: 1200, height: 630, alt: SHARE_ALT[locale] }],
+      images: [
+        text.image
+          ? { url: absoluteUrl(text.image.path), width: text.image.width, height: text.image.height, alt: text.image.alt }
+          : { url: absoluteUrl(locale === "en" ? "/media/og-image.jpg" : "/media/og-image-fr.jpg"), width: 1200, height: 630, alt: SHARE_ALT[locale] },
+      ],
     },
     twitter: { card: "summary_large_image" },
   };
@@ -91,6 +95,7 @@ export function breadcrumbs(page: PageDef, locale: Locale, currentName: string):
     if (hub && route) crumbs.push({ name: airportLabel(route.airport, locale), path: pagePath(hub, locale) });
   }
   if (page.kind === "airport-flights") crumbs.push({ name: locale === "en" ? "Live flights" : "Vols en direct", path: pagePath(getPage("flights")!, locale) });
+  if (page.kind === "destination") crumbs.push({ name: locale === "en" ? "Places to visit" : "Que visiter", path: pagePath(getPage("destinations")!, locale) });
   if (page.kind === "town") crumbs.push({ name: UI[locale].nav.driver, path: pagePath(getPage("driver")!, locale) });
   crumbs.push({ name: currentName, path: pagePath(page, locale) });
   return crumbs;

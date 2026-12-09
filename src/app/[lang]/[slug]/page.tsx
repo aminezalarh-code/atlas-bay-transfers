@@ -15,6 +15,10 @@ import { TOWN_CONTENT } from "@/content/town-routes";
 import { AirportFlightsView } from "@/components/AirportFlightsView";
 import { airportFlightsContent } from "@/content/airport-flights";
 import { getFlightAirport } from "@/data/morocco-airports";
+import { DestinationView } from "@/components/DestinationView";
+import { DestinationsHubView } from "@/components/DestinationsHubView";
+import { destinationContent, DESTINATIONS_HUB } from "@/content/destinations";
+import { getMoroccoDestination } from "@/data/destinations";
 
 export const dynamicParams = false;
 
@@ -40,6 +44,12 @@ function staticContent(page: PageDef, lang: Locale) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { lang, slug } = await params;
   const page = resolve(lang, slug);
+  if (page.kind === "destination") {
+    const d = getMoroccoDestination(page.destinationId)!;
+    const c = destinationContent(d, lang);
+    return buildMetadata(page, lang, { ...c, image: { path: `/media/destinations/${d.id}.jpg`, width: 1600, height: 900, alt: d.alt[lang] } });
+  }
+  if (page.kind === "destinations") return buildMetadata(page, lang, DESTINATIONS_HUB[lang]);
   const text =
     page.kind === "route"
       ? routeContent(getRoute(page.routeId)!, lang)
@@ -62,6 +72,10 @@ export default async function Page({ params }: Params) {
         <TownRouteView page={page} locale={lang} />
       ) : page.kind === "airport-flights" ? (
         <AirportFlightsView page={page} locale={lang} />
+      ) : page.kind === "destination" ? (
+        <DestinationView page={page} locale={lang} />
+      ) : page.kind === "destinations" ? (
+        <DestinationsHubView page={page} locale={lang} />
       ) : (
         <StaticView page={page} locale={lang} content={staticContent(page, lang)} />
       )}

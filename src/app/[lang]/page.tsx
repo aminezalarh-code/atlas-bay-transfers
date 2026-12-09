@@ -19,7 +19,12 @@ import { TOWN_ROUTES } from "@/data/town-routes";
 import { COMPANY, VEHICLE_TYPES, telHref } from "@/data/company";
 import { BASES_ORDER, BASES_UI, FLEET_UI, HOME_FAQ } from "@/content/home-extra";
 import { Faq } from "@/components/Faq";
+import { DestinationCard } from "@/components/DestinationCard";
+import { getMoroccoDestination } from "@/data/destinations";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+
+/** Destinations shown on the home page (most searched first). */
+const HOME_DESTINATIONS = ["marrakech", "chefchaouen", "merzouga", "fes", "essaouira", "agadir-taghazout"];
 
 type Params = { params: Promise<{ lang: Locale }> };
 
@@ -313,6 +318,36 @@ export default async function HomePage({ params }: Params) {
                   {t.from[lang]} → {t.to[lang]}
                   <ArrowIcon className="h-4 w-4 shrink-0 text-saffron-400" />
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* PLACES TO VISIT: six favourite destinations, each page leading to a transfer booking. */}
+      <section aria-labelledby="visit" className="bg-sand-100">
+        <div className="mx-auto max-w-6xl px-4 py-14">
+          <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
+            <div>
+              <h2 id="visit" className="font-display text-3xl sm:text-4xl">{en ? "Places to visit in Morocco" : "Que visiter au Maroc"}</h2>
+              <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">
+                {en
+                  ? "Ideas for your trip, from the blue town to the Sahara dunes. We drive you there from the airport or your hotel."
+                  : "Des idées pour votre voyage, de la ville bleue aux dunes du Sahara. Nous vous y conduisons depuis l'aéroport ou votre hôtel."}
+              </p>
+            </div>
+            <Link
+              href={pathFor("destinations", lang)}
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-clay-600 px-5 font-extrabold text-white transition hover:bg-clay-700"
+            >
+              {en ? "All 20 destinations" : "Les 20 destinations"}
+              <ArrowIcon className="h-5 w-5" />
+            </Link>
+          </div>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {HOME_DESTINATIONS.map((id) => (
+              <li key={id}>
+                <DestinationCard d={getMoroccoDestination(id)!} locale={lang} />
               </li>
             ))}
           </ul>

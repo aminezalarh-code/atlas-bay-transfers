@@ -8,8 +8,8 @@ import { ChatIcon } from "@/components/Icons";
 import { Logo } from "@/components/Logo";
 
 /**
- * Sticky white header: logo, the five things people look for (airport transfers, between towns,
- * live flights, how booking works, contact), language and a WhatsApp button with the number on it.
+ * Sticky white header: logo, the six things people look for (airport transfers, between towns,
+ * places to visit, live flights, how booking works, contact), language and a WhatsApp button with the number on it.
  * The header WhatsApp link has NO prefilled text on purpose: on route pages the first prefilled
  * link must stay the trip-specific one (checked by scripts/smoke.mjs).
  */
@@ -19,6 +19,7 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
   const links = [
     { href: `${pathFor("home", locale)}#airports`, label: en ? "Airport transfers" : "Transferts aéroport" },
     { href: pathFor("driver", locale), label: en ? "Between towns" : "Entre villes" },
+    { href: pathFor("destinations", locale), label: en ? "Places to visit" : "Que visiter" },
     { href: pathFor("flights", locale), label: en ? "Live flights" : "Vols en direct" },
     { href: pathFor("how", locale), label: en ? "How it works" : "Comment réserver" },
     { href: pathFor("contact", locale), label: ui.nav.contact },
@@ -38,12 +39,12 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
         </Link>
 
         <nav aria-label={ui.nav.menu} className="ml-auto hidden xl:block">
-          <ul className="flex items-center gap-1 text-[0.95rem]">
+          <ul className="flex items-center gap-0.5 text-[0.9rem]">
             {links.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 font-semibold text-ink-soft transition-colors hover:bg-sand-100 hover:text-ocean-800"
+                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 font-semibold text-ink-soft transition-colors hover:bg-sand-100 hover:text-ocean-800"
                 >
                   {l.label}
                 </Link>

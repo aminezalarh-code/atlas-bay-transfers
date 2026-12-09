@@ -3,12 +3,13 @@ import { LOCALES } from "@/types";
 import { ROUTES } from "@/data/routes";
 import { TOWN_ROUTES } from "@/data/town-routes";
 import { FLIGHT_AIRPORTS } from "@/data/morocco-airports";
+import { MOROCCO_DESTINATIONS } from "@/data/destinations";
 
 /**
  * Page registry: every URL of the site, with localized slugs.
  * The language switcher and hreflang both use `pageId` to find the equivalent page.
  */
-export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights" | "airport-flights";
+export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights" | "airport-flights" | "destinations" | "destination";
 
 export interface PageDef {
   id: string;
@@ -20,6 +21,8 @@ export interface PageDef {
   townId?: string;
   /** Airport departures/arrivals page: IATA code in src/data/morocco-airports.ts. */
   flightCode?: string;
+  /** Places-to-visit page: ID in src/data/destinations.ts. */
+  destinationId?: string;
 }
 
 const STATIC_PAGES: PageDef[] = [
@@ -34,6 +37,8 @@ const STATIC_PAGES: PageDef[] = [
   },
   // Live arrivals and departures of every Moroccan airport (Avionio widget), with the transfer booking under it.
   { id: "flights", kind: "flights", slugs: { en: "morocco-airports-arrivals-departures", fr: "aeroports-maroc-arrivees-departs" } },
+  // Places to visit in Morocco (list of the national tourism office), each page leading to a transfer booking.
+  { id: "destinations", kind: "destinations", slugs: { en: "places-to-visit-in-morocco", fr: "que-visiter-au-maroc" } },
   { id: "contact", kind: "contact", slugs: { en: "contact", fr: "contact" } },
   { id: "privacy", kind: "privacy", slugs: { en: "privacy", fr: "confidentialite" } },
   { id: "legal", kind: "legal", slugs: { en: "legal-notice", fr: "mentions-legales" } },
@@ -69,7 +74,12 @@ function flightPages(): PageDef[] {
   }));
 }
 
-export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages(), ...flightPages()];
+/** One "things to do in X" page per destination. */
+function destinationPages(): PageDef[] {
+  return MOROCCO_DESTINATIONS.map((d) => ({ id: `destination:${d.id}`, kind: "destination", slugs: d.slugs, destinationId: d.id }));
+}
+
+export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages(), ...flightPages(), ...destinationPages()];
 
 export function getPage(id: string): PageDef | undefined {
   return PAGES.find((p) => p.id === id);
