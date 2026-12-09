@@ -41,6 +41,8 @@ const PAGES = [
   ["/en/casablanca-airport-to-meknes/", "/fr/transfert-aeroport-casablanca-meknes/"],
   ["/en/chefchaouen-to-marrakech-airport/", "/fr/transfert-chefchaouen-aeroport-marrakech/"],
   ["/en/private-driver-between-towns/", "/fr/chauffeur-prive-entre-villes/"],
+  ["/en/marrakech-to-essaouira-taxi/", "/fr/taxi-marrakech-essaouira/"],
+  ["/en/marrakech-to-ouarzazate-taxi/", "/fr/taxi-marrakech-ouarzazate/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],

@@ -485,7 +485,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-marrakech": {
     en: {
-      title: "Marrakech Airport Transfer to Hotels & Riads | Atlas Bay",
+      title: "Marrakech Airport Transfer & Taxi to Hotels & Riads | Atlas Bay",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your hotel or medina riad: driver meeting point, what happens on pedestrian lanes, luggage and prices.",
       h1: "Marrakech airport transfer to your hotel or riad",
@@ -550,7 +550,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech vers hôtels et riads | Atlas Bay",
+      title: "Taxi aéroport Marrakech – transfert hôtels et riads | Atlas Bay",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à votre hôtel ou riad : point de rencontre, accès aux ruelles piétonnes de la médina, bagages et prix.",
       h1: "Transfert aéroport de Marrakech vers votre hôtel ou riad",
@@ -1636,7 +1636,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Rabat – centre-ville et hôtels | Atlas Bay",
+      title: "Taxi et navette aéroport Rabat – centre-ville | Atlas Bay",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel à Rabat ou Salé : point de rencontre, navette ou taxi, comment le prix est fixé, retour. Réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Rabat-Salé à votre hôtel",
@@ -4717,7 +4717,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-chefchaouen": {
     en: {
-      title: "Tangier Airport to Chefchaouen Transfer | Atlas Bay",
+      title: "Tangier Airport to Chefchaouen Transfer & Taxi | Atlas Bay",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to Chefchaouen: about two to two and a half hours through the Rif, drop-off near the medina and prices.",
       h1: "Tangier airport to Chefchaouen transfer",
@@ -5638,7 +5638,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-fes": {
     en: {
-      title: "Fes Airport Transfer to the Medina & Hotels | Atlas Bay",
+      title: "Fes Airport Transfer & Taxi to the Medina | Atlas Bay",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Fes riad or hotel: meeting point, medina gates, drive time. Own drivers, 24/7. Book on WhatsApp.",
       h1: "Fes airport transfer to your riad or hotel",
@@ -5707,7 +5707,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – médina et hôtels | Atlas Bay",
+      title: "Taxi aéroport Fès – transfert médina et hôtels | Atlas Bay",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre riad ou hôtel à Fès : point de rencontre, portes de la médina, durée. Chauffeurs 24h/24, réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à votre riad ou hôtel",

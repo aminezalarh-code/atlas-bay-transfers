@@ -5,6 +5,8 @@ import { readConfig } from "@/lib/config";
 import { isPageIndexable } from "@/lib/indexability";
 import { PAGES, getPage, pagePath } from "@/lib/pages";
 import { ROUTE_CONTENT } from "@/content/routes";
+import { TOWN_CONTENT } from "@/content/town-routes";
+import { TOWN_ROUTES } from "@/data/town-routes";
 import { isSearchTarget } from "@/data/search-targets";
 import { alternates, buildMetadata } from "@/lib/seo";
 import { ROUTES, getRoute } from "@/data/routes";
@@ -154,7 +156,9 @@ describe("SEO metadata", () => {
           ? HOME[l]
           : p.kind === "route"
             ? routeContent(getRoute(p.routeId)!, l)
-            : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
+            : p.kind === "town"
+              ? TOWN_CONTENT[p.townId!][l]
+              : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
       const titles = texts.map((t) => t.title);
       expect(new Set(titles).size).toBe(titles.length);
@@ -189,5 +193,24 @@ describe("internal data stays internal", () => {
     };
     ["src"].forEach(walk);
     for (const f of files) expect(readFileSync(f, "utf8"), f).not.toMatch(/from ["'][^"']*(internal\/|data\/benchmarks)|readFileSync\([^)]*internal\//);
+  });
+});
+
+describe("town-to-town pages", () => {
+  it("every town pair has hand-written EN/FR copy with a cost FAQ, a unique slug and is indexable in production", () => {
+    for (const t of TOWN_ROUTES) {
+      for (const l of ["en", "fr"] as const) {
+        const c = TOWN_CONTENT[t.id]?.[l];
+        expect(c, `${t.id} ${l}`).toBeDefined();
+        expect(c!.title.length, `${t.id} ${l} title`).toBeLessThanOrEqual(65);
+        expect(c!.faq.some((f) => f.topic === "cost"), `${t.id} ${l} cost FAQ`).toBe(true);
+        expect(c!.faq.some((f) => f.topic === "return"), `${t.id} ${l} return FAQ`).toBe(true);
+      }
+      expect(isPageIndexable(getPage(`town:${t.id}`)!, prod)).toBe(true);
+    }
+    for (const l of ["en", "fr"] as const) {
+      const slugs = PAGES.map((p) => p.slugs[l]).filter(Boolean);
+      expect(new Set(slugs).size, l).toBe(slugs.length);
+    }
   });
 });

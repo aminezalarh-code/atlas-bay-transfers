@@ -10,6 +10,8 @@ import { STATIC_PAGES } from "@/content/pages";
 import { PageShell } from "@/components/PageShell";
 import { RouteView } from "@/components/RouteView";
 import { StaticView } from "@/components/StaticView";
+import { TownRouteView } from "@/components/TownRouteView";
+import { TOWN_CONTENT } from "@/content/town-routes";
 
 export const dynamicParams = false;
 
@@ -35,7 +37,12 @@ function staticContent(page: PageDef, lang: Locale) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { lang, slug } = await params;
   const page = resolve(lang, slug);
-  const text = page.kind === "route" ? routeContent(getRoute(page.routeId)!, lang) : staticContent(page, lang);
+  const text =
+    page.kind === "route"
+      ? routeContent(getRoute(page.routeId)!, lang)
+      : page.kind === "town"
+        ? TOWN_CONTENT[page.townId!][lang]
+        : staticContent(page, lang);
   return buildMetadata(page, lang, text);
 }
 
@@ -46,6 +53,8 @@ export default async function Page({ params }: Params) {
     <PageShell locale={lang} pageId={page.id}>
       {page.kind === "route" ? (
         <RouteView page={page} locale={lang} />
+      ) : page.kind === "town" ? (
+        <TownRouteView page={page} locale={lang} />
       ) : (
         <StaticView page={page} locale={lang} content={staticContent(page, lang)} />
       )}

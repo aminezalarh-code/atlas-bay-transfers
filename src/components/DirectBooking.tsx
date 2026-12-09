@@ -10,7 +10,7 @@ interface Props {
   callLabel: string;
   routeId: string;
   lang: "en" | "fr";
-  pageType: "hub" | "route";
+  pageType: "hub" | "route" | "town";
   placement: string;
   /** Sticky mobile bar: two equal buttons side by side. */
   compact?: boolean;

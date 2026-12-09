@@ -1,12 +1,13 @@
 import type { Locale, Localized, Route } from "@/types";
 import { LOCALES } from "@/types";
 import { ROUTES } from "@/data/routes";
+import { TOWN_ROUTES } from "@/data/town-routes";
 
 /**
  * Page registry: every URL of the site, with localized slugs.
  * The language switcher and hreflang both use `pageId` to find the equivalent page.
  */
-export type PageKind = "home" | "route" | "driver" | "about" | "how" | "contact" | "privacy" | "legal";
+export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal";
 
 export interface PageDef {
   id: string;
@@ -14,6 +15,8 @@ export interface PageDef {
   /** "" for the home page. */
   slugs: Localized;
   routeId?: string;
+  /** Town-to-town page: ID in src/data/town-routes.ts. */
+  townId?: string;
 }
 
 const STATIC_PAGES: PageDef[] = [
@@ -39,7 +42,12 @@ function routePages(): PageDef[] {
   return ROUTES.map((route) => ({ id: `route:${route.id}`, kind: "route", slugs: route.slugs, routeId: route.id }));
 }
 
-export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages()];
+/** One page per town pair (private taxi between two towns, no airport). */
+function townPages(): PageDef[] {
+  return TOWN_ROUTES.map((t) => ({ id: `town:${t.id}`, kind: "town", slugs: t.slugs, townId: t.id }));
+}
+
+export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages()];
 
 export function getPage(id: string): PageDef | undefined {
   return PAGES.find((p) => p.id === id);
