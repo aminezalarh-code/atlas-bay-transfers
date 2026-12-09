@@ -136,6 +136,8 @@ const LOCAL: Destination[] = [
   d("FEZ", "midelt", { en: "Midelt", fr: "Midelt" }, []),
   // Merzouga: desert village at the Erg Chebbi dunes, a full day from Fès (2026-12-09). The car stops in the
   // village or at the camp meeting point; camps take guests into the dunes themselves.
+  // Errachidia: main town of the Ziz valley, on the N13 between Midelt and Erfoud (2026-12-09).
+  d("FEZ", "errachidia", { en: "Errachidia", fr: "Errachidia" }, []),
   // Erfoud: Tafilalet oasis town (dates, fossils), about 50-55 km before Merzouga (2026-12-09).
   d("FEZ", "erfoud", { en: "Erfoud", fr: "Erfoud" }, []),
   // Rissani: Tafilalet town by the Sijilmassa ruins, about 20 km south of Erfoud (2026-12-09).
