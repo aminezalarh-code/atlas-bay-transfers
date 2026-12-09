@@ -38,13 +38,15 @@ const PAGES = [
   ["/en/fes-airport-to-erfoud/", "/fr/transfert-aeroport-fes-erfoud/"],
   ["/en/fes-airport-to-rissani/", "/fr/transfert-aeroport-fes-rissani/"],
   ["/en/fes-airport-to-errachidia/", "/fr/transfert-aeroport-fes-errachidia/"],
+  ["/en/casablanca-airport-to-meknes/", "/fr/transfert-aeroport-casablanca-meknes/"],
+  ["/en/chefchaouen-to-marrakech-airport/", "/fr/transfert-chefchaouen-aeroport-marrakech/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 25).flat());
+const ROUTE_PAGES = new Set(PAGES.slice(1, 27).flat());
 // Airports without an Atlas Bay base (partner or unavailable state). Empty since the Fès base (2026-12-09).
 const UNSERVED = new Set();
 // Draft-only pages (never bookable). Ifrane left this list when Atlas Bay opened its Fès base.
@@ -75,6 +77,9 @@ const INDEXED_ROUTES = new Set([
   "/en/casablanca-airport-to-agadir/", "/fr/transfert-aeroport-casablanca-agadir/",
   "/en/agadir-to-rabat-airport/", "/fr/transfert-agadir-aeroport-rabat/",
   "/en/marrakech-airport-to-imsouane/", "/fr/transfert-aeroport-marrakech-imsouane/",
+  // Added 2026-12-09 from the keyword research.
+  "/en/casablanca-airport-to-meknes/", "/fr/transfert-aeroport-casablanca-meknes/",
+  "/en/chefchaouen-to-marrakech-airport/", "/fr/transfert-chefchaouen-aeroport-marrakech/",
 ]);
 // Each route page links to its reverse direction in the "Reverse trip" switch.
 const REVERSE = {

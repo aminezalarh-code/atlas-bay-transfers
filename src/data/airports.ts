@@ -119,11 +119,22 @@ const LOCAL: Destination[] = [
   d("RAK", "essaouira", { en: "Essaouira", fr: "Essaouira" }, ["medina"]),
   d("RAK", "imsouane", { en: "Imsouane", fr: "Imsouane" }, ["surf"]),
   d("RAK", "taghazout", { en: "Taghazout & Tamraght", fr: "Taghazout et Tamraght" }, ["surf"], { en: "taghazout", fr: "taghazout" }),
+  // Long-distance trips found in the keyword research (2026-12-06), added 2026-12-09.
+  d("RAK", "chefchaouen", { en: "Chefchaouen", fr: "Chefchaouen" }, ["medina"]),
+  d("RAK", "tetouan", { en: "Tetouan", fr: "Tétouan" }, ["medina"]),
 
   d("CMN", "casablanca", { en: "Casablanca", fr: "Casablanca" }, CITY_TRAITS.CMN, undefined, true),
   d("CMN", "imsouane", { en: "Imsouane", fr: "Imsouane" }, ["surf"]),
+  // Added 2026-12-09 from the keyword research (2026-12-06).
+  d("CMN", "essaouira", { en: "Essaouira", fr: "Essaouira" }, ["medina"]),
+  d("CMN", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),
+  d("CMN", "chefchaouen", { en: "Chefchaouen", fr: "Chefchaouen" }, ["medina"]),
+  d("CMN", "taghazout", { en: "Taghazout & Tamraght", fr: "Taghazout et Tamraght" }, ["surf"], { en: "taghazout", fr: "taghazout" }),
+  d("CMN", "tetouan", { en: "Tetouan", fr: "Tétouan" }, ["medina"]),
 
   d("RBA", "rabat", { en: "Rabat", fr: "Rabat" }, CITY_TRAITS.RBA, undefined, true),
+  // Added 2026-12-09 from the keyword research (2026-12-06).
+  d("RBA", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),
 
   d("FEZ", "fes", { en: "Fes", fr: "Fès" }, CITY_TRAITS.FEZ, { en: "fes", fr: "fes" }, true),
   d("FEZ", "meknes", { en: "Meknes", fr: "Meknès" }, ["medina"]),

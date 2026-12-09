@@ -14591,6 +14591,2300 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "rak-chefchaouen": {
+    en: {
+      title: "Marrakech Airport to Chefchaouen Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Marrakech Menara Airport (RAK) to Chefchaouen: roughly 560–600 km, a full day's drive north into the Rif, drop-off near the medina.",
+      h1: "Marrakech airport to Chefchaouen transfer",
+      answer:
+        "A private transfer from Marrakech Menara Airport (RAK) to Chefchaouen is a full day's road trip in a car booked for your group only. The driver meets you in the arrivals area and drives north by motorway via Casablanca and Rabat, then on mountain roads into the Rif, to the nearest point a car can reach for your riad in the blue town. Sources put the distance at roughly 560 to 600 km and the driving at about six and a half to seven and a half hours, before breaks. A flight or the train for part of the way may be faster for some travelers. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The route follows toll motorways north from Marrakech past Casablanca and Rabat, then leaves the motorway for slower, winding roads into the Rif mountains. With breaks and traffic around Casablanca and Rabat, many travelers count eight to ten hours door to door. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If anyone in your group gets car sick on bends, tell us when you book. If you land in the evening, a night in Marrakech and an early start the next day is often easier than arriving in the mountains after dark.",
+          ],
+        },
+        {
+          heading: "Splitting the trip with a night on the way",
+          paragraphs: [
+            "Some travelers split the drive with a night on the way, for example in Rabat on the coast or in Fes, which also makes a good visit before the Rif. Ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train, bus or private transfer?",
+          paragraphs: [
+            "Chefchaouen has no airport and no train station. By rail, you take a taxi to Marrakech station, an ONCF train to Casablanca and the Al Boraq high-speed train to Tangier, then about two to two and a half hours by road to Chefchaouen. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Domestic flights to Fes or to Tetouan's small airport, Sania Ramel, followed by a drive, may also be quicker on some days; check airline schedules. CTM coaches cover the trip too, with a change and a long day or night on the road.",
+            "A private car makes sense when you want to go door to door with luggage, travel as a family or group, land late, or stop on the way.",
+          ],
+          list: [
+            "The train, coach or a flight plus a shorter drive can cost less per person and suit light luggage.",
+            "A private car means no station, no change and no second booking: easier for families, groups, heavy luggage and stops.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the medina",
+          paragraphs: [
+            "The Chefchaouen medina is built on a hillside, with steep lanes and steps that cars cannot use. The driver stops at the nearest gate, square or car park, often around Bab el Ain, the main gate of the old town, and you walk the last stretch; the central square, Outa el Hammam, is reached on foot.",
+            "Ask your riad which entrance is closest and whether someone can meet you to help with luggage, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Chefchaouen to Marrakech airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech airport to Chefchaouen?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech airport to Chefchaouen?",
+          a: "Sources put it at roughly 560 to 600 km and about six and a half to seven and a half hours of driving; with breaks, count eight to ten hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it faster to fly or take the train to Chefchaouen?",
+          a: "Sometimes. The train to Tangier via Casablanca, or a domestic flight to Fes or Tetouan, then a drive, can be quicker depending on the day. Check current times on the ONCF website and airline schedules. The car is the only option with no change.",
+        },
+        {
+          q: "Where do I meet the driver at Marrakech airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Chefchaouen back to Marrakech airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, riad or hotel in Chefchaouen, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Marrakech – Chefchaouen en privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Chefchaouen : environ 560 à 600 km, une journée de route vers le Rif, dépose près de la médina.",
+      h1: "Transfert de l'aéroport de Marrakech à Chefchaouen",
+      answer:
+        "Un transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Chefchaouen, c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous retrouve à l'aéroport et remonte l'autoroute via Casablanca et Rabat, puis prend les routes de montagne du Rif jusqu'au point accessible le plus proche de votre riad dans la ville bleue. Les sources indiquent environ 560 à 600 km et six heures et demie à sept heures et demie de conduite, sans les pauses. L'avion ou le train sur une partie du trajet peuvent être plus rapides pour certains voyageurs. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière sur la route",
+          paragraphs: [
+            "Le trajet suit les autoroutes à péage vers le nord en passant par Casablanca et Rabat, puis quitte l'autoroute pour des routes plus lentes et sinueuses dans les montagnes du Rif. Avec les pauses et la circulation autour de Casablanca et de Rabat, beaucoup de voyageurs comptent huit à dix heures de porte à porte. Nous vous donnons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Si quelqu'un dans votre groupe est sujet au mal des transports, dites-le-nous à la réservation. Si vous atterrissez le soir, une nuit à Marrakech et un départ tôt le lendemain sont souvent plus simples qu'une arrivée en montagne de nuit.",
+          ],
+        },
+        {
+          heading: "Couper le trajet avec une nuit en route",
+          paragraphs: [
+            "Certains voyageurs coupent la route par une nuit en chemin, par exemple à Rabat sur la côte ou à Fès, qui mérite aussi une visite avant le Rif. Demandez-nous : nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Avion, train, car ou transfert privé ?",
+          paragraphs: [
+            "Chefchaouen n'a ni aéroport ni gare. En train, vous prenez un taxi jusqu'à la gare de Marrakech, un train de l'ONCF jusqu'à Casablanca puis le TGV Al Boraq jusqu'à Tanger, et encore deux heures à deux heures et demie de route jusqu'à Chefchaouen. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Un vol intérieur vers Fès ou vers le petit aéroport de Tétouan, Sania Ramel, suivi d'un trajet en voiture, peut aussi être plus rapide certains jours : consultez les horaires des compagnies. Les cars CTM font également le trajet, avec un changement et une longue journée ou nuit de route.",
+            "La voiture privée se justifie pour aller de porte à porte avec des bagages, voyager en famille ou en groupe, atterrir tard ou faire des arrêts en chemin.",
+          ],
+          list: [
+            "Le train, le car ou un vol suivi d'un trajet plus court peuvent coûter moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée, c'est sans gare, sans changement et sans seconde réservation : plus simple pour une famille, un groupe, beaucoup de bagages ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina",
+          paragraphs: [
+            "La médina de Chefchaouen est bâtie à flanc de colline, avec des ruelles en pente et des escaliers inaccessibles aux voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, souvent du côté de Bab el Ain, la porte principale de la vieille ville, et vous finissez à pied ; la place centrale, Outa el Hammam, se rejoint à pied.",
+            "Demandez à votre riad quelle entrée est la plus proche et si quelqu'un peut venir vous aider avec les bagages, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Chefchaouen à l'aéroport de Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Marrakech à Chefchaouen ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Marrakech à Chefchaouen ?",
+          a: "Les sources indiquent environ 560 à 600 km et six heures et demie à sept heures et demie de conduite ; avec les pauses, comptez huit à dix heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Est-il plus rapide de prendre l'avion ou le train ?",
+          a: "Parfois. Le train jusqu'à Tanger via Casablanca, ou un vol intérieur vers Fès ou Tétouan, suivi d'un trajet en voiture, peut être plus rapide selon le jour. Vérifiez les horaires sur le site de l'ONCF et auprès des compagnies aériennes. La voiture est la seule option sans changement.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Marrakech ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de Chefchaouen à l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, riad ou hôtel à Chefchaouen, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "chefchaouen-rak": {
+    en: {
+      title: "Chefchaouen to Marrakech Airport (RAK) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Chefchaouen riad or hotel to Marrakech Menara Airport (RAK): roughly 560–600 km, a full day's drive, pickup time set from your flight.",
+      h1: "Chefchaouen to Marrakech airport transfer",
+      answer:
+        "A private transfer from Chefchaouen to Marrakech Menara Airport (RAK) is a full day's road trip in a car booked for your group only. Hotels outside the medina are collected at the door; for a riad, the driver waits at the nearest point a car can reach, because the lanes are closed to cars. The road leaves the Rif mountains and follows the motorway south via Rabat and Casablanca to the airport, about 3.5 km from the centre of Marrakech. Sources put it at roughly 560 to 600 km and about six and a half to seven and a half hours of driving, before breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Cars cannot drive up the lanes of the Chefchaouen medina. The driver waits at the nearest gate, square or car park, often around Bab el Ain, the main gate of the old town. Ask your riad which point is closest and put it in your booking, with the riad's name and a phone number.",
+            "The walk out is often downhill on steps and cobbles. Ask your riad the day before whether someone can help carry your luggage.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "With breaks and traffic around Rabat and Casablanca, many travelers count eight to ten hours door to door. Add the walk out of the medina and the check-in time your airline asks for: most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book, from your flight time.",
+            "For a morning flight, a very early start is hard on a mountain road. Many travelers prefer to leave the day before and spend the night in Marrakech, or on the way in Rabat or Fes: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "The road south",
+          paragraphs: [
+            "The first part winds down out of the Rif with no motorway, then the route joins toll motorways south past Rabat and Casablanca to Marrakech. We tell you whether tolls are included when we confirm the price. If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Flight, train, bus or private transfer?",
+          paragraphs: [
+            "There is no train station in Chefchaouen or at Marrakech airport. By rail, you first need about two to two and a half hours by road to Tangier, then the Al Boraq high-speed train to Casablanca, an ONCF train to Marrakech and a taxi to the airport. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Some travelers fly instead, from Tetouan's small airport or from Fes; check airline schedules. CTM coaches also run, with a change and a long day or night on the road.",
+            "A private car makes sense when you want to go door to door with luggage, travel as a family or group, or stop on the way.",
+          ],
+          list: [
+            "The train, coach or a flight can cost less per person and suit light luggage.",
+            "A private car means no station, no change and no connection to miss: easier for families, groups and heavy luggage.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Marrakech airport to Chefchaouen has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Chefchaouen to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Chefchaouen to Marrakech airport?",
+          a: "Sources put it at roughly 560 to 600 km and about six and a half to seven and a half hours of driving; with breaks, count eight to ten hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Chefchaouen for my flight from Marrakech?",
+          topic: "meeting",
+          a: "Count the walk out of the medina, the drive, breaks, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp. For a morning flight, consider leaving the day before.",
+        },
+        {
+          q: "Can I stop for a night on the way?",
+          a: "Yes, many travelers split this trip, for example in Rabat or Fes. Ask us and we plan it with you; we confirm whether each stop is possible, and any extra cost, before the ride.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport to Chefchaouen too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel in Chefchaouen, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Chefchaouen – aéroport de Marrakech en privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport de Marrakech-Ménara (RAK) : environ 560 à 600 km, une journée de route, départ selon votre vol.",
+      h1: "Transfert de Chefchaouen à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé de Chefchaouen à l'aéroport de Marrakech-Ménara (RAK), c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Les hôtels hors de la médina sont desservis à la porte ; pour un riad, le chauffeur attend au point accessible le plus proche, car les ruelles sont fermées aux voitures. La route quitte les montagnes du Rif puis suit l'autoroute vers le sud via Rabat et Casablanca jusqu'à l'aéroport, à environ 3,5 km du centre de Marrakech. Les sources indiquent environ 560 à 600 km et six heures et demie à sept heures et demie de conduite, sans les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas monter dans les ruelles de la médina de Chefchaouen. Le chauffeur attend à la porte, à la place ou au parking le plus proche, souvent du côté de Bab el Ain, la porte principale de la vieille ville. Demandez à votre riad quel point est le plus proche et indiquez-le dans la réservation, avec le nom du riad et un numéro de téléphone.",
+            "La sortie se fait souvent en descente, sur des marches et des pavés. Demandez la veille à votre riad si quelqu'un peut vous aider à porter les bagages.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Avec les pauses et la circulation autour de Rabat et de Casablanca, beaucoup de voyageurs comptent huit à dix heures de porte à porte. Ajoutez la sortie de la médina et le délai d'enregistrement de votre compagnie : pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Pour un vol du matin, un départ en pleine nuit sur une route de montagne est éprouvant. Beaucoup préfèrent partir la veille et dormir à Marrakech, ou en chemin à Rabat ou à Fès : demandez-nous, nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "La route vers le sud",
+          paragraphs: [
+            "La première partie descend du Rif par des routes sinueuses, sans autoroute, puis le trajet rejoint les autoroutes à péage vers le sud par Rabat et Casablanca jusqu'à Marrakech. Nous vous précisons si les péages sont inclus en confirmant le prix. Si quelqu'un dans votre groupe est sujet au mal des transports, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Avion, train, car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a de gare ni à Chefchaouen ni à l'aéroport de Marrakech. En train, il faut d'abord deux heures à deux heures et demie de route jusqu'à Tanger, puis le TGV Al Boraq jusqu'à Casablanca, un train de l'ONCF jusqu'à Marrakech et un taxi jusqu'à l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Certains voyageurs prennent plutôt l'avion, depuis le petit aéroport de Tétouan ou depuis Fès : consultez les horaires des compagnies. Les cars CTM font aussi le trajet, avec un changement et une longue journée ou nuit de route.",
+            "La voiture privée se justifie pour aller de porte à porte avec des bagages, voyager en famille ou en groupe, ou faire des arrêts en chemin.",
+          ],
+          list: [
+            "Le train, le car ou l'avion peuvent coûter moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée, c'est sans gare, sans changement et sans correspondance à manquer : plus simple pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Marrakech à Chefchaouen a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Chefchaouen à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Chefchaouen à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 560 à 600 km et six heures et demie à sept heures et demie de conduite ; avec les pauses, comptez huit à dix heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Chefchaouen pour un vol à Marrakech ?",
+          topic: "meeting",
+          a: "Comptez la sortie de la médina, la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp. Pour un vol du matin, pensez à partir la veille.",
+        },
+        {
+          q: "Peut-on faire une nuit en route ?",
+          a: "Oui, beaucoup de voyageurs coupent ce trajet, par exemple à Rabat ou à Fès. Demandez-nous, nous l'organisons avec vous ; nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Marrakech à Chefchaouen ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, riad ou hôtel à Chefchaouen, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rak-tetouan": {
+    en: {
+      title: "Marrakech Airport to Tetouan Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Marrakech Menara Airport (RAK) to Tetouan: roughly 570–630 km by motorway via Rabat and Tangier, a full day's drive, door to door.",
+      h1: "Marrakech airport to Tetouan transfer",
+      answer:
+        "A private transfer from Marrakech Menara Airport (RAK) to Tetouan is a full day's road trip in a car booked for your group only. The driver meets you in the arrivals area and drives north by motorway via Casablanca and Rabat towards Tangier, then east to your hotel in Tetouan, or to the nearest point a car can reach for a medina riad. Sources put the distance at roughly 570 to 630 km and the driving at about six to seven hours, before breaks. A domestic flight or the train may be faster for some travelers. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the motorway",
+          paragraphs: [
+            "The route follows toll motorways north from Marrakech past Casablanca, Rabat and Kenitra towards Tangier, then the road east to Tetouan. With breaks and traffic around Casablanca and Rabat, many travelers count seven to eight hours door to door. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Some travelers split the trip with a night on the way, for example in Rabat or on the coast: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train or private transfer?",
+          paragraphs: [
+            "Tetouan has its own small airport, Sania Ramel. Depending on the season, there may be a direct flight from Marrakech, or a connection through Casablanca; check airline schedules. We have no base at Tetouan airport, so we do not offer pickups there.",
+            "There is no train station in Tetouan or at Marrakech airport. By rail, you take a taxi to Marrakech station, an ONCF train to Casablanca and the Al Boraq high-speed train to Tangier, then about an hour by road to Tetouan. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches also run, with a change and a long day on the road.",
+          ],
+          list: [
+            "A flight, the train or a coach can be quicker or cost less per person, and suit light luggage.",
+            "A private car means no station, no change and no second booking: better for families, groups, heavy luggage, late arrivals and stops.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Tetouan medina",
+          paragraphs: [
+            "The lanes of the medina are too narrow for cars. The driver stops at the nearest gate, square or car park, and you walk the last stretch, sometimes on steps or cobbles. Ask your riad which entrance to use and whether someone can meet you there, and put the riad's name and phone number in your booking.",
+            "Hotels and apartments in the newer parts of Tetouan, and resorts on the coast nearby such as Martil or Cabo Negro, are reached by car up to the entrance. Give the full address when you book.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Tetouan to Marrakech airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech airport to Tetouan?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech airport to Tetouan?",
+          a: "Sources put it at roughly 570 to 630 km and about six to seven hours of driving; with breaks, count seven to eight hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it faster to fly to Tetouan?",
+          a: "Often, if a flight fits your dates: Tetouan's Sania Ramel airport has flights from Casablanca and, in some seasons, from Marrakech. Check airline schedules. We have no base at Tetouan airport and do not offer pickups there.",
+        },
+        {
+          q: "Where do I meet the driver at Marrakech airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Tetouan back to Marrakech airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address in Tetouan, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Marrakech – Tétouan en privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Tétouan : environ 570 à 630 km d'autoroute via Rabat et Tanger, une journée de route, porte à porte.",
+      h1: "Transfert de l'aéroport de Marrakech à Tétouan",
+      answer:
+        "Un transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Tétouan, c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous retrouve à l'aéroport et remonte l'autoroute via Casablanca et Rabat en direction de Tanger, puis part vers l'est jusqu'à votre hôtel à Tétouan, ou jusqu'au point accessible le plus proche pour un riad de la médina. Les sources indiquent environ 570 à 630 km et six à sept heures de conduite, sans les pauses. Un vol intérieur ou le train peuvent être plus rapides pour certains voyageurs. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière d'autoroute",
+          paragraphs: [
+            "Le trajet suit les autoroutes à péage vers le nord par Casablanca, Rabat et Kénitra en direction de Tanger, puis la route vers l'est jusqu'à Tétouan. Avec les pauses et la circulation autour de Casablanca et de Rabat, beaucoup de voyageurs comptent sept à huit heures de porte à porte. Nous vous donnons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Certains voyageurs coupent le trajet par une nuit en chemin, par exemple à Rabat ou sur la côte : demandez-nous, nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Avion, train ou transfert privé ?",
+          paragraphs: [
+            "Tétouan a son propre petit aéroport, Sania Ramel. Selon la saison, il peut y avoir un vol direct depuis Marrakech, ou une correspondance à Casablanca : consultez les horaires des compagnies. Nous n'avons pas de base à l'aéroport de Tétouan et n'y assurons donc pas de prise en charge.",
+            "Il n'y a de gare ni à Tétouan ni à l'aéroport de Marrakech. En train, vous prenez un taxi jusqu'à la gare de Marrakech, un train de l'ONCF jusqu'à Casablanca puis le TGV Al Boraq jusqu'à Tanger, et encore environ une heure de route jusqu'à Tétouan. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Les cars CTM font aussi le trajet, avec un changement et une longue journée de route.",
+          ],
+          list: [
+            "L'avion, le train ou le car peuvent être plus rapides ou moins chers par personne, et conviennent avec peu de bagages.",
+            "La voiture privée, c'est sans gare, sans changement et sans seconde réservation : mieux pour une famille, un groupe, beaucoup de bagages, une arrivée tardive ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina de Tétouan",
+          paragraphs: [
+            "Les ruelles de la médina sont trop étroites pour les voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, et vous finissez à pied, parfois sur des marches ou des pavés. Demandez à votre riad quelle entrée utiliser et si quelqu'un peut vous y attendre, et indiquez son nom et son téléphone dans la réservation.",
+            "Les hôtels et appartements des quartiers récents de Tétouan, et les stations de la côte voisine comme Martil ou Cabo Negro, sont desservis en voiture jusqu'à l'entrée. Donnez l'adresse complète à la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Tétouan à l'aéroport de Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Marrakech à Tétouan ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Marrakech à Tétouan ?",
+          a: "Les sources indiquent environ 570 à 630 km et six à sept heures de conduite ; avec les pauses, comptez sept à huit heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Est-il plus rapide de prendre l'avion jusqu'à Tétouan ?",
+          a: "Souvent, si un vol correspond à vos dates : l'aéroport Sania Ramel de Tétouan est relié à Casablanca et, certaines saisons, à Marrakech. Consultez les horaires des compagnies. Nous n'avons pas de base à l'aéroport de Tétouan et n'y assurons pas de prise en charge.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Marrakech ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de Tétouan à l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse à Tétouan, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tetouan-rak": {
+    en: {
+      title: "Tetouan to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tetouan hotel or riad to Marrakech Menara Airport (RAK): roughly 570–630 km by motorway, a full day's drive, pickup set from your flight.",
+      h1: "Tetouan to Marrakech airport transfer",
+      answer:
+        "A private transfer from Tetouan to Marrakech Menara Airport (RAK) is a full day's road trip in a car booked for your group only. Hotels and apartments are collected at the door; if you stay in the medina, the driver waits at the nearest point a car can reach, because cars cannot enter the lanes. The route heads west towards Tangier, then south by motorway via Rabat and Casablanca to the airport, about 3.5 km from the centre of Marrakech. Sources put it at roughly 570 to 630 km and about six to seven hours of driving, before breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Cars cannot drive into the Tetouan medina. Ask your riad which gate, square or car park is closest and put it in your booking, with the riad's name and a phone number.",
+            "Plan the walk out with your luggage: riad staff can often help if you ask the day before.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "With breaks and traffic around Rabat and Casablanca, many travelers count seven to eight hours door to door. Add the check-in time your airline asks for: most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book, from your flight time.",
+            "For a morning flight, many travelers leave the day before and spend the night in Marrakech, or on the way in Rabat: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Flight, train or private transfer?",
+          paragraphs: [
+            "Tetouan has its own small airport, Sania Ramel, with flights to Casablanca and, in some seasons, to Marrakech; check airline schedules. By rail, you first need about an hour by road to Tangier, then the Al Boraq high-speed train to Casablanca, an ONCF train to Marrakech and a taxi to the airport. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches also run, with a change.",
+          ],
+          list: [
+            "A flight, the train or a coach can be quicker or cost less per person, and suit light luggage.",
+            "A private car means no station, no change and no connection to miss: easier for families, groups, heavy luggage and stops.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Marrakech airport to Tetouan has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tetouan to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tetouan to Marrakech airport?",
+          a: "Sources put it at roughly 570 to 630 km and about six to seven hours of driving; with breaks, count seven to eight hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Tetouan for my flight from Marrakech?",
+          topic: "meeting",
+          a: "Count the drive, breaks, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp. For a morning flight, consider leaving the day before.",
+        },
+        {
+          q: "Can you pick me up at Tetouan airport?",
+          a: "No. We have no base at Tetouan's Sania Ramel airport, so we do not offer pickups there. We collect you at your hotel, apartment or the nearest point a car can reach for a medina riad.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport to Tetouan too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Tetouan, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Tétouan – aéroport de Marrakech en privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tétouan vers l'aéroport de Marrakech-Ménara (RAK) : environ 570 à 630 km d'autoroute, une journée de route.",
+      h1: "Transfert de Tétouan à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé de Tétouan à l'aéroport de Marrakech-Ménara (RAK), c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Les hôtels et appartements sont desservis à la porte ; si vous logez dans la médina, le chauffeur attend au point accessible le plus proche, car les voitures n'entrent pas dans les ruelles. La route part vers l'ouest en direction de Tanger, puis descend l'autoroute via Rabat et Casablanca jusqu'à l'aéroport, à environ 3,5 km du centre de Marrakech. Les sources indiquent environ 570 à 630 km et six à sept heures de conduite, sans les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans la médina de Tétouan. Demandez à votre riad quelle porte, place ou quel parking est le plus proche et indiquez-le dans la réservation, avec le nom du riad et un numéro de téléphone.",
+            "Prévoyez la sortie à pied avec vos bagages : le personnel du riad peut souvent aider si vous le demandez la veille.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Avec les pauses et la circulation autour de Rabat et de Casablanca, beaucoup de voyageurs comptent sept à huit heures de porte à porte. Ajoutez le délai d'enregistrement de votre compagnie : pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Pour un vol du matin, beaucoup partent la veille et dorment à Marrakech, ou en chemin à Rabat : demandez-nous, nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Avion, train ou transfert privé ?",
+          paragraphs: [
+            "Tétouan a son propre petit aéroport, Sania Ramel, avec des vols vers Casablanca et, certaines saisons, vers Marrakech : consultez les horaires des compagnies. En train, il faut d'abord environ une heure de route jusqu'à Tanger, puis le TGV Al Boraq jusqu'à Casablanca, un train de l'ONCF jusqu'à Marrakech et un taxi jusqu'à l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Les cars CTM font aussi le trajet, avec un changement.",
+          ],
+          list: [
+            "L'avion, le train ou le car peuvent être plus rapides ou moins chers par personne, et conviennent avec peu de bagages.",
+            "La voiture privée, c'est sans gare, sans changement et sans correspondance à manquer : plus simple pour une famille, un groupe, beaucoup de bagages ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Marrakech à Tétouan a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tétouan à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tétouan à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 570 à 630 km et six à sept heures de conduite ; avec les pauses, comptez sept à huit heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Tétouan pour un vol à Marrakech ?",
+          topic: "meeting",
+          a: "Comptez la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp. Pour un vol du matin, pensez à partir la veille.",
+        },
+        {
+          q: "Pouvez-vous me prendre à l'aéroport de Tétouan ?",
+          a: "Non. Nous n'avons pas de base à l'aéroport Sania Ramel de Tétouan et n'y assurons pas de prise en charge. Nous venons vous chercher à votre hôtel, à votre appartement ou au point accessible le plus proche pour un riad de la médina.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Marrakech à Tétouan ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge à Tétouan, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-chefchaouen": {
+    en: {
+      title: "Casablanca Airport to Chefchaouen Transfer | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to Chefchaouen: roughly 350–380 km, about five hours north into the Rif, drop-off near the medina.",
+      h1: "Casablanca airport to Chefchaouen transfer",
+      answer:
+        "A private transfer from Casablanca Mohammed V Airport (CMN) to Chefchaouen is a long drive in a car booked for your group only. The driver meets you at the airport, about 30 km south of Casablanca according to the airport operator ONDA, and drives north by motorway past Rabat, then on mountain roads into the Rif, to the nearest point a car can reach for your riad in the blue town. Sources put the distance at roughly 350 to 380 km and the driving at about four and a half to five and a half hours, before breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Motorway, then the Rif",
+          paragraphs: [
+            "The route follows the toll motorway north past Rabat and Kenitra, then leaves it for slower, winding roads into the Rif mountains for the last part. With a break, many travelers count five to six hours door to door. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If you want a stop on the way, ask: we confirm whether a stop is possible, and any extra cost, before the ride. If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Train, flight, bus or private transfer?",
+          paragraphs: [
+            "Chefchaouen has no airport and no train station. By rail, you take the airport train into Casablanca, change for the Al Boraq high-speed train to Tangier, then travel about two to two and a half hours by road to Chefchaouen. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Domestic flights also link Casablanca to Tetouan on some days of the week, about an hour or more by road from Chefchaouen; check the airline's schedule. CTM coaches run from Casablanca city, not from the airport.",
+          ],
+          list: [
+            "The train or coach costs less per person and suits light luggage and daytime arrivals.",
+            "A private car leaves when you land and goes door to door with no change: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the medina",
+          paragraphs: [
+            "The Chefchaouen medina is built on a hillside, with steep lanes and steps that cars cannot use. The driver stops at the nearest gate, square or car park, often around Bab el Ain, the main gate of the old town, and you walk the last stretch, often uphill.",
+            "Ask your riad which entrance is closest and whether someone can meet you to help with luggage, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Chefchaouen to Casablanca airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca airport to Chefchaouen?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Chefchaouen?",
+          a: "Sources put it at roughly 350 to 380 km and about four and a half to five and a half hours of driving; with a break, count five to six hours. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the train from Casablanca airport to Chefchaouen?",
+          a: "Not all the way. There is no station in Chefchaouen: you take the airport train into Casablanca and Al Boraq to Tangier, then a bus, taxi or car for the last two hours or so. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Chefchaouen back to Casablanca airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, riad or hotel in Chefchaouen, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Casablanca – Chefchaouen | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Chefchaouen : environ 350 à 380 km, cinq heures de route vers le Rif, dépose près de la médina.",
+      h1: "Transfert de l'aéroport de Casablanca à Chefchaouen",
+      answer:
+        "Un transfert privé de l'aéroport Mohammed V (CMN) à Chefchaouen, c'est un long trajet dans une voiture réservée pour votre seul groupe. Le chauffeur vous attend à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA, remonte l'autoroute au-delà de Rabat, puis prend les routes de montagne du Rif jusqu'au point accessible le plus proche de votre riad dans la ville bleue. Les sources indiquent environ 350 à 380 km et quatre heures et demie à cinq heures et demie de conduite, sans les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "L'autoroute, puis le Rif",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord par Rabat et Kénitra, puis la quitte pour des routes plus lentes et sinueuses dans les montagnes du Rif. Avec une pause, beaucoup de voyageurs comptent cinq à six heures de porte à porte. Nous vous donnons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Pour une pause en route, demandez : nous vous confirmons avant le trajet si l'arrêt est possible, et son coût éventuel. Si quelqu'un dans votre groupe est sujet au mal des transports, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Train, avion, car ou transfert privé ?",
+          paragraphs: [
+            "Chefchaouen n'a ni aéroport ni gare. En train, vous prenez le train de l'aéroport jusqu'à Casablanca, puis le TGV Al Boraq jusqu'à Tanger, et encore deux heures à deux heures et demie de route jusqu'à Chefchaouen. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Des vols intérieurs relient aussi Casablanca à Tétouan certains jours de la semaine, à une heure de route ou plus de Chefchaouen : consultez les horaires de la compagnie. Les cars CTM partent de Casablanca, pas de l'aéroport.",
+          ],
+          list: [
+            "Le train ou le car coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée part à votre arrivée et va de porte à porte sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina",
+          paragraphs: [
+            "La médina de Chefchaouen est bâtie à flanc de colline, avec des ruelles en pente et des escaliers inaccessibles aux voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, souvent du côté de Bab el Ain, la porte principale de la vieille ville, et vous finissez à pied, souvent en montée.",
+            "Demandez à votre riad quelle entrée est la plus proche et si quelqu'un peut venir vous aider avec les bagages, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Chefchaouen à l'aéroport de Casablanca a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Casablanca à Chefchaouen ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Casablanca à Chefchaouen ?",
+          a: "Les sources indiquent environ 350 à 380 km et quatre heures et demie à cinq heures et demie de conduite ; avec une pause, comptez cinq à six heures. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on aller en train de l'aéroport de Casablanca à Chefchaouen ?",
+          a: "Pas jusqu'au bout. Chefchaouen n'a pas de gare : vous prenez le train de l'aéroport jusqu'à Casablanca et Al Boraq jusqu'à Tanger, puis un car, un taxi ou une voiture pour les deux dernières heures environ. Les horaires ont changé en 2026 : vérifiez-les sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de Chefchaouen à l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, riad ou hôtel à Chefchaouen, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "chefchaouen-cmn": {
+    en: {
+      title: "Chefchaouen to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Chefchaouen riad or hotel to Casablanca Mohammed V Airport (CMN): roughly 350–380 km, about five hours, pickup set from your flight.",
+      h1: "Chefchaouen to Casablanca airport transfer",
+      answer:
+        "A private transfer from Chefchaouen to Casablanca Mohammed V Airport (CMN) is a long drive in a car booked for your group only. Hotels outside the medina are collected at the door; for a riad, the driver waits at the nearest point a car can reach, because the lanes are closed to cars. The road winds down out of the Rif, then follows the motorway south past Rabat to the airport, about 30 km south of Casablanca according to the airport operator ONDA. Sources put it at roughly 350 to 380 km and about four and a half to five and a half hours of driving, before breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Cars cannot drive up the lanes of the Chefchaouen medina. The driver waits at the nearest gate, square or car park, often around Bab el Ain, the main gate of the old town. Ask your riad which point is closest and put it in your booking, with the riad's name and a phone number.",
+            "The walk out is often downhill on steps and cobbles. Ask your riad the day before whether someone can help carry your luggage.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "With a break and traffic around Rabat and Casablanca, many travelers count five to six hours door to door. Add the walk out of the medina and the check-in time your airline asks for: most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book, from your flight time.",
+            "For an early flight, some travelers leave the day before and spend the night near Casablanca or in Rabat: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Bus, train or private transfer?",
+          paragraphs: [
+            "There is no train station in Chefchaouen. By rail, you first need about two to two and a half hours by road to Tangier, then the Al Boraq high-speed train to Casablanca and the airport train from the city to Mohammed V. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches run to Casablanca city, not to the airport.",
+          ],
+          list: [
+            "The coach or train costs less per person and suits light luggage and a relaxed schedule.",
+            "A private car goes door to terminal with no change and no connection to miss: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Casablanca airport to Chefchaouen has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Chefchaouen to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Chefchaouen to Casablanca airport?",
+          a: "Sources put it at roughly 350 to 380 km and about four and a half to five and a half hours of driving; with a break, count five to six hours. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Chefchaouen for my flight from Casablanca?",
+          topic: "meeting",
+          a: "Count the walk out of the medina, the drive, a break, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a bus or train from Chefchaouen to Casablanca airport?",
+          a: "Not directly. CTM coaches go to Casablanca city, and by rail you first travel by road to Tangier, then take Al Boraq and the airport train. Check current times with CTM and on the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Casablanca airport to Chefchaouen too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel in Chefchaouen, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Chefchaouen – aéroport de Casablanca en privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport Mohammed V de Casablanca (CMN) : environ 350 à 380 km, cinq heures, départ calé sur votre vol.",
+      h1: "Transfert de Chefchaouen à l'aéroport de Casablanca",
+      answer:
+        "Un transfert privé de Chefchaouen à l'aéroport Mohammed V de Casablanca (CMN), c'est un long trajet dans une voiture réservée pour votre seul groupe. Les hôtels hors de la médina sont desservis à la porte ; pour un riad, le chauffeur attend au point accessible le plus proche, car les ruelles sont fermées aux voitures. La route descend du Rif, puis suit l'autoroute vers le sud par Rabat jusqu'à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA. Les sources indiquent environ 350 à 380 km et quatre heures et demie à cinq heures et demie de conduite, sans les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas monter dans les ruelles de la médina de Chefchaouen. Le chauffeur attend à la porte, à la place ou au parking le plus proche, souvent du côté de Bab el Ain, la porte principale de la vieille ville. Demandez à votre riad quel point est le plus proche et indiquez-le dans la réservation, avec le nom du riad et un numéro de téléphone.",
+            "La sortie se fait souvent en descente, sur des marches et des pavés. Demandez la veille à votre riad si quelqu'un peut vous aider à porter les bagages.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Avec une pause et la circulation autour de Rabat et de Casablanca, beaucoup de voyageurs comptent cinq à six heures de porte à porte. Ajoutez la sortie de la médina et le délai d'enregistrement de votre compagnie : pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Pour un vol matinal, certains partent la veille et dorment près de Casablanca ou à Rabat : demandez-nous, nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Car, train ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à Chefchaouen. En train, il faut d'abord deux heures à deux heures et demie de route jusqu'à Tanger, puis le TGV Al Boraq jusqu'à Casablanca et le train de l'aéroport jusqu'à Mohammed V. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Les cars CTM vont jusqu'à Casablanca, pas jusqu'à l'aéroport.",
+          ],
+          list: [
+            "Le car ou le train coûte moins cher par personne et convient avec peu de bagages et un horaire souple.",
+            "La voiture privée va de votre porte au terminal sans changement ni correspondance à manquer : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Casablanca à Chefchaouen a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Chefchaouen à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Chefchaouen à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 350 à 380 km et quatre heures et demie à cinq heures et demie de conduite ; avec une pause, comptez cinq à six heures. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Chefchaouen pour un vol à Casablanca ?",
+          topic: "meeting",
+          a: "Comptez la sortie de la médina, la route, une pause, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un car ou un train de Chefchaouen à l'aéroport de Casablanca ?",
+          a: "Pas directement. Les cars CTM vont jusqu'à Casablanca, et en train il faut d'abord rejoindre Tanger par la route, puis prendre Al Boraq et le train de l'aéroport. Vérifiez les horaires auprès de la CTM et sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Casablanca à Chefchaouen ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, riad ou hôtel à Chefchaouen, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-tetouan": {
+    en: {
+      title: "Casablanca Airport to Tetouan Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to Tetouan: roughly 370–385 km by motorway, about four to five hours, door to door with no change.",
+      h1: "Casablanca airport to Tetouan transfer",
+      answer:
+        "A private transfer from Casablanca Mohammed V Airport (CMN) to Tetouan is a car booked in advance for your group only. The driver meets you at the airport, about 30 km south of Casablanca according to the airport operator ONDA, and drives north by motorway past Rabat towards Tangier, then on to your hotel in Tetouan, or to the nearest point a car can reach for a medina riad. Sources put the distance at roughly 370 to 385 km and the drive at about four to five hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road north",
+          paragraphs: [
+            "The route follows the toll motorway north past Rabat and Kenitra, then roads towards Tetouan for the last part. Journey time depends on traffic and on your address; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "If you want a stop on the way, ask; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train, bus or private transfer?",
+          paragraphs: [
+            "Tetouan has its own small airport, Sania Ramel, and domestic flights link it to Casablanca on some days of the week; check the airline's schedule. We have no base at Tetouan airport, so we do not offer pickups there.",
+            "There is no train station in Tetouan. By rail, you take the airport train into Casablanca, change for the Al Boraq high-speed train to Tangier, then travel about an hour by road to Tetouan. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches run from Casablanca city, not from the airport.",
+          ],
+          list: [
+            "A connecting flight, the train or a coach can cost less per person and suit light luggage and daytime arrivals.",
+            "A private car leaves when you land and goes door to door with no change: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Tetouan medina",
+          paragraphs: [
+            "The lanes of the medina are too narrow for cars. The driver stops at the nearest gate, square or car park, and you walk the last stretch, sometimes on steps or cobbles. Ask your riad which entrance to use and whether someone can meet you there, and put the riad's name and phone number in your booking.",
+            "Hotels and apartments in the newer parts of Tetouan, and resorts on the coast nearby such as Martil or Cabo Negro, are reached by car up to the entrance. Give the full address when you book.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Tetouan to Casablanca airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca airport to Tetouan?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Tetouan?",
+          a: "Sources put it at roughly 370 to 385 km and about four to five hours of driving, depending on traffic and your address in Tetouan. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the train from Casablanca airport to Tetouan?",
+          a: "Not all the way. Tetouan has no station: you take the airport train into Casablanca and Al Boraq to Tangier, then a bus, taxi or car for about an hour. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Tetouan back to Casablanca airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address in Tetouan, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Casablanca – Tétouan : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Tétouan : environ 370 à 385 km d'autoroute, quatre à cinq heures, de porte à porte sans changement.",
+      h1: "Transfert de l'aéroport de Casablanca à Tétouan",
+      answer:
+        "Le transfert privé de l'aéroport Mohammed V (CMN) à Tétouan, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA, remonte l'autoroute au-delà de Rabat en direction de Tanger, puis continue jusqu'à votre hôtel à Tétouan, ou jusqu'au point accessible le plus proche pour un riad de la médina. Les sources indiquent environ 370 à 385 km, soit quatre à cinq heures de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route vers le nord",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord par Rabat et Kénitra, puis les routes vers Tétouan pour la dernière partie. La durée dépend de la circulation et de votre adresse ; nous vous la donnons à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Pour une pause en route, demandez : nous vous confirmons avant le trajet si l'arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Avion, train, car ou transfert privé ?",
+          paragraphs: [
+            "Tétouan a son propre petit aéroport, Sania Ramel, et des vols intérieurs le relient à Casablanca certains jours de la semaine : consultez les horaires de la compagnie. Nous n'avons pas de base à l'aéroport de Tétouan et n'y assurons donc pas de prise en charge.",
+            "Il n'y a pas de gare à Tétouan. En train, vous prenez le train de l'aéroport jusqu'à Casablanca, puis le TGV Al Boraq jusqu'à Tanger, et encore environ une heure de route jusqu'à Tétouan. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Les cars CTM partent de Casablanca, pas de l'aéroport.",
+          ],
+          list: [
+            "Un vol en correspondance, le train ou le car peuvent coûter moins cher par personne et conviennent avec peu de bagages et une arrivée de jour.",
+            "La voiture privée part à votre arrivée et va de porte à porte sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina de Tétouan",
+          paragraphs: [
+            "Les ruelles de la médina sont trop étroites pour les voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, et vous finissez à pied, parfois sur des marches ou des pavés. Demandez à votre riad quelle entrée utiliser et si quelqu'un peut vous y attendre, et indiquez son nom et son téléphone dans la réservation.",
+            "Les hôtels et appartements des quartiers récents de Tétouan, et les stations de la côte voisine comme Martil ou Cabo Negro, sont desservis en voiture jusqu'à l'entrée. Donnez l'adresse complète à la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Tétouan à l'aéroport de Casablanca a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Casablanca à Tétouan ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Casablanca à Tétouan ?",
+          a: "Les sources indiquent environ 370 à 385 km, soit quatre à cinq heures de route selon la circulation et votre adresse à Tétouan. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on aller en train de l'aéroport de Casablanca à Tétouan ?",
+          a: "Pas jusqu'au bout. Tétouan n'a pas de gare : vous prenez le train de l'aéroport jusqu'à Casablanca et Al Boraq jusqu'à Tanger, puis un car, un taxi ou une voiture pour environ une heure. Les horaires ont changé en 2026 : vérifiez-les sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de Tétouan à l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse à Tétouan, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tetouan-cmn": {
+    en: {
+      title: "Tetouan to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tetouan hotel or riad to Casablanca Mohammed V Airport (CMN): roughly 370–385 km by motorway, four to five hours, timed to your flight.",
+      h1: "Tetouan to Casablanca airport transfer",
+      answer:
+        "A private transfer from Tetouan to Casablanca Mohammed V Airport (CMN) is a car booked in advance for your group only. Hotels and apartments are collected at the door; if you stay in the medina, the driver waits at the nearest point a car can reach, because cars cannot enter the lanes. The route heads west towards Tangier, then south by motorway past Rabat to the airport, about 30 km south of Casablanca according to the airport operator ONDA. Sources put it at roughly 370 to 385 km and about four to five hours of driving. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Cars cannot drive into the Tetouan medina. Ask your riad which gate, square or car park is closest and put it in your booking, with the riad's name and a phone number.",
+            "Plan the walk out with your luggage: riad staff can often help if you ask the day before.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic around Rabat and Casablanca and the check-in time your airline asks for: most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book, from your flight time.",
+            "The route follows toll motorways for most of the way; we tell you whether tolls are included when we confirm the price. If you want a break on the way, ask; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train or private transfer?",
+          paragraphs: [
+            "Domestic flights link Tetouan's Sania Ramel airport to Casablanca on some days of the week, which can suit a connection; check the airline's schedule. By rail, you first need about an hour by road to Tangier, then the Al Boraq high-speed train to Casablanca and the airport train from the city to Mohammed V. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches run to Casablanca city, not to the airport.",
+          ],
+          list: [
+            "A flight, the train or a coach can cost less per person and suit light luggage and a relaxed schedule.",
+            "A private car goes door to terminal with no change and no connection to miss: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Casablanca airport to Tetouan has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tetouan to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tetouan to Casablanca airport?",
+          a: "Sources put it at roughly 370 to 385 km and about four to five hours of driving, depending on traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Tetouan for my flight from Casablanca?",
+          topic: "meeting",
+          a: "Count the drive, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can you pick me up at Tetouan airport?",
+          a: "No. We have no base at Tetouan's Sania Ramel airport, so we do not offer pickups there. We collect you at your hotel, apartment or the nearest point a car can reach for a medina riad.",
+        },
+        {
+          q: "Can I book the trip from Casablanca airport to Tetouan too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Tetouan, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Tétouan – aéroport de Casablanca en privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tétouan vers l'aéroport Mohammed V de Casablanca (CMN) : environ 370 à 385 km, quatre à cinq heures, départ selon votre vol.",
+      h1: "Transfert de Tétouan à l'aéroport de Casablanca",
+      answer:
+        "Un transfert privé de Tétouan à l'aéroport Mohammed V de Casablanca (CMN), c'est une voiture réservée à l'avance pour votre seul groupe. Les hôtels et appartements sont desservis à la porte ; si vous logez dans la médina, le chauffeur attend au point accessible le plus proche, car les voitures n'entrent pas dans les ruelles. La route part vers l'ouest en direction de Tanger, puis descend l'autoroute par Rabat jusqu'à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA. Les sources indiquent environ 370 à 385 km, soit quatre à cinq heures de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans la médina de Tétouan. Demandez à votre riad quelle porte, place ou quel parking est le plus proche et indiquez-le dans la réservation, avec le nom du riad et un numéro de téléphone.",
+            "Prévoyez la sortie à pied avec vos bagages : le personnel du riad peut souvent aider si vous le demandez la veille.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible autour de Rabat et de Casablanca et le délai d'enregistrement de votre compagnie : pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Le trajet suit des autoroutes à péage sur la plus grande partie ; nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-nous : nous confirmons avant le trajet si l'arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Avion, train ou transfert privé ?",
+          paragraphs: [
+            "Des vols intérieurs relient l'aéroport Sania Ramel de Tétouan à Casablanca certains jours de la semaine, ce qui peut convenir pour une correspondance : consultez les horaires de la compagnie. En train, il faut d'abord environ une heure de route jusqu'à Tanger, puis le TGV Al Boraq jusqu'à Casablanca et le train de l'aéroport jusqu'à Mohammed V. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Les cars CTM vont jusqu'à Casablanca, pas jusqu'à l'aéroport.",
+          ],
+          list: [
+            "L'avion, le train ou le car peuvent coûter moins cher par personne et conviennent avec peu de bagages et un horaire souple.",
+            "La voiture privée va de votre porte au terminal sans changement ni correspondance à manquer : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Casablanca à Tétouan a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tétouan à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tétouan à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 370 à 385 km, soit quatre à cinq heures de route selon la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Tétouan pour un vol à Casablanca ?",
+          topic: "meeting",
+          a: "Comptez la route, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Pouvez-vous me prendre à l'aéroport de Tétouan ?",
+          a: "Non. Nous n'avons pas de base à l'aéroport Sania Ramel de Tétouan et n'y assurons pas de prise en charge. Nous venons vous chercher à votre hôtel, à votre appartement ou au point accessible le plus proche pour un riad de la médina.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Casablanca à Tétouan ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge à Tétouan, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-essaouira": {
+    en: {
+      title: "Casablanca Airport to Essaouira Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to Essaouira: about four to five hours by road, drop-off at the medina gates, breaks and price confirmed.",
+      h1: "Casablanca airport to Essaouira transfer",
+      answer:
+        "Essaouira is a walled port town on the Atlantic coast, a long way south-west of Casablanca. A private transfer collects you at Casablanca Mohammed V Airport (CMN), about 30 km south of Casablanca according to the airport operator ONDA, and drives you to your hotel, or to the medina gate nearest your riad. Sources put the drive at roughly 360 to 395 km and about four to five hours, depending on the route, traffic and breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long drive to the coast",
+          paragraphs: [
+            "The usual route follows the toll motorway south towards Marrakech, then the road west across the plain to the coast; the airport is south of Casablanca, so you do not cross the city. Sources put the trip at roughly 360 to 395 km and four to five hours. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "After a long flight, a break helps. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the medina",
+          paragraphs: [
+            "The walled medina of Essaouira is closed to cars. The driver stops at the nearest gate or car park, such as Bab Marrakech, Bab Sbaa near the port or Bab Doukkala in the north, depending on where your riad is, and you walk the last stretch on cobbled lanes.",
+            "Ask your riad which gate to use and whether someone can meet you, and put the riad's name and phone number in your booking. Hotels along the beach road and outside the ramparts are reached by car up to the entrance.",
+          ],
+        },
+        {
+          heading: "Coach or private transfer?",
+          paragraphs: [
+            "There is no train to Essaouira. CTM coaches run between Casablanca and Essaouira, but they leave from stations in the city, not from the airport, so you first need the airport train or a taxi into Casablanca. The coach costs less per person but takes longer, often most of a day with the trip into town.",
+          ],
+          list: [
+            "The coach suits a solo traveler with light luggage, a daytime arrival and flexible plans.",
+            "A private car goes door to door with no change, which suits families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Fly closer, or split the trip?",
+          paragraphs: [
+            "If you have not booked your flights yet, Marrakech airport is closer to Essaouira, at about three hours by road. If you land late in Casablanca, some travelers prefer a night near the airport or in Marrakech and the coast the next day; ask us and we plan it with you.",
+            "The reverse trip, from Essaouira to Casablanca airport, has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Casablanca airport to Essaouira?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Essaouira?",
+          a: "Sources put it at roughly 360 to 395 km and about four to five hours, depending on the route, traffic and breaks. We give you the expected time when you book.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can the car drive to my riad in the medina?",
+          a: "No, the medina is closed to cars. The driver stops at the gate or car park nearest your riad and you walk the last stretch. Ask your riad which gate to use.",
+        },
+        {
+          q: "Can I book the trip back to Casablanca airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Casablanca – Essaouira : taxi privé",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Essaouira : quatre à cinq heures de route environ, dépose aux portes de la médina, prix confirmé.",
+      h1: "Transfert de l'aéroport de Casablanca à Essaouira",
+      answer:
+        "Essaouira est une ville portuaire fortifiée sur la côte atlantique, loin au sud-ouest de Casablanca. Le transfert privé vous prend en charge à l'aéroport Mohammed V (CMN), situé à environ 30 km au sud de Casablanca selon l'ONDA, et vous conduit à votre hôtel, ou à la porte de la médina la plus proche de votre riad. Les sources indiquent environ 360 à 395 km, soit quatre à cinq heures de route selon l'itinéraire, la circulation et les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une longue route vers la côte",
+          paragraphs: [
+            "L'itinéraire habituel suit l'autoroute à péage vers le sud en direction de Marrakech, puis la route vers l'ouest à travers la plaine jusqu'à la côte ; l'aéroport étant au sud de Casablanca, vous ne traversez pas la ville. Les sources indiquent environ 360 à 395 km et quatre à cinq heures. Nous vous indiquons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Après un long vol, une pause fait du bien. Indiquez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina",
+          paragraphs: [
+            "La médina fortifiée d'Essaouira est fermée aux voitures. Le chauffeur s'arrête à la porte ou au parking le plus proche, par exemple Bab Marrakech, Bab Sbaa côté port ou Bab Doukkala au nord, selon l'emplacement de votre riad, et vous finissez à pied sur les pavés.",
+            "Demandez à votre riad quelle porte utiliser et si quelqu'un peut venir vous chercher, et indiquez son nom et son téléphone dans la réservation. Les hôtels du front de mer et hors des remparts sont accessibles en voiture jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Essaouira. Les cars CTM relient Casablanca à Essaouira, mais ils partent de gares en ville, pas de l'aéroport : il faut d'abord le train de l'aéroport ou un taxi jusqu'à Casablanca. Le car coûte moins cher par personne, mais c'est plus long : souvent l'essentiel d'une journée avec le passage en ville.",
+          ],
+          list: [
+            "Le car convient à un voyageur seul, avec peu de bagages, une arrivée de jour et un programme flexible.",
+            "La voiture privée va de porte à porte, sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Atterrir plus près, ou couper le trajet ?",
+          paragraphs: [
+            "Si vos vols ne sont pas encore réservés, l'aéroport de Marrakech est plus proche d'Essaouira, à environ trois heures de route. Si vous atterrissez tard à Casablanca, certains voyageurs préfèrent passer une nuit près de l'aéroport ou à Marrakech et rejoindre la côte le lendemain : demandez-nous, nous l'organisons avec vous.",
+            "Le trajet inverse, d'Essaouira à l'aéroport de Casablanca, a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi ou un transfert de l'aéroport de Casablanca à Essaouira ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il de l'aéroport de Casablanca à Essaouira ?",
+          a: "Les sources indiquent environ 360 à 395 km, soit quatre à cinq heures de route selon l'itinéraire, la circulation et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après la récupération des bagages. Nous vous confirmons le point de rendez-vous exact et le contact du chauffeur sur WhatsApp avant l'atterrissage.",
+        },
+        {
+          q: "La voiture peut-elle aller jusqu'à mon riad dans la médina ?",
+          a: "Non, la médina est fermée aux voitures. Le chauffeur s'arrête à la porte ou au parking le plus proche de votre riad, et vous finissez à pied. Demandez à votre riad quelle porte utiliser.",
+        },
+        {
+          q: "Puis-je réserver aussi le retour vers l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "essaouira-cmn": {
+    en: {
+      title: "Essaouira to Casablanca Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Essaouira riad or hotel to Casablanca Mohammed V Airport (CMN): about four to five hours by road, pickup time set from your flight.",
+      h1: "Essaouira to Casablanca airport transfer",
+      answer:
+        "A private transfer from Essaouira to Casablanca Mohammed V Airport (CMN) is a car booked for your group only, from your hotel, or the medina gate nearest your riad, to the departures area. The airport lies about 30 km south of Casablanca according to the airport operator ONDA, so you do not need to cross the city. Sources put the drive at roughly 360 to 395 km and about four to five hours, depending on the route, traffic and breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup at a riad or a hotel",
+          paragraphs: [
+            "Cars cannot enter the Essaouira medina, so for a riad the driver waits at the nearest gate or car park, such as Bab Marrakech, Bab Sbaa or Bab Doukkala. Ask your riad which gate to use and whether someone can help carry your luggage there. Hotels outside the ramparts are picked up at the entrance.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "This is a long trip, so leave a wide margin. Send your flight time when you book and we agree a pickup time that covers the drive, possible breaks and check-in at the airport. Sources put the drive at roughly 360 to 395 km and four to five hours; we tell you whether tolls are included when we confirm the price.",
+            "Want a stop on the way, for a meal or a break? Ask; we confirm whether each stop is possible, and any extra cost, before the ride. For an early-morning flight, some travelers prefer to leave the day before and sleep near the airport; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Coach or private transfer?",
+          paragraphs: [
+            "There is no train from Essaouira. CTM coaches run from Essaouira to Casablanca, but they arrive in the city, not at the airport, so you then need the airport train or a taxi. The coach costs less per person but takes longer and adds a change before your flight.",
+          ],
+          list: [
+            "The coach suits a solo traveler with light luggage and a late flight.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "Arriving in Essaouira",
+          paragraphs: [
+            "The trip from Casablanca airport to Essaouira has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Essaouira to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Essaouira to Casablanca airport?",
+          a: "Sources put it at roughly 360 to 395 km and about four to five hours, depending on the route, traffic and breaks. Add a margin for check-in when you choose your pickup time.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time when you book, based on your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a bus from Essaouira to Casablanca airport?",
+          a: "Not to the airport itself, as far as we know. CTM coaches go from Essaouira to Casablanca city; from there you take the airport train or a taxi. Check the company for current times.",
+        },
+        {
+          q: "Can I book the trip from Casablanca airport to Essaouira too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Essaouira – aéroport de Casablanca | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Essaouira vers l'aéroport Mohammed V de Casablanca (CMN) : quatre à cinq heures de route environ, horaire selon votre vol.",
+      h1: "Transfert d'Essaouira à l'aéroport de Casablanca",
+      answer:
+        "Le transfert privé d'Essaouira à l'aéroport Mohammed V de Casablanca (CMN), c'est une voiture réservée pour votre seul groupe, de votre hôtel, ou de la porte de la médina la plus proche de votre riad, jusqu'aux départs. L'aéroport est situé à environ 30 km au sud de Casablanca selon l'ONDA : inutile de traverser la ville. Les sources indiquent environ 360 à 395 km, soit quatre à cinq heures de route selon l'itinéraire, la circulation et les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge au riad ou à l'hôtel",
+          paragraphs: [
+            "Les voitures n'entrent pas dans la médina d'Essaouira : pour un riad, le chauffeur vous attend à la porte ou au parking le plus proche, par exemple Bab Marrakech, Bab Sbaa ou Bab Doukkala. Demandez à votre riad quelle porte utiliser et si quelqu'un peut vous aider à y porter les bagages. Pour un hôtel hors des remparts, la prise en charge se fait à l'entrée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Le trajet est long : gardez une bonne marge. Envoyez l'heure de votre vol à la réservation et nous fixons ensemble une heure de départ qui couvre la route, les pauses éventuelles et l'enregistrement. Les sources indiquent environ 360 à 395 km et quatre à cinq heures ; nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie d'un arrêt en route, pour manger ou faire une pause ? Demandez-nous : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol tôt le matin, certains voyageurs préfèrent partir la veille et dormir près de l'aéroport : demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train au départ d'Essaouira. Les cars CTM relient Essaouira à Casablanca, mais ils arrivent en ville, pas à l'aéroport : il faut ensuite le train de l'aéroport ou un taxi. Le car coûte moins cher par personne, mais il est plus long et ajoute un changement avant le vol.",
+          ],
+          list: [
+            "Le car convient à un voyageur seul, avec peu de bagages et un vol en fin de journée.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "L'aller vers Essaouira",
+          paragraphs: [
+            "Le trajet de l'aéroport de Casablanca à Essaouira a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi d'Essaouira à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il d'Essaouira à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 360 à 395 km, soit quatre à cinq heures de route selon l'itinéraire, la circulation et les pauses. Ajoutez une marge pour l'enregistrement en choisissant l'heure de départ.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le point exact sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un bus d'Essaouira à l'aéroport de Casablanca ?",
+          a: "Pas jusqu'à l'aéroport, à notre connaissance. Les cars CTM vont d'Essaouira au centre de Casablanca ; il faut ensuite le train de l'aéroport ou un taxi. Vérifiez les horaires auprès de la compagnie.",
+        },
+        {
+          q: "Puis-je réserver aussi l'aller depuis l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-meknes": {
+    en: {
+      title: "Casablanca Airport to Meknes Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to your Meknes hotel or riad: about three hours by motorway, no train change, drop-off near the medina.",
+      h1: "Casablanca airport to Meknes transfer",
+      answer:
+        "A private transfer from Casablanca Mohammed V Airport (CMN) to Meknes is a car booked in advance for your group only. The driver meets you at the airport, about 30 km south of Casablanca according to the airport operator ONDA, and drives you by motorway to your hotel, or to the nearest point a car can reach for a riad in the medina. Sources put the drive at roughly 265 to 300 km and about three to three and a half hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Straight from arrivals to Meknes",
+          paragraphs: [
+            "The route runs north past Rabat, then east on the toll motorway towards Meknes and Fes. Journey time depends on traffic around Casablanca and Rabat and on where you stay in Meknes; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Want a break on the way? Ask when you book; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains leave from the station under Casablanca airport, but the journey to Meknes usually means at least one change, then a taxi from the station to your hotel or riad. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car goes door to door with no change: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving in the Meknes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of the Meknes medina. If your riad is inside, the car stops at the nearest point it can reach, often near Place el-Hedim or one of the gates, and you walk the last stretch. Ask your riad which point is closest and whether someone can meet you there, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Going back",
+          paragraphs: [
+            "The trip from Meknes to Casablanca airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca airport to Meknes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Meknes from Casablanca airport?",
+          a: "Sources put it at roughly 265 to 300 km by road, about three to three and a half hours of driving depending on traffic and your address in Meknes.",
+        },
+        {
+          q: "Is there a train from Casablanca airport to Meknes?",
+          a: "Trains leave from the airport station, but the trip to Meknes usually needs at least one change. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Casablanca airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Aéroport Casablanca – Meknès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel ou riad à Meknès : environ trois heures d'autoroute, sans changement de train.",
+      h1: "Transfert de l'aéroport de Casablanca à Meknès",
+      answer:
+        "Le transfert privé de l'aéroport Mohammed V (CMN) à Meknès, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA, et vous conduit par l'autoroute jusqu'à votre hôtel, ou jusqu'au point le plus proche accessible en voiture si vous logez dans un riad de la médina. Les sources indiquent environ 265 à 300 km, soit trois heures à trois heures et demie de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Directement des arrivées à Meknès",
+          paragraphs: [
+            "La route remonte vers Rabat puis file vers l'est par l'autoroute à péage, en direction de Meknès et de Fès. La durée dépend de la circulation autour de Casablanca et de Rabat et de votre adresse à Meknès ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie d'une pause en route ? Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Les trains ONCF partent de la gare située sous l'aéroport, mais le trajet vers Meknès demande en général au moins un changement, puis un taxi de la gare jusqu'à votre hôtel ou riad. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée va de porte à porte, sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina de Meknès",
+          paragraphs: [
+            "Les voitures n'entrent pas dans les ruelles de la médina de Meknès. Si votre riad est à l'intérieur, la voiture s'arrête au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes, et vous faites les derniers mètres à pied. Demandez à votre riad le point le plus proche et si quelqu'un peut vous y accueillir, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le retour",
+          paragraphs: [
+            "Le trajet de Meknès à l'aéroport de Casablanca a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Casablanca à Meknès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle est la distance entre l'aéroport de Casablanca et Meknès ?",
+          a: "Les sources indiquent environ 265 à 300 km par la route, soit trois heures à trois heures et demie selon la circulation et votre adresse à Meknès.",
+        },
+        {
+          q: "Y a-t-il un train de l'aéroport de Casablanca à Meknès ?",
+          a: "Des trains partent de la gare de l'aéroport, mais le trajet vers Meknès demande en général au moins un changement. Vérifiez les horaires du jour sur le site de l'ONCF : ils ont changé en 2026.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après la récupération des bagages. Nous vous confirmons le point de rendez-vous exact et le contact du chauffeur sur WhatsApp avant l'atterrissage.",
+        },
+        {
+          q: "Puis-je réserver aussi le retour vers l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "meknes-cmn": {
+    en: {
+      title: "Meknes to Casablanca Airport Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Meknes hotel or riad to Casablanca Mohammed V Airport (CMN): about three hours by motorway, pickup time set from your flight time.",
+      h1: "Meknes to Casablanca airport transfer",
+      answer:
+        "A private transfer from Meknes to Casablanca Mohammed V Airport (CMN) is a car booked for your group only, from your hotel, or the nearest point a car can reach near your riad, to the departures area. The airport lies about 30 km south of Casablanca according to the airport operator ONDA. Sources put the drive at roughly 265 to 300 km and about three to three and a half hours, longer in heavy traffic. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Meknes",
+          paragraphs: [
+            "Hotels in the new town are picked up at the entrance. For a riad in the medina, cars cannot drive into the lanes, so the driver waits at the nearest point the car can reach, often near Place el-Hedim or one of the gates. Ask your riad which point is closest and whether someone can help with your luggage.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "The motorway runs west towards Rabat, then south to Casablanca and the airport, and traffic around both cities can add time. Send your flight time when you book and we agree a pickup time with a safe margin for check-in. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains run from Meknes towards Casablanca, and Casablanca airport has its own station, but the trip usually means at least one change with your luggage. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website and leave a margin before your flight.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and a flight later in the day.",
+            "A private car goes from your door to the terminal with no change: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "Arriving from Casablanca airport",
+          paragraphs: [
+            "The trip from Casablanca airport to Meknes has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Meknes to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Meknes to Casablanca airport?",
+          a: "Sources put it at roughly 265 to 300 km and about three to three and a half hours by motorway, longer in heavy traffic around Rabat and Casablanca.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time when you book, based on your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I take the train from Meknes to Casablanca airport?",
+          a: "Yes, the airport has an ONCF station, but the trip usually needs at least one change. Check current times on the ONCF website and leave a margin before your flight.",
+        },
+        {
+          q: "Can I book the trip from Casablanca airport to Meknes too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Meknès – aéroport de Casablanca | Atlas Bay Transfers",
+      description:
+        "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Mohammed V de Casablanca (CMN) : environ trois heures d'autoroute, horaire fixé selon votre vol.",
+      h1: "Transfert de Meknès à l'aéroport de Casablanca",
+      answer:
+        "Le transfert privé de Meknès à l'aéroport Mohammed V de Casablanca (CMN), c'est une voiture réservée pour votre seul groupe, de votre hôtel, ou du point accessible le plus proche de votre riad, jusqu'aux départs. L'aéroport est situé à environ 30 km au sud de Casablanca selon l'ONDA. Les sources indiquent environ 265 à 300 km, soit trois heures à trois heures et demie de route, davantage en cas de bouchons. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Meknès",
+          paragraphs: [
+            "Pour un hôtel de la ville nouvelle, la prise en charge se fait à l'entrée. Pour un riad dans la médina, les voitures n'entrent pas dans les ruelles : le chauffeur vous attend au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes. Demandez à votre riad le point le plus proche et si quelqu'un peut vous aider avec les bagages.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "L'autoroute file vers l'ouest jusqu'à Rabat, puis descend vers Casablanca et l'aéroport ; la circulation autour des deux villes peut allonger le trajet. Envoyez l'heure de votre vol à la réservation et nous fixons ensemble une heure de départ avec une marge suffisante pour l'enregistrement. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Des trains ONCF relient Meknès à Casablanca, et l'aéroport a sa propre gare, mais le trajet demande en général au moins un changement avec les bagages. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF et gardez de la marge avant le vol.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un vol en fin de journée.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "L'aller depuis l'aéroport de Casablanca",
+          paragraphs: [
+            "Le trajet de l'aéroport de Casablanca à Meknès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Meknès à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il de Meknès à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 265 à 300 km, soit trois heures à trois heures et demie d'autoroute, davantage en cas de bouchons autour de Rabat et de Casablanca.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le point exact sur WhatsApp.",
+        },
+        {
+          q: "Peut-on aller de Meknès à l'aéroport de Casablanca en train ?",
+          a: "Oui, l'aéroport a une gare ONCF, mais le trajet demande en général au moins un changement. Vérifiez les horaires du jour sur le site de l'ONCF et gardez de la marge avant le vol.",
+        },
+        {
+          q: "Puis-je réserver aussi l'aller depuis l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-taghazout": {
+    en: {
+      title: "Casablanca Airport to Taghazout & Tamraght | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to Taghazout and Tamraght: about five hours or more by road, surfboards, breaks, price confirmed.",
+      h1: "Casablanca airport to Taghazout & Tamraght transfer",
+      answer:
+        "Taghazout and Tamraght are neighbouring surf villages on the coast road north of Agadir, a long way south of Casablanca. A private transfer collects you at Casablanca Mohammed V Airport (CMN) and drives you all the way to your hotel, surf camp or apartment in either village. Sources put the drive at roughly 460 to 490 km and about five to five and a half hours without breaks, so plan for most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long drive: what to expect",
+          paragraphs: [
+            "Most of the trip follows the toll motorway south past Marrakech to Agadir, then the coast road north to Tamraght and, a little further on, Taghazout. Sources put it at roughly 460 to 490 km and five to five and a half hours of driving; with breaks, expect longer. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Ask for the breaks you want when you book. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Fly closer, or split the trip?",
+          paragraphs: [
+            "If you have not booked your flights yet, Agadir airport is much closer to Taghazout and Tamraght. Flying there, or taking a domestic flight from Casablanca to Agadir, can save most of the drive.",
+            "After a long flight, some travelers prefer to spend a night on the way, for example in Marrakech, and continue to the coast the next day. Ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Train, coach or private transfer?",
+          paragraphs: [
+            "Casablanca airport has its own train station, but no train goes to Agadir or the surf villages. Rail and coach together mean a train towards Marrakech, a coach to Agadir, then a local bus or taxi up the coast: several changes with board bags. It costs less per person but takes most of a day; check current train times on the ONCF website.",
+          ],
+          list: [
+            "Train and coach suit a solo traveler with light luggage and a flexible day.",
+            "A private car goes door to door with no change, which suits families, groups, boards, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Surfboards and drop-off in the villages",
+          paragraphs: [
+            "Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them. Tell us too how many passengers and suitcases you have, so we send the right vehicle type: sedan or SUV, minivan or van.",
+            "Taghazout village has narrow lanes and steps down to the beach, so the driver stops at the nearest point a car can reach. Hotels in the Taghazout Bay resort area are reached by car up to the entrance. Give the exact name of your accommodation and a phone number.",
+          ],
+        },
+        {
+          heading: "Going back",
+          paragraphs: [
+            "The trip from Taghazout or Tamraght to Casablanca airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca airport to Taghazout?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Taghazout?",
+          a: "Sources put it at roughly 460 to 490 km and about five to five and a half hours without breaks, so plan for most of a day. We give you the expected time when you book.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I bring my surfboard?",
+          topic: "boards",
+          a: "Tell us about boards when you book, with their number and length; we confirm whether and how we can carry them.",
+        },
+        {
+          q: "Can I book the trip back to Casablanca airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage, boards and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Casablanca – Taghazout et Tamraght",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Taghazout et Tamraght : cinq heures de route ou plus, planches, pauses, prix confirmé.",
+      h1: "Transfert de l'aéroport de Casablanca à Taghazout et Tamraght",
+      answer:
+        "Taghazout et Tamraght sont deux villages de surf voisins sur la route côtière au nord d'Agadir, loin au sud de Casablanca. Le transfert privé vous prend en charge à l'aéroport Mohammed V de Casablanca (CMN) et vous conduit jusqu'à votre hôtel, surf camp ou appartement dans l'un ou l'autre village. Les sources indiquent environ 460 à 490 km, soit cinq heures à cinq heures et demie de route sans pause : prévoyez l'essentiel d'une journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un long trajet : à quoi s'attendre",
+          paragraphs: [
+            "L'essentiel du trajet suit l'autoroute à péage vers le sud, au-delà de Marrakech jusqu'à Agadir, puis la route côtière vers le nord jusqu'à Tamraght et, un peu plus loin, Taghazout. Les sources indiquent environ 460 à 490 km et cinq heures à cinq heures et demie de conduite ; avec les pauses, comptez davantage. Nous vous indiquons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Indiquez les pauses souhaitées à la réservation. Nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Atterrir plus près, ou couper le trajet ?",
+          paragraphs: [
+            "Si vos vols ne sont pas encore réservés, l'aéroport d'Agadir est bien plus proche de Taghazout et de Tamraght. Y atterrir, ou prendre un vol intérieur de Casablanca à Agadir, évite l'essentiel de la route.",
+            "Après un long vol, certains voyageurs préfèrent passer une nuit en route, par exemple à Marrakech, et rejoindre la côte le lendemain. Demandez-nous : nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Train, car ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport de Casablanca a sa propre gare, mais aucun train ne va à Agadir ni aux villages de surf. En train puis en car, il faut rejoindre Marrakech, prendre un car jusqu'à Agadir, puis un bus local ou un taxi le long de la côte : plusieurs changements avec les housses de surf. C'est moins cher par personne, mais cela prend l'essentiel d'une journée ; vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "Train et car conviennent à un voyageur seul, avec peu de bagages et une journée flexible.",
+            "La voiture privée va de porte à porte, sans changement : idéale pour une famille, un groupe, des planches, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Planches de surf et dépose dans les villages",
+          paragraphs: [
+            "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter. Indiquez aussi le nombre de passagers et de valises, pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van.",
+            "Le village de Taghazout a des ruelles étroites et des escaliers vers la plage : le chauffeur s'arrête au point le plus proche accessible en voiture. Les hôtels de la station de Taghazout Bay sont accessibles jusqu'à l'entrée. Indiquez le nom exact de votre hébergement et un téléphone.",
+          ],
+        },
+        {
+          heading: "Le retour",
+          paragraphs: [
+            "Le trajet de Taghazout ou Tamraght à l'aéroport de Casablanca a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Casablanca à Taghazout ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il de l'aéroport de Casablanca à Taghazout ?",
+          a: "Les sources indiquent environ 460 à 490 km, soit cinq heures à cinq heures et demie de route sans pause : prévoyez l'essentiel d'une journée. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après la récupération des bagages. Nous vous confirmons le point de rendez-vous exact et le contact du chauffeur sur WhatsApp avant l'atterrissage.",
+        },
+        {
+          q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
+          a: "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+        },
+        {
+          q: "Puis-je réserver aussi le retour vers l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages, planches et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "taghazout-cmn": {
+    en: {
+      title: "Taghazout & Tamraght to Casablanca Airport | Atlas Bay",
+      description:
+        "Private transfer from Taghazout or Tamraght to Casablanca Mohammed V Airport (CMN): five hours or more by road, surfboards, pickup time set from your flight.",
+      h1: "Taghazout & Tamraght to Casablanca airport transfer",
+      answer:
+        "A private transfer from Taghazout or Tamraght to Casablanca Mohammed V Airport (CMN) is a car booked for your group only, from your hotel, surf camp or apartment to the departures area. It is a long trip: sources put the drive at roughly 460 to 490 km and about five to five and a half hours without breaks, so plan for most of a day. The airport lies about 30 km south of Casablanca according to the airport operator ONDA, so you do not need to cross the city. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "The route goes south along the coast road and through Agadir, then north on the toll motorway past Marrakech to Casablanca airport. Send your flight time when you book and we agree a pickup time that covers the drive, breaks and check-in, with a wide margin. We tell you whether tolls are included when we confirm the price.",
+            "Ask for the breaks you want when you book. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Early flight? Split the trip, or fly from Agadir",
+          paragraphs: [
+            "For a morning flight from Casablanca, a pickup in the middle of the night is hard after a surf trip. Some travelers prefer to leave the day before and spend a night on the way, for example in Marrakech, or near the airport. Ask us and we plan it with you.",
+            "If your flights are not booked yet, Agadir airport is much closer to the surf villages, and a domestic flight from Agadir to Casablanca can save most of the drive.",
+          ],
+        },
+        {
+          heading: "Pickup, surfboards and luggage",
+          paragraphs: [
+            "Taghazout village has narrow lanes, so the driver waits at the nearest point a car can reach; give the exact pickup point and a phone number. Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them, then we send the right vehicle type: sedan or SUV, minivan or van.",
+          ],
+        },
+        {
+          heading: "Coach, train or private transfer?",
+          paragraphs: [
+            "There is no train from the surf villages. By public transport, you first get to Agadir, take a coach towards Marrakech or Casablanca, then a train or a taxi to the airport: several changes with board bags. It costs less per person but takes most of a day; check current train times on the ONCF website.",
+          ],
+          list: [
+            "Coach and train suit a solo traveler with light luggage and a late flight.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, boards and heavy luggage.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Taghazout to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Taghazout to Casablanca airport?",
+          a: "Sources put it at roughly 460 to 490 km and about five to five and a half hours without breaks. Add breaks and a margin for check-in when you choose your pickup time.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time when you book, based on your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I bring my surfboard?",
+          topic: "boards",
+          a: "Tell us about boards when you book, with their number and length; we confirm whether and how we can carry them.",
+        },
+        {
+          q: "Can I book the trip from Casablanca airport to Taghazout too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address, number of passengers, luggage, boards and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Taghazout et Tamraght – aéroport de Casablanca",
+      description:
+        "Transfert privé de Taghazout ou Tamraght à l'aéroport Mohammed V de Casablanca (CMN) : cinq heures de route ou plus, planches, horaire selon votre vol.",
+      h1: "Transfert de Taghazout et Tamraght à l'aéroport de Casablanca",
+      answer:
+        "Le transfert privé de Taghazout ou Tamraght à l'aéroport Mohammed V de Casablanca (CMN), c'est une voiture réservée pour votre seul groupe, de votre hôtel, surf camp ou appartement jusqu'aux départs. Le trajet est long : les sources indiquent environ 460 à 490 km, soit cinq heures à cinq heures et demie de route sans pause, donc l'essentiel d'une journée. L'aéroport est situé à environ 30 km au sud de Casablanca selon l'ONDA : inutile de traverser la ville. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "La route descend la côte et traverse Agadir, puis remonte vers le nord par l'autoroute à péage, par Marrakech, jusqu'à l'aéroport de Casablanca. Envoyez l'heure de votre vol à la réservation et nous fixons ensemble une heure de départ qui couvre la route, les pauses et l'enregistrement, avec une bonne marge. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Indiquez les pauses souhaitées à la réservation. Nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Vol matinal ? Couper le trajet, ou partir d'Agadir",
+          paragraphs: [
+            "Pour un vol le matin à Casablanca, un départ en pleine nuit est difficile après un séjour surf. Certains voyageurs préfèrent partir la veille et passer une nuit en route, par exemple à Marrakech, ou près de l'aéroport. Demandez-nous : nous l'organisons avec vous.",
+            "Si vos vols ne sont pas encore réservés, l'aéroport d'Agadir est bien plus proche des villages de surf, et un vol intérieur d'Agadir à Casablanca évite l'essentiel de la route.",
+          ],
+        },
+        {
+          heading: "Prise en charge, planches et bagages",
+          paragraphs: [
+            "Le village de Taghazout a des ruelles étroites : le chauffeur vous attend au point le plus proche accessible en voiture ; indiquez le point exact de prise en charge et un téléphone. Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter, puis nous envoyons le bon type de véhicule : berline ou SUV, minivan ou van.",
+          ],
+        },
+        {
+          heading: "Car, train ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train au départ des villages de surf. En transports en commun, il faut d'abord rejoindre Agadir, prendre un car vers Marrakech ou Casablanca, puis un train ou un taxi jusqu'à l'aéroport : plusieurs changements avec les housses de surf. C'est moins cher par personne, mais cela prend l'essentiel d'une journée ; vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "Car et train conviennent à un voyageur seul, avec peu de bagages et un vol en fin de journée.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, des planches ou beaucoup de bagages.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Taghazout à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il de Taghazout à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 460 à 490 km, soit cinq heures à cinq heures et demie de route sans pause. Ajoutez les pauses et une marge pour l'enregistrement en choisissant l'heure de départ.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le point exact sur WhatsApp.",
+        },
+        {
+          q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
+          a: "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+        },
+        {
+          q: "Puis-je réserver aussi l'aller depuis l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge, nombre de passagers, bagages, planches et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rba-meknes": {
+    en: {
+      title: "Rabat Airport to Meknes Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from Rabat-Salé Airport (RBA) to your Meknes hotel or riad: roughly 135–150 km, about one and a half to two hours by motorway, door to door.",
+      h1: "Rabat airport to Meknes transfer",
+      answer:
+        "A private transfer from Rabat-Salé Airport (RBA) to Meknes is a car booked in advance for your group only. The driver meets you at the airport in Salé, about 10 km north-east of central Rabat, and drives east by motorway to your hotel in Meknes, or to the nearest point a car can reach for a riad in the medina. Sources put the drive at roughly 135 to 150 km and about one and a half to two hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A short motorway run east",
+          paragraphs: [
+            "From the airport the route joins the toll motorway towards Meknes and Fes. Journey time depends on traffic and on where you stay in Meknes; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Want a break on the way? Ask; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "There is no train station at Rabat-Salé airport. To go by rail, you first take a taxi, or the airport bus, to a station in Rabat or Salé, then an ONCF train to Meknes, and another taxi at the end. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car goes from the arrivals hall to your door: easier for families, groups, luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving in the Meknes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of the Meknes medina. If your riad is inside, the car stops at the nearest point it can reach, often near Place el-Hedim or one of the gates, and you walk the last stretch. Ask your riad which point is closest and put it in your booking, with the riad's phone number.",
+          ],
+        },
+        {
+          heading: "Going back",
+          paragraphs: [
+            "Need the trip from Meknes back to the airport? It has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Rabat airport to Meknes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "What is the distance from Rabat airport to Meknes?",
+          a: "Sources put it at roughly 135 to 150 km by road, about one and a half to two hours of driving depending on traffic and your address in Meknes.",
+        },
+        {
+          q: "Is there a train from Rabat airport to Meknes?",
+          a: "Not from the airport: there is no station there. You first need a taxi or the airport bus to a station in Rabat or Salé, then an ONCF train. Check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Rabat airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Rabat airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Rabat – Meknès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Rabat-Salé (RBA) à votre hôtel ou riad à Meknès : 135 à 150 km environ, une heure et demie à deux heures d'autoroute, de porte à porte.",
+      h1: "Transfert de l'aéroport de Rabat à Meknès",
+      answer:
+        "Le transfert privé de l'aéroport Rabat-Salé (RBA) à Meknès, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend à l'aéroport, à Salé, à environ 10 km au nord-est du centre de Rabat, et vous conduit vers l'est par l'autoroute jusqu'à votre hôtel à Meknès, ou jusqu'au point le plus proche accessible en voiture si vous logez dans un riad de la médina. Les sources indiquent environ 135 à 150 km, soit une heure et demie à deux heures de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un court trajet d'autoroute vers l'est",
+          paragraphs: [
+            "Depuis l'aéroport, la route rejoint l'autoroute à péage en direction de Meknès et de Fès. La durée dépend de la circulation et de votre adresse à Meknès ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie d'une pause en route ? Demandez-nous : nous vous confirmons si l'arrêt est possible et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à l'aéroport Rabat-Salé. Pour le train, il faut d'abord un taxi, ou le bus de l'aéroport, jusqu'à une gare de Rabat ou de Salé, puis un train ONCF jusqu'à Meknès, et encore un taxi à l'arrivée. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée va du hall des arrivées à votre porte : plus simple pour une famille, un groupe, des bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina de Meknès",
+          paragraphs: [
+            "Les voitures n'entrent pas dans les ruelles de la médina de Meknès. Si votre riad est à l'intérieur, la voiture s'arrête au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes, et vous faites les derniers mètres à pied. Demandez à votre riad le point le plus proche et indiquez-le dans la réservation, avec son téléphone.",
+          ],
+        },
+        {
+          heading: "Le retour",
+          paragraphs: [
+            "Besoin du trajet de Meknès vers l'aéroport ? Il a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Rabat à Meknès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle est la distance entre l'aéroport de Rabat et Meknès ?",
+          a: "Les sources indiquent environ 135 à 150 km par la route, soit une heure et demie à deux heures selon la circulation et votre adresse à Meknès.",
+        },
+        {
+          q: "Y a-t-il un train de l'aéroport de Rabat à Meknès ?",
+          a: "Pas depuis l'aéroport : il n'y a pas de gare. Il faut d'abord un taxi ou le bus de l'aéroport jusqu'à une gare de Rabat ou de Salé, puis un train ONCF. Vérifiez les horaires du jour sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Rabat ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après la récupération des bagages. Nous vous confirmons le point de rendez-vous exact et le contact du chauffeur sur WhatsApp avant l'atterrissage.",
+        },
+        {
+          q: "Puis-je réserver aussi le retour vers l'aéroport de Rabat ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "meknes-rba": {
+    en: {
+      title: "Meknes to Rabat Airport Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from your Meknes hotel or riad to Rabat-Salé Airport (RBA): roughly 135–150 km, about one and a half to two hours, pickup time set from your flight.",
+      h1: "Meknes to Rabat airport transfer",
+      answer:
+        "A private transfer from Meknes to Rabat-Salé Airport (RBA) is a car booked for your group only, from your hotel, or the nearest point a car can reach near your riad, to the departures area. The airport is in Salé, about 10 km north-east of central Rabat. Sources put the drive at roughly 135 to 150 km and about one and a half to two hours by motorway. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Meknes",
+          paragraphs: [
+            "Hotels in the new town are picked up at the entrance. For a riad in the medina, cars cannot drive into the lanes, so the driver waits at the nearest point the car can reach, often near Place el-Hedim or one of the gates. Ask your riad which point is closest and whether someone can help with your luggage.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "The route runs west on the toll motorway towards Rabat, then to the airport on the Salé side. Send your flight time when you book and we agree a pickup time with a safe margin for traffic and check-in. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains run from Meknes to Rabat, but there is no station at the airport, so you still need a taxi or the airport bus from a station in Rabat or Salé. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website and leave a margin before your flight.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and a flight later in the day.",
+            "A private car goes from your door to the terminal with no change: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "Arriving from Rabat airport",
+          paragraphs: [
+            "The trip from Rabat airport to Meknes has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Meknes to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Meknes to Rabat airport?",
+          a: "Sources put it at roughly 135 to 150 km and about one and a half to two hours by motorway, depending on traffic and your pickup address.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time when you book, based on your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I take the train from Meknes to Rabat airport?",
+          a: "Trains run from Meknes to Rabat, but the airport has no station, so you finish by taxi or airport bus. Check current times on the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Meknes too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Meknès – aéroport de Rabat-Salé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Rabat-Salé (RBA) : 135 à 150 km environ, une heure et demie à deux heures, horaire selon votre vol.",
+      h1: "Transfert de Meknès à l'aéroport de Rabat",
+      answer:
+        "Le transfert privé de Meknès à l'aéroport Rabat-Salé (RBA), c'est une voiture réservée pour votre seul groupe, de votre hôtel, ou du point accessible le plus proche de votre riad, jusqu'aux départs. L'aéroport se trouve à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 135 à 150 km, soit une heure et demie à deux heures d'autoroute. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Meknès",
+          paragraphs: [
+            "Pour un hôtel de la ville nouvelle, la prise en charge se fait à l'entrée. Pour un riad dans la médina, les voitures n'entrent pas dans les ruelles : le chauffeur vous attend au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes. Demandez à votre riad le point le plus proche et si quelqu'un peut vous aider avec les bagages.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "La route file vers l'ouest par l'autoroute à péage en direction de Rabat, puis rejoint l'aéroport côté Salé. Envoyez l'heure de votre vol à la réservation et nous fixons ensemble une heure de départ avec une marge suffisante pour la circulation et l'enregistrement. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Des trains ONCF relient Meknès à Rabat, mais l'aéroport n'a pas de gare : il faut encore un taxi ou le bus de l'aéroport depuis une gare de Rabat ou de Salé. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF et gardez de la marge avant le vol.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un vol en fin de journée.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "L'aller depuis l'aéroport de Rabat",
+          paragraphs: [
+            "Le trajet de l'aéroport de Rabat à Meknès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Meknès à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il de Meknès à l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 135 à 150 km, soit une heure et demie à deux heures d'autoroute selon la circulation et votre adresse de départ.",
+        },
+        {
+          q: "À quelle heure le chauffeur vient-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le point exact sur WhatsApp.",
+        },
+        {
+          q: "Peut-on aller de Meknès à l'aéroport de Rabat en train ?",
+          a: "Des trains relient Meknès à Rabat, mais l'aéroport n'a pas de gare : il faut finir en taxi ou en bus de l'aéroport. Vérifiez les horaires du jour sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je réserver aussi l'aller depuis l'aéroport de Rabat ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

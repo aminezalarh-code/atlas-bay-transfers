@@ -133,7 +133,7 @@ describe("indexability", () => {
     // Every hand-written route page that is a search target, and nothing else.
     const expected = Object.keys(ROUTE_CONTENT).filter((id) => isSearchTarget(id)).sort();
     expect(indexed).toEqual(expected);
-    expect(indexed.length).toBe(104);
+    expect(indexed.length).toBe(120);
     for (const id of ["cmn-rabat", "rak-agadir", "tng-chefchaouen", "aga-essaouira", "aga-tangier", "fes-tng"]) expect(indexed).toContain(id);
     // Every route has hand-written copy (2026-12-09).
     expect(ROUTES.every((r) => r.id in ROUTE_CONTENT)).toBe(true);
