@@ -2,7 +2,7 @@
 /**
  * HTML smoke test against a running server (no dependencies).
  *   node scripts/smoke.mjs http://localhost:3000 [--expect=staging|demo|production]
- * Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ (src/data/company.ts):
+ * AtlasTaxiTransfers operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ (src/data/company.ts):
  * every route page shows "Book on WhatsApp" + "Call" in every mode (no partner route is left; the partner
  * path stays in the code for airports without a base). In production, hand-written route pages are indexable;
  * template pages and the Agadir return page are bookable and linked but noindex.
@@ -43,6 +43,8 @@ const PAGES = [
   ["/en/private-driver-between-towns/", "/fr/chauffeur-prive-entre-villes/"],
   ["/en/marrakech-to-essaouira-taxi/", "/fr/taxi-marrakech-essaouira/"],
   ["/en/marrakech-to-ouarzazate-taxi/", "/fr/taxi-marrakech-ouarzazate/"],
+  ["/en/casablanca-to-rabat-taxi/", "/fr/taxi-casablanca-rabat/"],
+  ["/en/marrakech-to-merzouga-taxi/", "/fr/taxi-marrakech-merzouga/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
@@ -50,9 +52,9 @@ const PAGES = [
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
 const ROUTE_PAGES = new Set(PAGES.slice(1, 27).flat());
-// Airports without an Atlas Bay base (partner or unavailable state). Empty since the Fès base (2026-12-09).
+// Airports without an AtlasTaxiTransfers base (partner or unavailable state). Empty since the Fès base (2026-12-09).
 const UNSERVED = new Set();
-// Draft-only pages (never bookable). Ifrane left this list when Atlas Bay opened its Fès base.
+// Draft-only pages (never bookable). Ifrane left this list when AtlasTaxiTransfers opened its Fès base.
 const DRAFT_ONLY = new Set();
 // Production: route pages with hand-written copy (src/content/routes.ts) that are search targets.
 const INDEXED_ROUTES = new Set([
@@ -159,10 +161,10 @@ for (const pair of PAGES) {
         if (mode !== "demo" && (partnerCta || !/role="status"/.test(html))) fail(`${path} should show the unavailable state`);
       } else {
         if (!direct) fail(`${path} should show WhatsApp + call booking`);
-        if (partnerCta) fail(`${path} is run by Atlas Bay but shows a partner button`);
+        if (partnerCta) fail(`${path} is run by AtlasTaxiTransfers but shows a partner button`);
         if (/role="status"/.test(html)) fail(`${path} should not show the unavailable state`);
         const wa = decodeURIComponent((html.split(WHATSAPP)[1] ?? "").split('"')[0].replace(/&amp;/g, "&"));
-        if (!/(Hello|Bonjour) Atlas Bay Transfers.*→/.test(wa)) fail(`${path} WhatsApp message does not name the trip: ${wa.slice(0, 80)}`);
+        if (!/(Hello|Bonjour) AtlasTaxiTransfers.*→/.test(wa)) fail(`${path} WhatsApp message does not name the trip: ${wa.slice(0, 80)}`);
         if (!/(Sedan or SUV|Berline ou SUV)/.test(html)) fail(`${path} missing vehicle types`);
       }
       if (/SAMPLE|EXEMPLE/.test(html) && mode !== "demo") fail(`${path} shows sample data outside demo mode`);
@@ -200,14 +202,14 @@ if (mode === "production") {
   if (sitemapUrls.length !== 0) fail(`staging sitemap should be empty, has ${sitemapUrls.length}`);
 }
 
-// /go/ handoff: only for partner routes (none left). Atlas Bay routes and unknown routes go back to a page.
+// /go/ handoff: only for partner routes (none left). AtlasTaxiTransfers routes and unknown routes go back to a page.
 const noindexHeader = (r) => r.headers.get("x-robots-tag")?.includes("noindex") === true;
 const direct = await fetch(base + "/go/aga-taghazout/?lang=fr&placement=hero", { redirect: "manual" });
 if (direct.status !== 302 || !noindexHeader(direct)) fail(`/go direct route: status ${direct.status} / X-Robots-Tag missing`);
-if (!(direct.headers.get("location") ?? "").endsWith("/fr/transfert-aeroport-agadir-taghazout/")) fail(`/go for an Atlas Bay route should return to its page, got ${direct.headers.get("location")}`);
+if (!(direct.headers.get("location") ?? "").endsWith("/fr/transfert-aeroport-agadir-taghazout/")) fail(`/go for an AtlasTaxiTransfers route should return to its page, got ${direct.headers.get("location")}`);
 const fes = await fetch(base + "/go/fez-fes/?lang=fr&placement=hero", { redirect: "manual" });
 const fesLoc = fes.headers.get("location") ?? "";
-if (!fesLoc.endsWith("/fr/transfert-aeroport-fes/")) fail(`/go for the Fès route (Atlas Bay base) should return to its page, got ${fesLoc}`);
+if (!fesLoc.endsWith("/fr/transfert-aeroport-fes/")) fail(`/go for the Fès route (AtlasTaxiTransfers base) should return to its page, got ${fesLoc}`);
 if (mode !== "demo") {
   const demo = await fetch(base + "/demo-partner/");
   if (demo.status !== 404) fail(`/demo-partner/ should 404 outside demo mode, got ${demo.status}`);

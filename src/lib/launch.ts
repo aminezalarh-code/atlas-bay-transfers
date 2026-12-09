@@ -6,8 +6,8 @@ import { hasLiveOffer, isDirect } from "@/lib/booking";
 
 /**
  * A direction is LAUNCHED (bookable in production and linked from navigation) when:
- * - Atlas Bay operates it directly (base near the airport, src/data/company.ts), or
- * - for a route Atlas Bay does not cover: a verified partner offer AND the Launch Lead's approval
+ * - AtlasTaxiTransfers operates it directly (base near the airport, src/data/company.ts), or
+ * - for a route AtlasTaxiTransfers does not cover: a verified partner offer AND the Launch Lead's approval
  *   with evidence for all five readiness proofs (src/data/launch.ts).
  */
 export function isLaunched(

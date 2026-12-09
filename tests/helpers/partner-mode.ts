@@ -3,7 +3,7 @@ import { SERVED_AIRPORTS } from "@/data/company";
 import type { AirportCode } from "@/types";
 
 /**
- * Partner-path tests: switch off Atlas Bay's own bases so routes fall back to partner offers
+ * Partner-path tests: switch off AtlasTaxiTransfers's own bases so routes fall back to partner offers
  * (verified offer + launch approval). Restored after each test.
  */
 export function withPartnerMode() {

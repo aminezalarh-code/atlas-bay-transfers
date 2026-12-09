@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Figtree, Fraunces } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { LOCALES } from "@/types";
 import { config, origin } from "@/lib/config";
@@ -10,8 +10,7 @@ import "../globals.css";
 export const dynamicParams = false;
 
 // Self-hosted at build time by next/font (no request to Google from the visitor).
-const display = Fraunces({ subsets: ["latin"], axes: ["SOFT", "WONK", "opsz"], variable: "--font-fraunces", display: "swap" });
-const body = Figtree({ subsets: ["latin"], variable: "--font-figtree", display: "swap" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
@@ -23,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0e5b63",
+  themeColor: "#ffc20e",
   width: "device-width",
   initialScale: 1,
 };
@@ -38,7 +37,7 @@ export default async function RootLayout({
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   return (
-    <html lang={lang === "en" ? "en-GB" : "fr-FR"} className={`${display.variable} ${body.variable}`}>
+    <html lang={lang === "en" ? "en-GB" : "fr-FR"} className={jakarta.variable}>
       <body className="flex min-h-screen flex-col font-sans antialiased">
         {children}
         {config.plausibleDomain && (

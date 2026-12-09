@@ -1,13 +1,13 @@
 import type { AirportCode, Localized } from "@/types";
 
 /**
- * ATLAS BAY TRANSFERS — the transport company itself (single source of truth for contact and fleet).
- * Atlas Bay operates the rides with its own drivers, from bases near these airports.
+ * ATLASTAXITRANSFERS — the transport company itself (single source of truth for contact and fleet).
+ * AtlasTaxiTransfers operates the rides with its own drivers, from bases near these airports.
  * Facts confirmed by the owner (2026-12-08) and on the Google Business Profile (Agadir).
  * Do not add prices, payment methods or policies here until the owner confirms them.
  */
 export const COMPANY = {
-  name: "Atlas Bay Transfers",
+  name: "AtlasTaxiTransfers",
   /** E.164, used for tel: and WhatsApp links. */
   phoneE164: "+212688844148",
   phoneDisplay: "06 88 84 41 48",
@@ -20,8 +20,8 @@ export const COMPANY = {
 } as const;
 
 /**
- * Airports where Atlas Bay has a base. Every route that starts or ends at one of these airports is
- * booked directly with Atlas Bay (WhatsApp / phone). Exported as a mutable Set so tests of the
+ * Airports where AtlasTaxiTransfers has a base. Every route that starts or ends at one of these airports is
+ * booked directly with AtlasTaxiTransfers (WhatsApp / phone). Exported as a mutable Set so tests of the
  * partner path can clear it (same pattern as OFFERS).
  */
 export const SERVED_AIRPORTS: Set<AirportCode> = new Set<AirportCode>(["AGA", "RAK", "CMN", "RBA", "TNG", "FEZ"]);

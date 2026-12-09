@@ -9,7 +9,7 @@ import type { RouteContent } from "@/content/routes";
 export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 "marrakech-essaouira": {
     en: {
-      title: "Marrakech to Essaouira Taxi: Private Driver | Atlas Bay",
+      title: "Marrakech to Essaouira Taxi: Private Driver | AtlasTaxiTransfers",
       description:
         "Private taxi from your Marrakech riad or hotel to Essaouira: roughly 175 to 195 km, about three hours, drop-off at the medina gates. Grand taxi and bus compared.",
       h1: "Marrakech to Essaouira taxi with a private driver",
@@ -83,7 +83,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech Essaouira : chauffeur privé | Atlas Bay",
+      title: "Taxi Marrakech Essaouira : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Essaouira : 175 à 195 km environ, près de trois heures, dépose aux portes de la médina.",
       h1: "Taxi Marrakech – Essaouira avec chauffeur privé",
@@ -160,7 +160,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-agadir": {
     en: {
-      title: "Marrakech to Agadir Taxi: Private Driver | Atlas Bay",
+      title: "Marrakech to Agadir Taxi: Private Driver | AtlasTaxiTransfers",
       description:
         "Private taxi from your Marrakech riad or hotel to Agadir: about 250 km on the A7 motorway over the High Atlas, door to door. Grand taxi and coach options compared.",
       h1: "Marrakech to Agadir taxi with a private driver",
@@ -234,7 +234,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech Agadir : chauffeur privé | Atlas Bay",
+      title: "Taxi Marrakech Agadir : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Agadir : environ 250 km par l'autoroute A7 à travers le Haut Atlas, porte à porte. Grand taxi et car comparés.",
       h1: "Taxi Marrakech – Agadir avec chauffeur privé",
@@ -311,7 +311,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-taghazout": {
     en: {
-      title: "Agadir to Taghazout & Tamraght Taxi: Private Driver | Atlas Bay",
+      title: "Agadir to Taghazout & Tamraght Taxi: Private Driver | AtlasTaxiTransfers",
       description:
         "Private taxi from your Agadir hotel or apartment to Taghazout, Taghazout Bay or Tamraght: about 20 to 40 minutes up the coast road. Surfboards, grand taxi and bus.",
       h1: "Agadir to Taghazout & Tamraght taxi with a private driver",
@@ -385,7 +385,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Agadir Taghazout et Tamraght : chauffeur privé | Atlas Bay",
+      title: "Taxi Agadir Taghazout et Tamraght : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre hôtel ou appartement à Agadir vers Taghazout, Taghazout Bay ou Tamraght : 20 à 40 minutes par la route côtière. Planches, grand taxi et bus.",
       h1: "Taxi Agadir – Taghazout et Tamraght avec chauffeur privé",
@@ -462,7 +462,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-essaouira": {
     en: {
-      title: "Agadir to Essaouira Taxi: Private Driver | Atlas Bay",
+      title: "Agadir to Essaouira Taxi: Private Driver | AtlasTaxiTransfers",
       description:
         "Private taxi from your Agadir hotel or apartment to Essaouira: roughly 175 to 185 km up the coast road, about three hours, drop-off at the medina gates.",
       h1: "Agadir to Essaouira taxi with a private driver",
@@ -536,7 +536,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Agadir Essaouira : chauffeur privé | Atlas Bay",
+      title: "Taxi Agadir Essaouira : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre hôtel ou appartement à Agadir jusqu'à Essaouira : environ 175 à 185 km par la côte, près de trois heures, dépose aux portes de la médina.",
       h1: "Taxi Agadir – Essaouira avec chauffeur privé",
@@ -613,7 +613,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
 "marrakech-ouarzazate": {
     en: {
-      title: "Marrakech to Ouarzazate Taxi over the Tichka Pass | Atlas Bay",
+      title: "Marrakech to Ouarzazate Taxi over the Tichka Pass | AtlasTaxiTransfers",
       description:
         "Private taxi from your Marrakech hotel or riad to Ouarzazate over the High Atlas by the Tizi n'Tichka pass: about 4 hours on a mountain road, door to door.",
       h1: "Marrakech to Ouarzazate taxi",
@@ -688,7 +688,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech Ouarzazate par le Tichka | Atlas Bay",
+      title: "Taxi Marrakech Ouarzazate par le Tichka | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre hôtel ou riad à Marrakech jusqu'à Ouarzazate par le col du Tizi n'Tichka : environ 4 h de route de montagne, de porte à porte, prix confirmé.",
       h1: "Taxi Marrakech – Ouarzazate",
@@ -766,7 +766,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-casablanca": {
     en: {
-      title: "Marrakech to Casablanca Taxi: Private Driver | Atlas Bay",
+      title: "Marrakech to Casablanca Taxi: Private Driver | AtlasTaxiTransfers",
       description:
         "Private taxi from your Marrakech hotel or riad to your Casablanca address: about 240 km by motorway, roughly 2.5 to 3 hours, door to door. Train compared honestly.",
       h1: "Marrakech to Casablanca taxi",
@@ -840,7 +840,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech Casablanca : chauffeur privé | Atlas Bay",
+      title: "Taxi Marrakech Casablanca : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre hôtel ou riad à Marrakech jusqu'à votre adresse à Casablanca : environ 240 km d'autoroute, 2 h 30 à 3 h, de porte à porte. Et le train ?",
       h1: "Taxi Marrakech – Casablanca",
@@ -917,7 +917,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-chefchaouen": {
     en: {
-      title: "Tangier to Chefchaouen Taxi & Private Transfer | Atlas Bay",
+      title: "Tangier to Chefchaouen Taxi & Private Transfer | AtlasTaxiTransfers",
       description:
         "Private taxi from your Tangier hotel or riad to Chefchaouen: about 2 to 2.5 hours through the Rif, dropped as close to your riad as a car can go. Book on WhatsApp.",
       h1: "Tangier to Chefchaouen taxi",
@@ -991,7 +991,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Tanger Chefchaouen : chauffeur privé | Atlas Bay",
+      title: "Taxi Tanger Chefchaouen : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre hôtel ou riad à Tanger jusqu'à Chefchaouen : environ 2 h à 2 h 30 de route dans le Rif, dépose au plus près de votre riad. Réservez sur WhatsApp.",
       h1: "Taxi Tanger – Chefchaouen",
@@ -1068,7 +1068,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-chefchaouen": {
     en: {
-      title: "Fes to Chefchaouen Taxi & Private Transfer | Atlas Bay",
+      title: "Fes to Chefchaouen Taxi & Private Transfer | AtlasTaxiTransfers",
       description:
         "Private taxi from your Fes riad or hotel to Chefchaouen: about 3.5 to 4 hours through Ouazzane and the Rif, from the medina gate to near your riad. Book on WhatsApp.",
       h1: "Fes to Chefchaouen taxi",
@@ -1142,7 +1142,7 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Fès Chefchaouen : chauffeur privé | Atlas Bay",
+      title: "Taxi Fès Chefchaouen : chauffeur privé | AtlasTaxiTransfers",
       description:
         "Taxi privé de votre riad ou hôtel à Fès jusqu'à Chefchaouen : environ 3 h 30 à 4 h par Ouazzane et le Rif, de la porte de la médina au plus près de votre riad.",
       h1: "Taxi Fès – Chefchaouen",
@@ -1212,6 +1212,1914 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
         {
           q: "Comment réserver ?",
           a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+  "tangier-tetouan": {
+    en: {
+      title: "Tangier to Tetouan Taxi & Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Tangier hotel or riad to Tetouan: about an hour by road, dropped as close to your riad as a car can go. Price confirmed on WhatsApp.",
+      h1: "Tangier to Tetouan taxi",
+      answer:
+        "This is a private taxi with your own driver from Tangier to Tetouan, the white city between the Rif mountains and the Mediterranean. The driver picks you up at your hotel, riad or address in Tangier (for a medina riad, at the nearest point a car can reach) and drops you at your hotel in Tetouan, or at the nearest point to your riad. Sources put the drive at roughly 57 to 65 km and about 1 hour to 1 hour 15 minutes, depending on traffic. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road from Tangier to Tetouan",
+          paragraphs: [
+            "Tetouan lies east of Tangier, inland from the Mediterranean coast. Sources put the trip at roughly 57 to 65 km and about an hour; traffic coming into Tetouan, especially at weekends, can add time. We give you the expected journey time when you book.",
+            "Some travelers ask for a stop on the way, for example for photos or a coffee. Ask us: we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Private taxi, grand taxi or bus?",
+          paragraphs: [
+            "There is no train to Tetouan. CTM coaches link the Tangier and Tetouan bus stations, and shared grand taxis run between the two cities: they are paid per seat and leave when all seats are sold, which can mean a wait. Both cost less per person. Check current times locally.",
+          ],
+          list: [
+            "The coach or a shared grand taxi suits solo travelers with light luggage.",
+            "A private taxi is for your group only, leaves at the time you choose and goes from door to door with no station transfer, which suits families, groups and a lot of luggage.",
+          ],
+        },
+        {
+          heading: "Medina pickup and drop-off",
+          paragraphs: [
+            "In Tangier, cars cannot reach most riads inside the medina or the kasbah; the driver waits at the nearest point a car can reach, agreed when you book. Hotels in the new town are collected at the door.",
+            "The lanes of the Tetouan medina are too narrow for cars. The driver stops at the nearest gate, square or car park, and you walk the last stretch. Ask your riad which entrance to use and whether someone can meet you, and put the riad's name and phone number in your booking. Hotels in the new town, or on the coast nearby such as Martil or Cabo Negro, are reached by car up to the entrance: give the full address.",
+          ],
+        },
+        {
+          heading: "Day trip or the way back",
+          paragraphs: [
+            "Tetouan is close enough for a day trip from Tangier: about two hours on the road in total, leaving most of the day for the medina. If you want the driver to wait and bring you back the same day, ask: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Tangier to Tetouan?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier to Tetouan?",
+          a: "Sources put it at roughly 57 to 65 km and about 1 hour to 1 hour 15 minutes, depending on traffic. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel in Tangier?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina or the kasbah, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Tetouan to Tangier?",
+          topic: "return",
+          a: "Yes, we also drive Tetouan to Tangier: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "A shared grand taxi is paid per seat, leaves when it is full and runs from taxi stand to taxi stand. A private taxi is for your group only, leaves at your time and goes from your address in Tangier to your hotel, or the nearest point to your riad, in Tetouan.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Tanger Tétouan : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel ou riad à Tanger jusqu'à Tétouan : environ une heure de route, dépose au plus près de votre riad. Prix confirmé sur WhatsApp.",
+      h1: "Taxi Tanger – Tétouan",
+      answer:
+        "C'est un taxi privé avec chauffeur de Tanger à Tétouan, la ville blanche entre le Rif et la Méditerranée. Le chauffeur vous prend à votre hôtel, riad ou adresse à Tanger (pour un riad de la médina, au point accessible en voiture le plus proche) et vous dépose à votre hôtel à Tétouan, ou au plus près de votre riad. Les sources indiquent environ 57 à 65 km, soit 1 h à 1 h 15 de route selon la circulation. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de Tanger à Tétouan",
+          paragraphs: [
+            "Tétouan se trouve à l'est de Tanger, en retrait de la côte méditerranéenne. Les sources indiquent environ 57 à 65 km et une heure de route ; l'entrée dans Tétouan, surtout le week-end, peut rallonger le trajet. Nous vous donnons la durée prévue à la réservation.",
+            "Certains voyageurs demandent une pause en route, pour une photo ou un café. Demandez-nous : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Taxi privé, grand taxi ou car ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Tétouan. Les cars CTM relient les gares routières de Tanger et de Tétouan, et des grands taxis collectifs font le trajet entre les deux villes : ils se paient à la place et partent une fois toutes les places vendues, ce qui peut imposer une attente. Les deux coûtent moins cher par personne. Vérifiez les horaires sur place.",
+          ],
+          list: [
+            "Le car ou le grand taxi collectif convient à un voyageur seul avec peu de bagages.",
+            "Le taxi privé est réservé à votre groupe, part à l'heure choisie et va de porte à porte sans passer par une gare : pratique pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Départ et arrivée dans les médinas",
+          paragraphs: [
+            "À Tanger, les voitures n'atteignent pas la plupart des riads de la médina ou de la kasbah : le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation. Les hôtels de la ville nouvelle sont desservis à la porte.",
+            "Les ruelles de la médina de Tétouan sont trop étroites pour les voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, et vous finissez à pied. Demandez à votre riad quelle entrée utiliser et si quelqu'un peut vous accueillir, et indiquez son nom et son téléphone dans la réservation. Les hôtels de la ville nouvelle, ou de la côte voisine comme Martil ou Cabo Negro, sont desservis jusqu'à l'entrée : donnez l'adresse complète.",
+          ],
+        },
+        {
+          heading: "Aller-retour dans la journée ou retour",
+          paragraphs: [
+            "Tétouan se visite en une journée depuis Tanger : environ deux heures de route au total, ce qui laisse l'essentiel de la journée pour la médina. Si vous souhaitez que le chauffeur attende et vous ramène le jour même, demandez : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tanger à Tétouan ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tanger à Tétouan en voiture ?",
+          a: "Les sources indiquent environ 57 à 65 km, soit 1 h à 1 h 15 selon la circulation. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre riad ou hôtel à Tanger ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad de la médina ou de la kasbah, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Tétouan – Tanger ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Tétouan à Tanger : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Le grand taxi collectif se paie à la place, part quand il est plein et va de station en station. Le taxi privé est réservé à votre groupe, part à votre heure et va de votre adresse à Tanger jusqu'à votre hôtel, ou au plus près de votre riad, à Tétouan.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-asilah": {
+    en: {
+      title: "Tangier to Asilah Taxi & Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Tangier hotel or riad to Asilah on the Atlantic coast: about 40 to 50 minutes, dropped outside the medina walls. Book on WhatsApp.",
+      h1: "Tangier to Asilah taxi",
+      answer:
+        "This is a private taxi with your own driver from Tangier to Asilah, the small walled seaside town south of Tangier. The driver picks you up at your hotel, riad or address in Tangier (for a medina riad, at the nearest point a car can reach) and drops you at your hotel in Asilah, or at the nearest gate or car park for a riad in the walled medina. Sources put the drive at roughly 40 to 48 km and about 40 to 50 minutes, depending on traffic and where you start in Tangier. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road south along the coast",
+          paragraphs: [
+            "Asilah lies south of Tangier on the Atlantic coast. Sources put the trip at roughly 40 to 48 km and 40 to 50 minutes; the time depends mostly on traffic leaving Tangier. We give you the expected journey time when you book.",
+            "If you want a stop on the way, for example at a beach or viewpoint, ask us: we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Private taxi, train or grand taxi?",
+          paragraphs: [
+            "Asilah has an ONCF train station on the line from Tangier, and the ride is short, but you need a taxi to Tangier station and the Asilah station lies outside the old town. Check current times on the ONCF website. Shared grand taxis also run between the two towns, paid per seat and leaving when full. Train and grand taxi cost less per person.",
+          ],
+          list: [
+            "The train or a shared grand taxi suits solo travelers with light luggage.",
+            "A private taxi is for your group only, leaves at your time and goes door to door with no change, which suits families, groups and a lot of luggage.",
+          ],
+        },
+        {
+          heading: "Medina pickup and drop-off",
+          paragraphs: [
+            "In Tangier, cars cannot reach most riads inside the medina or the kasbah; the driver waits at the nearest point a car can reach, agreed when you book. Hotels in the new town are collected at the door.",
+            "The walled medina of Asilah is closed to cars. The driver stops at the nearest gate or car park outside the walls, and you walk the last stretch. Ask your riad which gate to use and whether someone can meet you, and put the riad's name and phone number in your booking. Hotels and apartments outside the walls are reached by car up to the entrance.",
+          ],
+        },
+        {
+          heading: "Day trip or the way back",
+          paragraphs: [
+            "Asilah is an easy day trip from Tangier: well under two hours on the road in total, with the rest of the day for the whitewashed lanes, the ramparts and the seafront. If you want the driver to wait and bring you back the same day, ask: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Tangier to Asilah?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier to Asilah?",
+          a: "Sources put it at roughly 40 to 48 km and about 40 to 50 minutes, depending on traffic. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel in Tangier?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina or the kasbah, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Asilah to Tangier?",
+          topic: "return",
+          a: "Yes, we also drive Asilah to Tangier: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "A shared grand taxi is paid per seat, leaves when it is full and runs between taxi stands. A private taxi is for your group only, leaves at your time and goes from your address in Tangier to your hotel, or the nearest gate to your riad, in Asilah.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Tanger Asilah : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel ou riad à Tanger jusqu'à Asilah, sur l'Atlantique : environ 40 à 50 minutes, dépose au pied des remparts. Réservez sur WhatsApp.",
+      h1: "Taxi Tanger – Asilah",
+      answer:
+        "C'est un taxi privé avec chauffeur de Tanger à Asilah, la petite ville fortifiée au bord de l'Atlantique, au sud de Tanger. Le chauffeur vous prend à votre hôtel, riad ou adresse à Tanger (pour un riad de la médina, au point accessible en voiture le plus proche) et vous dépose à votre hôtel à Asilah, ou à la porte ou au parking le plus proche pour un riad dans la médina. Les sources indiquent environ 40 à 48 km, soit 40 à 50 minutes de route selon la circulation et votre point de départ à Tanger. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route du sud, le long de la côte",
+          paragraphs: [
+            "Asilah se trouve au sud de Tanger, sur la côte atlantique. Les sources indiquent environ 40 à 48 km et 40 à 50 minutes ; la durée dépend surtout de la circulation à la sortie de Tanger. Nous vous donnons la durée prévue à la réservation.",
+            "Si vous souhaitez une pause en route, à une plage ou un point de vue, demandez-nous : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Taxi privé, train ou grand taxi ?",
+          paragraphs: [
+            "Asilah a une gare ONCF sur la ligne de Tanger, et le trajet est court, mais il faut un taxi jusqu'à la gare de Tanger, et la gare d'Asilah est en dehors de la vieille ville. Vérifiez les horaires sur le site de l'ONCF. Des grands taxis collectifs relient aussi les deux villes, payés à la place et qui partent une fois pleins. Train et grand taxi coûtent moins cher par personne.",
+          ],
+          list: [
+            "Le train ou le grand taxi collectif convient à un voyageur seul avec peu de bagages.",
+            "Le taxi privé est réservé à votre groupe, part à votre heure et va de porte à porte sans changement : pratique pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Départ et arrivée dans les médinas",
+          paragraphs: [
+            "À Tanger, les voitures n'atteignent pas la plupart des riads de la médina ou de la kasbah : le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation. Les hôtels de la ville nouvelle sont desservis à la porte.",
+            "La médina fortifiée d'Asilah est fermée aux voitures. Le chauffeur s'arrête à la porte ou au parking le plus proche, à l'extérieur des remparts, et vous finissez à pied. Demandez à votre riad quelle porte utiliser et si quelqu'un peut vous accueillir, et indiquez son nom et son téléphone dans la réservation. Les hôtels et appartements hors des remparts sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Aller-retour dans la journée ou retour",
+          paragraphs: [
+            "Asilah se visite facilement dans la journée depuis Tanger : bien moins de deux heures de route au total, et le reste du temps pour les ruelles blanches, les remparts et le front de mer. Si vous souhaitez que le chauffeur attende et vous ramène le jour même, demandez : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tanger à Asilah ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tanger à Asilah en voiture ?",
+          a: "Les sources indiquent environ 40 à 48 km, soit 40 à 50 minutes selon la circulation. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre riad ou hôtel à Tanger ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad de la médina ou de la kasbah, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Asilah – Tanger ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet d'Asilah à Tanger : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Le grand taxi collectif se paie à la place, part quand il est plein et va de station en station. Le taxi privé est réservé à votre groupe, part à votre heure et va de votre adresse à Tanger jusqu'à votre hôtel, ou à la porte la plus proche de votre riad, à Asilah.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-chefchaouen": {
+    en: {
+      title: "Rabat to Chefchaouen Taxi & Private Transfer | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Rabat hotel or riad to Chefchaouen: roughly 245 to 250 km, about 4 hours north into the Rif, dropped near your riad. Book on WhatsApp.",
+      h1: "Rabat to Chefchaouen taxi",
+      answer:
+        "This is a private taxi with your own driver from Rabat to Chefchaouen, the blue town of the Rif mountains. The driver picks you up at your hotel, riad or address in Rabat (for a medina riad, at the nearest point a car can reach) and drops you at your hotel in Chefchaouen, or at the nearest point to your riad. Sources put the drive at roughly 245 to 250 km and about 3 hours 45 minutes to 4 hours 30 minutes, the last part on winding mountain roads. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Motorway north, then the Rif",
+          paragraphs: [
+            "The route heads north from Rabat along the coast by motorway, then turns inland for slower, winding roads into the Rif mountains. Sources put the trip at roughly 245 to 250 km and about 3 hours 45 minutes to 4 hours 30 minutes before breaks. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "On a drive of around four hours, many travelers want a break for coffee or lunch. Ask us: we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Private taxi, bus or train?",
+          paragraphs: [
+            "There is no train to Chefchaouen. CTM runs coaches from Rabat to the Chefchaouen bus station, below the medina; sources list few departures and around five hours on board. Another option is the Al Boraq high-speed train from Rabat-Agdal to Tangier, then about two to two and a half hours by road. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF and CTM websites. Coach and train cost less per person.",
+          ],
+          list: [
+            "The coach suits solo travelers with light luggage and a flexible schedule.",
+            "A private taxi leaves at the time you choose and goes door to door with no change, which suits families, groups and a lot of luggage on a mountain road.",
+          ],
+        },
+        {
+          heading: "Medina pickup and drop-off",
+          paragraphs: [
+            "In Rabat, cars cannot drive into the lanes of the medina or the Kasbah of the Udayas; for a riad, the driver waits at the nearest point a car can reach, agreed when you book. Hotels in the newer districts are collected at the door.",
+            "The Chefchaouen medina is built on a hillside, with steep lanes and steps that cars cannot use. The driver stops at the nearest gate, square or car park, and you walk the last stretch, often uphill. Ask your riad which entrance is closest and whether someone can help with luggage, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Day trip or the way back",
+          paragraphs: [
+            "A same-day return from Rabat means around eight hours on the road, so most travelers stay at least one night in Chefchaouen and book the return separately. If you still want the driver to wait and bring you back the same day, ask: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Rabat to Chefchaouen?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rabat to Chefchaouen?",
+          a: "Sources put it at roughly 245 to 250 km and about 3 hours 45 minutes to 4 hours 30 minutes, before breaks, depending on traffic and the mountain roads. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel in Rabat?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina or the Kasbah of the Udayas, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Chefchaouen to Rabat?",
+          topic: "return",
+          a: "Yes, we also drive Chefchaouen to Rabat: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "Shared grand taxis mostly run shorter hops between neighbouring towns, so going from Rabat to Chefchaouen that way usually means several changes. A private taxi is for your group only, leaves at your time and goes from your address in Rabat to the nearest point to your riad in Chefchaouen with no change.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Rabat Chefchaouen : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel ou riad à Rabat jusqu'à Chefchaouen : environ 245 à 250 km, près de 4 h de route vers le Rif, dépose au plus près du riad.",
+      h1: "Taxi Rabat – Chefchaouen",
+      answer:
+        "C'est un taxi privé avec chauffeur de Rabat à Chefchaouen, la ville bleue du Rif. Le chauffeur vous prend à votre hôtel, riad ou adresse à Rabat (pour un riad de la médina, au point accessible en voiture le plus proche) et vous dépose à votre hôtel à Chefchaouen, ou au plus près de votre riad. Les sources indiquent environ 245 à 250 km, soit 3 h 45 à 4 h 30 de route, la fin sur des routes de montagne sinueuses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Autoroute vers le nord, puis le Rif",
+          paragraphs: [
+            "La route remonte vers le nord le long de la côte par l'autoroute, puis part dans les terres sur des routes plus lentes et sinueuses à travers le Rif. Les sources indiquent environ 245 à 250 km et 3 h 45 à 4 h 30 hors pauses. Nous vous donnons la durée prévue à la réservation, et nous vous disons si les péages sont inclus en confirmant le prix.",
+            "Si quelqu'un dans votre groupe est sujet au mal des transports, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Pauses en route",
+          paragraphs: [
+            "Sur environ quatre heures de route, beaucoup de voyageurs veulent une pause café ou déjeuner. Demandez-nous : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Taxi privé, car ou train ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Chefchaouen. La CTM assure des cars de Rabat jusqu'à la gare routière de Chefchaouen, en contrebas de la médina ; les sources indiquent peu de départs et environ cinq heures de trajet. Autre option : le train à grande vitesse Al Boraq de Rabat-Agdal à Tanger, puis environ 2 h à 2 h 30 de route. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires sur les sites de l'ONCF et de la CTM. Car et train coûtent moins cher par personne.",
+          ],
+          list: [
+            "Le car convient à un voyageur seul avec peu de bagages et un emploi du temps souple.",
+            "Le taxi privé part à l'heure choisie et va de porte à porte sans changement : pratique pour une famille, un groupe ou beaucoup de bagages sur une route de montagne.",
+          ],
+        },
+        {
+          heading: "Départ et arrivée dans les médinas",
+          paragraphs: [
+            "À Rabat, les voitures n'entrent pas dans les ruelles de la médina ni de la kasbah des Oudayas : pour un riad, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation. Les hôtels des quartiers modernes sont desservis à la porte.",
+            "La médina de Chefchaouen est bâtie à flanc de colline, avec des ruelles en pente et des escaliers inaccessibles aux voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, et vous finissez à pied, souvent en montée. Demandez à votre riad quelle entrée est la plus proche et si quelqu'un peut aider avec les bagages, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Aller-retour dans la journée ou retour",
+          paragraphs: [
+            "Un aller-retour dans la journée depuis Rabat représente environ huit heures de route : la plupart des voyageurs passent au moins une nuit à Chefchaouen et réservent le retour à part. Si vous souhaitez malgré tout que le chauffeur attende et vous ramène le jour même, demandez : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Rabat à Chefchaouen ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Rabat à Chefchaouen en voiture ?",
+          a: "Les sources indiquent environ 245 à 250 km, soit 3 h 45 à 4 h 30 hors pauses, selon la circulation et les routes de montagne. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre riad ou hôtel à Rabat ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad de la médina ou de la kasbah des Oudayas, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Chefchaouen – Rabat ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Chefchaouen à Rabat : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Les grands taxis collectifs font surtout de courts trajets entre villes voisines : aller de Rabat à Chefchaouen de cette façon impose en général plusieurs changements. Le taxi privé est réservé à votre groupe, part à votre heure et va sans changement de votre adresse à Rabat jusqu'au plus près de votre riad à Chefchaouen.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-chefchaouen": {
+    en: {
+      title: "Casablanca to Chefchaouen Taxi & Transfer | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Casablanca hotel to Chefchaouen: roughly 335 to 345 km, about 4.5 to 5.5 hours of driving north into the Rif. Price confirmed on WhatsApp.",
+      h1: "Casablanca to Chefchaouen taxi",
+      answer:
+        "This is a private taxi with your own driver from Casablanca to Chefchaouen, the blue town of the Rif mountains: a long drive in a car booked for your group only. The driver picks you up at your hotel, apartment or address in Casablanca (for a medina address, at the nearest point a car can reach) and drops you at your hotel in Chefchaouen, or at the nearest point to your riad. Sources put the drive at roughly 335 to 345 km and about 4.5 to 5.5 hours of driving, before breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Motorway north, then the Rif",
+          paragraphs: [
+            "The route follows the toll motorway north past Rabat and Kenitra, then leaves it for slower, winding roads into the Rif mountains for the last part. With a break, many travelers count five to six hours door to door. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "On a trip this long, most travelers want at least one break, and some like to see Rabat or another town on the way. Ask us: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Private taxi, train or bus?",
+          paragraphs: [
+            "Chefchaouen has no train station. By rail, you take the Al Boraq high-speed train from Casa-Voyageurs to Tangier, then travel about two to two and a half hours by road. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM also runs a coach from Casablanca to Chefchaouen; sources list few departures and around six hours or more on board. Train and coach cost less per person.",
+          ],
+          list: [
+            "The train or coach suits solo travelers and couples with light luggage.",
+            "A private taxi leaves at the time you choose and goes door to door with no change, which suits families, groups, heavy luggage and a long mountain road.",
+          ],
+        },
+        {
+          heading: "Pickup in Casablanca, drop-off in the blue town",
+          paragraphs: [
+            "In Casablanca, hotels and apartments are collected at the door. For an address in the old medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+            "The Chefchaouen medina is built on a hillside, with steep lanes and steps that cars cannot use. The driver stops at the nearest gate, square or car park, and you walk the last stretch, often uphill. Ask your riad which entrance is closest and whether someone can help with luggage, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "One way, or the way back on another day",
+          paragraphs: [
+            "With around ten hours on the road for a round trip, Casablanca to Chefchaouen is not a day trip for most people. Travelers usually stay a few nights and book the return for another day, or go on to Tangier, Tetouan or Fes. Ask us and we plan the trips with you; we confirm each price before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Chefchaouen?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Chefchaouen?",
+          a: "Sources put it at roughly 335 to 345 km and about 4.5 to 5.5 hours of driving, before breaks, depending on traffic and the mountain roads. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our hotel in Casablanca?",
+          a: "Yes. Hotels and apartments are collected at the door. For an address in the old medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Chefchaouen to Casablanca?",
+          topic: "return",
+          a: "Yes, we also drive Chefchaouen to Casablanca: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "Shared grand taxis mostly run shorter hops between neighbouring towns, so Casablanca to Chefchaouen that way means several changes over a long day. A private taxi is for your group only, leaves at your time and goes from your address in Casablanca to the nearest point to your riad in Chefchaouen with no change.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca Chefchaouen : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel à Casablanca jusqu'à Chefchaouen : environ 335 à 345 km, 4 h 30 à 5 h 30 de route vers le Rif. Prix confirmé sur WhatsApp.",
+      h1: "Taxi Casablanca – Chefchaouen",
+      answer:
+        "C'est un taxi privé avec chauffeur de Casablanca à Chefchaouen, la ville bleue du Rif : un long trajet dans une voiture réservée à votre seul groupe. Le chauffeur vous prend à votre hôtel, appartement ou adresse à Casablanca (pour une adresse dans la médina, au point accessible en voiture le plus proche) et vous dépose à votre hôtel à Chefchaouen, ou au plus près de votre riad. Les sources indiquent environ 335 à 345 km, soit 4 h 30 à 5 h 30 de conduite hors pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Autoroute vers le nord, puis le Rif",
+          paragraphs: [
+            "La route suit l'autoroute à péage vers le nord, après Rabat et Kénitra, puis la quitte pour des routes plus lentes et sinueuses à travers le Rif sur la dernière partie. Avec une pause, beaucoup de voyageurs comptent cinq à six heures de porte à porte. Nous vous donnons la durée prévue à la réservation, et nous vous disons si les péages sont inclus en confirmant le prix.",
+            "Si quelqu'un dans votre groupe est sujet au mal des transports, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Pauses en route",
+          paragraphs: [
+            "Sur un trajet aussi long, la plupart des voyageurs veulent au moins une pause, et certains aiment voir Rabat ou une autre ville en chemin. Demandez-nous : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Taxi privé, train ou car ?",
+          paragraphs: [
+            "Chefchaouen n'a pas de gare. En train, vous prenez l'Al Boraq à grande vitesse de Casa-Voyageurs à Tanger, puis environ 2 h à 2 h 30 de route. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires sur le site de l'ONCF. La CTM assure aussi un car de Casablanca à Chefchaouen ; les sources indiquent peu de départs et six heures de trajet ou plus. Train et car coûtent moins cher par personne.",
+          ],
+          list: [
+            "Le train ou le car convient à un voyageur seul ou à un couple avec peu de bagages.",
+            "Le taxi privé part à l'heure choisie et va de porte à porte sans changement : pratique pour une famille, un groupe, de gros bagages et une longue route de montagne.",
+          ],
+        },
+        {
+          heading: "Départ à Casablanca, arrivée dans la ville bleue",
+          paragraphs: [
+            "À Casablanca, les hôtels et appartements sont desservis à la porte. Pour une adresse dans l'ancienne médina, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+            "La médina de Chefchaouen est bâtie à flanc de colline, avec des ruelles en pente et des escaliers inaccessibles aux voitures. Le chauffeur s'arrête à la porte, à la place ou au parking le plus proche, et vous finissez à pied, souvent en montée. Demandez à votre riad quelle entrée est la plus proche et si quelqu'un peut aider avec les bagages, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Aller simple, ou retour un autre jour",
+          paragraphs: [
+            "Avec une dizaine d'heures de route pour l'aller-retour, Casablanca – Chefchaouen n'est pas une excursion à la journée pour la plupart des voyageurs. On reste en général quelques nuits et on réserve le retour pour un autre jour, ou on continue vers Tanger, Tétouan ou Fès. Demandez-nous et nous organisons les trajets avec vous ; nous vous confirmons chaque prix avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à Chefchaouen ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à Chefchaouen en voiture ?",
+          a: "Les sources indiquent environ 335 à 345 km, soit 4 h 30 à 5 h 30 de conduite hors pauses, selon la circulation et les routes de montagne. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre hôtel à Casablanca ?",
+          a: "Oui. Les hôtels et appartements sont desservis à la porte. Pour une adresse dans l'ancienne médina, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Chefchaouen – Casablanca ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Chefchaouen à Casablanca : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Les grands taxis collectifs font surtout de courts trajets entre villes voisines : aller de Casablanca à Chefchaouen de cette façon impose plusieurs changements sur une longue journée. Le taxi privé est réservé à votre groupe, part à votre heure et va sans changement de votre adresse à Casablanca jusqu'au plus près de votre riad à Chefchaouen.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-tangier": {
+    en: {
+      title: "Casablanca to Tangier Taxi by Road, Door to Door | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Casablanca hotel to your Tangier hotel or riad: roughly 335 to 345 km by motorway, about 3.5 to 4 hours, no change. Book on WhatsApp.",
+      h1: "Casablanca to Tangier taxi",
+      answer:
+        "This is a private taxi with your own driver from Casablanca to Tangier, in a car booked for your group only. The driver picks you up at your hotel, apartment or address in Casablanca (for a medina address, at the nearest point a car can reach) and drives north by motorway to your hotel in Tangier, or to the nearest point a car can reach for a riad in the medina or the kasbah. Sources put the drive at roughly 335 to 345 km and about 3.5 to 4 hours, depending on traffic. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The motorway north along the coast",
+          paragraphs: [
+            "The route follows the toll motorway north past Rabat and Kenitra to Tangier. Sources put it at roughly 335 to 345 km and about 3.5 to 4 hours; traffic leaving Casablanca and around Rabat makes the biggest difference. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "Some travelers break the trip in Rabat or Asilah, or simply want a coffee stop. Ask us: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Al Boraq train or private taxi?",
+          paragraphs: [
+            "The Al Boraq high-speed train links Casa-Voyageurs to Tanger-Ville by way of Rabat-Agdal and Kenitra, and sources put the ride at a little over two hours, faster than the road. You still need a taxi to Casa-Voyageurs and another from Tanger-Ville station to your hotel. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. CTM coaches also run between the two cities, more slowly. Train and coach cost less per person.",
+          ],
+          list: [
+            "The train suits solo travelers and couples with light luggage who are happy to change at the stations.",
+            "A private taxi goes door to door with no change and leaves when you want: easier for families, groups, heavy luggage, late departures and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup in Casablanca, drop-off in the Tangier medina",
+          paragraphs: [
+            "In Casablanca, hotels and apartments are collected at the door. For an address in the old medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put its name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "One way, or the way back on another day",
+          paragraphs: [
+            "With seven hours or more on the road for a round trip, most travelers do this trip one way and book the return for another day, or come back by train. If you want the driver to wait and bring you back the same day, ask: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Tangier?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Tangier?",
+          a: "Sources put it at roughly 335 to 345 km and about 3.5 to 4 hours by motorway, depending on traffic and your exact addresses. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our hotel in Casablanca?",
+          a: "Yes. Hotels and apartments are collected at the door. For an address in the old medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Tangier to Casablanca?",
+          topic: "return",
+          a: "Yes, we also drive Tangier to Casablanca: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "Shared grand taxis mostly run shorter hops between neighbouring towns, so they are not a practical way to cover Casablanca to Tangier in one go; the train or a coach is the usual budget option. A private taxi is for your group only and goes from your address in Casablanca to your hotel or riad in Tangier with no change.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca Tanger : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel à Casablanca jusqu'à votre hôtel ou riad à Tanger : environ 335 à 345 km d'autoroute, 3 h 30 à 4 h, sans changement.",
+      h1: "Taxi Casablanca – Tanger",
+      answer:
+        "C'est un taxi privé avec chauffeur de Casablanca à Tanger, dans une voiture réservée à votre seul groupe. Le chauffeur vous prend à votre hôtel, appartement ou adresse à Casablanca (pour une adresse dans la médina, au point accessible en voiture le plus proche) et remonte vers le nord par l'autoroute jusqu'à votre hôtel à Tanger, ou jusqu'au point accessible en voiture le plus proche pour un riad de la médina ou de la kasbah. Les sources indiquent environ 335 à 345 km, soit 3 h 30 à 4 h de route selon la circulation. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "L'autoroute du nord, le long de la côte",
+          paragraphs: [
+            "La route suit l'autoroute à péage vers le nord, par Rabat et Kénitra, jusqu'à Tanger. Les sources indiquent environ 335 à 345 km et 3 h 30 à 4 h ; la circulation à la sortie de Casablanca et autour de Rabat fait la plus grande différence. Nous vous donnons la durée prévue à la réservation, et nous vous disons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Pauses en route",
+          paragraphs: [
+            "Certains voyageurs font une étape à Rabat ou à Asilah, ou veulent simplement une pause café. Demandez-nous : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Train Al Boraq ou taxi privé ?",
+          paragraphs: [
+            "Le train à grande vitesse Al Boraq relie Casa-Voyageurs à Tanger-Ville via Rabat-Agdal et Kénitra ; les sources indiquent un peu plus de deux heures, plus rapide que la route. Il faut tout de même un taxi jusqu'à Casa-Voyageurs, puis un autre de la gare de Tanger-Ville à votre hôtel. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires sur le site de l'ONCF. Des cars CTM relient aussi les deux villes, plus lentement. Train et car coûtent moins cher par personne.",
+          ],
+          list: [
+            "Le train convient à un voyageur seul ou à un couple avec peu de bagages, à l'aise avec les correspondances en gare.",
+            "Le taxi privé va de porte à porte sans changement et part quand vous voulez : pratique pour une famille, un groupe, de gros bagages, un départ tardif ou des pauses en route.",
+          ],
+        },
+        {
+          heading: "Départ à Casablanca, arrivée dans la médina de Tanger",
+          paragraphs: [
+            "À Casablanca, les hôtels et appartements sont desservis à la porte. Pour une adresse dans l'ancienne médina, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+            "Beaucoup de ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop raides pour les voitures. Le chauffeur s'arrête au point accessible le plus proche ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider avec les bagages, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Aller simple, ou retour un autre jour",
+          paragraphs: [
+            "Avec sept heures de route ou plus pour l'aller-retour, la plupart des voyageurs font ce trajet en aller simple et réservent le retour pour un autre jour, ou rentrent en train. Si vous souhaitez que le chauffeur attende et vous ramène le jour même, demandez : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à Tanger en voiture ?",
+          a: "Les sources indiquent environ 335 à 345 km, soit 3 h 30 à 4 h d'autoroute selon la circulation et vos adresses exactes. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre hôtel à Casablanca ?",
+          a: "Oui. Les hôtels et appartements sont desservis à la porte. Pour une adresse dans l'ancienne médina, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Tanger – Casablanca ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Tanger à Casablanca : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Les grands taxis collectifs font surtout de courts trajets entre villes voisines : ce n'est pas une solution pratique pour Casablanca – Tanger d'une traite ; le train ou le car est l'option économique habituelle. Le taxi privé est réservé à votre groupe et va sans changement de votre adresse à Casablanca jusqu'à votre hôtel ou riad à Tanger.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+  "casablanca-rabat": {
+    en: {
+      title: "Casablanca to Rabat Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Casablanca hotel or address to Rabat: about 90 km by motorway, roughly 1 to 1.5 hours, door to door. Train, bus and grand taxi compared.",
+      h1: "Casablanca to Rabat taxi",
+      answer:
+        "This is a private taxi with your own driver from Casablanca to Rabat. The driver picks you up at your hotel, apartment or address in Casablanca and drives you by motorway to your hotel or address in Rabat; for a riad in the Rabat medina or the Kasbah of the Udayas, drop-off is at the nearest point a car can reach, agreed when you book. Sources put the drive at roughly 87 to 95 km and about 1 to 1.5 hours, depending on traffic at both ends. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A short motorway drive up the coast",
+          paragraphs: [
+            "The route follows the toll motorway north along the Atlantic coast from Casablanca to Rabat. Sources put it at roughly 87 to 95 km and about an hour without traffic; rush hour in Casablanca or at the entrance to Rabat can add a lot. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If you are flying out the same day, tell us your flight time so we can plan the pickup with enough margin.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "The trip is short, but some travelers want a stop on the way or a detour in Casablanca before leaving, for example to see the Hassan II Mosque from outside. Ask us: we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Train, bus, grand taxi or private taxi?",
+          paragraphs: [
+            "The ONCF train is the obvious alternative on this route: sources describe trains about every hour from Casa Port or Casa Voyageurs to Rabat Ville or Rabat Agdal, in about an hour, and Al Boraq high-speed trains also stop at Rabat Agdal. It costs much less per person. You still need a taxi to the station in Casablanca and another one from the Rabat station to your address. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+            "CTM coaches also run between the two cities, and shared grand taxis link them too: paid per seat, they leave when all six seats are sold, with very little room for bags. Sources disagree on where they leave from in Casablanca, so ask locally.",
+          ],
+          list: [
+            "The train suits solo travelers and couples with light luggage who are staying near a station.",
+            "A private taxi goes door to door at the time you choose, for your group only, which suits families, groups, heavy luggage and early or late departures.",
+          ],
+        },
+        {
+          heading: "Pickup in Casablanca, drop-off in the Rabat medina",
+          paragraphs: [
+            "In Casablanca, the driver collects you at the hotel entrance or your address, whether you stay in the city centre, near the Corniche in Ain Diab or in a business district. For an apartment, put the full address and a contact phone number in your booking.",
+            "Cars cannot drive into the lanes of the Rabat medina or the Kasbah of the Udayas. For a riad, the driver stops at the nearest gate or street a car can reach, agreed when you book; ask your riad which point is closest and whether someone can help with luggage. Hotels in the new town and in Agdal are reached at the door.",
+          ],
+        },
+        {
+          heading: "Day trip to Rabat with the driver waiting",
+          paragraphs: [
+            "Rabat is close enough for a day trip from Casablanca: about two to three hours on the road in total, plus your visit to the Kasbah, the Hassan Tower or the medina. If you want the driver to wait and bring you back the same day, ask when you book: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Rabat?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Rabat?",
+          a: "Sources put it at roughly 87 to 95 km and about 1 to 1.5 hours by motorway, more at rush hour. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our hotel in Casablanca and drop us at our riad in Rabat?",
+          a: "Yes. Hotels and addresses in Casablanca are collected at the door. For a riad in the Rabat medina or the Kasbah, the driver stops at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Rabat to Casablanca?",
+          topic: "return",
+          a: "Yes, we also drive Rabat to Casablanca: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi or private taxi?",
+          a: "The train is cheaper per person and takes about an hour station to station, but you need a taxi at each end. A shared grand taxi is paid per seat and leaves when full. A private taxi goes from your door to your door at the time you choose, for your group only.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca Rabat : transfert et chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel ou adresse à Casablanca jusqu'à Rabat : environ 90 km d'autoroute, 1 h à 1 h 30 de porte à porte. Train, car et grand taxi comparés.",
+      h1: "Taxi Casablanca – Rabat",
+      answer:
+        "C'est un taxi privé avec chauffeur de Casablanca à Rabat. Le chauffeur vous prend à votre hôtel, appartement ou adresse à Casablanca et vous conduit par l'autoroute jusqu'à votre hôtel ou votre adresse à Rabat ; pour un riad de la médina ou de la kasbah des Oudayas, la dépose se fait au point accessible en voiture le plus proche, convenu à la réservation. Les sources indiquent environ 87 à 95 km, soit 1 h à 1 h 30 de route selon la circulation aux deux bouts. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un court trajet d'autoroute le long de la côte",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord, le long de la côte atlantique, de Casablanca à Rabat. Les sources indiquent environ 87 à 95 km et une heure de route sans embouteillage ; les heures de pointe à Casablanca ou à l'entrée de Rabat peuvent l'allonger nettement. Nous vous donnons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Si vous prenez l'avion le jour même, indiquez l'heure de votre vol pour que nous prévoyions une marge suffisante.",
+          ],
+        },
+        {
+          heading: "Pauses en route",
+          paragraphs: [
+            "Le trajet est court, mais certains voyageurs veulent un arrêt en chemin ou un détour dans Casablanca avant de partir, par exemple pour voir la mosquée Hassan II de l'extérieur. Demandez-nous : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Train, car, grand taxi ou taxi privé ?",
+          paragraphs: [
+            "Sur ce trajet, le train ONCF est l'alternative évidente : les sources décrivent des trains environ toutes les heures de Casa Port ou Casa Voyageurs vers Rabat Ville ou Rabat Agdal, en une heure environ, et le TGV Al Boraq s'arrête aussi à Rabat Agdal. Il coûte bien moins cher par personne. Il faut quand même un taxi jusqu'à la gare à Casablanca, puis un autre de la gare de Rabat à votre adresse. L'ONCF a modifié ses horaires en 2026 en raison des travaux ferroviaires : vérifiez les horaires du jour sur le site de l'ONCF.",
+            "Les cars CTM relient aussi les deux villes, tout comme les grands taxis collectifs : payés à la place, ils partent quand les six places sont vendues, avec très peu de place pour les bagages. Les sources ne s'accordent pas sur leur point de départ à Casablanca : renseignez-vous sur place.",
+          ],
+          list: [
+            "Le train convient à un voyageur seul ou à un couple avec peu de bagages, logé près d'une gare.",
+            "Le taxi privé va de porte à porte à l'heure choisie, pour votre seul groupe : idéal pour une famille, un groupe, beaucoup de bagages ou un départ tôt ou tard.",
+          ],
+        },
+        {
+          heading: "Départ à Casablanca, arrivée dans la médina de Rabat",
+          paragraphs: [
+            "À Casablanca, le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse, au centre-ville, près de la Corniche à Aïn Diab ou dans un quartier d'affaires. Pour un appartement, indiquez l'adresse complète et un téléphone de contact dans la réservation.",
+            "Les voitures n'entrent pas dans les ruelles de la médina de Rabat ni dans la kasbah des Oudayas. Pour un riad, le chauffeur s'arrête à la porte ou à la rue accessible en voiture la plus proche, convenue à la réservation ; demandez à votre riad quel point est le plus proche et si quelqu'un peut aider avec les bagages. Les hôtels de la ville nouvelle et de l'Agdal sont desservis à la porte.",
+          ],
+        },
+        {
+          heading: "Rabat dans la journée, avec le chauffeur qui attend",
+          paragraphs: [
+            "Rabat se visite facilement dans la journée depuis Casablanca : environ deux à trois heures de route au total, plus la visite de la kasbah, de la tour Hassan ou de la médina. Si vous souhaitez que le chauffeur attende et vous ramène le jour même, demandez à la réservation : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à Rabat en voiture ?",
+          a: "Les sources indiquent environ 87 à 95 km, soit 1 h à 1 h 30 par l'autoroute, davantage aux heures de pointe. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous prendre à l'hôtel à Casablanca et nous déposer à notre riad à Rabat ?",
+          a: "Oui. Les hôtels et adresses à Casablanca sont desservis à la porte. Pour un riad de la médina de Rabat ou de la kasbah, le chauffeur s'arrête au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Rabat – Casablanca ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Rabat à Casablanca : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi ou taxi privé ?",
+          a: "Le train coûte moins cher par personne et met environ une heure de gare à gare, mais il faut un taxi à chaque bout. Le grand taxi collectif se paie à la place et part quand il est plein. Le taxi privé va de votre porte à votre destination, à l'heure choisie, pour votre seul groupe.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-fes": {
+    en: {
+      title: "Casablanca to Fes Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Casablanca hotel or address to Fes: roughly 290 to 300 km by motorway, about 3 to 3.5 hours, to your hotel or the medina gate near your riad.",
+      h1: "Casablanca to Fes taxi",
+      answer:
+        "This is a private taxi with your own driver from Casablanca to Fes. The driver picks you up at your hotel, apartment or address in Casablanca and drives you by motorway to your hotel in Fes, or for a riad in the medina to a gate or square on its edge, agreed when you book. Sources put the drive at roughly 290 to 300 km and about 3 to 3.5 hours without stops, plus city traffic. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "By motorway via Rabat and Meknes",
+          paragraphs: [
+            "The route follows toll motorways north to Rabat, then east past Meknes to Fes. Sources put it at roughly 290 to 300 km and about 3 to 3.5 hours without stops; rush hour in Casablanca and your exact address in Fes can add time. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "If you are flying out the same day, tell us your flight time so we can plan the pickup with enough margin.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "The motorway has service areas for a break. Some travelers like to stop in Rabat or Meknes on the way, or to see the Roman ruins of Volubilis with a detour. Ask us: we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Train, bus, grand taxi or private taxi?",
+          paragraphs: [
+            "ONCF runs direct trains from Casablanca to Fes via Rabat and Meknes, and sources put the journey at about 3 h 40 to 4 h 10. It costs much less per person, but you need a taxi to the station in Casablanca and another one from the Fes station, in the new town, to your hotel or the medina. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+            "CTM coaches also run the route, and sources put them at about four to five hours. Sources disagree on shared grand taxis: some mention direct cars, others a trip in several legs with changes in Rabat or Meknes. They are paid per seat and leave when full.",
+          ],
+          list: [
+            "The train suits solo travelers and couples with light luggage who are staying near a station.",
+            "A private taxi goes from your door to your hotel or medina gate with no change, which suits families, groups, heavy luggage and early or late departures.",
+          ],
+        },
+        {
+          heading: "Pickup in Casablanca, arrival at a Fes riad",
+          paragraphs: [
+            "In Casablanca, the driver collects you at the hotel entrance or your address. For an apartment, put the full address and a contact phone number in your booking.",
+            "Cars cannot enter the lanes of the Fes medina (Fes el-Bali). For a riad, the driver stops at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, agreed when you book. Ask your riad which point is closest and whether someone can meet you there for the luggage, and put its name and phone number in your booking. Hotels in the new town are reached at the door.",
+          ],
+        },
+        {
+          heading: "Day trip or the way back",
+          paragraphs: [
+            "A day trip from Casablanca to Fes and back means six to seven hours on the road, so most travelers stay at least one night. If you still want the driver to wait and bring you back the same day, ask: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Fes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Fes?",
+          a: "Sources put it at roughly 290 to 300 km and about 3 to 3.5 hours by motorway without stops, more with traffic in Casablanca. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you drop us at our riad in Fes?",
+          a: "Hotels are reached at the door. For a riad in the medina, the driver stops at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Fes to Casablanca?",
+          topic: "return",
+          a: "Yes, we also drive Fes to Casablanca: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi or private taxi?",
+          a: "The direct train is cheaper per person and takes about four hours station to station, but you need a taxi at each end. A shared grand taxi is paid per seat, leaves when full and may mean changes on the way. A private taxi goes from your door to your hotel or medina gate at the time you choose, for your group only.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca Fès : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre hôtel ou adresse à Casablanca jusqu'à Fès : 290 à 300 km d'autoroute environ, 3 h à 3 h 30, jusqu'à votre hôtel ou la porte de la médina.",
+      h1: "Taxi Casablanca – Fès",
+      answer:
+        "C'est un taxi privé avec chauffeur de Casablanca à Fès. Le chauffeur vous prend à votre hôtel, appartement ou adresse à Casablanca et vous conduit par l'autoroute jusqu'à votre hôtel à Fès ou, pour un riad de la médina, jusqu'à une porte ou une place en bordure, convenue à la réservation. Les sources indiquent environ 290 à 300 km, soit 3 h à 3 h 30 sans arrêt, plus la circulation en ville. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Par l'autoroute via Rabat et Meknès",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord jusqu'à Rabat, puis vers l'est en passant par Meknès jusqu'à Fès. Les sources indiquent environ 290 à 300 km et 3 h à 3 h 30 sans arrêt ; les heures de pointe à Casablanca et votre adresse exacte à Fès peuvent l'allonger. Nous vous donnons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Si vous prenez l'avion le jour même, indiquez l'heure de votre vol pour que nous prévoyions une marge suffisante.",
+          ],
+        },
+        {
+          heading: "Pauses en route",
+          paragraphs: [
+            "L'autoroute compte des aires de service pour une pause. Certains voyageurs aiment s'arrêter à Rabat ou à Meknès, ou faire un détour par les ruines romaines de Volubilis. Demandez-nous : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Train, car, grand taxi ou taxi privé ?",
+          paragraphs: [
+            "L'ONCF propose des trains directs de Casablanca à Fès via Rabat et Meknès, en 3 h 40 à 4 h 10 environ selon les sources. Il coûte bien moins cher par personne, mais il faut un taxi jusqu'à la gare à Casablanca, puis un autre de la gare de Fès, dans la ville nouvelle, jusqu'à votre hôtel ou la médina. L'ONCF a modifié ses horaires en 2026 en raison des travaux ferroviaires : vérifiez les horaires du jour sur le site de l'ONCF.",
+            "Les cars CTM font aussi le trajet, en quatre à cinq heures environ selon les sources. Les sources ne s'accordent pas sur les grands taxis collectifs : certaines évoquent des voitures directes, d'autres un trajet en plusieurs étapes avec changement à Rabat ou à Meknès. Ils se paient à la place et partent une fois pleins.",
+          ],
+          list: [
+            "Le train convient à un voyageur seul ou à un couple avec peu de bagages, logé près d'une gare.",
+            "Le taxi privé va de votre porte à votre hôtel ou à la porte de la médina sans changement : idéal pour une famille, un groupe, beaucoup de bagages ou un départ tôt ou tard.",
+          ],
+        },
+        {
+          heading: "Départ à Casablanca, arrivée à un riad de Fès",
+          paragraphs: [
+            "À Casablanca, le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse. Pour un appartement, indiquez l'adresse complète et un téléphone de contact dans la réservation.",
+            "Les voitures n'entrent pas dans les ruelles de la médina de Fès (Fès el-Bali). Pour un riad, le chauffeur s'arrête à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, convenue à la réservation. Demandez à votre riad quel point est le plus proche et si quelqu'un peut vous y attendre pour les bagages, et indiquez son nom et son téléphone dans la réservation. Les hôtels de la ville nouvelle sont desservis à la porte.",
+          ],
+        },
+        {
+          heading: "Aller-retour dans la journée ou retour",
+          paragraphs: [
+            "Un aller-retour Casablanca – Fès dans la journée représente six à sept heures de route : la plupart des voyageurs restent au moins une nuit. Si vous souhaitez tout de même que le chauffeur attende et vous ramène le jour même, demandez : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à Fès en voiture ?",
+          a: "Les sources indiquent environ 290 à 300 km, soit 3 h à 3 h 30 d'autoroute sans arrêt, davantage avec la circulation à Casablanca. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous déposer à notre riad à Fès ?",
+          a: "Les hôtels sont desservis à la porte. Pour un riad de la médina, le chauffeur s'arrête à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, convenue à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Fès – Casablanca ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Fès à Casablanca : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi ou taxi privé ?",
+          a: "Le train direct coûte moins cher par personne et met environ quatre heures de gare à gare, mais il faut un taxi à chaque bout. Le grand taxi collectif se paie à la place, part quand il est plein et peut imposer des changements en route. Le taxi privé va de votre porte à votre hôtel ou à la porte de la médina, à l'heure choisie, pour votre seul groupe.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-meknes": {
+    en: {
+      title: "Fes to Meknes Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Fes riad or hotel to Meknes: roughly 60 to 70 km, about an hour, from the medina gate to near your riad. Train and grand taxi compared.",
+      h1: "Fes to Meknes taxi",
+      answer:
+        "This is a private taxi with your own driver from Fes to Meknes. The driver picks you up at your hotel or address in Fes, or for a riad in the medina at a gate or square on its edge such as Bab Boujloud, and drops you at your hotel in Meknes or the nearest point a car can reach to your riad. Sources put the drive at roughly 60 to 70 km and about 50 minutes to 1 hour 10. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A short drive west",
+          paragraphs: [
+            "Meknes lies west of Fes, across the Saïss plain. Sources put the drive at roughly 60 to 70 km and about an hour, depending on where you start in Fes, the road you take and traffic. We give you the expected journey time when you book; if the route uses the toll motorway, we tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Volubilis and Moulay Idriss on the way?",
+          paragraphs: [
+            "Many travelers combine Meknes with the Roman ruins of Volubilis and the hill town of Moulay Idriss, both north of Meknes. Ask us when you book: we confirm whether a stop or detour is possible and any extra cost before the ride.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi or private taxi?",
+          paragraphs: [
+            "ONCF trains link Fes and Meknes on the main line, and sources put the ride at about 35 to 45 minutes. It costs much less per person, but the Fes station is in the new town and the Meknes stations are in the new town too, so you need a taxi at each end to reach a medina riad. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+            "Shared grand taxis also run between the two cities, paid per seat and leaving when full; travel guides place the Fes stand near the main bus station outside Bab Mahrouk. Buses link the two towns as well.",
+          ],
+          list: [
+            "The train or a shared grand taxi suits solo travelers with light luggage.",
+            "A private taxi goes from the medina gate in Fes to your hotel or riad in Meknes with no change, which suits families, groups and heavy luggage.",
+          ],
+        },
+        {
+          heading: "Leaving the Fes medina, arriving in Meknes",
+          paragraphs: [
+            "Cars cannot enter the lanes of the Fes medina (Fes el-Bali). For a riad, the driver waits at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, agreed when you book. Ask your riad which gate is closest and whether someone can carry your luggage there. Hotels in the new town are collected at the door.",
+            "In Meknes, if your riad is inside the old medina, the car stops at the nearest point it can reach, often near Place el-Hedim or one of the gates, and you walk the last stretch. Put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Day trip to Meknes with the driver waiting",
+          paragraphs: [
+            "Meknes is an easy day trip from Fes: about two to two and a half hours on the road in total, more if you add Volubilis or Moulay Idriss. If you want the driver to wait and bring you back to Fes the same day, ask when you book: we confirm whether that is possible and the price.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Fes to Meknes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes to Meknes?",
+          a: "Sources put it at roughly 60 to 70 km and about 50 minutes to 1 hour 10, depending on traffic and where you start. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad in Fes?",
+          a: "Hotels are collected at the door. For a riad in the medina, the driver waits at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Meknes to Fes?",
+          topic: "return",
+          a: "Yes, we also drive Meknes to Fes: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "A shared grand taxi is paid per seat, leaves when it is full and runs between taxi stands, so you still need a petit taxi to your riad. A private taxi is for your group only, leaves at your time and goes from the edge of the Fes medina, or your hotel, to your address in Meknes.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and the vehicle type (sedan or SUV, minivan or van). If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Fès Meknès : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Fès jusqu'à Meknès : environ 60 à 70 km, une heure de route, de la porte de la médina au plus près de votre riad. Train comparé.",
+      h1: "Taxi Fès – Meknès",
+      answer:
+        "C'est un taxi privé avec chauffeur de Fès à Meknès. Le chauffeur vous prend à votre hôtel ou adresse à Fès ou, pour un riad de la médina, à une porte ou une place en bordure comme Bab Boujloud, et vous dépose à votre hôtel à Meknès ou au point accessible en voiture le plus proche de votre riad. Les sources indiquent environ 60 à 70 km, soit 50 minutes à 1 h 10 de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un court trajet vers l'ouest",
+          paragraphs: [
+            "Meknès se trouve à l'ouest de Fès, de l'autre côté de la plaine du Saïss. Les sources indiquent environ 60 à 70 km et une heure de route, selon votre point de départ à Fès, la route choisie et la circulation. Nous vous donnons la durée prévue à la réservation ; si le trajet emprunte l'autoroute à péage, nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Volubilis et Moulay Idriss en chemin ?",
+          paragraphs: [
+            "Beaucoup de voyageurs associent Meknès aux ruines romaines de Volubilis et à la ville sainte de Moulay Idriss, toutes deux au nord de Meknès. Demandez-nous à la réservation : nous vous confirmons avant le trajet si l'arrêt ou le détour est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi ou taxi privé ?",
+          paragraphs: [
+            "Les trains ONCF relient Fès et Meknès sur la grande ligne, en 35 à 45 minutes environ selon les sources. Ils coûtent bien moins cher par personne, mais la gare de Fès est dans la ville nouvelle, comme celles de Meknès : il faut un taxi à chaque bout pour rejoindre un riad de la médina. L'ONCF a modifié ses horaires en 2026 en raison des travaux ferroviaires : vérifiez les horaires du jour sur le site de l'ONCF.",
+            "Des grands taxis collectifs font aussi le trajet, payés à la place et qui partent une fois pleins ; les guides situent la station de Fès près de la gare routière principale, à l'extérieur de Bab Mahrouk. Des cars relient également les deux villes.",
+          ],
+          list: [
+            "Le train ou le grand taxi collectif convient à un voyageur seul avec peu de bagages.",
+            "Le taxi privé va de la porte de la médina de Fès jusqu'à votre hôtel ou riad à Meknès sans changement : pratique pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Départ de la médina de Fès, arrivée à Meknès",
+          paragraphs: [
+            "Les voitures n'entrent pas dans les ruelles de la médina de Fès (Fès el-Bali). Pour un riad, le chauffeur vous attend à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, convenue à la réservation. Demandez à votre riad quelle porte est la plus proche et si quelqu'un peut y porter vos bagages. Les hôtels de la ville nouvelle sont desservis à la porte.",
+            "À Meknès, si votre riad est dans l'ancienne médina, la voiture s'arrête au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes, et vous finissez à pied. Indiquez le nom et le téléphone du riad dans la réservation.",
+          ],
+        },
+        {
+          heading: "Meknès dans la journée, avec le chauffeur qui attend",
+          paragraphs: [
+            "Meknès se visite facilement dans la journée depuis Fès : environ deux heures à deux heures et demie de route au total, davantage avec Volubilis ou Moulay Idriss. Si vous souhaitez que le chauffeur attende et vous ramène à Fès le jour même, demandez à la réservation : nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Fès à Meknès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Fès à Meknès en voiture ?",
+          a: "Les sources indiquent environ 60 à 70 km, soit 50 minutes à 1 h 10 selon la circulation et votre point de départ. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre riad à Fès ?",
+          a: "Les hôtels sont desservis à la porte. Pour un riad de la médina, le chauffeur vous attend à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, convenue à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi Meknès – Fès ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Meknès à Fès : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Le grand taxi collectif se paie à la place, part quand il est plein et relie deux stations de taxis : il faut encore un petit taxi jusqu'à votre riad. Le taxi privé est réservé à votre groupe, part à votre heure et va de la médina de Fès, ou de votre hôtel, jusqu'à votre adresse à Meknès.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et le type de véhicule (berline ou SUV, minivan ou van). Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-fes": {
+    en: {
+      title: "Marrakech to Fes Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Marrakech riad or hotel to Fes: roughly 520 to 560 km, most of a day by motorway or the Middle Atlas road. Train, bus and breaks explained.",
+      h1: "Marrakech to Fes taxi",
+      answer:
+        "This is a long private taxi ride with your own driver from Marrakech to Fes, in a car for your group only. The driver picks you up at your hotel or address in Marrakech, or for a medina riad at the nearest point a car can reach, and drops you at your hotel in Fes or a gate on the edge of the Fes medina. By motorway via Casablanca and Rabat, sources put it at roughly 520 to 560 km and about five and a half to six and a half hours of driving, before breaks; count most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Two roads to Fes",
+          paragraphs: [
+            "The usual route follows toll motorways north via Casablanca and Rabat, then east past Meknes to Fes. It is the faster option; we tell you whether tolls are included when we confirm the price.",
+            "The scenic alternative crosses the Middle Atlas via Beni Mellal, Khenifra, Azrou and Ifrane, with cedar forests and mountain views. It is shorter on the map but on national roads it usually takes longer than the motorway, and in winter snow can close the higher sections for a while. Tell us which road you prefer; we confirm the route and the expected time when you book.",
+          ],
+        },
+        {
+          heading: "A full day on the road: breaks and a night on the way",
+          paragraphs: [
+            "This is a long trip, and regular breaks for coffee, a meal and stretching your legs are part of it. If you want a specific stop, for example Rabat or Meknes on the motorway, or Ifrane and Azrou on the mountain road, ask us: we confirm whether each stop is possible, and any extra cost, before the ride.",
+            "Some travelers split the trip with a night on the way, for example in the Middle Atlas. Ask us and we plan it with you; we confirm whether that is possible and the price.",
+          ],
+        },
+        {
+          heading: "Train, bus, flight or private taxi?",
+          paragraphs: [
+            "ONCF trains link Marrakech and Fes in about six and a half to seven and a half hours; sources disagree on whether you get a direct train or change in Casablanca, so check current times on the ONCF website, as timetables changed in 2026 because of rail works. CTM coaches run direct, including overnight services, and sources put them at about eight to nine hours. Shared grand taxis only cover the trip in several legs. Depending on the season, a domestic flight may also be quicker; check airline schedules.",
+          ],
+          list: [
+            "The train or the coach costs less per person and suits solo travelers with light luggage.",
+            "A private taxi means no station transfer and no change, from your door to your hotel or medina gate: better for families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Leaving a Marrakech riad, arriving at a Fes riad",
+          paragraphs: [
+            "Most lanes of the Marrakech medina are too narrow for cars or are pedestrian only. For a riad, the driver waits at the nearest point a car can reach, agreed when you book; ask your riad whether someone can help with luggage. Hotels outside the medina are collected at the door.",
+            "Cars cannot enter the lanes of the Fes medina (Fes el-Bali). The driver stops at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point is closest and whether someone can meet you there, and put its name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Early start, late arrival",
+          paragraphs: [
+            "To arrive in Fes before dark, most travelers leave Marrakech in the morning. Tell us the time you want to leave and whether you want breaks or a night on the way; we give you the expected arrival time when you book. A same-day return is not practical on this route.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to Fes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type, your exact addresses and the road you choose. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Fes?",
+          a: "By motorway, sources put it at roughly 520 to 560 km and about five and a half to six and a half hours of driving, plus breaks. The Middle Atlas road is shorter on the map but usually slower. We give you the expected time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad in Marrakech?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive Fes to Marrakech?",
+          topic: "return",
+          a: "Yes, we also drive Fes to Marrakech: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi or private taxi?",
+          a: "The train and the CTM coach cost less per person but take longer station to station, and you need a taxi at each end. Grand taxis only do the trip in several legs. A private taxi is for your group only, leaves at your time and can include breaks or a night on the way if you ask when you book.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage, the vehicle type (sedan or SUV, minivan or van) and the road you prefer. If you are flying out the same day, tell us your flight time. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech Fès : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Fès : 520 à 560 km environ, une grosse journée par l'autoroute ou le Moyen Atlas. Train, car et pauses.",
+      h1: "Taxi Marrakech – Fès",
+      answer:
+        "C'est un long trajet en taxi privé avec chauffeur de Marrakech à Fès, dans une voiture réservée à votre seul groupe. Le chauffeur vous prend à votre hôtel ou adresse à Marrakech, ou au point accessible en voiture le plus proche de votre riad, et vous dépose à votre hôtel à Fès ou à une porte en bordure de la médina. Par l'autoroute via Casablanca et Rabat, les sources indiquent environ 520 à 560 km, soit cinq heures et demie à six heures et demie de conduite sans les pauses : comptez la plus grande partie de la journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Deux routes pour Fès",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage vers le nord via Casablanca et Rabat, puis vers l'est en passant par Meknès jusqu'à Fès. C'est l'option la plus rapide ; nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "L'alternative panoramique traverse le Moyen Atlas par Béni Mellal, Khénifra, Azrou et Ifrane, avec ses forêts de cèdres et ses vues sur la montagne. Plus courte sur la carte, elle prend en général plus de temps que l'autoroute sur routes nationales, et en hiver la neige peut fermer un moment les passages en altitude. Dites-nous quelle route vous préférez ; nous vous confirmons l'itinéraire et la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Une journée de route : pauses et nuit en chemin",
+          paragraphs: [
+            "C'est un long trajet, et des pauses régulières pour un café, un repas ou se dégourdir les jambes en font partie. Pour un arrêt précis, par exemple Rabat ou Meknès sur l'autoroute, ou Ifrane et Azrou par la montagne, demandez-nous : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+            "Certains voyageurs coupent le trajet avec une nuit en chemin, par exemple dans le Moyen Atlas. Demandez-nous et nous l'organisons avec vous ; nous vous confirmons si c'est possible, et le prix.",
+          ],
+        },
+        {
+          heading: "Train, car, avion ou taxi privé ?",
+          paragraphs: [
+            "Les trains ONCF relient Marrakech et Fès en six heures et demie à sept heures et demie environ ; les sources ne s'accordent pas sur l'existence d'un train direct ou d'un changement à Casablanca : vérifiez les horaires du jour sur le site de l'ONCF, modifiés en 2026 en raison des travaux ferroviaires. Les cars CTM font le trajet en direct, y compris de nuit, en huit à neuf heures environ selon les sources. Les grands taxis collectifs ne font le trajet qu'en plusieurs étapes. Selon la saison, un vol intérieur peut aussi être plus rapide ; consultez les horaires des compagnies.",
+          ],
+          list: [
+            "Le train ou le car coûte moins cher par personne et convient à un voyageur seul avec peu de bagages.",
+            "Le taxi privé évite le trajet jusqu'à la gare et tout changement, de votre porte à votre hôtel ou à la porte de la médina : idéal pour une famille, un groupe, beaucoup de bagages et des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Départ d'un riad à Marrakech, arrivée à un riad de Fès",
+          paragraphs: [
+            "La plupart des ruelles de la médina de Marrakech sont trop étroites pour les voitures ou piétonnes. Pour un riad, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation ; demandez à votre riad si quelqu'un peut aider avec les bagages. Les hôtels hors médina sont desservis à la porte.",
+            "Les voitures n'entrent pas dans les ruelles de la médina de Fès (Fès el-Bali). Le chauffeur s'arrête à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement de votre riad. Demandez à votre riad quel point est le plus proche et si quelqu'un peut vous y attendre, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Départ tôt, arrivée tard",
+          paragraphs: [
+            "Pour arriver à Fès avant la nuit, la plupart des voyageurs quittent Marrakech le matin. Indiquez-nous l'heure de départ souhaitée et si vous voulez des pauses ou une nuit en chemin ; nous vous donnons l'heure d'arrivée prévue à la réservation. Un aller-retour dans la journée n'est pas réaliste sur ce trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Marrakech à Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule, de vos adresses exactes et de la route choisie. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à Fès en voiture ?",
+          a: "Par l'autoroute, les sources indiquent environ 520 à 560 km, soit cinq heures et demie à six heures et demie de conduite, plus les pauses. La route du Moyen Atlas est plus courte sur la carte mais en général plus lente. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous venir nous chercher à notre riad à Marrakech ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad de la médina, le chauffeur vous attend au point accessible en voiture le plus proche, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi le taxi Fès – Marrakech ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Fès à Marrakech : envoyez le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Train, grand taxi ou taxi privé ?",
+          a: "Le train et le car CTM coûtent moins cher par personne mais prennent plus de temps de gare à gare, et il faut un taxi à chaque bout. Les grands taxis ne font le trajet qu'en plusieurs étapes. Le taxi privé est réservé à votre groupe, part à votre heure et peut inclure des pauses ou une nuit en chemin si vous le demandez à la réservation.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, le type de véhicule (berline ou SUV, minivan ou van) et la route souhaitée. Si vous prenez l'avion le jour même, indiquez l'heure de votre vol. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+  "marrakech-taghazout": {
+    en: {
+      title: "Marrakech to Taghazout Taxi & Private Transfer | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Marrakech riad or hotel to Taghazout or Tamraght: roughly 250 to 280 km, about three hours on the A7, door to door. Bus and grand taxi.",
+      h1: "Marrakech to Taghazout taxi with a private driver",
+      answer:
+        "A private taxi from Marrakech to Taghazout is a car with a driver for your group only, from your riad, hotel or apartment in Marrakech to your hotel, surf camp or rental in Taghazout, Taghazout Bay or Tamraght. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. Sources put the drive at roughly 250 to 280 km and about three to three and a half hours, depending on traffic around Agadir and stops. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road from Marrakech to the surf coast",
+          paragraphs: [
+            "Most of the trip follows the A7 toll motorway south-west from Marrakech, over the western High Atlas and down towards Agadir. Near Agadir the car leaves the motorway and heads north along the coast road past Aourir to Tamraght, then Taghazout a little further on. We tell you whether tolls are included when we confirm the price, and we give you the expected journey time when you book.",
+            "If you want a coffee or meal break on the way, ask when you book: we confirm whether a stop is possible, and any extra cost, before the ride. If you are flying out the same day, tell us your flight time.",
+          ],
+        },
+        {
+          heading: "Surfboards and bulky luggage",
+          paragraphs: [
+            "Many travelers come to Taghazout to surf. Tell us about boards when you book, with their number and length: we confirm whether and how we can carry them, and which vehicle type fits your group and luggage (sedan or SUV, minivan or van).",
+          ],
+        },
+        {
+          heading: "Private taxi, grand taxi or bus?",
+          paragraphs: [
+            "No coach and no train goes straight from Marrakech to Taghazout. CTM and Supratours coaches run from Marrakech to Agadir and cost less per person; from Agadir you then take a taxi or a local bus up the coast, so sources put the whole trip at about four to five hours. Grand taxis are shared cars that leave when every seat is sold, and you would also change in Agadir. Check current times with the bus companies.",
+          ],
+          list: [
+            "Coach or grand taxi: cheaper per person, fixed departure points, a change in Agadir with your luggage and boards.",
+            "Private taxi: one price per vehicle, leaves when you are ready, goes from your door in Marrakech to your door on the coast with no change.",
+          ],
+        },
+        {
+          heading: "Pickup in Marrakech, drop-off in Taghazout",
+          paragraphs: [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book; ask your riad whether someone can walk you there with your bags. Hotels outside the medina are collected at the door.",
+            "Taghazout village has narrow lanes and steps down to the sea, so the driver stops at the nearest point a car can reach to your surf camp or rental. Hotels in Taghazout Bay and most addresses in Tamraght are reached by car. Put the full address and a contact phone number in your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to Taghazout?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Taghazout?",
+          a: "Sources put it at roughly 250 to 280 km and about three to three and a half hours, mostly on the A7 motorway, sometimes more with traffic near Agadir or stops. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel in Marrakech?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina, the driver waits at the nearest point a car can reach, agreed when you book. In Taghazout village, the driver stops at the nearest point a car can reach to your accommodation.",
+        },
+        {
+          q: "Do you also drive from Taghazout to Marrakech?",
+          topic: "return",
+          a: "Yes, we also drive Taghazout to Marrakech: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi: which should I take?",
+          a: "A grand taxi is shared and cheaper per seat, but it leaves when full from a taxi station and you change in Agadir. A private taxi is booked for your group only, priced per vehicle, and goes from your address to your address. With surfboards, luggage, children or a group, the private car is usually simpler.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, exact pickup and drop-off addresses, number of passengers, luggage and boards, and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech Taghazout : transfert privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Taghazout ou Tamraght : 250 à 280 km environ, près de trois heures par l'A7, de porte à porte.",
+      h1: "Taxi Marrakech – Taghazout avec chauffeur privé",
+      answer:
+        "Un taxi privé de Marrakech à Taghazout, c'est une voiture avec chauffeur pour votre seul groupe, de votre riad, hôtel ou appartement à Marrakech jusqu'à votre hôtel, surf camp ou location à Taghazout, Taghazout Bay ou Tamraght. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Les sources indiquent environ 250 à 280 km, soit trois heures à trois heures et demie de route selon la circulation autour d'Agadir et les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de Marrakech vers la côte du surf",
+          paragraphs: [
+            "L'essentiel du trajet se fait sur l'autoroute à péage A7, vers le sud-ouest, par-dessus le Haut Atlas occidental puis jusqu'aux abords d'Agadir. Près d'Agadir, la voiture quitte l'autoroute et remonte la route côtière par Aourir jusqu'à Tamraght, puis Taghazout un peu plus loin. Nous vous disons si les péages sont inclus en vous confirmant le prix, et nous vous indiquons la durée prévue à la réservation.",
+            "Pour une pause café ou un repas en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et son éventuel coût. Si vous prenez l'avion le même jour, donnez-nous l'heure de votre vol.",
+          ],
+        },
+        {
+          heading: "Planches de surf et bagages encombrants",
+          paragraphs: [
+            "Beaucoup de voyageurs viennent à Taghazout pour surfer. Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter, et quel type de véhicule convient à votre groupe et à vos bagages (berline ou SUV, minivan ou van).",
+          ],
+        },
+        {
+          heading: "Taxi privé, grand taxi ou car ?",
+          paragraphs: [
+            "Aucun car ni train ne va directement de Marrakech à Taghazout. Les cars CTM et Supratours relient Marrakech à Agadir pour moins cher par personne ; à Agadir, il faut ensuite un taxi ou un bus local pour remonter la côte, si bien que les sources comptent environ quatre à cinq heures au total. Le grand taxi est une voiture partagée qui part quand toutes les places sont vendues, avec aussi un changement à Agadir. Vérifiez les horaires en vigueur auprès des compagnies.",
+          ],
+          list: [
+            "Car ou grand taxi : moins chers par personne, départ d'une station fixe, un changement à Agadir avec bagages et planches.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de votre porte à Marrakech jusqu'à votre porte sur la côte, sans changement.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Marrakech, dépose à Taghazout",
+          paragraphs: [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation ; demandez à votre riad si quelqu'un peut vous y accompagner avec vos bagages. Les hôtels hors médina sont desservis à la porte.",
+            "Le village de Taghazout a des ruelles étroites et des escaliers qui descendent vers la mer : le chauffeur s'arrête au point accessible en voiture le plus proche de votre surf camp ou de votre location. Les hôtels de Taghazout Bay et la plupart des adresses à Tamraght sont accessibles en voiture. Indiquez l'adresse complète et un téléphone de contact dans la réservation.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Marrakech à Taghazout ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il pour aller de Marrakech à Taghazout ?",
+          a: "Les sources indiquent environ 250 à 280 km et trois heures à trois heures et demie de route, surtout par l'autoroute A7, parfois plus avec la circulation près d'Agadir ou les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous prendre à notre riad ou à notre hôtel à Marrakech ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad dans la médina, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Dans le village de Taghazout, le chauffeur s'arrête au point accessible en voiture le plus proche de votre hébergement.",
+        },
+        {
+          q: "Faites-vous aussi le trajet Taghazout – Marrakech ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Taghazout à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé : que choisir ?",
+          a: "Le grand taxi est partagé et moins cher par place, mais il part d'une station quand il est plein et il faut changer à Agadir. Le taxi privé est réservé pour votre seul groupe, facturé par véhicule, et va de votre adresse à votre adresse. Avec des planches, des bagages, des enfants ou en groupe, la voiture privée est en général plus simple.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages et les planches, et le type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-imlil": {
+    en: {
+      title: "Marrakech to Imlil Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Marrakech riad or hotel to Imlil, at the foot of Toubkal: roughly 60 to 70 km, about 1.5 to 2 hours, drop-off where the road ends.",
+      h1: "Marrakech to Imlil taxi with a private driver",
+      answer:
+        "A private taxi from Marrakech to Imlil is a car with a driver for your group only, from your riad, hotel or apartment in Marrakech to the mountain village of Imlil in the High Atlas, the usual starting point for Toubkal treks. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. Sources put the drive at roughly 60 to 70 km and about one and a half to two hours, depending on traffic and stops. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road from Marrakech to Imlil",
+          paragraphs: [
+            "The route leaves Marrakech to the south, crosses the plain and climbs into the High Atlas towards Asni, then follows a narrower mountain road up the valley to Imlil. It is not a motorway: the last part has bends and slow sections. We give you the expected journey time when you book.",
+            "In winter, snow or ice can affect the mountain stretch. If the weather affects your date, we confirm the trip with you before you set off.",
+          ],
+        },
+        {
+          heading: "Drop-off where the road ends",
+          paragraphs: [
+            "The road ends at Imlil village. Many riads, guesthouses and gîtes are further up the trail, in villages that are reached on foot or by mule, not by car. The driver drops you at the nearest point a car can reach, which we agree when you book.",
+            "Ask your accommodation how guests and their luggage get up from the road, and put its name and a contact phone number in your booking so the driver can call on arrival.",
+          ],
+        },
+        {
+          heading: "Private taxi, grand taxi or bus?",
+          paragraphs: [
+            "There is no train to Imlil and no direct coach. Shared grand taxis leave from a taxi station in the south of Marrakech, which guides place near Bab Er Robb, for Asni; there you change for another shared taxi up to Imlil. Each car leaves when every seat is sold, so sources put the whole trip at around two to two and a half hours or more. A local bus to Asni is another option; check current times locally.",
+          ],
+          list: [
+            "Grand taxi: cheaper per seat, a change in Asni, departures only when the car is full, and fewer cars late in the day.",
+            "Private taxi: one price per vehicle, leaves when you are ready, goes from your door in Marrakech to the end of the road in Imlil with no change.",
+          ],
+        },
+        {
+          heading: "Pickup in the Marrakech medina",
+          paragraphs: [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book; ask your riad whether someone can walk you there with your bags. Hotels outside the medina are collected at the door.",
+          ],
+        },
+        {
+          heading: "Day trip with the driver waiting",
+          paragraphs: [
+            "Some travelers come to Imlil for a day walk and go back to Marrakech in the evening. If you want the driver to wait and drive you back, ask when you book: we confirm whether that is possible and the price. We provide the transport only; for a mountain guide or a trek, ask your accommodation in Imlil.",
+            "If you want a stop on the way, for example a viewpoint or a break in Asni, ask: we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to Imlil?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Imlil?",
+          a: "Sources put it at roughly 60 to 70 km and about one and a half to two hours, sometimes more with traffic, weather or stops. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel and drive us to our gîte?",
+          a: "We pick you up at your hotel door, or for a medina riad at the nearest point a car can reach, agreed when you book. In Imlil the road ends at the village: for a riad or gîte up the trail, the driver drops you at the nearest point a car can reach, and the rest is on foot or by mule.",
+        },
+        {
+          q: "Do you also drive from Imlil to Marrakech?",
+          topic: "return",
+          a: "Yes, we also drive Imlil to Marrakech: send the trip the other way on WhatsApp.",
+        },
+        {
+          q: "Grand taxi or private taxi: which should I take?",
+          a: "A shared grand taxi is cheaper per seat, but you change in Asni and each car leaves only when it is full. A private taxi is booked for your group only, priced per vehicle, and goes from your address to the end of the road in Imlil. With trekking bags, children or a group, the private car is usually simpler.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup address and the name of your accommodation in Imlil, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech Imlil : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Imlil, au pied du Toubkal : 60 à 70 km environ, 1 h 30 à 2 h de route, dépose au bout de la route.",
+      h1: "Taxi Marrakech – Imlil avec chauffeur privé",
+      answer:
+        "Un taxi privé de Marrakech à Imlil, c'est une voiture avec chauffeur pour votre seul groupe, de votre riad, hôtel ou appartement à Marrakech jusqu'au village d'Imlil, dans le Haut Atlas, point de départ habituel des randonnées vers le Toubkal. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Les sources indiquent environ 60 à 70 km, soit une heure et demie à deux heures de route selon la circulation et les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de Marrakech à Imlil",
+          paragraphs: [
+            "Le trajet quitte Marrakech vers le sud, traverse la plaine puis monte dans le Haut Atlas jusqu'à Asni, avant de suivre une route de montagne plus étroite qui remonte la vallée jusqu'à Imlil. Ce n'est pas une autoroute : la dernière partie compte des virages et des passages lents. Nous vous indiquons la durée prévue à la réservation.",
+            "En hiver, la neige ou le verglas peuvent gêner la partie en montagne. Si la météo concerne votre date, nous vous confirmons le trajet avant le départ.",
+          ],
+        },
+        {
+          heading: "Dépose au bout de la route",
+          paragraphs: [
+            "La route s'arrête au village d'Imlil. Beaucoup de riads, maisons d'hôtes et gîtes se trouvent plus haut sur le sentier, dans des villages accessibles à pied ou à dos de mulet, pas en voiture. Le chauffeur vous dépose au point le plus proche accessible en voiture, convenu à la réservation.",
+            "Demandez à votre hébergement comment les clients et leurs bagages montent depuis la route, et indiquez son nom et un téléphone de contact dans la réservation pour que le chauffeur puisse appeler à l'arrivée.",
+          ],
+        },
+        {
+          heading: "Taxi privé, grand taxi ou bus ?",
+          paragraphs: [
+            "Il n'y a ni train ni car direct pour Imlil. Les grands taxis partagés partent d'une station au sud de Marrakech, que les guides situent près de Bab Er Robb, vers Asni ; là, on change pour un autre taxi partagé jusqu'à Imlil. Chaque voiture part quand toutes les places sont vendues : les sources comptent environ deux heures à deux heures et demie, voire plus. Un bus local vers Asni est une autre possibilité ; vérifiez les horaires sur place.",
+          ],
+          list: [
+            "Grand taxi : moins cher par place, un changement à Asni, départ seulement quand la voiture est pleine, et moins de voitures en fin de journée.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de votre porte à Marrakech jusqu'au bout de la route à Imlil, sans changement.",
+          ],
+        },
+        {
+          heading: "Prise en charge dans la médina de Marrakech",
+          paragraphs: [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation ; demandez à votre riad si quelqu'un peut vous y accompagner avec vos bagages. Les hôtels hors médina sont desservis à la porte.",
+          ],
+        },
+        {
+          heading: "Excursion à la journée avec le chauffeur",
+          paragraphs: [
+            "Certains voyageurs viennent à Imlil pour une marche d'une journée et rentrent à Marrakech le soir. Si vous souhaitez que le chauffeur vous attende et vous ramène, demandez-le à la réservation : nous vous confirmons si c'est possible et le prix. Nous assurons uniquement le transport ; pour un guide de montagne ou une randonnée, adressez-vous à votre hébergement à Imlil.",
+            "Pour un arrêt en route, par exemple un point de vue ou une pause à Asni, demandez : nous vous confirmons avant le trajet si l'arrêt est possible, et son éventuel coût.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Marrakech à Imlil ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il pour aller de Marrakech à Imlil ?",
+          a: "Les sources indiquent environ 60 à 70 km et une heure et demie à deux heures de route, parfois plus selon la circulation, la météo et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous prendre à notre riad ou hôtel et nous conduire à notre gîte ?",
+          a: "Nous vous prenons à la porte de votre hôtel ou, pour un riad de la médina, au point le plus proche accessible en voiture, convenu à la réservation. À Imlil, la route s'arrête au village : pour un riad ou un gîte plus haut sur le sentier, le chauffeur vous dépose au point accessible en voiture le plus proche, et la suite se fait à pied ou à dos de mulet.",
+        },
+        {
+          q: "Faites-vous aussi le trajet Imlil – Marrakech ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet d'Imlil à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp.",
+        },
+        {
+          q: "Grand taxi ou taxi privé : que choisir ?",
+          a: "Le grand taxi partagé est moins cher par place, mais il faut changer à Asni et chaque voiture ne part que lorsqu'elle est pleine. Le taxi privé est réservé pour votre seul groupe, facturé par véhicule, et va de votre adresse jusqu'au bout de la route à Imlil. Avec des sacs de randonnée, des enfants ou en groupe, la voiture privée est en général plus simple.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, votre adresse exacte de départ et le nom de votre hébergement à Imlil, le nombre de passagers, les bagages et le type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-ourika": {
+    en: {
+      title: "Marrakech to Ourika Valley Taxi: Private Driver | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Marrakech riad or hotel to the Ourika Valley and Setti Fatma: roughly 60 to 70 km to the end of the road, about 1 to 1.5 hours.",
+      h1: "Marrakech to Ourika Valley taxi with a private driver",
+      answer:
+        "A private taxi from Marrakech to the Ourika Valley is a car with a driver for your group only, from your riad, hotel or apartment in Marrakech to your address in the valley, up to the village of Setti Fatma where the road ends. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. Sources put the valley entrance at roughly 30 km from Marrakech and Setti Fatma at roughly 60 to 70 km, about one to one and a half hours by road. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road into the Ourika Valley",
+          paragraphs: [
+            "The route leaves Marrakech to the south across the plain, reaches the foot of the High Atlas and then follows the Ourika river up the valley, past villages, guesthouses and riverside restaurants, to Setti Fatma at the end of the road. The last part is a narrow mountain road with bends. We give you the expected journey time when you book.",
+            "Tell us the exact name or location of your guesthouse, restaurant or village in the valley: the drop-off depends on where you are going, not only on Setti Fatma.",
+          ],
+        },
+        {
+          heading: "Day trip with the driver waiting",
+          paragraphs: [
+            "Most travelers visit the Ourika Valley for the day and come back to Marrakech in the evening. If you want the driver to wait and drive you back, ask when you book: we confirm whether that is possible and the price.",
+            "We provide the transport only, not guided visits or walks. If you want a stop on the way, ask: we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Private taxi, grand taxi or bus?",
+          paragraphs: [
+            "There is no train to the Ourika Valley. Shared grand taxis leave from a taxi station in the south of Marrakech, which guides place near Bab Er Robb; some go up the valley and some stop part way, for example at Tnine Ourika, where you change. Each car leaves when every seat is sold. Local buses also run towards the valley; check current times locally.",
+          ],
+          list: [
+            "Grand taxi or bus: cheaper per seat, fixed departure points, sometimes a change on the way, and you need a ride back at the end of the day.",
+            "Private taxi: one price per vehicle, leaves when you are ready, goes from your door to your address in the valley with no change.",
+          ],
+        },
+        {
+          heading: "Pickup in the Marrakech medina",
+          paragraphs: [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book; ask your riad whether someone can walk you there with your bags. Hotels outside the medina are collected at the door.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to the Ourika Valley?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to the Ourika Valley?",
+          a: "Sources put the valley entrance at roughly 30 km from Marrakech and Setti Fatma, at the end of the road, at roughly 60 to 70 km, about one to one and a half hours. Traffic and stops can add time. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad or hotel in Marrakech?",
+          a: "Yes. Hotels are collected at the door. For a riad in the medina, the driver waits at the nearest point a car can reach, agreed when you book.",
+        },
+        {
+          q: "Do you also drive from the Ourika Valley to Marrakech?",
+          topic: "return",
+          a: "Yes, we also drive the Ourika Valley to Marrakech: send the trip the other way on WhatsApp. For a day trip with the driver waiting, ask when you book: we confirm whether that is possible and the price.",
+        },
+        {
+          q: "Grand taxi or private taxi: which should I take?",
+          a: "A shared grand taxi is cheaper per seat, but it leaves when full and sometimes stops part way up the valley. A private taxi is booked for your group only, priced per vehicle, and goes from your address to your address. With children or a group, the private car is usually simpler.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two places, date and time, your exact pickup address and where you are going in the valley, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). Tell us if you want a return the same day. We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech vallée de l'Ourika : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à la vallée de l'Ourika et Setti Fatma : 60 à 70 km environ jusqu'au bout de la route, 1 h à 1 h 30.",
+      h1: "Taxi Marrakech – vallée de l'Ourika avec chauffeur privé",
+      answer:
+        "Un taxi privé de Marrakech à la vallée de l'Ourika, c'est une voiture avec chauffeur pour votre seul groupe, de votre riad, hôtel ou appartement à Marrakech jusqu'à votre adresse dans la vallée, jusqu'au village de Setti Fatma où s'arrête la route. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Les sources situent l'entrée de la vallée à environ 30 km de Marrakech et Setti Fatma à environ 60 à 70 km, soit une heure à une heure et demie de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de la vallée de l'Ourika",
+          paragraphs: [
+            "Le trajet quitte Marrakech vers le sud à travers la plaine, rejoint le pied du Haut Atlas puis remonte la vallée le long de l'oued Ourika, entre villages, maisons d'hôtes et restaurants au bord de l'eau, jusqu'à Setti Fatma, au bout de la route. La dernière partie est une route de montagne étroite, avec des virages. Nous vous indiquons la durée prévue à la réservation.",
+            "Indiquez-nous le nom exact ou l'emplacement de votre maison d'hôtes, de votre restaurant ou du village où vous allez : la dépose dépend de votre destination dans la vallée, pas seulement de Setti Fatma.",
+          ],
+        },
+        {
+          heading: "Excursion à la journée avec le chauffeur",
+          paragraphs: [
+            "La plupart des voyageurs visitent la vallée de l'Ourika dans la journée et rentrent à Marrakech le soir. Si vous souhaitez que le chauffeur vous attende et vous ramène, demandez-le à la réservation : nous vous confirmons si c'est possible et le prix.",
+            "Nous assurons uniquement le transport, pas de visites guidées ni de randonnées. Pour un arrêt en route, demandez : nous vous confirmons avant le trajet si l'arrêt est possible, et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Taxi privé, grand taxi ou bus ?",
+          paragraphs: [
+            "Il n'y a pas de train pour la vallée de l'Ourika. Les grands taxis partagés partent d'une station au sud de Marrakech, que les guides situent près de Bab Er Robb ; certains remontent la vallée, d'autres s'arrêtent en chemin, par exemple à Tnine Ourika, où il faut changer. Chaque voiture part quand toutes les places sont vendues. Des bus locaux desservent aussi la vallée ; vérifiez les horaires sur place.",
+          ],
+          list: [
+            "Grand taxi ou bus : moins chers par place, départ d'une station fixe, parfois un changement en route, et un retour à trouver en fin de journée.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de votre porte jusqu'à votre adresse dans la vallée, sans changement.",
+          ],
+        },
+        {
+          heading: "Prise en charge dans la médina de Marrakech",
+          paragraphs: [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation ; demandez à votre riad si quelqu'un peut vous y accompagner avec vos bagages. Les hôtels hors médina sont desservis à la porte.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Marrakech à la vallée de l'Ourika ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il pour aller de Marrakech à la vallée de l'Ourika ?",
+          a: "Les sources situent l'entrée de la vallée à environ 30 km de Marrakech et Setti Fatma, au bout de la route, à environ 60 à 70 km, soit une heure à une heure et demie. La circulation et les pauses peuvent allonger le trajet. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous prendre à notre riad ou à notre hôtel à Marrakech ?",
+          a: "Oui. Les hôtels sont desservis à la porte. Pour un riad dans la médina, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation.",
+        },
+        {
+          q: "Faites-vous aussi le trajet vallée de l'Ourika – Marrakech ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de la vallée de l'Ourika à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Pour une excursion à la journée avec le chauffeur qui attend, demandez-le à la réservation : nous vous confirmons si c'est possible et le prix.",
+        },
+        {
+          q: "Grand taxi ou taxi privé : que choisir ?",
+          a: "Le grand taxi partagé est moins cher par place, mais il part quand il est plein et s'arrête parfois à mi-vallée. Le taxi privé est réservé pour votre seul groupe, facturé par véhicule, et va de votre adresse à votre adresse. Avec des enfants ou en groupe, la voiture privée est en général plus simple.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : le départ et la destination, la date et l'heure, votre adresse exacte de départ et l'endroit où vous allez dans la vallée, le nombre de passagers, les bagages et le type de véhicule souhaité (berline ou SUV, minivan ou van). Dites-nous si vous voulez un retour le jour même. Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-merzouga": {
+    en: {
+      title: "Marrakech to Merzouga Taxi & Private Transfer | AtlasTaxiTransfers",
+      description:
+        "Private taxi from your Marrakech riad or hotel to Merzouga over the High Atlas: roughly 550 to 570 km, a full day on the road, to the village or your camp meeting point.",
+      h1: "Marrakech to Merzouga taxi with a private driver",
+      answer:
+        "A private taxi from Marrakech to Merzouga is a car with a driver for your group only, from your riad, hotel or apartment in Marrakech to Merzouga, the desert village at the foot of the Erg Chebbi dunes. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. Sources put the trip at roughly 550 to 570 km and about 9 to 10 hours of driving without stops, so it is a full day on the road. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day over the High Atlas",
+          paragraphs: [
+            "From Marrakech the road climbs into the High Atlas over the Tizi n'Tichka pass, comes down to Ouarzazate, then runs east through the Dades valley and Tinghir before reaching Erfoud, Rissani and Merzouga. Sources put it at roughly 550 to 570 km and about 9 to 10 hours of driving without stops. It is not a motorway: the Tichka climb has long series of bends, and lorries, villages and roadworks slow traffic. We give you the expected journey time when you book.",
+            "In winter, roughly from December to February, snow can close the Tichka pass for a few hours or more. If the weather or the state of the pass affects your date, we confirm the trip with you before you set off. If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Breaks, stops and splitting the trip",
+          paragraphs: [
+            "On a drive this long you will need breaks for meals and rest. If you want to stop somewhere in particular, for example a viewpoint on the pass or a town on the way, ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride.",
+            "Some travelers prefer to split the trip over two days with a night on the way, for example around Ouarzazate, the Dades valley or Tinghir. Ask us: we confirm whether that is possible and the price. We provide the transport only, not tours or desert camps.",
+          ],
+        },
+        {
+          heading: "Private taxi, grand taxi or bus?",
+          paragraphs: [
+            "There is no train to Merzouga. Supratours and CTM coaches run from Marrakech towards the south-east; sources put the trip at about 11 to 12 hours and say some services end in Rissani or Erfoud rather than in Merzouga village, so check the route and current times with the bus companies. Shared grand taxis do not run the whole way: travelers who use them change several times, for example in Ouarzazate, Tinghir and Rissani.",
+          ],
+          list: [
+            "Coach or grand taxis: cheaper per person, fixed departure times or departures only when full, and possible changes with luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, goes from your door in Marrakech to Merzouga with no change, and breaks when your group needs them.",
+          ],
+        },
+        {
+          heading: "Pickup in Marrakech, drop-off in Merzouga",
+          paragraphs: [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "The road to Merzouga is paved, so the car reaches the village, its hotels and the auberges at the edge of the dunes. Desert camps are further out in the sand and are reached by 4x4 or by camel from the village: the driver drops you in Merzouga village or at the meeting point your camp gives you. Put that meeting point and the camp's phone number in your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to Merzouga?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Merzouga?",
+          a: "Sources put it at roughly 550 to 570 km and about 9 to 10 hours of driving without stops, over the Tizi n'Tichka pass. Breaks, traffic and winter weather add time, so plan a full day. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Can you pick us up at our riad and drive us to our desert camp?",
+          a: "We pick you up at your hotel door, or for a medina riad at the nearest point a car can reach, agreed when you book. In Merzouga we drive you to your hotel or auberge, or to the meeting point your camp gives you: camps in the dunes take guests the last stretch by 4x4 or by camel.",
+        },
+        {
+          q: "Do you also drive from Merzouga to Marrakech?",
+          topic: "return",
+          a: "Yes, we also drive Merzouga to Marrakech: send the trip the other way on WhatsApp. We have no base in Merzouga, so ask us; we confirm the pickup and the price when you book.",
+        },
+        {
+          q: "Grand taxi or private taxi?",
+          a: "Shared grand taxis do not cover the whole route: you change several times and each car leaves when it is full. A private taxi is for your group only, leaves at your time, picks you up at your address and takes breaks on the way. Ask us if you want to split the trip over two days: we confirm whether that is possible and the price.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup address, your hotel in Merzouga or your camp's meeting point and phone number, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech Merzouga : chauffeur privé | AtlasTaxiTransfers",
+      description:
+        "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Merzouga par le Haut Atlas : 550 à 570 km environ, une journée de route, dépose au village ou au bivouac.",
+      h1: "Taxi Marrakech – Merzouga avec chauffeur privé",
+      answer:
+        "Un taxi privé de Marrakech à Merzouga, c'est une voiture avec chauffeur pour votre seul groupe, de votre riad, hôtel ou appartement à Marrakech jusqu'à Merzouga, le village du désert au pied des dunes de l'Erg Chebbi. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Les sources indiquent environ 550 à 570 km, soit 9 à 10 heures de conduite sans arrêt : c'est une journée entière de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée de route par le Haut Atlas",
+          paragraphs: [
+            "Depuis Marrakech, la route monte dans le Haut Atlas par le col du Tizi n'Tichka, redescend vers Ouarzazate, puis file vers l'est par la vallée du Dadès et Tinghir avant de rejoindre Erfoud, Rissani et Merzouga. Les sources indiquent environ 550 à 570 km et 9 à 10 heures de conduite sans arrêt. Ce n'est pas une autoroute : la montée du Tichka enchaîne les lacets, et les camions, les villages ou les travaux ralentissent la circulation. Nous vous donnons la durée prévue à la réservation.",
+            "En hiver, surtout de décembre à février, la neige peut fermer le col du Tichka quelques heures, parfois davantage. Si la météo ou l'état du col concerne votre date, nous vous confirmons le trajet avant le départ. Si quelqu'un est sujet au mal des transports, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Pauses, arrêts et trajet en deux jours",
+          paragraphs: [
+            "Sur un trajet aussi long, il faut des pauses pour les repas et le repos. Pour un arrêt précis, par exemple un point de vue sur le col ou une ville en chemin, demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût.",
+            "Certains voyageurs préfèrent couper le trajet en deux jours avec une nuit en route, par exemple vers Ouarzazate, la vallée du Dadès ou Tinghir. Demandez-nous : nous vous confirmons si c'est possible et le prix. Nous assurons uniquement le transport, pas de circuits ni de bivouacs.",
+          ],
+        },
+        {
+          heading: "Taxi privé, grand taxi ou car ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Merzouga. Des cars Supratours et CTM partent de Marrakech vers le sud-est ; les sources comptent environ 11 à 12 heures de trajet et indiquent que certains services s'arrêtent à Rissani ou à Erfoud plutôt qu'au village de Merzouga : vérifiez le parcours et les horaires en vigueur auprès des compagnies. Les grands taxis partagés ne font pas tout le trajet : il faut changer plusieurs fois, par exemple à Ouarzazate, Tinghir et Rissani.",
+          ],
+          list: [
+            "Car ou grands taxis : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et des changements possibles avec les bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de votre porte à Marrakech jusqu'à Merzouga sans changement, avec des pauses quand votre groupe en a besoin.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Marrakech, arrivée à Merzouga",
+          paragraphs: [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "La route de Merzouga est goudronnée : la voiture rejoint le village, ses hôtels et les auberges en bordure des dunes. Les bivouacs sont plus loin dans le sable et se rejoignent en 4x4 ou à dos de dromadaire depuis le village : le chauffeur vous dépose au village de Merzouga ou au point de rendez-vous donné par votre bivouac. Indiquez ce point et le téléphone du bivouac dans la réservation.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un taxi de Marrakech à Merzouga ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à Merzouga en voiture ?",
+          a: "Les sources indiquent environ 550 à 570 km et 9 à 10 heures de conduite sans arrêt, par le col du Tizi n'Tichka. Les pauses, la circulation et la météo d'hiver allongent le trajet : prévoyez une journée entière. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Pouvez-vous nous prendre à notre riad et nous conduire à notre bivouac ?",
+          a: "Nous vous prenons à la porte de votre hôtel ou, pour un riad de la médina, au point le plus proche accessible en voiture, convenu à la réservation. À Merzouga, nous vous déposons à votre hôtel ou auberge, ou au point de rendez-vous donné par votre bivouac : les bivouacs dans les dunes font le dernier tronçon en 4x4 ou à dos de dromadaire.",
+        },
+        {
+          q: "Faites-vous aussi le trajet Merzouga – Marrakech ?",
+          topic: "return",
+          a: "Oui, nous faisons aussi le trajet de Merzouga à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Merzouga : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation.",
+        },
+        {
+          q: "Grand taxi ou taxi privé ?",
+          a: "Les grands taxis partagés ne font pas tout le trajet : il faut changer plusieurs fois et chaque voiture part quand elle est pleine. Le taxi privé est réservé à votre groupe, part à votre heure, vient vous chercher à votre adresse et fait des pauses en route. Pour couper le trajet en deux jours, demandez-nous : nous vous confirmons si c'est possible et le prix.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, votre adresse exacte de départ, votre hôtel à Merzouga ou le point de rendez-vous et le téléphone de votre bivouac, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
         },
       ],
     },

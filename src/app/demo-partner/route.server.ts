@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
   const rows = params.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("");
   const parsedRows = parsed
     ? Object.entries(parsed).map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")
-    : `<tr><td colspan="2">sub_id missing or not in Atlas Bay format</td></tr>`;
+    : `<tr><td colspan="2">sub_id missing or not in AtlasTaxiTransfers format</td></tr>`;
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
@@ -35,9 +35,9 @@ This is not a real transfer company. No ride has been booked, nothing will be ch
 In production this link goes to a verified partner's own booking page.</div>
 <h1>Parameters received by the partner</h1>
 <table>${rows}</table>
-<h2>Decoded Atlas Bay sub-ID</h2>
+<h2>Decoded AtlasTaxiTransfers sub-ID</h2>
 <table>${parsedRows}</table>
-<p><a href="javascript:history.back()">← Back to Atlas Bay</a></p>
+<p><a href="javascript:history.back()">← Back to AtlasTaxiTransfers</a></p>
 </body></html>`;
 
   return new Response(html, {

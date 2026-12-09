@@ -56,7 +56,7 @@ export interface Route {
 /* ─────────────────────────── Partners & offers ─────────────────────────── */
 
 /**
- * A partner company that operates rides. Atlas Bay only refers travelers.
+ * A partner company that operates rides. AtlasTaxiTransfers only refers travelers.
  * `status: "fixture"` = test double for the handoff; never used in production.
  */
 export type SubIdFormat = "dotted" | "alnum_underscore";

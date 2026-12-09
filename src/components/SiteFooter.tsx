@@ -9,6 +9,7 @@ import { hubRoute } from "@/data/routes";
 import { isLinkable } from "@/lib/launch";
 import { COMPANY, telHref } from "@/data/company";
 import { ChatIcon, PhoneIcon } from "@/components/Icons";
+import { Logo } from "@/components/Logo";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const ui = UI[locale];
@@ -29,16 +30,14 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       <div aria-hidden="true" className="zellige-light absolute inset-0" />
       <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>
-          {/* eslint-disable-next-line @next/next/no-img-element -- tiny static SVG */}
-          <img src={`${config.basePath}/brand/logo-mark.svg`} alt="" width={48} height={48} className="h-12 w-12" />
-          <p className="mt-3 font-display text-2xl font-semibold text-white">Atlas Bay Transfers</p>
+          <Logo tone="light" />
           <p className="mt-3 max-w-md text-sm leading-relaxed text-sand-200/90">{ui.footer.tagline}</p>
           <div className="mt-5 flex flex-wrap gap-2">
             <a
               href={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`}
               rel="nofollow noopener"
               target="_blank"
-              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-clay-600 px-4 text-sm font-bold text-white transition hover:bg-clay-500"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-saffron-600 px-4 text-sm font-bold text-ink transition hover:bg-saffron-400"
             >
               <ChatIcon className="h-5 w-5" /> WhatsApp
             </a>
@@ -63,7 +62,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </nav>
         <nav aria-labelledby="footer-company">
           <p id="footer-company" className="text-xs font-bold uppercase tracking-[0.18em] text-saffron-300">
-            Atlas Bay
+            AtlasTaxiTransfers
           </p>
           <ul className="mt-3 grid gap-0.5 text-sm">
             {company.map((l) => (

@@ -40,12 +40,14 @@ export function TownRouteView({ page, locale }: { page: PageDef; locale: Locale 
   );
   const faq = content.faq.map((f) => ({ q: f.q, a: f.a, action: f.topic === "cost" }));
   const airportRoute = town.airportRouteId ? getRoute(town.airportRouteId) : undefined;
-  const others = TOWN_ROUTES.filter((t) => t.id !== town.id);
+  // Related trips first: pairs that share a town with this one (start or end), then fill up to 8.
+  const shares = (t: typeof town) => [t.from.en, t.to.en].some((x) => x === town.from.en || x === town.to.en);
+  const rest = TOWN_ROUTES.filter((t) => t.id !== town.id);
+  const others = [...rest.filter(shares), ...rest.filter((t) => !shares(t))].slice(0, 8);
 
   return (
     <>
-      <section className="zellige relative overflow-hidden bg-sand-100">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-saffron-300/40 blur-3xl" />
+      <section className="zellige relative overflow-hidden bg-saffron-600">
         <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-5 sm:pt-8">
           <Breadcrumbs crumbs={crumbs} label={ui.nav.breadcrumb} />
           <h1 className="mt-4 max-w-3xl animate-rise font-display text-[2.1rem] font-semibold leading-[1.08] sm:text-5xl">{content.h1}</h1>

@@ -4,7 +4,7 @@ import { FIXTURE_PARTNER } from "@/data/partners";
 /**
  * SAMPLE OFFERS — FOR DEMO / TESTING ONLY (DEMO_FIXTURES=true, always labelled, forces noindex).
  * Prices are deliberately absurd placeholders (9999) so no screenshot can be mistaken for a real
- * fare. They are not Atlas Bay, partner or competitor prices.
+ * fare. They are not AtlasTaxiTransfers, partner or competitor prices.
  * Two routes show the fixed-fare mode; every other route shows the live-quote mode.
  */
 const SAMPLE_FIXED_FARES: Record<string, VehicleOption[]> = {

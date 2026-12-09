@@ -12,7 +12,7 @@ import sitemap from "@/app/sitemap";
 import type { DirectionOffer, Partner } from "@/types";
 import { withPartnerMode } from "./helpers/partner-mode";
 
-// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+// Partner-path tests: AtlasTaxiTransfers bases switched off (see tests/direct.test.ts for direct booking).
 withPartnerMode();
 
 /**

@@ -34,6 +34,13 @@ export function alternates(page: PageDef): Record<string, string> {
   return langs;
 }
 
+const BRAND_SUFFIX = " | AtlasTaxiTransfers";
+/** Page title with the brand suffix only when it fits (≤ 65 chars); otherwise the search words win. */
+export function fitTitle(title: string): string {
+  if (title.length <= 65 || !title.endsWith(BRAND_SUFFIX)) return title;
+  return title.slice(0, -BRAND_SUFFIX.length);
+}
+
 export function buildMetadata(
   page: PageDef,
   locale: Locale,
@@ -43,12 +50,12 @@ export function buildMetadata(
   const indexable = isPageIndexable(page, cfg);
   const canonical = absoluteUrl(pagePath(page, locale));
   return {
-    title: text.title,
+    title: fitTitle(text.title),
     description: text.description,
     alternates: { canonical, languages: alternates(page) },
     robots: indexable ? { index: true, follow: true } : { index: false, follow: cfg.indexable },
     openGraph: {
-      title: text.title,
+      title: fitTitle(text.title),
       description: text.description,
       url: canonical,
       siteName: BRAND.name,

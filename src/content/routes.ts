@@ -30,7 +30,7 @@ export interface RouteContent {
 export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
   "aga-agadir": {
     en: {
-      title: "Agadir Airport Transfer & Taxi to Your Hotel | Atlas Bay",
+      title: "Agadir Airport Transfer & Taxi to Your Hotel | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Agadir hotel: where to meet the driver, per-vehicle pricing, luggage, delays and the return trip.",
       h1: "Agadir airport transfer to your hotel",
@@ -117,7 +117,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – centre-ville et hôtels | Atlas Bay",
+      title: "Taxi aéroport Agadir – centre-ville et hôtels | AtlasTaxiTransfers",
       description:
         "Taxi privé de l'aéroport Agadir Al Massira (AGA) au centre-ville et à votre hôtel : prix par véhicule, point de rencontre, bagages, retards, bus ou Uber, retour.",
       h1: "Transfert aéroport d'Agadir vers votre hôtel",
@@ -207,7 +207,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-aga": {
     en: {
-      title: "Agadir Hotel to Airport Transfer | Atlas Bay Transfers",
+      title: "Agadir Hotel to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel, apartment or holiday rental to Agadir Al Massira Airport (AGA): pickup time, pickup point, luggage and price per vehicle.",
       h1: "Agadir hotel to airport transfer",
@@ -270,7 +270,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert hôtel Agadir – aéroport : taxi privé | Atlas Bay",
+      title: "Transfert hôtel Agadir – aéroport : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, appartement ou location à Agadir vers l'aéroport Agadir Al Massira (AGA) : heure de départ, lieu de prise en charge, bagages, prix.",
       h1: "Transfert de votre hôtel d'Agadir à l'aéroport",
@@ -336,7 +336,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-taghazout": {
     en: {
-      title: "Agadir Airport to Taghazout & Tamraght | Atlas Bay Transfers",
+      title: "Agadir Airport to Taghazout & Tamraght | AtlasTaxiTransfers",
       description:
         "Private taxi transfer from Agadir airport (AGA) to Taghazout, Taghazout Bay and Tamraght: price per car, surfboards, late arrivals, bus and Uber options, return trip.",
       h1: "Agadir airport to Taghazout & Tamraght transfer",
@@ -404,12 +404,12 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Who operates the ride?",
-          a: "Atlas Bay Transfers does, with its own drivers, from its base near Agadir airport. We confirm your booking, the vehicle type and the price on WhatsApp or by phone before the ride.",
+          a: "AtlasTaxiTransfers does, with its own drivers, from its base near Agadir airport. We confirm your booking, the vehicle type and the price on WhatsApp or by phone before the ride.",
         },
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – Taghazout et Tamraght | Atlas Bay",
+      title: "Taxi aéroport Agadir – Taghazout et Tamraght | AtlasTaxiTransfers",
       description:
         "Taxi privé de l'aéroport d'Agadir (AGA) vers Taghazout, Taghazout Bay et Tamraght : prix par véhicule, planches de surf, navette, bus ou Uber, retour.",
       h1: "Transfert de l'aéroport d'Agadir à Taghazout et Tamraght",
@@ -477,7 +477,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
         },
         {
           q: "Qui assure le trajet ?",
-          a: "Atlas Bay Transfers, avec ses propres chauffeurs, depuis sa base près de l'aéroport d'Agadir. Nous confirmons la réservation, le type de véhicule et le prix sur WhatsApp ou par téléphone avant le trajet.",
+          a: "AtlasTaxiTransfers, avec ses propres chauffeurs, depuis sa base près de l'aéroport d'Agadir. Nous confirmons la réservation, le type de véhicule et le prix sur WhatsApp ou par téléphone avant le trajet.",
         },
       ],
     },
@@ -485,7 +485,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-marrakech": {
     en: {
-      title: "Marrakech Airport Transfer & Taxi to Hotels & Riads | Atlas Bay",
+      title: "Marrakech Airport Transfer & Taxi to Hotels & Riads | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your hotel or medina riad: driver meeting point, what happens on pedestrian lanes, luggage and prices.",
       h1: "Marrakech airport transfer to your hotel or riad",
@@ -550,7 +550,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Marrakech – transfert hôtels et riads | Atlas Bay",
+      title: "Taxi aéroport Marrakech – transfert hôtels et riads | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à votre hôtel ou riad : point de rencontre, accès aux ruelles piétonnes de la médina, bagages et prix.",
       h1: "Transfert aéroport de Marrakech vers votre hôtel ou riad",
@@ -621,7 +621,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "taghazout-aga": {
     en: {
-      title: "Taghazout & Tamraght to Agadir Airport Transfer | Atlas Bay",
+      title: "Taghazout & Tamraght to Agadir Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Taghazout or Tamraght hotel, surf camp or apartment to Agadir Al Massira Airport (AGA): pickup time, surfboards, village pickup points.",
       h1: "Taghazout & Tamraght to Agadir airport transfer",
@@ -687,7 +687,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Taghazout – aéroport d'Agadir : transfert privé | Atlas Bay",
+      title: "Taxi Taghazout – aéroport d'Agadir : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, surf camp ou appartement à Taghazout ou Tamraght vers l'aéroport Agadir Al Massira (AGA) : horaire, planches de surf, prix.",
       h1: "Transfert de Taghazout et Tamraght à l'aéroport d'Agadir",
@@ -756,7 +756,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-imsouane": {
     en: {
-      title: "Agadir Airport to Imsouane Transfer & Taxi | Atlas Bay Transfers",
+      title: "Agadir Airport to Imsouane Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to Imsouane: the coast road via Taghazout and Tamri, the last stretch down to the bay, surfboards and prices.",
       h1: "Agadir airport to Imsouane transfer",
@@ -901,7 +901,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-essaouira": {
     en: {
-      title: "Marrakech Airport to Essaouira Transfer & Taxi | Atlas Bay",
+      title: "Marrakech Airport to Essaouira Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to Essaouira: about three hours by road, drop-off at the medina gates, riads, luggage and per-vehicle prices.",
       h1: "Marrakech airport to Essaouira transfer",
@@ -1034,7 +1034,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "essaouira-rak": {
     en: {
-      title: "Essaouira to Marrakech Airport Transfer & Taxi | Atlas Bay",
+      title: "Essaouira to Marrakech Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Essaouira riad or hotel to Marrakech Menara Airport (RAK): pickup at the medina gates, about three hours by road, timing and prices.",
       h1: "Essaouira to Marrakech airport transfer",
@@ -1088,7 +1088,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Essaouira – aéroport de Marrakech : taxi privé | Atlas Bay",
+      title: "Transfert Essaouira – aéroport de Marrakech : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Essaouira vers l'aéroport Marrakech Menara (RAK) : prise en charge aux portes de la médina, trois heures de route, prix.",
       h1: "Transfert d'Essaouira à l'aéroport de Marrakech",
@@ -1145,7 +1145,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-rak": {
     en: {
-      title: "Marrakech Riad & Hotel to Airport Transfer | Atlas Bay",
+      title: "Marrakech Riad & Hotel to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech riad or hotel to Menara Airport (RAK): pickup point outside the medina, luggage to the car, pickup time. Book on WhatsApp.",
       h1: "Marrakech riad or hotel to airport transfer",
@@ -1210,7 +1210,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert riad ou hôtel Marrakech – aéroport Menara | Atlas Bay",
+      title: "Transfert riad ou hôtel Marrakech – aéroport Menara | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Menara (RAK) : lieu de prise en charge hors médina, bagages, heure de départ. Réservation WhatsApp.",
       h1: "Transfert de votre riad ou hôtel à Marrakech vers l'aéroport",
@@ -1278,7 +1278,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-casablanca": {
     en: {
-      title: "Casablanca Airport Transfer & Taxi to the City | Atlas Bay",
+      title: "Casablanca Airport Transfer & Taxi to the City | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your hotel in the city: meeting point, train or taxi, how the price is set, return trip. Book on WhatsApp.",
       h1: "Casablanca airport transfer to your hotel",
@@ -1355,7 +1355,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Casablanca – centre-ville et hôtels | Atlas Bay",
+      title: "Taxi aéroport Casablanca – centre-ville et hôtels | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel : point de rencontre, train ou taxi, comment le prix est fixé, retour. Réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Casablanca à votre hôtel",
@@ -1435,7 +1435,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-cmn": {
     en: {
-      title: "Casablanca Hotel to Airport Transfer | Atlas Bay Transfers",
+      title: "Casablanca Hotel to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or apartment to Mohammed V Airport (CMN): pickup time, rush-hour traffic, luggage and how the price is set. Book on WhatsApp.",
       h1: "Casablanca hotel to airport transfer",
@@ -1496,7 +1496,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert hôtel Casablanca – aéroport Mohammed V | Atlas Bay",
+      title: "Transfert hôtel Casablanca – aéroport Mohammed V | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou appartement à Casablanca vers l'aéroport Mohammed V (CMN) : heure de départ, circulation, bagages, comment le prix est fixé.",
       h1: "Transfert de votre hôtel à Casablanca vers l'aéroport",
@@ -1560,7 +1560,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-rabat": {
     en: {
-      title: "Rabat Airport Transfer & Taxi to the City Centre | Atlas Bay",
+      title: "Rabat Airport Transfer & Taxi to the City Centre | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your hotel in Rabat or Salé: meeting point, shuttle bus or taxi, how the price is set, return trip. Book on WhatsApp.",
       h1: "Rabat airport transfer to your hotel",
@@ -1636,7 +1636,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi et navette aéroport Rabat – centre-ville | Atlas Bay",
+      title: "Taxi et navette aéroport Rabat – centre-ville | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel à Rabat ou Salé : point de rencontre, navette ou taxi, comment le prix est fixé, retour. Réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Rabat-Salé à votre hôtel",
@@ -1715,7 +1715,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-rba": {
     en: {
-      title: "Rabat Hotel to Airport Transfer | Atlas Bay Transfers",
+      title: "Rabat Hotel to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat or Salé hotel, apartment or train station to Rabat-Salé Airport (RBA): pickup time, luggage and how the price is set.",
       h1: "Rabat hotel to airport transfer",
@@ -1769,7 +1769,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert hôtel Rabat – aéroport de Rabat-Salé | Atlas Bay",
+      title: "Transfert hôtel Rabat – aéroport de Rabat-Salé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, appartement ou gare à Rabat ou Salé vers l'aéroport de Rabat-Salé (RBA) : heure de départ, bagages, comment le prix est fixé.",
       h1: "Transfert de votre hôtel à Rabat vers l'aéroport",
@@ -1826,7 +1826,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-tangier": {
     en: {
-      title: "Tangier Airport Transfer & Taxi to the City Centre | Atlas Bay",
+      title: "Tangier Airport Transfer & Taxi to the City Centre | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your hotel, riad, the train station or the port: meeting point, taxi or bus, how the price is set. Book on WhatsApp.",
       h1: "Tangier airport transfer to your hotel or riad",
@@ -1897,7 +1897,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Tanger – centre-ville, gare et port | Atlas Bay",
+      title: "Taxi aéroport Tanger – centre-ville, gare et port | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à votre hôtel, riad, la gare ou le port : point de rencontre, taxi ou bus, comment le prix est fixé. Réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Tanger à votre hôtel ou riad",
@@ -1971,7 +1971,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-tng": {
     en: {
-      title: "Tangier Hotel & Riad to Airport Transfer | Atlas Bay",
+      title: "Tangier Hotel & Riad to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel, riad, the train station or the port to Ibn Battouta Airport (TNG): pickup point, timing, luggage and how the price is set.",
       h1: "Tangier hotel or riad to airport transfer",
@@ -2025,7 +2025,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert hôtel ou riad Tanger – aéroport | Atlas Bay",
+      title: "Transfert hôtel ou riad Tanger – aéroport | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, riad, la gare ou le port de Tanger vers l'aéroport Ibn Battouta (TNG) : lieu de prise en charge, horaire, bagages, comment le prix est fixé.",
       h1: "Transfert de votre hôtel ou riad à Tanger vers l'aéroport",
@@ -2082,7 +2082,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-rabat": {
     en: {
-      title: "Casablanca Airport to Rabat Taxi & Private Transfer | Atlas Bay",
+      title: "Casablanca Airport to Rabat Taxi & Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Rabat hotel, flat or medina address: about 105–120 km by motorway, no train change.",
       h1: "Casablanca airport to Rabat transfer",
@@ -2150,7 +2150,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Casablanca – Rabat : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Casablanca – Rabat : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel, appartement ou adresse en médina à Rabat : environ 105 à 120 km d'autoroute.",
       h1: "Transfert de l'aéroport de Casablanca à Rabat",
@@ -2221,7 +2221,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-cmn": {
     en: {
-      title: "Rabat to Casablanca Airport (CMN) Taxi & Transfer | Atlas Bay",
+      title: "Rabat to Casablanca Airport (CMN) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat hotel or address to Casablanca Mohammed V Airport (CMN): about 105–120 km by motorway, pickup time set for your flight.",
       h1: "Rabat to Casablanca airport transfer",
@@ -2283,7 +2283,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Rabat – aéroport de Casablanca (CMN) | Atlas Bay",
+      title: "Transfert Rabat – aéroport de Casablanca (CMN) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Rabat vers l'aéroport Mohammed V de Casablanca (CMN) : 105 à 120 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Rabat à l'aéroport de Casablanca",
@@ -2348,7 +2348,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-casablanca": {
     en: {
-      title: "Rabat Airport to Casablanca Taxi & Private Transfer | Atlas Bay",
+      title: "Rabat Airport to Casablanca Taxi & Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Casablanca hotel or address: roughly 95–115 km by motorway, door to door, no taxi-and-train change.",
       h1: "Rabat airport to Casablanca transfer",
@@ -2410,7 +2410,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Rabat – Casablanca : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Rabat – Casablanca : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel ou adresse à Casablanca : environ 95 à 115 km d'autoroute, de porte à porte, sans changement.",
       h1: "Transfert de l'aéroport de Rabat à Casablanca",
@@ -2475,7 +2475,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-rabat": {
     en: {
-      title: "Marrakech Airport to Rabat Private Transfer | Atlas Bay",
+      title: "Marrakech Airport to Rabat Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your Rabat hotel or address: roughly 320–345 km by motorway via Casablanca, one car, no changes.",
       h1: "Marrakech airport to Rabat transfer",
@@ -2543,7 +2543,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Rabat : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Rabat : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à votre hôtel ou adresse à Rabat : environ 320 à 345 km d'autoroute via Casablanca, sans changement.",
       h1: "Transfert de l'aéroport de Marrakech à Rabat",
@@ -2614,7 +2614,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-tangier": {
     en: {
-      title: "Rabat Airport to Tangier Private Transfer | Atlas Bay",
+      title: "Rabat Airport to Tangier Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Tangier hotel, riad or address: roughly 240–255 km by coastal motorway, door to door, no changes.",
       h1: "Rabat airport to Tangier transfer",
@@ -2682,7 +2682,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Rabat – Tanger : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Rabat – Tanger : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel, riad ou adresse à Tanger : environ 240 à 255 km d'autoroute côtière, sans changement.",
       h1: "Transfert de l'aéroport de Rabat à Tanger",
@@ -2753,7 +2753,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-rabat": {
     en: {
-      title: "Tangier Airport to Rabat Private Transfer | Atlas Bay",
+      title: "Tangier Airport to Rabat Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Rabat hotel or address: roughly 240–255 km by coastal motorway, one car, no train change.",
       h1: "Tangier airport to Rabat transfer",
@@ -2821,7 +2821,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Tanger – Rabat : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Tanger – Rabat : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou adresse à Rabat : environ 240 à 255 km d'autoroute côtière, sans changement.",
       h1: "Transfert de l'aéroport de Tanger à Rabat",
@@ -2892,7 +2892,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-agadir": {
     en: {
-      title: "Marrakech Airport to Agadir Transfer & Taxi | Atlas Bay",
+      title: "Marrakech Airport to Agadir Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your Agadir hotel or apartment: roughly 250 km by motorway, no coach change, door to door, price confirmed.",
       h1: "Marrakech airport to Agadir transfer",
@@ -2966,7 +2966,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Agadir : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Agadir : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à votre hôtel ou appartement à Agadir : environ 250 km d'autoroute, porte à porte, prix confirmé avant.",
       h1: "Transfert de l'aéroport de Marrakech à Agadir",
@@ -3043,7 +3043,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-marrakech": {
     en: {
-      title: "Agadir Airport to Marrakech Taxi & Transfer | Atlas Bay",
+      title: "Agadir Airport to Marrakech Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Marrakech hotel or riad: about three hours by motorway, medina drop-off points, price confirmed first.",
       h1: "Agadir airport to Marrakech transfer",
@@ -3110,7 +3110,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport d'Agadir – Marrakech : bus ou transfert | Atlas Bay",
+      title: "Aéroport d'Agadir – Marrakech : bus ou transfert | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Marrakech : environ trois heures d'autoroute, dépose en médina, prix confirmé avant.",
       h1: "Transfert de l'aéroport d'Agadir à Marrakech",
@@ -3180,7 +3180,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-casablanca": {
     en: {
-      title: "Marrakech Airport to Casablanca Transfer by Road | Atlas Bay",
+      title: "Marrakech Airport to Casablanca Transfer by Road | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your Casablanca hotel or address: roughly 240 km by motorway, no station change, price confirmed first.",
       h1: "Marrakech airport to Casablanca transfer",
@@ -3248,7 +3248,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Navette aéroport Marrakech – Casablanca : transfert | Atlas Bay",
+      title: "Navette aéroport Marrakech – Casablanca : transfert | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à votre hôtel ou adresse à Casablanca : environ 240 km d'autoroute, sans gare ni changement, prix confirmé.",
       h1: "Transfert de l'aéroport de Marrakech à Casablanca",
@@ -3319,7 +3319,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-rak": {
     en: {
-      title: "Casablanca to Marrakech Airport (RAK) Transfer | Atlas Bay",
+      title: "Casablanca to Marrakech Airport (RAK) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or address to Marrakech Menara Airport (RAK): about 240 km by motorway, pickup time for your flight, price confirmed.",
       h1: "Casablanca to Marrakech airport transfer",
@@ -3387,7 +3387,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Casablanca – aéroport de Marrakech : transfert | Atlas Bay",
+      title: "Taxi Casablanca – aéroport de Marrakech : transfert | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Marrakech Menara (RAK) : environ 240 km d'autoroute, heure de départ, prix confirmé avant.",
       h1: "Transfert de Casablanca à l'aéroport de Marrakech",
@@ -3458,7 +3458,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-cmn": {
     en: {
-      title: "Agadir to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      title: "Agadir to Casablanca Airport (CMN) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel to Casablanca Mohammed V Airport (CMN): roughly 440 to 470 km by motorway, about five hours, pickup time and price confirmed.",
       h1: "Agadir to Casablanca airport transfer",
@@ -3526,7 +3526,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Agadir – aéroport de Casablanca (CMN) | Atlas Bay",
+      title: "Transfert Agadir – aéroport de Casablanca (CMN) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel à Agadir vers l'aéroport Mohammed V de Casablanca (CMN) : environ 440 à 470 km d'autoroute, cinq heures, départ et prix confirmés.",
       h1: "Transfert d'Agadir à l'aéroport de Casablanca",
@@ -3597,7 +3597,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-marrakech": {
     en: {
-      title: "Rabat Airport to Marrakech Private Transfer | Atlas Bay",
+      title: "Rabat Airport to Marrakech Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Marrakech hotel or riad: roughly 330 km by motorway, no station change, medina drop-off, price confirmed.",
       h1: "Rabat airport to Marrakech transfer",
@@ -3664,7 +3664,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport de Rabat – Marrakech : taxi privé | Atlas Bay",
+      title: "Transfert aéroport de Rabat – Marrakech : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Rabat-Salé (RBA) à votre hôtel ou riad à Marrakech : environ 330 km d'autoroute, sans changement de train, prix confirmé avant.",
       h1: "Transfert de l'aéroport de Rabat à Marrakech",
@@ -3734,7 +3734,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-essaouira": {
     en: {
-      title: "Agadir Airport to Essaouira Transfer & Taxi | Atlas Bay",
+      title: "Agadir Airport to Essaouira Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to Essaouira: about three hours up the coast, drop-off at the medina gates, surfboards, luggage and prices.",
       h1: "Agadir airport to Essaouira transfer",
@@ -3805,7 +3805,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Agadir – Essaouira : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Agadir – Essaouira : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à Essaouira : environ trois heures par la côte, dépose aux portes de la médina, planches de surf, prix.",
       h1: "Transfert de l'aéroport d'Agadir à Essaouira",
@@ -3879,7 +3879,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "essaouira-aga": {
     en: {
-      title: "Essaouira to Agadir Airport Transfer & Taxi | Atlas Bay",
+      title: "Essaouira to Agadir Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Essaouira riad or hotel to Agadir Al Massira Airport (AGA): pickup at the medina gates, about three hours by road, surfboards, timing.",
       h1: "Essaouira to Agadir airport transfer",
@@ -3944,7 +3944,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Essaouira – aéroport d'Agadir : taxi privé | Atlas Bay",
+      title: "Transfert Essaouira – aéroport d'Agadir : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Essaouira vers l'aéroport Agadir Al Massira (AGA) : prise en charge aux portes de la médina, trois heures de route, prix.",
       h1: "Transfert d'Essaouira à l'aéroport d'Agadir",
@@ -4012,7 +4012,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-taghazout": {
     en: {
-      title: "Marrakech Airport to Taghazout & Tamraght | Atlas Bay",
+      title: "Marrakech Airport to Taghazout & Tamraght | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to Taghazout, Taghazout Bay and Tamraght: about three hours or more by road, surfboards, village drop-off.",
       h1: "Marrakech airport to Taghazout & Tamraght transfer",
@@ -4086,7 +4086,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport de Marrakech – Taghazout et Tamraght | Atlas Bay",
+      title: "Aéroport de Marrakech – Taghazout et Tamraght | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Marrakech Menara (RAK) à Taghazout, Taghazout Bay et Tamraght : trois heures de route ou plus, planches de surf, dépose au village.",
       h1: "Transfert de l'aéroport de Marrakech à Taghazout et Tamraght",
@@ -4163,7 +4163,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "taghazout-rak": {
     en: {
-      title: "Taghazout to Marrakech Airport Transfer | Atlas Bay",
+      title: "Taghazout to Marrakech Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Taghazout or Tamraght hotel, surf camp or apartment to Marrakech Menara Airport (RAK): about three hours or more, pickup time, surfboards.",
       h1: "Taghazout & Tamraght to Marrakech airport transfer",
@@ -4230,7 +4230,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Taghazout – aéroport de Marrakech | Atlas Bay",
+      title: "Taxi Taghazout – aéroport de Marrakech | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, surf camp ou appartement à Taghazout ou Tamraght vers l'aéroport Marrakech Menara (RAK) : trois heures de route ou plus, planches.",
       h1: "Transfert de Taghazout et Tamraght à l'aéroport de Marrakech",
@@ -4300,7 +4300,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "imsouane-aga": {
     en: {
-      title: "Imsouane to Agadir Airport Transfer & Taxi | Atlas Bay",
+      title: "Imsouane to Agadir Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private taxi transfer from Imsouane to Agadir Al Massira Airport (AGA): pickup at the Bay or the harbour, around two hours by road, surfboards and pickup time.",
       h1: "Imsouane to Agadir airport transfer",
@@ -4367,7 +4367,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Imsouane – aéroport d'Agadir : transfert privé | Atlas Bay",
+      title: "Taxi Imsouane – aéroport d'Agadir : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Imsouane vers l'aéroport Agadir Al Massira (AGA) : prise en charge côté baie ou côté port, environ deux heures de route, planches de surf, horaire.",
       h1: "Transfert d'Imsouane à l'aéroport d'Agadir",
@@ -4437,7 +4437,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-tetouan": {
     en: {
-      title: "Tangier Airport to Tetouan Transfer & Taxi | Atlas Bay",
+      title: "Tangier Airport to Tetouan Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to Tetouan: about an hour by road, drop-off near the medina, hotels on the coast and per-vehicle prices.",
       h1: "Tangier airport to Tetouan transfer",
@@ -4509,7 +4509,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Tanger – Tétouan : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Tanger – Tétouan : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à Tétouan : environ une heure de route, dépose près de la médina, hôtels de la côte, prix par véhicule.",
       h1: "Transfert de l'aéroport de Tanger à Tétouan",
@@ -4584,7 +4584,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tetouan-tng": {
     en: {
-      title: "Tetouan to Tangier Airport Transfer & Taxi | Atlas Bay",
+      title: "Tetouan to Tangier Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tetouan hotel or riad to Tangier Ibn Battouta Airport (TNG): pickup near the medina, about an hour by road, timing and prices.",
       h1: "Tetouan to Tangier airport transfer",
@@ -4649,7 +4649,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Tétouan – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Tétouan – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tétouan vers l'aéroport Tanger Ibn Battouta (TNG) : prise en charge près de la médina, environ une heure de route, prix.",
       h1: "Transfert de Tétouan à l'aéroport de Tanger",
@@ -4717,7 +4717,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-chefchaouen": {
     en: {
-      title: "Tangier Airport to Chefchaouen Transfer & Taxi | Atlas Bay",
+      title: "Tangier Airport to Chefchaouen Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to Chefchaouen: about two to two and a half hours through the Rif, drop-off near the medina and prices.",
       h1: "Tangier airport to Chefchaouen transfer",
@@ -4783,7 +4783,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Navette aéroport Tanger – Chefchaouen en privé | Atlas Bay",
+      title: "Navette aéroport Tanger – Chefchaouen en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à Chefchaouen : environ 2 h à 2 h 30 de route dans le Rif, dépose près de la médina, bagages et prix.",
       h1: "Navette privée de l'aéroport de Tanger à Chefchaouen",
@@ -4852,7 +4852,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "chefchaouen-tng": {
     en: {
-      title: "Chefchaouen to Tangier Airport Transfer | Atlas Bay",
+      title: "Chefchaouen to Tangier Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Chefchaouen riad or hotel to Tangier Ibn Battouta Airport (TNG): pickup near the medina, about 2 to 2.5 hours by road, timing, prices.",
       h1: "Chefchaouen to Tangier airport transfer",
@@ -4917,7 +4917,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Chefchaouen – aéroport de Tanger | Atlas Bay",
+      title: "Transfert Chefchaouen – aéroport de Tanger | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport Tanger Ibn Battouta (TNG) : prise en charge près de la médina, 2 h à 2 h 30 de route, prix.",
       h1: "Transfert de Chefchaouen à l'aéroport de Tanger",
@@ -4985,7 +4985,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-fes": {
     en: {
-      title: "Casablanca Airport to Fes Private Transfer | Atlas Bay",
+      title: "Casablanca Airport to Fes Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Fes hotel or riad: roughly 290–330 km by motorway, no train change, medina gate drop-off.",
       h1: "Casablanca airport to Fes transfer",
@@ -5052,7 +5052,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport Casablanca – Fès : transfert privé | Atlas Bay",
+      title: "Aéroport Casablanca – Fès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel ou riad à Fès : 290 à 330 km d'autoroute environ, sans changement, dépose à la médina.",
       h1: "Transfert de l'aéroport de Casablanca à Fès",
@@ -5122,7 +5122,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-cmn": {
     en: {
-      title: "Fes to Casablanca Airport (CMN) Taxi & Transfer | Atlas Bay",
+      title: "Fes to Casablanca Airport (CMN) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes hotel or riad to Casablanca Mohammed V Airport (CMN): about three to four hours by motorway, pickup at the nearest medina gate.",
       h1: "Fes to Casablanca airport transfer",
@@ -5183,7 +5183,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Fès – aéroport de Casablanca : transfert privé | Atlas Bay",
+      title: "Taxi Fès – aéroport de Casablanca : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Fès vers l'aéroport Mohammed V de Casablanca (CMN) : trois à quatre heures d'autoroute, départ à la porte de la médina.",
       h1: "Transfert de Fès à l'aéroport de Casablanca",
@@ -5247,7 +5247,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-tangier": {
     en: {
-      title: "Casablanca Airport to Tangier Transfer by Road | Atlas Bay",
+      title: "Casablanca Airport to Tangier Transfer by Road | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Tangier hotel or riad: roughly 340–360 km by motorway, no change of train, door to door.",
       h1: "Casablanca airport to Tangier transfer",
@@ -5310,7 +5310,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport Casablanca – Tanger : distance et transfert | Atlas Bay",
+      title: "Aéroport Casablanca – Tanger : distance et transfert | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel ou riad à Tanger : environ 340 à 360 km d'autoroute, sans changement de train.",
       h1: "Transfert de l'aéroport de Casablanca à Tanger",
@@ -5376,7 +5376,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-cmn": {
     en: {
-      title: "Tangier to Casablanca Airport Transfer & Distance | Atlas Bay",
+      title: "Tangier to Casablanca Airport Transfer & Distance | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel or riad to Casablanca Mohammed V Airport (CMN): roughly 340–360 km by motorway, pickup time set for your flight.",
       h1: "Tangier to Casablanca airport transfer",
@@ -5437,7 +5437,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Tanger – aéroport de Casablanca : transfert privé | Atlas Bay",
+      title: "Tanger – aéroport de Casablanca : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport Mohammed V de Casablanca (CMN) : environ 340 à 360 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Tanger à l'aéroport de Casablanca",
@@ -5501,7 +5501,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-fes": {
     en: {
-      title: "Rabat Airport to Fes Transfer: Distance & Options | Atlas Bay",
+      title: "Rabat Airport to Fes Transfer: Distance & Options | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Fes hotel or riad: roughly 190–205 km, about two hours by motorway, drop-off at the nearest medina gate.",
       h1: "Rabat airport to Fes transfer",
@@ -5568,7 +5568,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport Rabat – Fès : distance et transfert privé | Atlas Bay",
+      title: "Aéroport Rabat – Fès : distance et transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel ou riad à Fès : environ 190 à 205 km, deux heures d'autoroute, dépose à la porte de la médina.",
       h1: "Transfert de l'aéroport de Rabat à Fès",
@@ -5638,7 +5638,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-fes": {
     en: {
-      title: "Fes Airport Transfer & Taxi to the Medina | Atlas Bay",
+      title: "Fes Airport Transfer & Taxi to the Medina | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Fes riad or hotel: meeting point, medina gates, drive time. Own drivers, 24/7. Book on WhatsApp.",
       h1: "Fes airport transfer to your riad or hotel",
@@ -5707,7 +5707,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Fès – transfert médina et hôtels | Atlas Bay",
+      title: "Taxi aéroport Fès – transfert médina et hôtels | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre riad ou hôtel à Fès : point de rencontre, portes de la médina, durée. Chauffeurs 24h/24, réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à votre riad ou hôtel",
@@ -5779,7 +5779,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-fez": {
     en: {
-      title: "Fes Riad & Hotel to Airport Transfer | Atlas Bay",
+      title: "Fes Riad & Hotel to Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes riad or hotel to Fes-Saïss Airport (FEZ): pickup at the nearest medina gate, luggage, pickup time. Book on WhatsApp, 24/7.",
       h1: "Fes riad or hotel to airport transfer",
@@ -5837,7 +5837,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert riad ou hôtel Fès – aéroport Fès-Saïss | Atlas Bay",
+      title: "Transfert riad ou hôtel Fès – aéroport Fès-Saïss | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport Fès-Saïss (FEZ) : prise en charge à la porte de la médina, bagages, heure de départ. WhatsApp 24h/24.",
       h1: "Transfert de votre riad ou hôtel à Fès vers l'aéroport",
@@ -5898,7 +5898,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-meknes": {
     en: {
-      title: "Fes Airport to Meknes Transfer | Atlas Bay Transfers",
+      title: "Fes Airport to Meknes Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Meknes: about an hour by road, door to door, no change in Fes. Own drivers, 24/7. Book on WhatsApp.",
       h1: "Fes airport to Meknes transfer",
@@ -5962,7 +5962,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Meknès | Atlas Bay Transfers",
+      title: "Transfert aéroport Fès – Meknès | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Meknès : environ une heure de route, de porte à porte, sans changement à Fès. Chauffeurs 24h/24, réservation WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à Meknès",
@@ -6029,7 +6029,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "meknes-fez": {
     en: {
-      title: "Meknes to Fes Airport Transfer | Atlas Bay Transfers",
+      title: "Meknes to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Meknes hotel or riad to Fes-Saïss Airport (FEZ): about an hour by road, pickup time agreed when you book. Book on WhatsApp, 24/7.",
       h1: "Meknes to Fes airport transfer",
@@ -6083,7 +6083,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Meknès – aéroport de Fès | Atlas Bay Transfers",
+      title: "Transfert Meknès – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Fès-Saïss (FEZ) : environ une heure de route, heure de départ fixée à la réservation. WhatsApp 24h/24.",
       h1: "Transfert de Meknès à l'aéroport de Fès",
@@ -6140,7 +6140,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-chefchaouen": {
     en: {
-      title: "Fes Airport to Chefchaouen Transfer | Atlas Bay",
+      title: "Fes Airport to Chefchaouen Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Chefchaouen: about 3.5 to 4 hours through the Rif, no change in Fes, drop-off near the medina. Book on WhatsApp.",
       h1: "Fes airport to Chefchaouen transfer",
@@ -6206,7 +6206,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Chefchaouen | Atlas Bay",
+      title: "Transfert aéroport Fès – Chefchaouen | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Chefchaouen : environ 3 h 30 à 4 h de route par le Rif, sans changement à Fès, dépose près de la médina. WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à Chefchaouen",
@@ -6275,7 +6275,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "chefchaouen-fez": {
     en: {
-      title: "Chefchaouen to Fes Airport Transfer | Atlas Bay",
+      title: "Chefchaouen to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Chefchaouen riad or hotel to Fes-Saïss Airport (FEZ): about 3.5 to 4 hours, pickup near the medina, time agreed when you book.",
       h1: "Chefchaouen to Fes airport transfer",
@@ -6333,7 +6333,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Chefchaouen – aéroport de Fès | Atlas Bay",
+      title: "Transfert Chefchaouen – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport Fès-Saïss (FEZ) : environ 3 h 30 à 4 h, départ près de la médina, heure fixée à la réservation.",
       h1: "Transfert de Chefchaouen à l'aéroport de Fès",
@@ -6394,7 +6394,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-ifrane": {
     en: {
-      title: "Fes Airport to Ifrane Transfer | Atlas Bay",
+      title: "Fes Airport to Ifrane Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Ifrane in the Middle Atlas: about an hour by road, door to door, winter snow advice. Book on WhatsApp, 24/7.",
       h1: "Fes airport to Ifrane transfer",
@@ -6460,7 +6460,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Ifrane | Atlas Bay",
+      title: "Transfert aéroport Fès – Ifrane | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Ifrane, dans le Moyen Atlas : environ une heure de route, de porte à porte, conseils neige en hiver. WhatsApp 24h/24.",
       h1: "Transfert de l'aéroport de Fès à Ifrane",
@@ -6529,7 +6529,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "ifrane-fez": {
     en: {
-      title: "Ifrane to Fes Airport Transfer | Atlas Bay",
+      title: "Ifrane to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Ifrane to Fes-Saïss Airport (FEZ): about an hour by road, pickup at your hotel, residence or the university, winter snow advice. WhatsApp.",
       h1: "Ifrane to Fes airport transfer",
@@ -6583,7 +6583,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Ifrane – aéroport de Fès | Atlas Bay",
+      title: "Transfert Ifrane – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Ifrane vers l'aéroport Fès-Saïss (FEZ) : environ une heure de route, prise en charge à l'hôtel, la résidence ou l'université, conseils neige. WhatsApp.",
       h1: "Transfert d'Ifrane à l'aéroport de Fès",
@@ -6640,7 +6640,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-azrou": {
     en: {
-      title: "Fes Airport to Azrou Transfer | Atlas Bay",
+      title: "Fes Airport to Azrou Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Azrou in the Middle Atlas: about 1h10 to 1h30 via Ifrane, door to door, cedar forest stop on request. WhatsApp.",
       h1: "Fes airport to Azrou transfer",
@@ -6706,7 +6706,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Azrou | Atlas Bay",
+      title: "Transfert aéroport Fès – Azrou | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Azrou, dans le Moyen Atlas : environ 1 h 10 à 1 h 30 par Ifrane, de porte à porte, arrêt en forêt sur demande.",
       h1: "Transfert de l'aéroport de Fès à Azrou",
@@ -6775,7 +6775,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "azrou-fez": {
     en: {
-      title: "Azrou to Fes Airport Transfer | Atlas Bay",
+      title: "Azrou to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Azrou to Fes-Saïss Airport (FEZ): about 1h10 to 1h30 via Ifrane, pickup at your hotel or guesthouse, winter snow advice. Book on WhatsApp.",
       h1: "Azrou to Fes airport transfer",
@@ -6829,7 +6829,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Azrou – aéroport de Fès | Atlas Bay",
+      title: "Transfert Azrou – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Azrou vers l'aéroport Fès-Saïss (FEZ) : environ 1 h 10 à 1 h 30 par Ifrane, prise en charge à l'hôtel ou la maison d'hôtes, conseils neige.",
       h1: "Transfert d'Azrou à l'aéroport de Fès",
@@ -6886,7 +6886,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-midelt": {
     en: {
-      title: "Fes Airport to Midelt Transfer | Atlas Bay",
+      title: "Fes Airport to Midelt Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Midelt: about 3 to 3.5 hours via Ifrane, Azrou and the Col du Zad, door to door, winter snow advice. WhatsApp.",
       h1: "Fes airport to Midelt transfer",
@@ -6953,7 +6953,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Midelt | Atlas Bay",
+      title: "Transfert aéroport Fès – Midelt | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Midelt : environ 3 h à 3 h 30 par Ifrane, Azrou et le col du Zad, de porte à porte, conseils neige. WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à Midelt",
@@ -7023,7 +7023,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "midelt-fez": {
     en: {
-      title: "Midelt to Fes Airport Transfer | Atlas Bay",
+      title: "Midelt to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Midelt to Fes-Saïss Airport (FEZ): about 3 to 3.5 hours over the Col du Zad, pickup at your hotel, time agreed from your flight. WhatsApp.",
       h1: "Midelt to Fes airport transfer",
@@ -7077,7 +7077,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Midelt – aéroport de Fès | Atlas Bay",
+      title: "Transfert Midelt – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé de Midelt vers l'aéroport Fès-Saïss (FEZ) : environ 3 h à 3 h 30 par le col du Zad, prise en charge à l'hôtel, heure fixée selon votre vol.",
       h1: "Transfert de Midelt à l'aéroport de Fès",
@@ -7134,7 +7134,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-merzouga": {
     en: {
-      title: "Fes Airport to Merzouga Transfer | Atlas Bay",
+      title: "Fes Airport to Merzouga Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Merzouga and the Erg Chebbi dunes: about 7 to 8 hours via Midelt and the Ziz valley, stops on request. WhatsApp.",
       h1: "Fes airport to Merzouga transfer",
@@ -7201,7 +7201,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Merzouga | Atlas Bay",
+      title: "Transfert aéroport Fès – Merzouga | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Merzouga et aux dunes de l'Erg Chebbi : environ 7 à 8 h par Midelt et la vallée du Ziz, arrêts sur demande.",
       h1: "Transfert de l'aéroport de Fès à Merzouga",
@@ -7271,7 +7271,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "merzouga-fez": {
     en: {
-      title: "Merzouga to Fes Airport Transfer | Atlas Bay",
+      title: "Merzouga to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Merzouga to Fes-Saïss Airport (FEZ): about 7 to 8 hours via the Ziz valley and Midelt, pickup at your hotel or camp meeting point. WhatsApp.",
       h1: "Merzouga to Fes airport transfer",
@@ -7325,7 +7325,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Merzouga – aéroport de Fès | Atlas Bay",
+      title: "Transfert Merzouga – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé de Merzouga vers l'aéroport Fès-Saïss (FEZ) : environ 7 à 8 h par la vallée du Ziz et Midelt, prise en charge à l'hôtel ou au point du bivouac.",
       h1: "Transfert de Merzouga à l'aéroport de Fès",
@@ -7382,7 +7382,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-erfoud": {
     en: {
-      title: "Fes Airport to Erfoud Transfer | Atlas Bay",
+      title: "Fes Airport to Erfoud Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Erfoud: about 5.5 to 6.5 hours via Midelt and the Ziz valley, door to door, stops on request. Book on WhatsApp.",
       h1: "Fes airport to Erfoud transfer",
@@ -7449,7 +7449,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Erfoud | Atlas Bay",
+      title: "Transfert aéroport Fès – Erfoud | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Erfoud : environ 5 h 30 à 6 h 30 par Midelt et la vallée du Ziz, de porte à porte, arrêts sur demande. WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à Erfoud",
@@ -7519,7 +7519,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "erfoud-fez": {
     en: {
-      title: "Erfoud to Fes Airport Transfer | Atlas Bay",
+      title: "Erfoud to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Erfoud to Fes-Saïss Airport (FEZ): about 5.5 to 6.5 hours via the Ziz valley and Midelt, pickup at your hotel, time planned from your flight.",
       h1: "Erfoud to Fes airport transfer",
@@ -7573,7 +7573,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Erfoud – aéroport de Fès | Atlas Bay",
+      title: "Transfert Erfoud – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Erfoud vers l'aéroport Fès-Saïss (FEZ) : environ 5 h 30 à 6 h 30 par la vallée du Ziz et Midelt, prise en charge à l'hôtel, départ selon votre vol.",
       h1: "Transfert d'Erfoud à l'aéroport de Fès",
@@ -7630,7 +7630,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-rissani": {
     en: {
-      title: "Fes Airport to Rissani Transfer | Atlas Bay",
+      title: "Fes Airport to Rissani Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Rissani: about 6.5 to 7 hours via Midelt, the Ziz valley and Erfoud, door to door, stops on request. WhatsApp.",
       h1: "Fes airport to Rissani transfer",
@@ -7697,7 +7697,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Rissani | Atlas Bay",
+      title: "Transfert aéroport Fès – Rissani | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Rissani : environ 6 h 30 à 7 h par Midelt, la vallée du Ziz et Erfoud, de porte à porte, arrêts sur demande.",
       h1: "Transfert de l'aéroport de Fès à Rissani",
@@ -7767,7 +7767,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rissani-fez": {
     en: {
-      title: "Rissani to Fes Airport Transfer | Atlas Bay",
+      title: "Rissani to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Rissani to Fes-Saïss Airport (FEZ): about 6.5 to 7 hours via Erfoud, the Ziz valley and Midelt, pickup at your hotel, planned from your flight.",
       h1: "Rissani to Fes airport transfer",
@@ -7821,7 +7821,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Rissani – aéroport de Fès | Atlas Bay",
+      title: "Transfert Rissani – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé de Rissani vers l'aéroport Fès-Saïss (FEZ) : environ 6 h 30 à 7 h par Erfoud, la vallée du Ziz et Midelt, prise en charge à l'hôtel, départ selon votre vol.",
       h1: "Transfert de Rissani à l'aéroport de Fès",
@@ -7878,7 +7878,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-errachidia": {
     en: {
-      title: "Fes Airport to Errachidia Transfer | Atlas Bay",
+      title: "Fes Airport to Errachidia Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to Errachidia: about 5 to 6 hours via Midelt and the Ziz gorges, door to door, stops on request. Book on WhatsApp.",
       h1: "Fes airport to Errachidia transfer",
@@ -7945,7 +7945,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Errachidia | Atlas Bay",
+      title: "Transfert aéroport Fès – Errachidia | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Errachidia : environ 5 h à 6 h par Midelt et les gorges du Ziz, de porte à porte, arrêts sur demande. WhatsApp.",
       h1: "Transfert de l'aéroport de Fès à Errachidia",
@@ -8015,7 +8015,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "errachidia-fez": {
     en: {
-      title: "Errachidia to Fes Airport Transfer | Atlas Bay",
+      title: "Errachidia to Fes Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Errachidia to Fes-Saïss Airport (FEZ): about 5 to 6 hours via the Ziz gorges and Midelt, pickup at your hotel, time planned from your flight.",
       h1: "Errachidia to Fes airport transfer",
@@ -8069,7 +8069,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Errachidia – aéroport de Fès | Atlas Bay",
+      title: "Transfert Errachidia – aéroport de Fès | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Errachidia vers l'aéroport Fès-Saïss (FEZ) : environ 5 h à 6 h par les gorges du Ziz et Midelt, prise en charge à l'hôtel, départ selon votre vol.",
       h1: "Transfert d'Errachidia à l'aéroport de Fès",
@@ -8126,7 +8126,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-imsouane": {
     en: {
-      title: "Marrakech Airport to Imsouane Transfer & Taxi | Atlas Bay",
+      title: "Marrakech Airport to Imsouane Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to Imsouane: around four hours to the coast, drop-off at the Bay or the harbour, surfboards, price confirmed.",
       h1: "Marrakech airport to Imsouane transfer",
@@ -8281,7 +8281,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "imsouane-rak": {
     en: {
-      title: "Imsouane to Marrakech Airport Transfer & Taxi | Atlas Bay",
+      title: "Imsouane to Marrakech Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Imsouane to Marrakech Menara Airport (RAK): pickup at the Bay or the harbour, around four hours by road, surfboards and your pickup time.",
       h1: "Imsouane to Marrakech airport transfer",
@@ -8347,7 +8347,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Imsouane – aéroport de Marrakech : transfert | Atlas Bay",
+      title: "Taxi Imsouane – aéroport de Marrakech : transfert | AtlasTaxiTransfers",
       description:
         "Transfert privé d'Imsouane vers l'aéroport Marrakech Menara (RAK) : prise en charge côté baie ou côté port, environ quatre heures de route, planches, horaire.",
       h1: "Transfert d'Imsouane à l'aéroport de Marrakech",
@@ -8416,7 +8416,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-imsouane": {
     en: {
-      title: "Casablanca Airport to Imsouane Private Transfer | Atlas Bay",
+      title: "Casablanca Airport to Imsouane Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to Imsouane: a long day of about five hours or more by road, breaks, surfboards and price confirmed first.",
       h1: "Casablanca airport to Imsouane transfer",
@@ -8559,7 +8559,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "imsouane-cmn": {
     en: {
-      title: "Imsouane to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      title: "Imsouane to Casablanca Airport (CMN) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Imsouane to Casablanca Mohammed V Airport (CMN): about five hours or more by road, pickup time for your flight, breaks and surfboards.",
       h1: "Imsouane to Casablanca airport transfer",
@@ -8696,7 +8696,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-aga": {
     en: {
-      title: "Marrakech to Agadir Airport (AGA) Transfer & Taxi | Atlas Bay",
+      title: "Marrakech to Agadir Airport (AGA) Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech hotel or riad to Agadir Al Massira Airport (AGA): about three hours by motorway, medina pickup points and your pickup time.",
       h1: "Marrakech to Agadir airport transfer",
@@ -8817,7 +8817,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-rak": {
     en: {
-      title: "Agadir to Marrakech Airport (RAK) Transfer & Taxi | Atlas Bay",
+      title: "Agadir to Marrakech Airport (RAK) Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel or apartment to Marrakech Menara Airport (RAK): roughly 250 km by motorway, your pickup time and no coach change.",
       h1: "Agadir to Marrakech airport transfer",
@@ -8956,7 +8956,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-asilah": {
     en: {
-      title: "Tangier Airport to Asilah Transfer & Taxi | Atlas Bay",
+      title: "Tangier Airport to Asilah Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to Asilah: under an hour by road, drop-off outside the medina walls, hotels by the sea, price confirmed.",
       h1: "Tangier airport to Asilah transfer",
@@ -9027,7 +9027,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Tanger – Asilah : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Tanger – Asilah : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à Asilah : moins d'une heure de route, dépose aux portes de la médina, hôtels en bord de mer, prix confirmé.",
       h1: "Transfert de l'aéroport de Tanger à Asilah",
@@ -9101,7 +9101,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "asilah-tng": {
     en: {
-      title: "Asilah to Tangier Airport Transfer & Taxi | Atlas Bay",
+      title: "Asilah to Tangier Airport Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from your Asilah riad, hotel or apartment to Tangier Ibn Battouta Airport (TNG): pickup outside the medina walls, under an hour, pickup time.",
       h1: "Asilah to Tangier airport transfer",
@@ -9159,7 +9159,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Asilah – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Taxi Asilah – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad, hôtel ou appartement à Asilah vers l'aéroport Tanger Ibn Battouta (TNG) : prise en charge aux portes de la médina, moins d'une heure.",
       h1: "Transfert d'Asilah à l'aéroport de Tanger",
@@ -9220,7 +9220,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-casablanca": {
     en: {
-      title: "Agadir Airport to Casablanca Private Transfer | Atlas Bay",
+      title: "Agadir Airport to Casablanca Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Casablanca hotel or address: roughly 450 to 470 km by motorway, about five hours, price confirmed.",
       h1: "Agadir airport to Casablanca transfer",
@@ -9288,7 +9288,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Casablanca : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Agadir – Casablanca : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou adresse à Casablanca : environ 450 à 470 km d'autoroute, cinq heures, prix confirmé.",
       h1: "Transfert de l'aéroport d'Agadir à Casablanca",
@@ -9359,7 +9359,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-aga": {
     en: {
-      title: "Casablanca to Agadir Airport (AGA) Transfer | Atlas Bay",
+      title: "Casablanca to Agadir Airport (AGA) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or address to Agadir Al Massira Airport (AGA): roughly 450 to 470 km by motorway, pickup time set for your flight.",
       h1: "Casablanca to Agadir airport transfer",
@@ -9427,7 +9427,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Casablanca – aéroport d'Agadir (AGA) | Atlas Bay",
+      title: "Transfert Casablanca – aéroport d'Agadir (AGA) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Agadir Al Massira (AGA) : environ 450 à 470 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Casablanca à l'aéroport d'Agadir",
@@ -9498,7 +9498,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-rabat": {
     en: {
-      title: "Agadir Airport to Rabat Private Transfer | Atlas Bay",
+      title: "Agadir Airport to Rabat Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Rabat hotel or riad: roughly 530 to 550 km by motorway, about five to six hours, breaks on request.",
       h1: "Agadir airport to Rabat transfer",
@@ -9566,7 +9566,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Rabat : voiture privée | Atlas Bay",
+      title: "Transfert aéroport Agadir – Rabat : voiture privée | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Rabat : environ 530 à 550 km d'autoroute, cinq à six heures, pauses sur demande.",
       h1: "Transfert de l'aéroport d'Agadir à Rabat",
@@ -9637,7 +9637,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-aga": {
     en: {
-      title: "Rabat to Agadir Airport (AGA) Transfer | Atlas Bay",
+      title: "Rabat to Agadir Airport (AGA) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat hotel or riad to Agadir Al Massira Airport (AGA): roughly 530 to 550 km by motorway, five to six hours, pickup set for your flight.",
       h1: "Rabat to Agadir airport transfer",
@@ -9705,7 +9705,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Rabat – aéroport d'Agadir (AGA) | Atlas Bay",
+      title: "Transfert Rabat – aéroport d'Agadir (AGA) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Rabat vers l'aéroport Agadir Al Massira (AGA) : environ 530 à 550 km d'autoroute, cinq à six heures, départ calé sur le vol.",
       h1: "Transfert de Rabat à l'aéroport d'Agadir",
@@ -9776,7 +9776,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-fes": {
     en: {
-      title: "Agadir Airport to Fes Private Transfer | Atlas Bay",
+      title: "Agadir Airport to Fes Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Fes hotel or riad: roughly 735 to 760 km, a full day by motorway, stops or a night on the way.",
       h1: "Agadir airport to Fes transfer",
@@ -9844,7 +9844,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Fès : longue distance | Atlas Bay",
+      title: "Transfert aéroport Agadir – Fès : longue distance | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Fès : environ 735 à 760 km, une journée d'autoroute, arrêts ou nuit en route.",
       h1: "Transfert de l'aéroport d'Agadir à Fès",
@@ -9915,7 +9915,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-aga": {
     en: {
-      title: "Fes to Agadir Airport (AGA) Transfer | Atlas Bay",
+      title: "Fes to Agadir Airport (AGA) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes hotel or riad to Agadir Al Massira Airport (AGA): roughly 735 to 760 km, a full day by motorway, pickup set for your flight.",
       h1: "Fes to Agadir airport transfer",
@@ -9983,7 +9983,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Fès – aéroport d'Agadir (AGA) | Atlas Bay",
+      title: "Transfert Fès – aéroport d'Agadir (AGA) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Fès vers l'aéroport Agadir Al Massira (AGA) : environ 735 à 760 km, une journée d'autoroute, départ prévu selon votre vol.",
       h1: "Transfert de Fès à l'aéroport d'Agadir",
@@ -10054,7 +10054,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "aga-tangier": {
     en: {
-      title: "Agadir Airport to Tangier Private Transfer | Atlas Bay",
+      title: "Agadir Airport to Tangier Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Agadir Al Massira Airport (AGA) to your Tangier hotel or riad: roughly 780 to 800 km, a full day by motorway, stops or a night on the way.",
       h1: "Agadir airport to Tangier transfer",
@@ -10122,7 +10122,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Agadir – Tanger : voiture privée | Atlas Bay",
+      title: "Transfert aéroport Agadir – Tanger : voiture privée | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Tanger : environ 780 à 800 km, une journée d'autoroute, arrêts ou nuit en route.",
       h1: "Transfert de l'aéroport d'Agadir à Tanger",
@@ -10193,7 +10193,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-aga": {
     en: {
-      title: "Tangier to Agadir Airport (AGA) Transfer | Atlas Bay",
+      title: "Tangier to Agadir Airport (AGA) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel or riad to Agadir Al Massira Airport (AGA): roughly 780 to 800 km, a full day by motorway, pickup set for your flight.",
       h1: "Tangier to Agadir airport transfer",
@@ -10261,7 +10261,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Tanger – aéroport d'Agadir (AGA) | Atlas Bay",
+      title: "Transfert Tanger – aéroport d'Agadir (AGA) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport Agadir Al Massira (AGA) : environ 780 à 800 km, une journée d'autoroute, départ prévu selon le vol.",
       h1: "Transfert de Tanger à l'aéroport d'Agadir",
@@ -10332,7 +10332,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-rak": {
     en: {
-      title: "Rabat to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      title: "Rabat to Marrakech Airport (RAK) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat hotel or address to Marrakech Menara Airport (RAK): roughly 320–345 km by motorway, pickup time set from your flight.",
       h1: "Rabat to Marrakech airport transfer",
@@ -10400,7 +10400,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Rabat – aéroport de Marrakech : transfert privé | Atlas Bay",
+      title: "Taxi Rabat – aéroport de Marrakech : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Rabat vers l'aéroport de Marrakech-Ménara (RAK) : environ 320 à 345 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Rabat à l'aéroport de Marrakech",
@@ -10471,7 +10471,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-fes": {
     en: {
-      title: "Marrakech Airport to Fes Private Transfer | Atlas Bay",
+      title: "Marrakech Airport to Fes Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your Fes riad or hotel: about 520–535 km by motorway or a slower Middle Atlas road, a full day's drive.",
       h1: "Marrakech airport to Fes transfer",
@@ -10540,7 +10540,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Fès : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Fès : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à votre riad ou hôtel à Fès : environ 520 à 535 km d'autoroute ou la route du Moyen Atlas, une journée.",
       h1: "Transfert de l'aéroport de Marrakech à Fès",
@@ -10612,7 +10612,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-rak": {
     en: {
-      title: "Fes to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      title: "Fes to Marrakech Airport (RAK) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes riad or hotel to Marrakech Menara Airport (RAK): about 520–535 km by motorway, a long day's drive, pickup time set from your flight.",
       h1: "Fes to Marrakech airport transfer",
@@ -10681,7 +10681,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Fès – aéroport de Marrakech : transfert privé | Atlas Bay",
+      title: "Taxi Fès – aéroport de Marrakech : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport de Marrakech-Ménara (RAK) : environ 520 à 535 km d'autoroute, départ calé sur l'heure du vol.",
       h1: "Transfert de Fès à l'aéroport de Marrakech",
@@ -10753,7 +10753,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-tangier": {
     en: {
-      title: "Marrakech Airport to Tangier Private Transfer | Atlas Bay",
+      title: "Marrakech Airport to Tangier Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to your Tangier hotel or riad: roughly 570–590 km by motorway, a full day's drive, door to door.",
       h1: "Marrakech airport to Tangier transfer",
@@ -10822,7 +10822,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Tanger : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Tanger : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à votre hôtel ou riad à Tanger : environ 570 à 590 km d'autoroute, une journée de route, porte à porte.",
       h1: "Transfert de l'aéroport de Marrakech à Tanger",
@@ -10894,7 +10894,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-rak": {
     en: {
-      title: "Tangier to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      title: "Tangier to Marrakech Airport (RAK) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel or riad to Marrakech Menara Airport (RAK): roughly 570–590 km by motorway, a full day's drive, pickup set from your flight.",
       h1: "Tangier to Marrakech airport transfer",
@@ -10963,7 +10963,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Tanger – aéroport de Marrakech : transfert privé | Atlas Bay",
+      title: "Taxi Tanger – aéroport de Marrakech : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport de Marrakech-Ménara (RAK) : environ 570 à 590 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Tanger à l'aéroport de Marrakech",
@@ -11035,7 +11035,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-rba": {
     en: {
-      title: "Marrakech to Rabat Airport (RBA) Private Transfer | Atlas Bay",
+      title: "Marrakech to Rabat Airport (RBA) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech riad or hotel to Rabat-Salé Airport (RBA): roughly 320–345 km by motorway, medina pickup point, pickup time from your flight.",
       h1: "Marrakech to Rabat airport transfer",
@@ -11103,7 +11103,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech – aéroport de Rabat : transfert privé | Atlas Bay",
+      title: "Taxi Marrakech – aéroport de Rabat : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Rabat-Salé (RBA) : environ 320 à 345 km d'autoroute, prise en charge en médina.",
       h1: "Transfert de Marrakech à l'aéroport de Rabat",
@@ -11174,7 +11174,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-fez": {
     en: {
-      title: "Marrakech to Fes Airport (FEZ) Private Transfer | Atlas Bay",
+      title: "Marrakech to Fes Airport (FEZ) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech riad or hotel to Fes-Saïss Airport (FEZ): about 520–535 km by motorway, a long day's drive, pickup time set from your flight.",
       h1: "Marrakech to Fes airport transfer",
@@ -11243,7 +11243,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech – aéroport de Fès : transfert privé | Atlas Bay",
+      title: "Taxi Marrakech – aéroport de Fès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Fès-Saïss (FEZ) : environ 520 à 535 km d'autoroute, une longue journée, départ selon votre vol.",
       h1: "Transfert de Marrakech à l'aéroport de Fès",
@@ -11315,7 +11315,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-marrakech": {
     en: {
-      title: "Fes Airport to Marrakech Private Transfer | Atlas Bay",
+      title: "Fes Airport to Marrakech Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Marrakech riad or hotel: about 520–535 km by motorway or a slower Middle Atlas road, a full day's drive.",
       h1: "Fes airport to Marrakech transfer",
@@ -11384,7 +11384,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport de Fès – Marrakech : taxi privé | Atlas Bay",
+      title: "Transfert aéroport de Fès – Marrakech : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre riad ou hôtel à Marrakech : environ 520 à 535 km d'autoroute ou la route du Moyen Atlas, une journée.",
       h1: "Transfert de l'aéroport de Fès à Marrakech",
@@ -11456,7 +11456,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-agadir": {
     en: {
-      title: "Casablanca Airport to Agadir Taxi & Transfer | Atlas Bay",
+      title: "Casablanca Airport to Agadir Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Agadir hotel: roughly 440 to 470 km by motorway via Marrakech, door to door, price confirmed.",
       h1: "Casablanca airport to Agadir transfer",
@@ -11524,7 +11524,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Casablanca – Agadir : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Casablanca – Agadir : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel à Agadir : environ 440 à 470 km d'autoroute par Marrakech, prix confirmé avant.",
       h1: "Transfert de l'aéroport de Casablanca à Agadir",
@@ -11595,7 +11595,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-agadir": {
     en: {
-      title: "Rabat Airport to Agadir Private Transfer | Atlas Bay",
+      title: "Rabat Airport to Agadir Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Agadir hotel or address: roughly 540 to 560 km by motorway, a full day, stops on request, price confirmed.",
       h1: "Rabat airport to Agadir transfer",
@@ -11663,7 +11663,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Rabat – Agadir : voiture privée | Atlas Bay",
+      title: "Transfert aéroport Rabat – Agadir : voiture privée | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel à Agadir : environ 540 à 560 km d'autoroute, une journée de route, pauses sur demande, prix confirmé.",
       h1: "Transfert de l'aéroport de Rabat à Agadir",
@@ -11734,7 +11734,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-rba": {
     en: {
-      title: "Agadir to Rabat Airport (RBA) Transfer | Atlas Bay",
+      title: "Agadir to Rabat Airport (RBA) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel to Rabat-Salé Airport (RBA): roughly 540 to 560 km by motorway, most of a day, pickup time agreed from your flight time.",
       h1: "Agadir to Rabat airport transfer",
@@ -11802,7 +11802,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Agadir – aéroport de Rabat (RBA) | Atlas Bay",
+      title: "Transfert Agadir – aéroport de Rabat (RBA) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel à Agadir vers l'aéroport de Rabat-Salé (RBA) : environ 540 à 560 km d'autoroute, une journée de route, départ fixé selon votre vol.",
       h1: "Transfert d'Agadir à l'aéroport de Rabat",
@@ -11873,7 +11873,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-agadir": {
     en: {
-      title: "Fes Airport to Agadir Private Transfer | Atlas Bay",
+      title: "Fes Airport to Agadir Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Agadir hotel: roughly 740 to 760 km by motorway, a full day, stops or a night on the way on request.",
       h1: "Fes airport to Agadir transfer",
@@ -11941,7 +11941,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Agadir : voiture privée | Atlas Bay",
+      title: "Transfert aéroport Fès – Agadir : voiture privée | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel à Agadir : environ 740 à 760 km d'autoroute, une journée entière, pauses ou nuit en route sur demande.",
       h1: "Transfert de l'aéroport de Fès à Agadir",
@@ -12012,7 +12012,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-fez": {
     en: {
-      title: "Agadir to Fes Airport (FEZ) Transfer | Atlas Bay",
+      title: "Agadir to Fes Airport (FEZ) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel to Fes-Saïss Airport (FEZ): roughly 740 to 760 km by motorway, a full day on the road, pickup time agreed from your flight.",
       h1: "Agadir to Fes airport transfer",
@@ -12080,7 +12080,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Agadir – aéroport de Fès (FEZ) | Atlas Bay",
+      title: "Transfert Agadir – aéroport de Fès (FEZ) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel à Agadir vers l'aéroport Fès-Saïss (FEZ) : environ 740 à 760 km d'autoroute, une journée de route, départ fixé selon votre vol.",
       h1: "Transfert d'Agadir à l'aéroport de Fès",
@@ -12151,7 +12151,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-agadir": {
     en: {
-      title: "Tangier Airport to Agadir Private Transfer | Atlas Bay",
+      title: "Tangier Airport to Agadir Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Agadir hotel: roughly 780 to 800 km by motorway, a full day, stops or a night on the way on request.",
       h1: "Tangier airport to Agadir transfer",
@@ -12219,7 +12219,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Tanger – Agadir : voiture privée | Atlas Bay",
+      title: "Transfert aéroport Tanger – Agadir : voiture privée | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à votre hôtel à Agadir : environ 780 à 800 km d'autoroute, une journée, pauses ou nuit en route sur demande.",
       h1: "Transfert de l'aéroport de Tanger à Agadir",
@@ -12290,7 +12290,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "agadir-tng": {
     en: {
-      title: "Agadir to Tangier Airport (TNG) Transfer | Atlas Bay",
+      title: "Agadir to Tangier Airport (TNG) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Agadir hotel to Tangier Ibn Battouta Airport (TNG): roughly 780 to 800 km by motorway, a full day, pickup time agreed from your flight.",
       h1: "Agadir to Tangier airport transfer",
@@ -12358,7 +12358,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Agadir – aéroport de Tanger (TNG) | Atlas Bay",
+      title: "Transfert Agadir – aéroport de Tanger (TNG) | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel à Agadir vers l'aéroport Tanger Ibn Battouta (TNG) : environ 780 à 800 km d'autoroute, une journée, départ fixé selon votre vol.",
       h1: "Transfert d'Agadir à l'aéroport de Tanger",
@@ -12429,7 +12429,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-rba": {
     en: {
-      title: "Casablanca to Rabat Airport (RBA) Taxi & Transfer | Atlas Bay",
+      title: "Casablanca to Rabat Airport (RBA) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or address to Rabat-Salé Airport (RBA): roughly 95 to 115 km by motorway, door to door, pickup time and price confirmed.",
       h1: "Casablanca to Rabat airport transfer",
@@ -12497,7 +12497,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Casablanca – aéroport de Rabat : transfert privé | Atlas Bay",
+      title: "Taxi Casablanca – aéroport de Rabat : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre adresse à Casablanca vers l'aéroport de Rabat-Salé (RBA) : environ 95 à 115 km d'autoroute, porte à porte, départ et prix confirmés.",
       h1: "Transfert de Casablanca à l'aéroport de Rabat",
@@ -12568,7 +12568,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-casablanca": {
     en: {
-      title: "Fes Airport to Casablanca Private Transfer | Atlas Bay",
+      title: "Fes Airport to Casablanca Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Casablanca hotel or address: roughly 290–310 km by motorway, no bus or train change, own drivers 24/7.",
       h1: "Fes airport to Casablanca transfer",
@@ -12636,7 +12636,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Casablanca : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Fès – Casablanca : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou adresse à Casablanca : environ 290 à 310 km d'autoroute, sans changement de bus ni de train.",
       h1: "Transfert de l'aéroport de Fès à Casablanca",
@@ -12707,7 +12707,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-fez": {
     en: {
-      title: "Casablanca to Fes Airport (FEZ) Taxi & Transfer | Atlas Bay",
+      title: "Casablanca to Fes Airport (FEZ) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or address to Fes-Saïss Airport (FEZ): roughly 290–310 km by motorway, pickup time agreed from your flight time.",
       h1: "Casablanca to Fes airport transfer",
@@ -12769,7 +12769,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Casablanca – aéroport de Fès : transfert privé | Atlas Bay",
+      title: "Taxi Casablanca – aéroport de Fès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Fès-Saïss (FEZ) : environ 290 à 310 km d'autoroute, départ calé sur l'heure de votre vol.",
       h1: "Transfert de Casablanca à l'aéroport de Fès",
@@ -12834,7 +12834,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-rabat": {
     en: {
-      title: "Fes Airport to Rabat Private Transfer | Atlas Bay",
+      title: "Fes Airport to Rabat Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Rabat hotel or address: roughly 195–205 km, about two hours by motorway, medina drop-off at the nearest point.",
       h1: "Fes airport to Rabat transfer",
@@ -12902,7 +12902,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Fès – Rabat : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Fès – Rabat : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou adresse à Rabat : environ 195 à 205 km, deux heures d'autoroute, dépose au plus près de la médina.",
       h1: "Transfert de l'aéroport de Fès à Rabat",
@@ -12973,7 +12973,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-fez": {
     en: {
-      title: "Rabat to Fes Airport (FEZ) Taxi & Transfer | Atlas Bay",
+      title: "Rabat to Fes Airport (FEZ) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat hotel or address to Fes-Saïss Airport (FEZ): roughly 195–205 km, about two hours by motorway, pickup time set for your flight.",
       h1: "Rabat to Fes airport transfer",
@@ -13035,7 +13035,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Rabat – aéroport de Fès : transfert privé | Atlas Bay",
+      title: "Taxi Rabat – aéroport de Fès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Rabat vers l'aéroport Fès-Saïss (FEZ) : environ 195 à 205 km, deux heures d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Rabat à l'aéroport de Fès",
@@ -13100,7 +13100,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fez-tangier": {
     en: {
-      title: "Fes Airport to Tangier Transfer: Distance & Options | Atlas Bay",
+      title: "Fes Airport to Tangier Transfer: Distance & Options | AtlasTaxiTransfers",
       description:
         "Private transfer from Fes-Saïss Airport (FEZ) to your Tangier hotel or riad: roughly four to five hours by road, door to door, with no change of train on the way.",
       h1: "Fes airport to Tangier transfer",
@@ -13167,7 +13167,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport Fès – Tanger : distance et transfert privé | Atlas Bay",
+      title: "Aéroport Fès – Tanger : distance et transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou riad à Tanger : quatre à cinq heures de route environ, sans changement de train, dépose au plus près.",
       h1: "Transfert de l'aéroport de Fès à Tanger",
@@ -13237,7 +13237,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-fez": {
     en: {
-      title: "Tangier to Fes Airport (FEZ) Private Transfer | Atlas Bay",
+      title: "Tangier to Fes Airport (FEZ) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel or riad to Fes-Saïss Airport (FEZ): roughly four to five hours by road, pickup time agreed from your flight time.",
       h1: "Tangier to Fes airport transfer",
@@ -13304,7 +13304,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Tanger – aéroport de Fès : transfert privé | Atlas Bay",
+      title: "Tanger – aéroport de Fès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport Fès-Saïss (FEZ) : quatre à cinq heures de route environ, départ calé sur l'heure de votre vol.",
       h1: "Transfert de Tanger à l'aéroport de Fès",
@@ -13374,7 +13374,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-rba": {
     en: {
-      title: "Fes to Rabat Airport (RBA) Taxi & Transfer | Atlas Bay",
+      title: "Fes to Rabat Airport (RBA) Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes hotel or riad to Rabat-Salé Airport (RBA): roughly 190–205 km, about two hours by motorway, pickup at the nearest medina gate.",
       h1: "Fes to Rabat airport transfer",
@@ -13436,7 +13436,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Fès – aéroport de Rabat-Salé : transfert privé | Atlas Bay",
+      title: "Taxi Fès – aéroport de Rabat-Salé : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Fès vers l'aéroport de Rabat-Salé (RBA) : environ 190 à 205 km, deux heures d'autoroute, départ à la porte de la médina.",
       h1: "Transfert de Fès à l'aéroport de Rabat",
@@ -13501,7 +13501,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-marrakech": {
     en: {
-      title: "Tangier Airport to Marrakech Private Transfer | Atlas Bay",
+      title: "Tangier Airport to Marrakech Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Marrakech hotel or riad: roughly 565–590 km, a full day by motorway, door to door.",
       h1: "Tangier airport to Marrakech transfer",
@@ -13575,7 +13575,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Tanger – Marrakech : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Tanger – Marrakech : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou riad à Marrakech : environ 565 à 590 km d'autoroute, une journée de route.",
       h1: "Transfert de l'aéroport de Tanger à Marrakech",
@@ -13652,7 +13652,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-tng": {
     en: {
-      title: "Marrakech to Tangier Airport Private Transfer | Atlas Bay",
+      title: "Marrakech to Tangier Airport Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech hotel or riad to Tangier Ibn Battouta Airport (TNG): roughly 565–590 km, a full day by motorway, pickup set for your flight.",
       h1: "Marrakech to Tangier airport transfer",
@@ -13720,7 +13720,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Marrakech – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Marrakech – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Marrakech vers l'aéroport de Tanger (TNG) : environ 565 à 590 km, une journée de route, départ calé sur votre vol.",
       h1: "Transfert de Marrakech à l'aéroport de Tanger",
@@ -13791,7 +13791,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-casablanca": {
     en: {
-      title: "Tangier Airport to Casablanca Transfer by Road | Atlas Bay",
+      title: "Tangier Airport to Casablanca Transfer by Road | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Casablanca hotel or address: roughly 330–355 km by motorway, one car, no train change.",
       h1: "Tangier airport to Casablanca transfer",
@@ -13859,7 +13859,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Tanger – Casablanca : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Tanger – Casablanca : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou adresse à Casablanca : environ 330 à 355 km d'autoroute, sans changement.",
       h1: "Transfert de l'aéroport de Tanger à Casablanca",
@@ -13930,7 +13930,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "casablanca-tng": {
     en: {
-      title: "Casablanca to Tangier Airport Private Transfer | Atlas Bay",
+      title: "Casablanca to Tangier Airport Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Casablanca hotel or address to Tangier Ibn Battouta Airport (TNG): roughly 330–355 km by motorway, pickup time set for your flight.",
       h1: "Casablanca to Tangier airport transfer",
@@ -13991,7 +13991,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Casablanca – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Casablanca – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Ibn Battouta de Tanger (TNG) : environ 330 à 355 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Casablanca à l'aéroport de Tanger",
@@ -14055,7 +14055,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rabat-tng": {
     en: {
-      title: "Rabat to Tangier Airport Private Transfer | Atlas Bay",
+      title: "Rabat to Tangier Airport Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Rabat hotel, riad or address to Tangier Ibn Battouta Airport (TNG): roughly 240–255 km by coastal motorway, pickup set for your flight.",
       h1: "Rabat to Tangier airport transfer",
@@ -14122,7 +14122,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Rabat – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Rabat – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel, riad ou adresse à Rabat vers l'aéroport Ibn Battouta de Tanger (TNG) : environ 240 à 255 km d'autoroute, départ calé sur votre vol.",
       h1: "Transfert de Rabat à l'aéroport de Tanger",
@@ -14192,7 +14192,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tng-fes": {
     en: {
-      title: "Tangier Airport to Fes Transfer: Routes & Time | Atlas Bay",
+      title: "Tangier Airport to Fes Transfer: Routes & Time | AtlasTaxiTransfers",
       description:
         "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Fes hotel or riad: about four to five and a half hours, drop-off at the nearest medina gate.",
       h1: "Tangier airport to Fes transfer",
@@ -14260,7 +14260,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Tanger – Fès : taxi privé | Atlas Bay",
+      title: "Transfert aéroport Tanger – Fès : taxi privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou riad à Fès : quatre heures à cinq heures et demie, dépose à la porte de la médina.",
       h1: "Transfert de l'aéroport de Tanger à Fès",
@@ -14331,7 +14331,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "fes-tng": {
     en: {
-      title: "Fes to Tangier Airport Private Transfer | Atlas Bay",
+      title: "Fes to Tangier Airport Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Fes riad or hotel to Tangier Ibn Battouta Airport (TNG): about four to five and a half hours, pickup at the medina gate.",
       h1: "Fes to Tangier airport transfer",
@@ -14392,7 +14392,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Fès – aéroport de Tanger : transfert privé | Atlas Bay",
+      title: "Fès – aéroport de Tanger : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport Ibn Battouta de Tanger (TNG) : quatre heures à cinq heures et demie, départ calé sur votre vol.",
       h1: "Transfert de Fès à l'aéroport de Tanger",
@@ -14456,7 +14456,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tangier-rba": {
     en: {
-      title: "Tangier to Rabat Airport Private Transfer | Atlas Bay",
+      title: "Tangier to Rabat Airport Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tangier hotel or riad to Rabat-Salé Airport (RBA): roughly 240–255 km by coastal motorway, pickup time set for your flight.",
       h1: "Tangier to Rabat airport transfer",
@@ -14523,7 +14523,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Tanger – aéroport de Rabat : transfert privé | Atlas Bay",
+      title: "Tanger – aéroport de Rabat : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport de Rabat-Salé (RBA) : environ 240 à 255 km d'autoroute côtière, départ calé sur votre vol.",
       h1: "Transfert de Tanger à l'aéroport de Rabat",
@@ -14593,7 +14593,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-chefchaouen": {
     en: {
-      title: "Marrakech Airport to Chefchaouen Private Transfer | Atlas Bay",
+      title: "Marrakech Airport to Chefchaouen Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to Chefchaouen: roughly 560–600 km, a full day's drive north into the Rif, drop-off near the medina.",
       h1: "Marrakech airport to Chefchaouen transfer",
@@ -14669,7 +14669,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Chefchaouen en privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Chefchaouen en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Chefchaouen : environ 560 à 600 km, une journée de route vers le Rif, dépose près de la médina.",
       h1: "Transfert de l'aéroport de Marrakech à Chefchaouen",
@@ -14748,7 +14748,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "chefchaouen-rak": {
     en: {
-      title: "Chefchaouen to Marrakech Airport (RAK) Transfer | Atlas Bay",
+      title: "Chefchaouen to Marrakech Airport (RAK) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Chefchaouen riad or hotel to Marrakech Menara Airport (RAK): roughly 560–600 km, a full day's drive, pickup time set from your flight.",
       h1: "Chefchaouen to Marrakech airport transfer",
@@ -14824,7 +14824,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Chefchaouen – aéroport de Marrakech en privé | Atlas Bay",
+      title: "Taxi Chefchaouen – aéroport de Marrakech en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport de Marrakech-Ménara (RAK) : environ 560 à 600 km, une journée de route, départ selon votre vol.",
       h1: "Transfert de Chefchaouen à l'aéroport de Marrakech",
@@ -14903,7 +14903,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rak-tetouan": {
     en: {
-      title: "Marrakech Airport to Tetouan Private Transfer | Atlas Bay",
+      title: "Marrakech Airport to Tetouan Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Marrakech Menara Airport (RAK) to Tetouan: roughly 570–630 km by motorway via Rabat and Tangier, a full day's drive, door to door.",
       h1: "Marrakech airport to Tetouan transfer",
@@ -14973,7 +14973,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Marrakech – Tétouan en privé | Atlas Bay",
+      title: "Transfert aéroport Marrakech – Tétouan en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Tétouan : environ 570 à 630 km d'autoroute via Rabat et Tanger, une journée de route, porte à porte.",
       h1: "Transfert de l'aéroport de Marrakech à Tétouan",
@@ -15046,7 +15046,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tetouan-rak": {
     en: {
-      title: "Tetouan to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      title: "Tetouan to Marrakech Airport (RAK) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tetouan hotel or riad to Marrakech Menara Airport (RAK): roughly 570–630 km by motorway, a full day's drive, pickup set from your flight.",
       h1: "Tetouan to Marrakech airport transfer",
@@ -15115,7 +15115,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Tétouan – aéroport de Marrakech en privé | Atlas Bay",
+      title: "Taxi Tétouan – aéroport de Marrakech en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tétouan vers l'aéroport de Marrakech-Ménara (RAK) : environ 570 à 630 km d'autoroute, une journée de route.",
       h1: "Transfert de Tétouan à l'aéroport de Marrakech",
@@ -15187,7 +15187,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-chefchaouen": {
     en: {
-      title: "Casablanca Airport to Chefchaouen Transfer | Atlas Bay",
+      title: "Casablanca Airport to Chefchaouen Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to Chefchaouen: roughly 350–380 km, about five hours north into the Rif, drop-off near the medina.",
       h1: "Casablanca airport to Chefchaouen transfer",
@@ -15256,7 +15256,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert aéroport Casablanca – Chefchaouen | Atlas Bay",
+      title: "Transfert aéroport Casablanca – Chefchaouen | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Chefchaouen : environ 350 à 380 km, cinq heures de route vers le Rif, dépose près de la médina.",
       h1: "Transfert de l'aéroport de Casablanca à Chefchaouen",
@@ -15328,7 +15328,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "chefchaouen-cmn": {
     en: {
-      title: "Chefchaouen to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      title: "Chefchaouen to Casablanca Airport (CMN) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Chefchaouen riad or hotel to Casablanca Mohammed V Airport (CMN): roughly 350–380 km, about five hours, pickup set from your flight.",
       h1: "Chefchaouen to Casablanca airport transfer",
@@ -15397,7 +15397,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Chefchaouen – aéroport de Casablanca en privé | Atlas Bay",
+      title: "Taxi Chefchaouen – aéroport de Casablanca en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport Mohammed V de Casablanca (CMN) : environ 350 à 380 km, cinq heures, départ calé sur votre vol.",
       h1: "Transfert de Chefchaouen à l'aéroport de Casablanca",
@@ -15469,7 +15469,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-tetouan": {
     en: {
-      title: "Casablanca Airport to Tetouan Private Transfer | Atlas Bay",
+      title: "Casablanca Airport to Tetouan Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to Tetouan: roughly 370–385 km by motorway, about four to five hours, door to door with no change.",
       h1: "Casablanca airport to Tetouan transfer",
@@ -15539,7 +15539,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Casablanca – Tétouan : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Casablanca – Tétouan : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Tétouan : environ 370 à 385 km d'autoroute, quatre à cinq heures, de porte à porte sans changement.",
       h1: "Transfert de l'aéroport de Casablanca à Tétouan",
@@ -15612,7 +15612,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "tetouan-cmn": {
     en: {
-      title: "Tetouan to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      title: "Tetouan to Casablanca Airport (CMN) Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Tetouan hotel or riad to Casablanca Mohammed V Airport (CMN): roughly 370–385 km by motorway, four to five hours, timed to your flight.",
       h1: "Tetouan to Casablanca airport transfer",
@@ -15681,7 +15681,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Tétouan – aéroport de Casablanca en privé | Atlas Bay",
+      title: "Taxi Tétouan – aéroport de Casablanca en privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Tétouan vers l'aéroport Mohammed V de Casablanca (CMN) : environ 370 à 385 km, quatre à cinq heures, départ selon votre vol.",
       h1: "Transfert de Tétouan à l'aéroport de Casablanca",
@@ -15753,7 +15753,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-essaouira": {
     en: {
-      title: "Casablanca Airport to Essaouira Transfer & Taxi | Atlas Bay",
+      title: "Casablanca Airport to Essaouira Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to Essaouira: about four to five hours by road, drop-off at the medina gates, breaks and price confirmed.",
       h1: "Casablanca airport to Essaouira transfer",
@@ -15896,7 +15896,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "essaouira-cmn": {
     en: {
-      title: "Essaouira to Casablanca Airport Transfer | Atlas Bay",
+      title: "Essaouira to Casablanca Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Essaouira riad or hotel to Casablanca Mohammed V Airport (CMN): about four to five hours by road, pickup time set from your flight.",
       h1: "Essaouira to Casablanca airport transfer",
@@ -15964,7 +15964,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Essaouira – aéroport de Casablanca | Atlas Bay",
+      title: "Taxi Essaouira – aéroport de Casablanca | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre riad ou hôtel à Essaouira vers l'aéroport Mohammed V de Casablanca (CMN) : quatre à cinq heures de route environ, horaire selon votre vol.",
       h1: "Transfert d'Essaouira à l'aéroport de Casablanca",
@@ -16035,7 +16035,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-meknes": {
     en: {
-      title: "Casablanca Airport to Meknes Private Transfer | Atlas Bay",
+      title: "Casablanca Airport to Meknes Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Meknes hotel or riad: about three hours by motorway, no train change, drop-off near the medina.",
       h1: "Casablanca airport to Meknes transfer",
@@ -16103,7 +16103,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Aéroport Casablanca – Meknès : transfert privé | Atlas Bay",
+      title: "Aéroport Casablanca – Meknès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel ou riad à Meknès : environ trois heures d'autoroute, sans changement de train.",
       h1: "Transfert de l'aéroport de Casablanca à Meknès",
@@ -16174,7 +16174,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "meknes-cmn": {
     en: {
-      title: "Meknes to Casablanca Airport Taxi & Transfer | Atlas Bay",
+      title: "Meknes to Casablanca Airport Taxi & Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Meknes hotel or riad to Casablanca Mohammed V Airport (CMN): about three hours by motorway, pickup time set from your flight time.",
       h1: "Meknes to Casablanca airport transfer",
@@ -16241,7 +16241,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Meknès – aéroport de Casablanca | Atlas Bay Transfers",
+      title: "Taxi Meknès – aéroport de Casablanca | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Mohammed V de Casablanca (CMN) : environ trois heures d'autoroute, horaire fixé selon votre vol.",
       h1: "Transfert de Meknès à l'aéroport de Casablanca",
@@ -16311,7 +16311,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-taghazout": {
     en: {
-      title: "Casablanca Airport to Taghazout & Tamraght | Atlas Bay",
+      title: "Casablanca Airport to Taghazout & Tamraght | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to Taghazout and Tamraght: about five hours or more by road, surfboards, breaks, price confirmed.",
       h1: "Casablanca airport to Taghazout & Tamraght transfer",
@@ -16468,7 +16468,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "taghazout-cmn": {
     en: {
-      title: "Taghazout & Tamraght to Casablanca Airport | Atlas Bay",
+      title: "Taghazout & Tamraght to Casablanca Airport | AtlasTaxiTransfers",
       description:
         "Private transfer from Taghazout or Tamraght to Casablanca Mohammed V Airport (CMN): five hours or more by road, surfboards, pickup time set from your flight.",
       h1: "Taghazout & Tamraght to Casablanca airport transfer",
@@ -16611,7 +16611,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "rba-meknes": {
     en: {
-      title: "Rabat Airport to Meknes Transfer & Taxi | Atlas Bay",
+      title: "Rabat Airport to Meknes Transfer & Taxi | AtlasTaxiTransfers",
       description:
         "Private transfer from Rabat-Salé Airport (RBA) to your Meknes hotel or riad: roughly 135–150 km, about one and a half to two hours by motorway, door to door.",
       h1: "Rabat airport to Meknes transfer",
@@ -16679,7 +16679,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi aéroport Rabat – Meknès : transfert privé | Atlas Bay",
+      title: "Taxi aéroport Rabat – Meknès : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de l'aéroport Rabat-Salé (RBA) à votre hôtel ou riad à Meknès : 135 à 150 km environ, une heure et demie à deux heures d'autoroute, de porte à porte.",
       h1: "Transfert de l'aéroport de Rabat à Meknès",
@@ -16750,7 +16750,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "meknes-rba": {
     en: {
-      title: "Meknes to Rabat Airport Transfer | Atlas Bay Transfers",
+      title: "Meknes to Rabat Airport Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Meknes hotel or riad to Rabat-Salé Airport (RBA): roughly 135–150 km, about one and a half to two hours, pickup time set from your flight.",
       h1: "Meknes to Rabat airport transfer",
@@ -16817,7 +16817,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Transfert Meknès – aéroport de Rabat-Salé | Atlas Bay",
+      title: "Transfert Meknès – aéroport de Rabat-Salé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Rabat-Salé (RBA) : 135 à 150 km environ, une heure et demie à deux heures, horaire selon votre vol.",
       h1: "Transfert de Meknès à l'aéroport de Rabat",
@@ -16887,7 +16887,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "cmn-marrakech": {
     en: {
-      title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",
+      title: "Casablanca Airport to Marrakech Transfer by Road | AtlasTaxiTransfers",
       description:
         "Private transfer from Casablanca Mohammed V Airport (CMN) to your Marrakech hotel or riad: about 220–250 km by motorway, no train change, per-vehicle prices.",
       h1: "Casablanca airport to Marrakech transfer",
@@ -17014,7 +17014,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
 
   "marrakech-cmn": {
     en: {
-      title: "Marrakech to Casablanca Airport (CMN) Private Transfer | Atlas Bay",
+      title: "Marrakech to Casablanca Airport (CMN) Private Transfer | AtlasTaxiTransfers",
       description:
         "Private transfer from your Marrakech hotel or riad to Casablanca Mohammed V Airport (CMN): pickup time for your flight, motorway drive, medina pickup points.",
       h1: "Marrakech to Casablanca airport transfer",
@@ -17067,7 +17067,7 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
     fr: {
-      title: "Taxi Marrakech – aéroport de Casablanca : transfert privé | Atlas Bay",
+      title: "Taxi Marrakech – aéroport de Casablanca : transfert privé | AtlasTaxiTransfers",
       description:
         "Transfert privé de votre hôtel ou riad à Marrakech vers l'aéroport Mohammed V de Casablanca (CMN) : heure de départ, autoroute, prise en charge en médina.",
       h1: "Transfert de Marrakech à l'aéroport de Casablanca",

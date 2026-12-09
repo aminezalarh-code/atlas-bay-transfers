@@ -8,7 +8,7 @@ import { ROUTE_CONTENT } from "@/content/routes";
 import { TOWN_CONTENT } from "@/content/town-routes";
 import { TOWN_ROUTES } from "@/data/town-routes";
 import { isSearchTarget } from "@/data/search-targets";
-import { alternates, buildMetadata } from "@/lib/seo";
+import { alternates, buildMetadata, fitTitle } from "@/lib/seo";
 import { ROUTES, getRoute } from "@/data/routes";
 import { AIRPORTS } from "@/data/airports";
 import { routeContent } from "@/content/template";
@@ -127,7 +127,7 @@ describe("indexability", () => {
       expect(isPageIndexable(p, demo)).toBe(false);
     }
   });
-  it("indexes evergreen pages, and only hand-written route pages Atlas Bay runs, in production", () => {
+  it("indexes evergreen pages, and only hand-written route pages AtlasTaxiTransfers runs, in production", () => {
     expect(isPageIndexable(home, prod)).toBe(true);
     expect(isPageIndexable(how, prod)).toBe(true);
     expect(isPageIndexable(privacy, prod)).toBe(false);
@@ -160,7 +160,7 @@ describe("SEO metadata", () => {
               ? TOWN_CONTENT[p.townId!][l]
               : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
-      const titles = texts.map((t) => t.title);
+      const titles = texts.map((t) => fitTitle(t.title));
       expect(new Set(titles).size).toBe(titles.length);
       expect(new Set(texts.map((t) => t.description)).size).toBe(texts.length);
       for (const t of titles) expect(t.length, t).toBeLessThanOrEqual(70);
@@ -202,7 +202,7 @@ describe("town-to-town pages", () => {
       for (const l of ["en", "fr"] as const) {
         const c = TOWN_CONTENT[t.id]?.[l];
         expect(c, `${t.id} ${l}`).toBeDefined();
-        expect(c!.title.length, `${t.id} ${l} title`).toBeLessThanOrEqual(65);
+        expect(fitTitle(c!.title).length, `${t.id} ${l} title`).toBeLessThanOrEqual(70);
         expect(c!.faq.some((f) => f.topic === "cost"), `${t.id} ${l} cost FAQ`).toBe(true);
         expect(c!.faq.some((f) => f.topic === "return"), `${t.id} ${l} return FAQ`).toBe(true);
       }

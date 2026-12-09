@@ -17,7 +17,7 @@ interface Props {
 }
 
 /**
- * Direct booking with Atlas Bay: WhatsApp (prefilled trip message) and a phone call.
+ * Direct booking with AtlasTaxiTransfers: WhatsApp (prefilled trip message) and a phone call.
  * Analytics events carry only page/route metadata, never what the traveler types in WhatsApp.
  */
 export function DirectBooking(props: Props) {

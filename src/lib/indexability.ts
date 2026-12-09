@@ -9,7 +9,7 @@ import { isLaunched } from "@/lib/launch";
 /**
  * Indexability rules (one place, unit-tested):
  * 1. Staging (SITE_INDEXABLE≠true, no SITE_URL, or DEMO_FIXTURES=true) → nothing is indexable.
- * 2. Route pages are indexable only when their direction is launched (Atlas Bay runs it, or an approved
+ * 2. Route pages are indexable only when their direction is launched (AtlasTaxiTransfers runs it, or an approved
  *    partner offer — src/lib/launch.ts), it has hand-written EN/FR copy (src/content/routes.ts; pages on the
  *    generic template stay bookable and linked but out of search until written), and it is not held back
  *    in src/data/search-targets.ts.

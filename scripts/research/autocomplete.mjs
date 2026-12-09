@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Google autocomplete keyword collection (free, no account) for Atlas Bay Transfers.
+ * Google autocomplete keyword collection (free, no account) for AtlasTaxiTransfers.
  *   node scripts/research/autocomplete.mjs > docs/research/autocomplete-raw.csv
  * Markets: UK English (gl=uk, hl=en-GB), France French (gl=fr, hl=fr), Morocco French (gl=ma, hl=fr).
  * Output CSV: market,seed,expanded,rank,suggestion

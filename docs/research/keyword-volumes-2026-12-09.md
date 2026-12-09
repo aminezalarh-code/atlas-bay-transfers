@@ -14,6 +14,9 @@ CPC is in the market currency as reported by the tool (indicative only).
 3. **Town-to-town trips from Marrakech have real demand, from the city, not the airport**: Marrakech → Essaouira
    (FR 260 + 210, UK 70 + 30), Marrakech → Agadir (FR 110 + 70, UK 70 + 40), Marrakech → Ouarzazate (FR 50 + 20),
    Marrakech → Casablanca (FR 40 + 20). → 8 town-to-town taxi pages (src/data/town-routes.ts).
+   Same day: 13 more town pages for every other pair with reported volume (10–20/month): Marrakech → Taghazout,
+   Imlil, Ourika, Merzouga, Fès; Fès → Meknès; Tanger → Tétouan, Asilah; Casablanca → Rabat, Fès, Tanger,
+   Chefchaouen; Rabat → Chefchaouen (21 town pages in all). Chefchaouen → Akchour (FR 10) left out: an excursion, not a transfer.
 4. **Agadir**: "agadir airport transfer" UK 480, "taxi agadir" FR 320, "agadir airport to taghazout" UK 210,
    "taxi agadir taghazout" FR 70.
 5. **Private driver**: "chauffeur privé marrakech" FR 140, "chauffeur privé maroc" 70, "private driver morocco" UK 50,

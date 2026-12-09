@@ -13,11 +13,11 @@ import { ROUTE_CONTENT } from "@/content/routes";
 import { UI } from "@/content/ui";
 import { HOME, STATIC_PAGES } from "@/content/pages";
 
-/** Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ airports. */
+/** AtlasTaxiTransfers operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ airports. */
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });
 
-describe("direct booking with Atlas Bay", () => {
-  it("covers every route: Atlas Bay has a base at all six airports", () => {
+describe("direct booking with AtlasTaxiTransfers", () => {
+  it("covers every route: AtlasTaxiTransfers has a base at all six airports", () => {
     expect([...SERVED_AIRPORTS].sort()).toEqual(["AGA", "CMN", "FEZ", "RAK", "RBA", "TNG"]);
     for (const r of ROUTES) {
       expect(isDirect(r), r.id).toBe(true);

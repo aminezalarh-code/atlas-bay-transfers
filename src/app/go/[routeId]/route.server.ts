@@ -33,7 +33,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ rout
   }
 
   const booking = resolveBooking(route, cfg);
-  // Atlas Bay's own routes are booked on WhatsApp/phone from the page itself; unbookable routes too.
+  // AtlasTaxiTransfers's own routes are booked on WhatsApp/phone from the page itself; unbookable routes too.
   if (booking.state === "unavailable" || booking.state === "direct") {
     return noindex(NextResponse.redirect(new URL(`${base}${routePath(route, locale)}`), 302));
   }

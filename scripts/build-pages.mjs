@@ -14,8 +14,8 @@ execSync("npx next build", { stdio: "inherit", env });
 writeFileSync(
   "out/index.html",
   `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=en/"><link rel="canonical" href="en/"><title>Atlas Bay Transfers</title></head>
-<body><a href="en/">Atlas Bay Transfers — English</a> · <a href="fr/">Français</a></body></html>\n`,
+<meta http-equiv="refresh" content="0; url=en/"><link rel="canonical" href="en/"><title>AtlasTaxiTransfers</title></head>
+<body><a href="en/">AtlasTaxiTransfers — English</a> · <a href="fr/">Français</a></body></html>\n`,
 );
 // Serve folders such as _next/ as-is.
 writeFileSync("out/.nojekyll", "");

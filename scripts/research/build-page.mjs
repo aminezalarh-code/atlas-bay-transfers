@@ -64,7 +64,7 @@ td.page { font-family: var(--font-mono); font-size: 12px; color: var(--accent); 
     <h1>Airport transfer keywords in Morocco</h1>
     <p class="lede">Every Google autocomplete suggestion collected for airport transfers to and from Agadir, Marrakech, Casablanca, Rabat-Salé, Fès and Tangier, plus Taghazout &amp; Tamraght, Imsouane and the other destinations. English (UK) and French (France), with Morocco-French for comparison.</p>
   </header>
-  <p class="note">Collected on ${checked} from Google autocomplete (suggestqueries.google.com). Autocomplete shows what people type, ranked by Google, but gives <strong>no search volumes</strong>. "Seen" counts how many of our seed searches returned the keyword; "Best rank" is its highest position in a suggestion list (1 = first). Page = the Atlas Bay route that should target it (route ID).</p>
+  <p class="note">Collected on ${checked} from Google autocomplete (suggestqueries.google.com). Autocomplete shows what people type, ranked by Google, but gives <strong>no search volumes</strong>. "Seen" counts how many of our seed searches returned the keyword; "Best rank" is its highest position in a suggestion list (1 = first). Page = the AtlasTaxiTransfers route that should target it (route ID).</p>
   <div class="stats" id="stats"></div>
   <div class="bar" role="search">
     <input id="q" type="search" placeholder="Search keywords, e.g. prix, riad, taghazout" aria-label="Search keywords">

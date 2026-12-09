@@ -15,7 +15,7 @@ import type { DirectionOffer, Partner } from "@/types";
 import { withPartnerMode } from "./helpers/partner-mode";
 import { withoutContent } from "./helpers/without-content";
 
-// Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
+// Partner-path tests: AtlasTaxiTransfers bases switched off (see tests/direct.test.ts for direct booking).
 withPartnerMode();
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });

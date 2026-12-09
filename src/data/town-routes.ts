@@ -24,6 +24,10 @@ const t = (id: string, from: Localized, to: Localized, en: string, fr: string, a
 
 const MARRAKECH = { en: "Marrakech", fr: "Marrakech" };
 const AGADIR = { en: "Agadir", fr: "Agadir" };
+const FES = { en: "Fes", fr: "Fès" };
+const TANGIER = { en: "Tangier", fr: "Tanger" };
+const CASABLANCA = { en: "Casablanca", fr: "Casablanca" };
+const CHEFCHAOUEN = { en: "Chefchaouen", fr: "Chefchaouen" };
 
 export const TOWN_ROUTES: TownRoute[] = [
   t("marrakech-essaouira", MARRAKECH, { en: "Essaouira", fr: "Essaouira" }, "marrakech-to-essaouira-taxi", "taxi-marrakech-essaouira", "rak-essaouira"),
@@ -32,8 +36,22 @@ export const TOWN_ROUTES: TownRoute[] = [
   t("agadir-essaouira", AGADIR, { en: "Essaouira", fr: "Essaouira" }, "agadir-to-essaouira-taxi", "taxi-agadir-essaouira", "aga-essaouira"),
   t("marrakech-ouarzazate", MARRAKECH, { en: "Ouarzazate", fr: "Ouarzazate" }, "marrakech-to-ouarzazate-taxi", "taxi-marrakech-ouarzazate"),
   t("marrakech-casablanca", MARRAKECH, { en: "Casablanca", fr: "Casablanca" }, "marrakech-to-casablanca-taxi", "taxi-marrakech-casablanca", "rak-casablanca"),
-  t("tangier-chefchaouen", { en: "Tangier", fr: "Tanger" }, { en: "Chefchaouen", fr: "Chefchaouen" }, "tangier-to-chefchaouen-taxi", "taxi-tanger-chefchaouen", "tng-chefchaouen"),
-  t("fes-chefchaouen", { en: "Fes", fr: "Fès" }, { en: "Chefchaouen", fr: "Chefchaouen" }, "fes-to-chefchaouen-taxi", "taxi-fes-chefchaouen", "fez-chefchaouen"),
+  t("tangier-chefchaouen", TANGIER, CHEFCHAOUEN, "tangier-to-chefchaouen-taxi", "taxi-tanger-chefchaouen", "tng-chefchaouen"),
+  t("fes-chefchaouen", FES, CHEFCHAOUEN, "fes-to-chefchaouen-taxi", "taxi-fes-chefchaouen", "fez-chefchaouen"),
+  // Added 2026-12-09 from the same keyword data (smaller volumes, 10–20 searches a month per market).
+  t("marrakech-taghazout", MARRAKECH, { en: "Taghazout", fr: "Taghazout" }, "marrakech-to-taghazout-taxi", "taxi-marrakech-taghazout", "rak-taghazout"),
+  t("fes-meknes", FES, { en: "Meknes", fr: "Meknès" }, "fes-to-meknes-taxi", "taxi-fes-meknes", "fez-meknes"),
+  t("tangier-tetouan", TANGIER, { en: "Tetouan", fr: "Tétouan" }, "tangier-to-tetouan-taxi", "taxi-tanger-tetouan", "tng-tetouan"),
+  t("tangier-asilah", TANGIER, { en: "Asilah", fr: "Asilah" }, "tangier-to-asilah-taxi", "taxi-tanger-asilah", "tng-asilah"),
+  t("casablanca-rabat", CASABLANCA, { en: "Rabat", fr: "Rabat" }, "casablanca-to-rabat-taxi", "taxi-casablanca-rabat", "cmn-rabat"),
+  t("casablanca-fes", CASABLANCA, FES, "casablanca-to-fes-taxi", "taxi-casablanca-fes", "cmn-fes"),
+  t("casablanca-tangier", CASABLANCA, TANGIER, "casablanca-to-tangier-taxi", "taxi-casablanca-tanger", "cmn-tangier"),
+  t("casablanca-chefchaouen", CASABLANCA, CHEFCHAOUEN, "casablanca-to-chefchaouen-taxi", "taxi-casablanca-chefchaouen", "cmn-chefchaouen"),
+  t("rabat-chefchaouen", { en: "Rabat", fr: "Rabat" }, CHEFCHAOUEN, "rabat-to-chefchaouen-taxi", "taxi-rabat-chefchaouen"),
+  t("marrakech-fes", MARRAKECH, FES, "marrakech-to-fes-taxi", "taxi-marrakech-fes", "rak-fes"),
+  t("marrakech-imlil", MARRAKECH, { en: "Imlil", fr: "Imlil" }, "marrakech-to-imlil-taxi", "taxi-marrakech-imlil"),
+  t("marrakech-ourika", MARRAKECH, { en: "Ourika Valley", fr: "vallée de l'Ourika" }, "marrakech-to-ourika-taxi", "taxi-marrakech-ourika"),
+  t("marrakech-merzouga", MARRAKECH, { en: "Merzouga", fr: "Merzouga" }, "marrakech-to-merzouga-taxi", "taxi-marrakech-merzouga"),
 ];
 
 export function getTownRoute(id: string | undefined): TownRoute | undefined {

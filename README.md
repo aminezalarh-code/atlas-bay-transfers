@@ -1,8 +1,8 @@
-# Atlas Bay Transfers
+# AtlasTaxiTransfers
 
-Bilingual (English / French) website of **Atlas Bay Transfers**, a tourist-transport company with bases near the
-airports of **Agadir, Marrakech, Casablanca, Rabat and Tangier**. Atlas Bay runs the rides with its own drivers,
-24/7. Travelers book on **WhatsApp or by phone** (prefilled trip message); Atlas Bay confirms the vehicle type
+Bilingual (English / French) website of **AtlasTaxiTransfers**, a tourist-transport company with bases near the
+airports of **Agadir, Marrakech, Casablanca, Rabat and Tangier**. AtlasTaxiTransfers runs the rides with its own drivers,
+24/7. Travelers book on **WhatsApp or by phone** (prefilled trip message); AtlasTaxiTransfers confirms the vehicle type
 (sedan/SUV, minivan, van) and the price before the ride.
 
 > **Status (2026-12-08): staging only.** The GitHub preview stays noindex. Production needs the domain, the
@@ -349,7 +349,7 @@ our sub-ID?), Plausible/Search Console accounts, the Supabase insert, and the de
 - [ ] Operator legal name, licence, terms URL, support contact confirmed
 - [ ] Verified fares (per vehicle?), waiting time, delay, cancellation, extras entered with `verifiedOn`
 - [ ] Partner commission report format agreed (fields in `docs/workflows.md` §3)
-- [ ] Atlas Bay public contact (email) verified and added to `BRAND` in `src/lib/config.ts`
+- [ ] AtlasTaxiTransfers public contact (email) verified and added to `BRAND` in `src/lib/config.ts`
 - [ ] Legal notice + privacy policy completed and reviewed; draft flag removed
 - [ ] ONDA facts opened in a browser, `checkedOn` set; RAK → medina distance measured
 - [ ] Domain ownership confirmed; `SITE_URL` set; HTTPS working

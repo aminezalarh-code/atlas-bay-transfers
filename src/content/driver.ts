@@ -31,7 +31,7 @@ export const DRIVER_UI: Localized<{
     note: "WhatsApp opens with your trip filled in: add the date, time, exact addresses, passengers and luggage. We confirm whether we can do the trip, the vehicle type and the price before the ride.",
     popular: "Trips travelers often ask for",
     message: (from, to) =>
-      `Hello Atlas Bay Transfers, I would like a private driver between two towns: ${from || "…"} → ${to || "…"}.
+      `Hello AtlasTaxiTransfers, I would like a private driver between two towns: ${from || "…"} → ${to || "…"}.
 Date and time:
 Pickup address:
 Drop-off address:
@@ -66,7 +66,7 @@ Vehicle type (sedan/SUV, minivan or van): `,
     note: "WhatsApp s'ouvre avec votre trajet déjà rempli : ajoutez la date, l'heure, les adresses exactes, les passagers et les bagages. Nous confirmons si le trajet est possible, le type de véhicule et le prix avant le trajet.",
     popular: "Trajets souvent demandés",
     message: (from, to) =>
-      `Bonjour Atlas Bay Transfers, je souhaite un chauffeur privé entre deux villes : ${from || "…"} → ${to || "…"}.
+      `Bonjour AtlasTaxiTransfers, je souhaite un chauffeur privé entre deux villes : ${from || "…"} → ${to || "…"}.
 Date et heure :
 Adresse de départ :
 Adresse d'arrivée :

@@ -19,9 +19,9 @@ This is not a real transfer company. No ride has been booked, nothing will be ch
 In production this link goes to a verified partner's own booking page.</div>
 <h1>Parameters received by the partner</h1>
 <table id="params"></table>
-<h2>Decoded Atlas Bay sub-ID</h2>
+<h2>Decoded AtlasTaxiTransfers sub-ID</h2>
 <table id="subid"></table>
-<p><a href="#" onclick="history.back();return false">← Back to Atlas Bay</a></p>
+<p><a href="#" onclick="history.back();return false">← Back to AtlasTaxiTransfers</a></p>
 <script>
   // Static copy of the server /demo-partner/ page (GitHub Pages). Text only: no innerHTML from the URL.
   function row(table, k, v) {
@@ -33,7 +33,7 @@ In production this link goes to a verified partner's own booking page.</div>
   var parts = (q.get("sub_id") || "").split(".");
   if (parts.length === 5 && parts[0] === "ab") {
     ["locale", "routeId", "placement", "clickId"].forEach(function (k, i) { row(s, k, parts[i + 1]); });
-  } else { row(s, "sub_id", "missing or not in Atlas Bay format"); }
+  } else { row(s, "sub_id", "missing or not in AtlasTaxiTransfers format"); }
 </script>
 </body>
 </html>

@@ -27,11 +27,11 @@ export interface HomeContent {
 
 export const HOME: Localized<HomeContent> = {
   en: {
-    title: "Morocco Airport Transfers: Agadir, Marrakech & more | Atlas Bay",
+    title: "Morocco Airport Transfers: Agadir, Marrakech & more | AtlasTaxiTransfers",
     description:
       "Private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes airports: hotels, riads, surf towns. Book on WhatsApp, 24/7.",
-    h1: "Private airport transfers in Morocco",
-    lead: "We are a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Pick your trip, then book with us on WhatsApp or by phone.",
+    h1: "Private taxi and airport transfers in Morocco",
+    lead: "From the airport to your hotel, or from one town to another, with your own car and driver. Choose your pickup and drop-off, then book on WhatsApp or by phone. Bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes.",
     citiesTitle: "Choose your airport",
     agadirBlurb:
       "Al Massira Airport (AGA), about 25 km from the city. Transfers to Agadir hotels and to the surf coast at Taghazout.",
@@ -40,12 +40,12 @@ export const HOME: Localized<HomeContent> = {
     howTitle: "How it works",
     howSteps: [
       {
-        title: "Find your trip",
-        body: "Each route page explains the pickup, the drop-off, luggage and the vehicle types.",
+        title: "Choose A and B",
+        body: "Type your pickup and drop-off: an airport, a town or your hotel. Add the date, time and passengers.",
       },
       {
         title: "Send it on WhatsApp",
-        body: "“Book on WhatsApp” opens a message with your trip filled in. Add the date, flight, address, passengers and luggage, or call us.",
+        body: "“Book on WhatsApp” opens a message with your trip already written. Add your exact address, flight and luggage, and send it. Or call us.",
       },
       {
         title: "We confirm, our driver meets you",
@@ -60,11 +60,11 @@ export const HOME: Localized<HomeContent> = {
     ],
   },
   fr: {
-    title: "Transferts aéroport au Maroc : Agadir, Marrakech… | Atlas Bay",
+    title: "Transferts aéroport au Maroc : Agadir, Marrakech… | AtlasTaxiTransfers",
     description:
       "Transferts aéroport privés avec nos chauffeurs depuis Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès : hôtels, riads, spots de surf. Réservation WhatsApp 24h/24.",
-    h1: "Transferts aéroport privés au Maroc",
-    lead: "Nous sommes une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Choisissez votre trajet, puis réservez avec nous sur WhatsApp ou par téléphone.",
+    h1: "Taxi privé et transferts aéroport au Maroc",
+    lead: "De l'aéroport à votre hôtel, ou d'une ville à l'autre, avec votre voiture et votre chauffeur. Choisissez le départ et l'arrivée, puis réservez sur WhatsApp ou par téléphone. Bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
     citiesTitle: "Choisissez votre aéroport",
     agadirBlurb:
       "Aéroport Al Massira (AGA), à environ 25 km de la ville. Transferts vers les hôtels d'Agadir et la côte surf de Taghazout.",
@@ -73,12 +73,12 @@ export const HOME: Localized<HomeContent> = {
     howTitle: "Comment ça marche",
     howSteps: [
       {
-        title: "Trouvez votre trajet",
-        body: "Chaque page trajet explique la prise en charge, la dépose, les bagages et les types de véhicules.",
+        title: "Choisissez A et B",
+        body: "Indiquez le départ et l'arrivée : un aéroport, une ville ou votre hôtel. Ajoutez la date, l'heure et le nombre de passagers.",
       },
       {
         title: "Envoyez-le sur WhatsApp",
-        body: "« Réserver sur WhatsApp » ouvre un message avec votre trajet déjà rempli. Ajoutez la date, le vol, l'adresse, les passagers et les bagages, ou appelez-nous.",
+        body: "« Réserver sur WhatsApp » ouvre un message avec votre trajet déjà écrit. Ajoutez l'adresse exacte, le vol et les bagages, puis envoyez. Ou appelez-nous.",
       },
       {
         title: "Nous confirmons, notre chauffeur vous attend",
@@ -97,7 +97,7 @@ export const HOME: Localized<HomeContent> = {
 export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "privacy" | "legal", Localized<StaticContent>> = {
   driver: {
     en: {
-      title: "Private Driver Between Towns in Morocco | Atlas Bay",
+      title: "Private Driver Between Towns in Morocco | AtlasTaxiTransfers",
       description:
         "Private driver from one Moroccan town to another: Taghazout to Essaouira, Chefchaouen to Akchour, Meknes to Ifrane and more. Book on WhatsApp, price confirmed first.",
       h1: "Private driver between towns",
@@ -139,7 +139,7 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
       ],
     },
     fr: {
-      title: "Chauffeur privé entre villes au Maroc | Atlas Bay",
+      title: "Chauffeur privé entre villes au Maroc | AtlasTaxiTransfers",
       description:
         "Chauffeur privé d'une ville à l'autre au Maroc : Taghazout–Essaouira, Chefchaouen–Akchour, Meknès–Ifrane et plus. Réservation WhatsApp, prix confirmé avant le trajet.",
       h1: "Chauffeur privé entre deux villes",
@@ -183,12 +183,12 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
   },
   about: {
     en: {
-      title: "About Atlas Bay Transfers | Private Airport Transfers in Morocco",
+      title: "About AtlasTaxiTransfers | Private Airport Transfers in Morocco",
       description:
-        "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Our drivers, our vehicles.",
-      h1: "About Atlas Bay Transfers",
+        "AtlasTaxiTransfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Our drivers, our vehicles.",
+      h1: "About AtlasTaxiTransfers",
       intro:
-        "Atlas Bay Transfers is a tourist-transport company. We run private transfers with our own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes, 24 hours a day.",
+        "AtlasTaxiTransfers is a tourist-transport company. We run private transfers with our own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes, 24 hours a day.",
       sections: [
         {
           heading: "What we do",
@@ -215,12 +215,12 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
       ],
     },
     fr: {
-      title: "À propos d'Atlas Bay Transfers | Transferts aéroport au Maroc",
+      title: "À propos d'AtlasTaxiTransfers | Transferts aéroport au Maroc",
       description:
-        "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Nos chauffeurs, nos véhicules.",
-      h1: "À propos d'Atlas Bay Transfers",
+        "AtlasTaxiTransfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Nos chauffeurs, nos véhicules.",
+      h1: "À propos d'AtlasTaxiTransfers",
       intro:
-        "Atlas Bay Transfers est une société de transport touristique. Nous assurons des transferts privés avec nos propres chauffeurs, depuis nos bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès, 24h/24.",
+        "AtlasTaxiTransfers est une société de transport touristique. Nous assurons des transferts privés avec nos propres chauffeurs, depuis nos bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès, 24h/24.",
       sections: [
         {
           heading: "Ce que nous faisons",
@@ -249,11 +249,11 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
   },
   how: {
     en: {
-      title: "How Booking Works | Atlas Bay Transfers",
+      title: "How Booking Works | AtlasTaxiTransfers",
       description:
-        "How to book a private airport transfer with Atlas Bay Transfers: send your trip on WhatsApp or call, we confirm the vehicle type, price and meeting point.",
+        "How to book a private airport transfer with AtlasTaxiTransfers: send your trip on WhatsApp or call, we confirm the vehicle type, price and meeting point.",
       h1: "How booking works",
-      intro: "You book directly with Atlas Bay Transfers, on WhatsApp or by phone. Here is what happens at each step.",
+      intro: "You book directly with AtlasTaxiTransfers, on WhatsApp or by phone. Here is what happens at each step.",
       sections: [
         {
           heading: "1. Send us your trip",
@@ -282,12 +282,12 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
       ],
     },
     fr: {
-      title: "Comment fonctionne la réservation | Atlas Bay Transfers",
+      title: "Comment fonctionne la réservation | AtlasTaxiTransfers",
       description:
-        "Comment réserver un transfert aéroport privé avec Atlas Bay Transfers : envoyez votre trajet sur WhatsApp ou appelez, nous confirmons véhicule, prix et rendez-vous.",
+        "Comment réserver un transfert aéroport privé avec AtlasTaxiTransfers : envoyez votre trajet sur WhatsApp ou appelez, nous confirmons véhicule, prix et rendez-vous.",
       h1: "Comment fonctionne la réservation",
       intro:
-        "Vous réservez directement avec Atlas Bay Transfers, sur WhatsApp ou par téléphone. Voici ce qui se passe à chaque étape.",
+        "Vous réservez directement avec AtlasTaxiTransfers, sur WhatsApp ou par téléphone. Voici ce qui se passe à chaque étape.",
       sections: [
         {
           heading: "1. Envoyez-nous votre trajet",
@@ -318,9 +318,9 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
   },
   contact: {
     en: {
-      title: "Contact Atlas Bay Transfers",
+      title: "Contact AtlasTaxiTransfers",
       description:
-        "Contact Atlas Bay Transfers 24/7 by phone or WhatsApp to book or change an airport transfer in Agadir, Marrakech, Casablanca, Rabat or Tangier.",
+        "Contact AtlasTaxiTransfers 24/7 by phone or WhatsApp to book or change an airport transfer in Agadir, Marrakech, Casablanca, Rabat or Tangier.",
       h1: "Contact",
       intro:
         "To book, change or ask about a transfer, call us or write on WhatsApp. We answer 24 hours a day, 7 days a week.",
@@ -336,9 +336,9 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
       ],
     },
     fr: {
-      title: "Contacter Atlas Bay Transfers",
+      title: "Contacter AtlasTaxiTransfers",
       description:
-        "Contactez Atlas Bay Transfers 24h/24 par téléphone ou WhatsApp pour réserver ou modifier un transfert aéroport à Agadir, Marrakech, Casablanca, Rabat ou Tanger.",
+        "Contactez AtlasTaxiTransfers 24h/24 par téléphone ou WhatsApp pour réserver ou modifier un transfert aéroport à Agadir, Marrakech, Casablanca, Rabat ou Tanger.",
       h1: "Contact",
       intro:
         "Pour réserver, modifier ou poser une question sur un transfert, appelez-nous ou écrivez-nous sur WhatsApp. Nous répondons 24h/24 et 7j/7.",
@@ -356,8 +356,8 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
   },
   privacy: {
     en: {
-      title: "Privacy Policy (Draft) | Atlas Bay Transfers",
-      description: "Draft privacy policy for Atlas Bay Transfers: what data the site handles and what it does not.",
+      title: "Privacy Policy (Draft) | AtlasTaxiTransfers",
+      description: "Draft privacy policy for AtlasTaxiTransfers: what data the site handles and what it does not.",
       h1: "Privacy policy (draft)",
       draft: true,
       intro:
@@ -388,8 +388,8 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
       ],
     },
     fr: {
-      title: "Politique de confidentialité (brouillon) | Atlas Bay Transfers",
-      description: "Projet de politique de confidentialité d'Atlas Bay Transfers : les données traitées par le site, et celles qu'il ne traite pas.",
+      title: "Politique de confidentialité (brouillon) | AtlasTaxiTransfers",
+      description: "Projet de politique de confidentialité d'AtlasTaxiTransfers : les données traitées par le site, et celles qu'il ne traite pas.",
       h1: "Politique de confidentialité (brouillon)",
       draft: true,
       intro:
@@ -422,8 +422,8 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
   },
   legal: {
     en: {
-      title: "Legal Notice (Draft) | Atlas Bay Transfers",
-      description: "Draft legal notice for Atlas Bay Transfers, a tourist-transport company for airport transfers in Morocco.",
+      title: "Legal Notice (Draft) | AtlasTaxiTransfers",
+      description: "Draft legal notice for AtlasTaxiTransfers, a tourist-transport company for airport transfers in Morocco.",
       h1: "Legal notice (draft)",
       draft: true,
       intro: "DRAFT — the company details below must be completed and checked before the site goes live.",
@@ -441,14 +441,14 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
         {
           heading: "Nature of the service",
           paragraphs: [
-            "Atlas Bay Transfers is a tourist-transport company. It operates private transfers with its own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes.",
+            "AtlasTaxiTransfers is a tourist-transport company. It operates private transfers with its own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes.",
           ],
         },
       ],
     },
     fr: {
-      title: "Mentions légales (brouillon) | Atlas Bay Transfers",
-      description: "Projet de mentions légales d'Atlas Bay Transfers, société de transport touristique pour les transferts aéroport au Maroc.",
+      title: "Mentions légales (brouillon) | AtlasTaxiTransfers",
+      description: "Projet de mentions légales d'AtlasTaxiTransfers, société de transport touristique pour les transferts aéroport au Maroc.",
       h1: "Mentions légales (brouillon)",
       draft: true,
       intro: "BROUILLON — les informations sur la société ci-dessous doivent être complétées et vérifiées avant la mise en ligne.",
@@ -466,7 +466,7 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
         {
           heading: "Nature du service",
           paragraphs: [
-            "Atlas Bay Transfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
+            "AtlasTaxiTransfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
           ],
         },
       ],

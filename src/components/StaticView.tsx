@@ -8,7 +8,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContentSections } from "@/components/ContentSections";
 import { JsonLd } from "@/components/JsonLd";
 import { CallToAction } from "@/components/CallToAction";
-import { TownTripForm } from "@/components/TownTripForm";
+import { TripPlanner } from "@/components/TripPlanner";
+import { plannerData } from "@/lib/planner";
 import Link from "next/link";
 import { TOWN_ROUTES } from "@/data/town-routes";
 import { pathFor } from "@/lib/pages";
@@ -21,15 +22,14 @@ export function StaticView({ page, locale, content }: { page: PageDef; locale: L
     : "mt-5 text-lg leading-relaxed text-ink-soft sm:text-xl";
   return (
     <>
-      <section className="zellige relative overflow-hidden bg-sand-100">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-saffron-300/40 blur-3xl" />
+      <section className="zellige relative overflow-hidden bg-saffron-600">
         <div className="relative mx-auto max-w-3xl px-4 pb-12 pt-5 sm:pt-8">
           <Breadcrumbs crumbs={crumbs} label={UI[locale].nav.breadcrumb} />
           <h1 className="mt-4 animate-rise font-display text-[2.1rem] font-semibold leading-[1.08] sm:text-5xl">{content.h1}</h1>
           <p className={introClass}>{content.intro}</p>
           {page.kind === "driver" && (
             <div className="mt-7 animate-rise [animation-delay:120ms]">
-              <TownTripForm lang={locale} waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`} telHref={telHref} />
+              <TripPlanner lang={locale} data={plannerData(locale)} waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`} telHref={telHref} pageType="driver" />
             </div>
           )}
           {page.kind === "driver" && (

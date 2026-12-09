@@ -45,7 +45,7 @@ export function readConfig(env: Record<string, string | undefined> = process.env
   };
 }
 
-/** RFC 2606 / 6761 reserved names: safe for fixtures, never a real Atlas Bay domain. */
+/** RFC 2606 / 6761 reserved names: safe for fixtures, never a real AtlasTaxiTransfers domain. */
 export function isReservedTestOrigin(siteUrl: string | null): boolean {
   if (!siteUrl) return false;
   const host = new URL(siteUrl).hostname;
@@ -77,7 +77,7 @@ export function origin(): string {
 }
 
 export const BRAND = {
-  name: "Atlas Bay Transfers",
+  name: "AtlasTaxiTransfers",
   /** Public contact details — fill in only once verified. */
   contactEmail: null as string | null,
   contactPhone: null as string | null,

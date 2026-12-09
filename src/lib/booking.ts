@@ -14,14 +14,14 @@ export type BookingState = { state: "direct" } | PartnerBooking | { state: "unav
 
 export type Bookable = Exclude<BookingState, { state: "unavailable" }>;
 
-/** Atlas Bay runs this direction itself: the route starts or ends at an airport where it has a base. */
+/** AtlasTaxiTransfers runs this direction itself: the route starts or ends at an airport where it has a base. */
 export function isDirect(route: Route): boolean {
   return SERVED_AIRPORTS.has(route.airport);
 }
 
 /**
  * Decide how ONE direction of a route can be booked.
- * direct      → Atlas Bay operates it (base near this airport): book on WhatsApp or by phone.
+ * direct      → AtlasTaxiTransfers operates it (base near this airport): book on WhatsApp or by phone.
  * live        → otherwise, a verified offer for this direction from a verified partner.
  * demo        → no live offer and DEMO_FIXTURES=true: fixture partner + SAMPLE offer
  *               (except draft-only routes, see DRAFT_ONLY_ROUTES).

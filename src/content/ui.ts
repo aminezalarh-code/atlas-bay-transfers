@@ -62,20 +62,20 @@ const en = {
     surfboards: "Surfboards",
     termsSource: "From the operator's booking terms",
     toConfirm: "Shown by the partner before you pay",
-    disclosure: "Partner trips: Atlas Bay may earn a commission if you book. It does not change your price.",
+    disclosure: "Partner trips: AtlasTaxiTransfers may earn a commission if you book. It does not change your price.",
     disclosureLink: "How booking works",
   },
   direct: {
-    title: "Book with Atlas Bay Transfers",
+    title: "Book with AtlasTaxiTransfers",
     whatsapp: "Book on WhatsApp",
     call: "Call",
     note: "Send your date, time, flight number, address, passengers and luggage. We confirm the vehicle type and the price before the ride.",
     vehiclesTitle: "Vehicle types",
     examples: (models: string) => `For example ${models}, or similar`,
     vehicleNote: "You book the vehicle type, not the model: the model depends on which of our drivers is available.",
-    operated: "Atlas Bay Transfers runs this ride with its own drivers.",
+    operated: "AtlasTaxiTransfers runs this ride with its own drivers.",
     message: (from: string, to: string) =>
-      `Hello Atlas Bay Transfers, I would like a transfer: ${from} → ${to}.
+      `Hello AtlasTaxiTransfers, I would like a transfer: ${from} → ${to}.
 Date and time: 
 Flight number: 
 Pickup or drop-off address: 
@@ -97,8 +97,8 @@ Vehicle type (sedan/SUV, minivan or van): `,
   backHome: "Back to the home page",
   footer: {
     tagline:
-      "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Private transfers with our own drivers, 24/7.",
-    rights: "Atlas Bay Transfers",
+      "AtlasTaxiTransfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Private transfers with our own drivers, 24/7.",
+    rights: "AtlasTaxiTransfers",
     staging: "Staging build — not indexed by search engines.",
   },
 };
@@ -169,20 +169,20 @@ const fr: Ui = {
     termsSource: "Selon les conditions de réservation de l'opérateur",
     toConfirm: "Indiqué par le partenaire avant le paiement",
     disclosure:
-      "Trajets partenaires : Atlas Bay peut percevoir une commission si vous réservez. Cela ne change pas votre prix.",
+      "Trajets partenaires : AtlasTaxiTransfers peut percevoir une commission si vous réservez. Cela ne change pas votre prix.",
     disclosureLink: "Comment fonctionne la réservation",
   },
   direct: {
-    title: "Réserver avec Atlas Bay Transfers",
+    title: "Réserver avec AtlasTaxiTransfers",
     whatsapp: "Réserver sur WhatsApp",
     call: "Appeler",
     note: "Envoyez la date, l'heure, le numéro de vol, l'adresse, le nombre de passagers et les bagages. Nous confirmons le type de véhicule et le prix avant le trajet.",
     vehiclesTitle: "Types de véhicules",
     examples: (models: string) => `Par exemple ${models}, ou similaire`,
     vehicleNote: "Vous réservez un type de véhicule, pas un modèle : le modèle dépend du chauffeur disponible.",
-    operated: "Atlas Bay Transfers assure ce trajet avec ses propres chauffeurs.",
+    operated: "AtlasTaxiTransfers assure ce trajet avec ses propres chauffeurs.",
     message: (from: string, to: string) =>
-      `Bonjour Atlas Bay Transfers, je souhaite un transfert : ${from} → ${to}.
+      `Bonjour AtlasTaxiTransfers, je souhaite un transfert : ${from} → ${to}.
 Date et heure : 
 Numéro de vol : 
 Adresse de prise en charge ou de dépose : 
@@ -204,8 +204,8 @@ Type de véhicule (berline/SUV, minivan ou van) : `,
   backHome: "Retour à l'accueil",
   footer: {
     tagline:
-      "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Transferts privés avec nos propres chauffeurs, 24h/24 et 7j/7.",
-    rights: "Atlas Bay Transfers",
+      "AtlasTaxiTransfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Transferts privés avec nos propres chauffeurs, 24h/24 et 7j/7.",
+    rights: "AtlasTaxiTransfers",
     staging: "Version de test — non indexée par les moteurs de recherche.",
   },
 };

@@ -1,13 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
-  <title id="t">Atlas Bay Transfers</title>
-  <defs><clipPath id="c"><circle cx="32" cy="32" r="30"/></clipPath></defs>
-  <circle cx="32" cy="32" r="30" fill="#0e5b63"/>
-  <g clip-path="url(#c)">
-    <circle cx="43" cy="21" r="6" fill="#f2c27b"/>
-    <path d="M2 44 L19 23 L27 32 L36 20 L62 44 Z" fill="#f6f0e4"/>
-    <path d="M19 23 L23 28 L20 27 L17 29 Z M36 20 L41 26 L37 25 L33 27 Z" fill="#0e5b63" opacity=".18"/>
-    <path d="M0 44 H64 V64 H0 Z" fill="#0a464c"/>
-    <path d="M4 47 Q18 39 32 47 T60 47" fill="none" stroke="#e07a4a" stroke-width="4" stroke-linecap="round"/>
-    <path d="M10 56 Q24 50 38 56 T64 56" fill="none" stroke="#f6f0e4" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -13 72 72" role="img" aria-labelledby="t">
+<title id="t">AtlasTaxiTransfers</title>
+<rect x="-4" y="-13" width="72" height="72" rx="14" fill="#fff"/>
+<path d="M14.5 6.5Q15.6 2.5 19.8 2.5h24.4q4.2 0 5.3 4L57 36H7z" fill="#ffc20e" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+<rect x="2" y="36" width="60" height="7" rx="2.5" fill="#111"/>
+<text x="32" y="18" text-anchor="middle" font-size="11.5" font-weight="900" letter-spacing="0.5" fill="#111" font-family="Arial Black, Arial, sans-serif">TAXI</text>
+<path d="M12 34 21.5 23l4.5 4.6 6.8-8.6 7.6 8.8 3.6-3.1L52 34z" fill="#111"/>
+<path d="m32.8 19-2.4 3 1.6-.4 1 1.3 1.1-1z" fill="#ffc20e"/>
 </svg>

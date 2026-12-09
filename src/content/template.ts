@@ -14,8 +14,8 @@ export function routeContent(route: Route, locale: Locale): RouteContent {
 
 /** Full brand suffix when it fits the 70-character title budget, short one otherwise. */
 function brand(main: string): string {
-  const full = `${main} | Atlas Bay Transfers`;
-  return full.length <= 70 ? full : `${main} | Atlas Bay`;
+  const full = `${main} | AtlasTaxiTransfers`;
+  return full.length <= 70 ? full : `${main} | AtlasTaxiTransfers`;
 }
 
 function ctx(route: Route) {
@@ -45,7 +45,7 @@ function english(route: Route): RouteContent {
 
   const title = outbound
     ? hub
-      ? `${A} Airport Transfer to Your Hotel | Atlas Bay`
+      ? `${A} Airport Transfer to Your Hotel | AtlasTaxiTransfers`
       : brand(`${A} Airport to ${D} Transfer`)
     : hub
       ? brand(`${A} Hotel to Airport Transfer`)
@@ -187,11 +187,11 @@ function french(route: Route): RouteContent {
 
   const title = outbound
     ? hub
-      ? `Transfert aéroport ${A} vers votre hôtel | Atlas Bay`
+      ? `Transfert aéroport ${A} vers votre hôtel | AtlasTaxiTransfers`
       : brand(`Transfert aéroport ${A} – ${D}`)
     : hub
       ? brand(`Transfert hôtel ${A} → aéroport`)
-      : `Transfert ${D} → aéroport ${Ade} | Atlas Bay`;
+      : `Transfert ${D} → aéroport ${Ade} | AtlasTaxiTransfers`;
 
   const h1 = outbound
     ? hub

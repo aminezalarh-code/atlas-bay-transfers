@@ -75,7 +75,7 @@ const search: SearchRow[] | undefined = arg("search")
 const visits: VisitRow[] | undefined = arg("visits") ? csv(arg("visits")!).map((r) => ({ page: r.page, date: r.date || undefined, visits: Number(r.visits || 0) })) : undefined;
 
 const result = reconcile({ clicks: clicks(clicksPath), report, search, visits, from: arg("from"), to: arg("to") });
-const md = toMarkdown(result, `Atlas Bay revenue funnel — ${reportPath}`);
+const md = toMarkdown(result, `AtlasTaxiTransfers revenue funnel — ${reportPath}`);
 const out = arg("out");
 if (out) writeFileSync(out, md);
 console.log(md);

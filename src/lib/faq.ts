@@ -10,7 +10,7 @@ export interface ResolvedFaq {
 }
 
 /**
- * Atlas Bay's own routes (state "direct"): the hand-written answers already speak as the operator;
+ * AtlasTaxiTransfers's own routes (state "direct"): the hand-written answers already speak as the operator;
  * the price question gets the WhatsApp booking action.
  * Partner routes: FAQ answers on operator topics come from the verified offer of THIS direction:
  * - cost: confirmed starting fare per vehicle (with capacity and conditions) or the live-quote link;

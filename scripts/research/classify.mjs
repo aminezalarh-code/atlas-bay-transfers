@@ -2,7 +2,7 @@
 /**
  * Dedupe and classify autocomplete keywords.
  *   node scripts/research/classify.mjs docs/research/autocomplete-raw.csv > docs/research/keywords.json
- * Adds: airport city, destination, intent tags, and the Atlas Bay page (route ID) that should target it.
+ * Adds: airport city, destination, intent tags, and the AtlasTaxiTransfers page (route ID) that should target it.
  */
 import { readFileSync } from "node:fs";
 
