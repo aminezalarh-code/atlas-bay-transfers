@@ -1,5 +1,7 @@
 import type { Locale } from "@/types";
-import type { MoroccoDestination } from "@/data/destinations";
+import { MOROCCO_DESTINATIONS, type MoroccoDestination } from "@/data/destinations";
+
+const N = MOROCCO_DESTINATIONS.length;
 import { getAirport } from "@/data/airports";
 import { AIRPORTS } from "@/data/airports";
 
@@ -151,21 +153,21 @@ Bagages :`,
 /** The "Places to visit in Morocco" overview page. */
 export const DESTINATIONS_HUB: Record<Locale, { title: string; description: string; h1: string; intro: string; more: string }> = {
   en: {
-    title: "Places to Visit in Morocco: 20 Destinations | AtlasTaxiTransfers",
+    title: `Places to Visit in Morocco: ${N} Destinations | AtlasTaxiTransfers`,
     description:
-      "Where to go in Morocco: Marrakech, Fes, Chefchaouen, the Sahara, Essaouira, Agadir and 14 more. Our guide to each place, and a private taxi to get there.",
+      `Where to go in Morocco: Marrakech, Fes, Chefchaouen, the Sahara, Essaouira, Agadir, Taghazout and ${N - 7} more. Our guide to each place, and a private taxi to get there.`,
     h1: "Places to visit in Morocco",
     intro:
-      "Twenty destinations, from the imperial cities to the Sahara dunes and the surf coast. Open a place to see what to do there, then book a private taxi or airport transfer to get there: your car and driver, price confirmed before the ride.",
+      `${N} destinations, from the imperial cities to the Sahara dunes and the surf coast. Open a place to see what to do there, then book a private taxi or airport transfer to get there: your car and driver, price confirmed before the ride.`,
     more: "All destinations",
   },
   fr: {
-    title: "Que visiter au Maroc : 20 destinations | AtlasTaxiTransfers",
+    title: `Que visiter au Maroc : ${N} destinations | AtlasTaxiTransfers`,
     description:
-      "Où aller au Maroc : Marrakech, Fès, Chefchaouen, le Sahara, Essaouira, Agadir et 14 autres. Notre guide de chaque lieu, et un taxi privé pour y aller.",
+      `Où aller au Maroc : Marrakech, Fès, Chefchaouen, le Sahara, Essaouira, Agadir, Taghazout et ${N - 7} autres. Notre guide de chaque lieu, et un taxi privé pour y aller.`,
     h1: "Que visiter au Maroc",
     intro:
-      "Vingt destinations, des villes impériales aux dunes du Sahara et à la côte du surf. Ouvrez un lieu pour voir quoi y faire, puis réservez un taxi privé ou un transfert aéroport pour y aller : votre voiture et votre chauffeur, prix confirmé avant le trajet.",
+      `${N} destinations, des villes impériales aux dunes du Sahara et à la côte du surf. Ouvrez un lieu pour voir quoi y faire, puis réservez un taxi privé ou un transfert aéroport pour y aller : votre voiture et votre chauffeur, prix confirmé avant le trajet.`,
     more: "Toutes les destinations",
   },
 };

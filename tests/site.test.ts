@@ -243,8 +243,8 @@ describe("airport flights pages", () => {
 });
 
 describe("places to visit pages", () => {
-  it("has 20 destinations with a credited photo, valid links and no unconfirmed claims", () => {
-    expect(MOROCCO_DESTINATIONS.length).toBe(20);
+  it("has every destination with a credited photo, valid links and no unconfirmed claims", () => {
+    expect(MOROCCO_DESTINATIONS.length).toBe(22);
     for (const d of MOROCCO_DESTINATIONS) {
       expect(DESTINATION_PHOTOS[d.id], d.id).toBeDefined();
       expect(existsSync(`public/media/destinations/${d.id}.jpg`), d.id).toBe(true);

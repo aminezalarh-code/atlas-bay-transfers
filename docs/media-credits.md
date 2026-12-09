@@ -34,7 +34,7 @@ sites (visitagadir.com…) or social media: they are all rights reserved.
 | tetouan | [Tetouan, near the Medina and Qasba.jpg](https://commons.wikimedia.org/wiki/File:Tetouan,_near_the_Medina_and_Qasba.jpg) | Ideophagous | CC BY-SA 4.0 |
 | essaouira | [Port of Essaouira 02.jpg](https://commons.wikimedia.org/wiki/File:Port_of_Essaouira_02.jpg) | Adam Harangozó | CC BY-SA 4.0 |
 | el-jadida | [La Citerne portugaise.jpg](https://commons.wikimedia.org/wiki/File:La_Citerne_portugaise.jpg) | Guilandre | CC BY-SA 3.0 |
-| agadir-taghazout | [Agadir bay.jpg](https://commons.wikimedia.org/wiki/File:Agadir_bay.jpg) | AJSPARK4444 | CC BY-SA 4.0 |
+| agadir | [Agadir bay.jpg](https://commons.wikimedia.org/wiki/File:Agadir_bay.jpg) | AJSPARK4444 | CC BY-SA 4.0 |
 | al-hoceima | [Alhoceima Beach Kimado 9.jpg](https://commons.wikimedia.org/wiki/File:Alhoceima_Beach_Kimado_9.jpg) | MustaphaKamel | CC BY-SA 4.0 |
 | safi | [Pottery Marketplace in Safi.jpg](https://commons.wikimedia.org/wiki/File:Pottery_Marketplace_in_Safi.jpg) | ErnestK91 | CC BY-SA 4.0 |
 | dakhla | [Kitesurfing in Dakhla, Western Sahara.JPG](https://commons.wikimedia.org/wiki/File:Kitesurfing_in_Dakhla,_Western_Sahara.JPG) | Lärchenholz | CC BY-SA 4.0 |
@@ -45,3 +45,5 @@ sites (visitagadir.com…) or social media: they are all rights reserved.
 | ouzoud-azilal | [Ouzoud Falls, Morocco, 20250126 1357 7470.jpg](https://commons.wikimedia.org/wiki/File:Ouzoud_Falls,_Morocco,_20250126_1357_7470.jpg) | Jakub Hałun | CC BY 4.0 |
 | ifrane | [Atlas Cedar Forest Ifrane Morocco - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Atlas_Cedar_Forest_Ifrane_Morocco_-_panoramio.jpg) | Hiroki Ogawa | CC BY 3.0 |
 | ouarzazate | [Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg](https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg) | Petar Milošević | CC BY-SA 4.0 |
+| imsouane | [Imsouane beach Morocco 12.jpg](https://commons.wikimedia.org/wiki/File:Imsouane_beach_Morocco_12.jpg) | Mounir Neddi | CC BY-SA 4.0 |
+| taghazout | [Taghazout 2.jpg](https://commons.wikimedia.org/wiki/File:Taghazout_2.jpg) | AJSPARK4444 | CC BY-SA 4.0 |

@@ -20,11 +20,11 @@ import { COMPANY, VEHICLE_TYPES, telHref } from "@/data/company";
 import { BASES_ORDER, BASES_UI, FLEET_UI, HOME_FAQ } from "@/content/home-extra";
 import { Faq } from "@/components/Faq";
 import { DestinationCard } from "@/components/DestinationCard";
-import { getMoroccoDestination } from "@/data/destinations";
+import { MOROCCO_DESTINATIONS, getMoroccoDestination } from "@/data/destinations";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
 /** Destinations shown on the home page (most searched first). */
-const HOME_DESTINATIONS = ["marrakech", "chefchaouen", "merzouga", "fes", "essaouira", "agadir-taghazout"];
+const HOME_DESTINATIONS = ["marrakech", "chefchaouen", "merzouga", "fes", "essaouira", "taghazout"];
 
 type Params = { params: Promise<{ lang: Locale }> };
 
@@ -340,7 +340,7 @@ export default async function HomePage({ params }: Params) {
               href={pathFor("destinations", lang)}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-clay-600 px-5 font-extrabold text-white transition hover:bg-clay-700"
             >
-              {en ? "All 20 destinations" : "Les 20 destinations"}
+              {en ? `All ${MOROCCO_DESTINATIONS.length} destinations` : `Les ${MOROCCO_DESTINATIONS.length} destinations`}
               <ArrowIcon className="h-5 w-5" />
             </Link>
           </div>
