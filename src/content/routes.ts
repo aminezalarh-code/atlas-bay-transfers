@@ -6884,6 +6884,254 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-midelt": {
+    en: {
+      title: "Fes Airport to Midelt Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Midelt: about 3 to 3.5 hours via Ifrane, Azrou and the Col du Zad, door to door, winter snow advice. WhatsApp.",
+      h1: "Fes airport to Midelt transfer",
+      answer:
+        "Midelt is a town on the high plateau between the Middle and High Atlas, and a common stop on the road from Fes to the desert. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you straight to your hotel or guesthouse in Midelt. Sources put the drive at roughly 190 to 200 km and about 3 to 3.5 hours without stops, through Ifrane and Azrou and over the Col du Zad pass. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road over the Col du Zad",
+          paragraphs: [
+            "From the airport, the road climbs into the Middle Atlas, passes Ifrane and Azrou, then follows the N13 south through cedar forest and over the Col du Zad, at about 2,180 m, before coming down to Midelt. Sources put the trip at roughly 190 to 200 km and about 3 to 3.5 hours; we give you the expected journey time when you book.",
+            "It is a long mountain drive. Want a break on the way, in Ifrane, in the cedar forest near Azrou or for a meal? Ask when you book: we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "The Col du Zad is one of the highest points on the road and gets snow in winter, usually between December and February. Heavy snowfall can close the N13 between Azrou and Midelt for a day or more, until snowploughs clear it.",
+            "If you travel in winter, tell us your flight time and your plans when you book. If snow is forecast or the pass is closed, we tell you as soon as we know and agree with you what to do, and we keep in touch with you on WhatsApp on the day.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train to Midelt and no direct public transport from the airport. Without a booked car, you first go into Fes by city bus 16 or taxi, then take a coach or grand taxis south. It costs less per person, but it means changes with your luggage and a long day.",
+            "A private transfer leaves when you land and goes door to door with no change. It suits families, groups, travelers heading on to the desert and late arrivals.",
+          ],
+        },
+        {
+          heading: "Vehicles and luggage",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. You book the vehicle type; the model depends on which driver is available. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Midelt?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Midelt?",
+          a: "Sources put it at roughly 190 to 200 km and about 3 to 3.5 hours without stops, depending on traffic and the weather. In winter, snow on the Col du Zad can slow or close the road.",
+        },
+        {
+          q: "Can you take us further south, towards the desert?",
+          topic: "coverage",
+          a: "Send us your full plan on WhatsApp: we tell you which trips we can do and confirm the price before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Midelt to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, address in Midelt, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Midelt | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Midelt : environ 3 h à 3 h 30 par Ifrane, Azrou et le col du Zad, de porte à porte, conseils neige. WhatsApp.",
+      h1: "Transfert de l'aéroport de Fès à Midelt",
+      answer:
+        "Midelt est une ville du haut plateau entre le Moyen et le Haut Atlas, et une étape fréquente sur la route de Fès vers le désert. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous conduit directement à votre hôtel ou maison d'hôtes à Midelt. Selon les sources, comptez environ 190 à 200 km et 3 h à 3 h 30 de route sans arrêt, par Ifrane, Azrou et le col du Zad. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route du col du Zad",
+          paragraphs: [
+            "Depuis l'aéroport, la route monte dans le Moyen Atlas, passe par Ifrane et Azrou, puis suit la N13 vers le sud à travers la forêt de cèdres et franchit le col du Zad, à environ 2 180 m, avant de redescendre vers Midelt. Selon les sources, comptez environ 190 à 200 km et 3 h à 3 h 30 ; nous vous donnons la durée prévue à la réservation.",
+            "C'est un long trajet de montagne. Envie d'une pause en route, à Ifrane, dans la forêt de cèdres près d'Azrou ou pour un repas ? Demandez-le à la réservation : nous confirmons si l'arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "Le col du Zad est l'un des points les plus hauts du trajet et reçoit de la neige en hiver, en général entre décembre et février. De fortes chutes de neige peuvent fermer la N13 entre Azrou et Midelt pendant un jour ou plus, jusqu'au passage des chasse-neige.",
+            "Si vous voyagez en hiver, indiquez l'heure de votre vol et votre programme à la réservation. Si de la neige est annoncée ou si le col est fermé, nous vous prévenons dès que nous le savons et convenons avec vous de la suite, en restant en contact sur WhatsApp le jour même.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Midelt ni de transport public direct depuis l'aéroport. Sans voiture réservée, il faut d'abord rejoindre Fès en bus urbain 16 ou en taxi, puis prendre un car ou des grands taxis vers le sud. C'est moins cher par personne, mais cela fait des changements avec les bagages et une longue journée.",
+            "Un transfert privé part à votre arrivée et va de porte à porte, sans changement. C'est le choix simple en famille, en groupe, pour continuer vers le désert ou pour une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Véhicules et bagages",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Vous réservez le type de véhicule ; le modèle dépend du chauffeur disponible. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Midelt ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Midelt ?",
+          a: "Selon les sources, environ 190 à 200 km et 3 h à 3 h 30 sans arrêt, selon la circulation et la météo. En hiver, la neige au col du Zad peut ralentir ou fermer la route.",
+        },
+        {
+          q: "Pouvez-vous nous emmener plus au sud, vers le désert ?",
+          topic: "coverage",
+          a: "Envoyez-nous votre programme complet sur WhatsApp : nous vous disons quels trajets nous pouvons assurer et confirmons le prix avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Midelt – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, adresse à Midelt, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "midelt-fez": {
+    en: {
+      title: "Midelt to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Midelt to Fes-Saïss Airport (FEZ): about 3 to 3.5 hours over the Col du Zad, pickup at your hotel, time agreed from your flight. WhatsApp.",
+      h1: "Midelt to Fes airport transfer",
+      answer:
+        "A private transfer from Midelt to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel or guesthouse in Midelt to the departures area. Sources put the drive at roughly 190 to 200 km and about 3 to 3.5 hours without stops, over the Col du Zad and through Azrou and Ifrane. Because the trip is long and crosses a high pass, we agree the pickup time with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Midelt",
+          paragraphs: [
+            "The driver collects you at the entrance of your hotel or guesthouse. Arriving from the desert and staying one night in Midelt? Send us the address of your hotel when you book. Put a phone number in your booking; the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you, allowing for about 3 to 3.5 hours on the road, any stop you ask for and the queues at the airport. Your airline's advice on check-in time comes first.",
+            "In winter, snow can close the Col du Zad for a day or more. If snow is forecast, we tell you before the ride whether to leave earlier, and for a winter flight it can be safer to travel the day before.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train from Midelt. Coaches and grand taxis go north to Fes city, not to the airport, so you would still need a taxi or city bus 16 to the terminal. A private transfer goes straight from your door to the airport at the time you choose, and you can ask for a stop in Azrou or Ifrane: we confirm whether it is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Midelt to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Midelt to Fes airport?",
+          a: "Sources put it at roughly 190 to 200 km and about 3 to 3.5 hours without stops, depending on traffic and the weather on the Col du Zad.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp. In winter, we may suggest leaving earlier if snow is forecast.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Midelt has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Midelt, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Midelt – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé de Midelt vers l'aéroport Fès-Saïss (FEZ) : environ 3 h à 3 h 30 par le col du Zad, prise en charge à l'hôtel, heure fixée selon votre vol.",
+      h1: "Transfert de Midelt à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Midelt à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel ou maison d'hôtes à Midelt jusqu'aux départs. Selon les sources, comptez environ 190 à 200 km et 3 h à 3 h 30 de route sans arrêt, par le col du Zad, Azrou et Ifrane. Le trajet étant long et passant par un col élevé, nous fixons avec vous l'heure de départ selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Midelt",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de votre hôtel ou de votre maison d'hôtes. Vous revenez du désert et passez une nuit à Midelt ? Envoyez-nous l'adresse de l'hôtel à la réservation. Indiquez un numéro de téléphone ; le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge, en comptant environ 3 h à 3 h 30 de route, les arrêts demandés et les files d'attente à l'aéroport. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut fermer le col du Zad pendant un jour ou plus. Si de la neige est annoncée, nous vous disons avant le trajet s'il vaut mieux partir plus tôt ; pour un vol en hiver, voyager la veille peut être plus sûr.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train au départ de Midelt. Les cars et grands taxis vont jusqu'à la ville de Fès, pas jusqu'à l'aéroport : il faut encore un taxi ou le bus urbain 16 jusqu'au terminal. Un transfert privé va directement de votre porte à l'aéroport à l'heure choisie, et vous pouvez demander un arrêt à Azrou ou Ifrane : nous confirmons s'il est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de Midelt à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Midelt à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 190 à 200 km et 3 h à 3 h 30 sans arrêt, selon la circulation et la météo au col du Zad.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp. En hiver, nous pouvons conseiller de partir plus tôt si de la neige est annoncée.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Midelt a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de départ à Midelt, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

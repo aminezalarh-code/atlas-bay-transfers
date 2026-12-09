@@ -132,6 +132,8 @@ const LOCAL: Destination[] = [
   // the Fès base (2026-12-09). On the partner path Ifrane would stay draft-only (DRAFT_ONLY_ROUTES).
   d("FEZ", "ifrane", { en: "Ifrane", fr: "Ifrane" }, []),
   d("FEZ", "azrou", { en: "Azrou", fr: "Azrou" }, []),
+  // Midelt: Middle Atlas town over the Col du Zad, a stop on the road to the desert (2026-12-09).
+  d("FEZ", "midelt", { en: "Midelt", fr: "Midelt" }, []),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),
   d("TNG", "asilah", { en: "Asilah", fr: "Asilah" }, ["medina"]),
