@@ -57,7 +57,7 @@ Pages are static: **rebuild after changing any environment variable.**
 
 | Variable | Purpose |
 |---|---|
-| `SITE_URL` | Production origin, e.g. `https://www.atlasbaytransfers.com` (domain not confirmed yet). Used for canonical, hreflang, sitemap. |
+| `SITE_URL` | Production origin, e.g. `https://www.atlastaxitransfer.com` (domain chosen by the owner on 2026-12-09, not bought yet). Used for canonical, hreflang, sitemap. |
 | `SITE_INDEXABLE` | `true` only on production. Anything else → every page `noindex`, `X-Robots-Tag`, robots.txt `Disallow: /`, empty sitemap. |
 | `DEMO_FIXTURES` | `true` attaches the DEMO partner and SAMPLE fares to launch routes. Forces noindex. Must be `false` in production. |
 | `TESTING_OFFERS` | `true` only on a private test build for the attribution test: offers with status `testing` become bookable. Forces noindex. Never on the public production build. |
@@ -281,7 +281,7 @@ Indexing is controlled only by environment variables, so the GitHub demo and pro
 
 | | GitHub Pages demo | Production (.com) |
 |---|---|---|
-| `SITE_URL` | `https://aminezalarh-code.github.io/atlas-bay-transfers` | `https://www.<final-domain>.com` |
+| `SITE_URL` | `https://aminezalarh-code.github.io/atlas-bay-transfers` | `https://www.atlastaxitransfer.com` |
 | `SITE_INDEXABLE` | `false` (fixed in `.github/workflows/pages.yml`) | `true` |
 | `DEMO_FIXTURES` | `true` | `false` |
 | Result | every page has a `noindex, nofollow` meta tag, empty sitemap (a robots.txt in a github.io subfolder is not read by crawlers, so the meta tag is what keeps it out) | verified pages `index, follow`, robots.txt + sitemap of verified pages |
@@ -290,10 +290,10 @@ Steps on launch day:
 
 1. Set the three variables above (plus `GOOGLE_SITE_VERIFICATION`) on the VPS and rebuild.
    Canonicals and the EN/FR/x-default `hreflang` links then use the production `.com` URLs automatically.
-2. Check: `node scripts/smoke.mjs https://www.<final-domain>.com --expect=production`.
+2. Check: `node scripts/smoke.mjs https://www.atlastaxitransfer.com --expect=production`.
    Route pages become indexable only once they are bookable with a verified partner;
    until then they stay `noindex` and out of the sitemap by design. Draft legal pages stay noindex.
-3. Search Console: add the domain property, verify (HTML tag), submit `https://www.<final-domain>.com/sitemap.xml`,
+3. Search Console: add the domain property, verify (HTML tag), submit `https://www.atlastaxitransfer.com/sitemap.xml`,
    and use URL Inspection on the three route pages in both languages.
 4. Keep the GitHub demo out of the index: never set `SITE_INDEXABLE=true` in the Pages workflow.
    Its pages carry `noindex`; if a demo URL ever appears in Google, remove it with the Search Console

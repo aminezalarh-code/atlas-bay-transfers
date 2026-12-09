@@ -53,17 +53,18 @@ export function TripSelector({ options, labels, initial, compact }: Props) {
     initial && destination?.id === initial.destinationId && airport === initial.airport && direction === initial.direction;
   const shortcuts = options.filter((o): o is TripOption & { hubHref: string } => o.hubHref !== null);
 
-  const selectClass = "min-h-12 w-full rounded-lg border border-ink/25 bg-sand-50 px-3 text-base font-normal";
+  const selectClass =
+    "min-h-13 w-full appearance-none rounded-xl border border-sand-300 bg-sand-50 bg-[url(\"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%230e5b63%27 stroke-width=%272%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E\")] bg-[length:1.1rem] bg-[right_0.85rem_center] bg-no-repeat pl-3.5 pr-10 text-base font-medium text-ink transition hover:border-ocean-600 focus:border-ocean-700 focus:bg-white";
   const notOpen = (
-    <p role="status" className={`text-sm text-ink-soft ${compact ? "col-span-2" : "sm:col-span-4"}`}>
+    <p role="status" className={`text-sm text-ink-soft ${compact ? "col-span-2" : "sm:col-span-2"}`}>
       {labels.notOpen}
     </p>
   );
 
   if (options.length === 0) {
     return (
-      <div className="rounded-2xl border border-sand-200 bg-white p-4 shadow-sm sm:p-5">
-        {!compact && <h2 className="mb-3 text-lg font-bold">{labels.title}</h2>}
+      <div className={compact ? "px-4 pb-4 pt-1" : "rounded-card border border-white/80 bg-white p-4 shadow-lift sm:p-6"}>
+        {!compact && <h2 className="mb-4 font-display text-xl font-semibold text-ocean-800">{labels.title}</h2>}
         <p role="status" className="text-sm text-ink-soft">
           {labels.notOpen}
         </p>
@@ -72,23 +73,23 @@ export function TripSelector({ options, labels, initial, compact }: Props) {
   }
 
   return (
-    <div className="rounded-2xl border border-sand-200 bg-white p-4 shadow-sm sm:p-5">
-      {!compact && <h2 className="mb-3 text-lg font-bold">{labels.title}</h2>}
+    <div className={compact ? "px-4 pb-4 pt-1" : "rounded-card border border-white/80 bg-white p-4 shadow-lift sm:p-6"}>
+      {!compact && <h2 className="mb-4 font-display text-xl font-semibold text-ocean-800">{labels.title}</h2>}
       <form
-        className={compact ? "grid grid-cols-2 gap-3" : "grid gap-3 sm:grid-cols-[1fr_1fr_1fr_auto] sm:items-end"}
+        className={compact ? "grid grid-cols-2 gap-3" : "grid gap-3 sm:grid-cols-2"}
         onSubmit={(e) => {
           e.preventDefault();
           if (target) router.push(target);
         }}
       >
-        <fieldset className={`grid gap-1 text-sm font-semibold ${compact ? "col-span-2" : ""}`}>
-          <legend className="mb-1">{labels.direction}</legend>
-          <div className="grid grid-cols-2 gap-1 rounded-lg bg-sand-100 p-1" role="radiogroup">
+        <fieldset className={`grid gap-1 text-sm font-semibold ${compact ? "col-span-2" : "sm:col-span-2"}`}>
+          <legend className="mb-1.5 text-ink-soft">{labels.direction}</legend>
+          <div className="grid grid-cols-2 gap-1 rounded-xl bg-sand-100 p-1" role="radiogroup">
             {(["from_airport", "to_airport"] as const).map((dir) => (
               <label
                 key={dir}
-                className={`flex min-h-10 cursor-pointer items-center justify-center rounded-md px-2 text-center text-sm ${
-                  direction === dir ? "bg-white font-bold text-ocean-800 shadow-sm" : "font-medium text-ink-soft"
+                className={`flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-2 text-center text-sm transition has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-saffron-600 ${
+                  direction === dir ? "bg-ocean-700 font-bold text-white shadow-soft" : "font-semibold text-ink-soft hover:text-ink"
                 }`}
               >
                 <input
@@ -104,7 +105,7 @@ export function TripSelector({ options, labels, initial, compact }: Props) {
             ))}
           </div>
         </fieldset>
-        <label className="grid gap-1 text-sm font-semibold" htmlFor={`${id}-airport`}>
+        <label className="grid gap-1.5 text-sm font-semibold text-ink-soft" htmlFor={`${id}-airport`}>
           {labels.airport}
           <select
             id={`${id}-airport`}
@@ -123,7 +124,7 @@ export function TripSelector({ options, labels, initial, compact }: Props) {
             ))}
           </select>
         </label>
-        <label className="grid gap-1 text-sm font-semibold" htmlFor={`${id}-dest`}>
+        <label className="grid gap-1.5 text-sm font-semibold text-ink-soft" htmlFor={`${id}-dest`}>
           {labels.destination}
           <select
             id={`${id}-dest`}
@@ -144,21 +145,21 @@ export function TripSelector({ options, labels, initial, compact }: Props) {
           : !onCurrentPage && (
               <button
                 type="submit"
-                className={`min-h-12 rounded-lg bg-ocean-700 px-5 font-semibold text-white hover:bg-ocean-800 ${compact ? "col-span-2" : ""}`}
+                className={`inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-clay-600 px-6 text-base font-bold text-white shadow-soft transition hover:bg-clay-700 active:scale-[0.99] ${compact ? "col-span-2" : "sm:col-span-2"}`}
               >
                 {labels.go}
               </button>
             )}
       </form>
       {!compact && shortcuts.length > 0 && (
-        <div className="mt-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-ink-soft">{labels.shortcuts}</p>
+        <div className="mt-5 border-t border-sand-200 pt-4">
+          <p className="text-xs font-bold uppercase tracking-wider text-ink-soft">{labels.shortcuts}</p>
           <ul className="mt-2 flex flex-wrap gap-2">
             {shortcuts.map((o) => (
               <li key={o.airport}>
                 <Link
                   href={o.hubHref}
-                  className="inline-flex min-h-11 items-center rounded-full bg-ocean-50 px-4 text-sm font-semibold text-ocean-800 hover:bg-ocean-700 hover:text-white"
+                  className="inline-flex min-h-10 items-center rounded-full border border-sand-200 px-3.5 text-sm font-semibold text-ocean-800 transition hover:border-ocean-700 hover:bg-ocean-700 hover:text-white"
                 >
                   {o.airportLabel}
                 </Link>

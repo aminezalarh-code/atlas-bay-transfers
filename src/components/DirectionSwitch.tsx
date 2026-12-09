@@ -6,6 +6,7 @@ import { airportLabel } from "@/lib/seo";
 import { UI } from "@/content/ui";
 import { config } from "@/lib/config";
 import { isLinkable } from "@/lib/launch";
+import { SwapIcon } from "@/components/Icons";
 
 /**
  * Reverse-trip selector shown on every route page: two links, airport → place and
@@ -25,9 +26,11 @@ export function DirectionSwitch({ route, locale }: { route: Route; locale: Local
     { r: inbound, label: `${place} → ${airport}` },
   ];
   return (
-    <nav aria-label={UI[locale].selector.reverse} className="mt-4">
-      <p className="mb-1 text-xs font-bold uppercase tracking-wider text-ink-soft">⇄ {UI[locale].selector.reverse}</p>
-      <ul className="grid grid-cols-1 gap-1 rounded-xl bg-white p-1 shadow-sm sm:inline-grid sm:grid-cols-2">
+    <nav aria-label={UI[locale].selector.reverse} className="mt-5">
+      <p className="mb-1.5 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-ink-soft">
+        <SwapIcon className="h-4 w-4" /> {UI[locale].selector.reverse}
+      </p>
+      <ul className="grid grid-cols-1 gap-1 rounded-2xl border border-white/80 bg-white/80 p-1 shadow-soft backdrop-blur sm:inline-grid sm:grid-cols-2">
         {items.map(({ r, label }) => {
           const current = r.id === route.id;
           if (!current && !isLinkable(r, config)) {
@@ -45,8 +48,8 @@ export function DirectionSwitch({ route, locale }: { route: Route; locale: Local
               <Link
                 href={routePath(r, locale)}
                 aria-current={current ? "page" : undefined}
-                className={`flex min-h-11 items-center justify-center rounded-lg px-4 text-sm ${
-                  current ? "bg-ocean-700 font-bold text-white" : "font-semibold text-ocean-800 hover:bg-ocean-50"
+                className={`flex min-h-11 items-center justify-center rounded-xl px-4 text-sm transition ${
+                  current ? "bg-ocean-700 font-bold text-white shadow-soft" : "font-semibold text-ocean-800 hover:bg-ocean-50"
                 }`}
               >
                 {label}

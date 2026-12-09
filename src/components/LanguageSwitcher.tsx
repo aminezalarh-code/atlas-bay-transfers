@@ -13,7 +13,7 @@ export function LanguageSwitcher({ pageId, locale }: { pageId: string; locale: L
       hrefLang={other}
       lang={other}
       aria-label={UI[locale].switchLabel}
-      className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-sm font-semibold hover:bg-sand-100"
+      className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-sand-300 bg-white/70 px-3 text-sm font-bold text-ink transition hover:border-ocean-700 hover:text-ocean-800"
     >
       {other.toUpperCase()}
       <span className="sr-only"> — {UI[locale].switchTo}</span>

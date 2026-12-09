@@ -22,6 +22,7 @@ import { ContentSections } from "@/components/ContentSections";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { RouteViewTracker } from "@/components/RouteViewTracker";
+import { ArrowIcon, ChevronIcon, PinIcon, PlaneIcon } from "@/components/Icons";
 
 /** Reusable route template: one direction of one trip, from any airport. */
 export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
@@ -49,45 +50,69 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
 
   return (
     <>
-      <section className="bg-sand-100">
-        <div className="mx-auto max-w-5xl px-4 pb-10 pt-4 sm:pt-8">
+      <section className="zellige relative overflow-hidden bg-sand-100">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-saffron-300/40 blur-3xl" />
+        <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-5 sm:pt-8">
           <Breadcrumbs crumbs={crumbs} label={ui.nav.breadcrumb} />
-          <h1 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">{content.h1}</h1>
-          <DirectionSwitch route={route} locale={locale} />
-          <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_26rem] lg:items-start">
-            {/* Direct answer comes first in the HTML; on mobile the trip + booking action is shown first. */}
-            <p className="order-2 text-base leading-relaxed text-ink-soft sm:text-lg lg:order-1">{content.answer}</p>
-            {/* The booking action comes first so it is visible on a phone without scrolling;
-                the trip is already preloaded here, so changing it is secondary. */}
-            <div className="order-1 grid gap-3 lg:order-2">
-              <BookingPanel route={route} booking={booking} locale={locale} pageType={pageType} placement="hero" />
-              <TripSelector
-                compact
-                options={tripOptions(locale)}
-                labels={selectorLabels(locale)}
-                initial={{ direction: route.direction, airport: route.airport, destinationId: route.destinationId }}
-              />
+          <h1 className="mt-4 max-w-3xl animate-rise font-display text-[2.1rem] font-semibold leading-[1.08] sm:text-5xl">{content.h1}</h1>
+          {/* Trip "ticket": where the ride starts and ends. */}
+          <div className="mt-6 grid max-w-3xl animate-rise gap-0 overflow-hidden rounded-card border border-white/80 bg-white shadow-soft [animation-delay:100ms] sm:grid-cols-[1fr_auto_1fr]">
+            <div className="flex items-start gap-3 p-4 sm:p-5">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-ocean-50 text-ocean-700">
+                {route.direction === "from_airport" ? <PlaneIcon /> : <PinIcon />}
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-wider text-ink-soft">{en ? "Pickup" : "Prise en charge"}</span>
+                <span className="mt-0.5 block font-semibold leading-snug">{route.from[locale]}</span>
+              </span>
+            </div>
+            <div aria-hidden="true" className="relative flex items-center justify-center px-2 text-clay-500">
+              <span className="absolute inset-x-4 top-0 border-t-2 border-dashed border-sand-200 sm:inset-x-auto sm:inset-y-3 sm:left-1/2 sm:top-auto sm:border-l-2 sm:border-t-0" />
+              <span className="relative grid h-9 w-9 -translate-y-px place-items-center rounded-full bg-clay-50 sm:translate-y-0">
+                <ArrowIcon className="h-5 w-5 rotate-90 sm:rotate-0" />
+              </span>
+            </div>
+            <div className="flex items-start gap-3 p-4 sm:p-5">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-clay-50 text-clay-600">
+                {route.direction === "from_airport" ? <PinIcon /> : <PlaneIcon />}
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-wider text-ink-soft">{en ? "Drop-off" : "Dépose"}</span>
+                <span className="mt-0.5 block font-semibold leading-snug">{route.to[locale]}</span>
+              </span>
             </div>
           </div>
+          <DirectionSwitch route={route} locale={locale} />
         </div>
       </section>
 
-      <section className="bg-sand-50">
-        <div className="mx-auto grid max-w-3xl gap-10 px-4 py-12">
-          <FactsTable
-            facts={facts}
-            locale={locale}
-            extraRows={[
-              [en ? "Pickup" : "Prise en charge", route.from[locale]],
-              [en ? "Drop-off" : "Dépose", route.to[locale]],
-            ]}
-          />
+      <div className="mx-auto grid max-w-6xl gap-x-12 px-4 lg:grid-cols-[minmax(0,1fr)_25rem]">
+        {/* Direct answer first; on a phone the booking card follows it, on a desktop it sits beside the page. */}
+        <p className="pt-10 text-lg leading-relaxed text-ink lg:col-start-1 lg:text-xl lg:leading-relaxed">{content.answer}</p>
+
+        <aside className="pt-8 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:pt-10" aria-label={ui.direct.title}>
+          <div className="grid gap-4 lg:sticky lg:top-24">
+            <BookingPanel route={route} booking={booking} locale={locale} pageType={pageType} placement="hero" />
+            <details className="group rounded-card border border-sand-200 bg-white shadow-soft">
+              <summary className="flex min-h-12 cursor-pointer items-center justify-between gap-3 px-5 font-semibold text-ocean-800">
+                {en ? "Change your trip" : "Changer de trajet"}
+                <ChevronIcon className="h-5 w-5 transition group-open:rotate-180" />
+              </summary>
+              <div className="px-1 pb-1">
+                <TripSelector
+                  compact
+                  options={tripOptions(locale)}
+                  labels={selectorLabels(locale)}
+                  initial={{ direction: route.direction, airport: route.airport, destinationId: route.destinationId }}
+                />
+              </div>
+            </details>
+          </div>
+        </aside>
+
+        <div className="grid min-w-0 gap-12 pb-16 pt-10 lg:col-start-1">
+          <FactsTable facts={facts} locale={locale} />
           <ContentSections sections={content.sections} />
-        </div>
-      </section>
-
-      <section className="bg-sand-100">
-        <div className="mx-auto max-w-3xl px-4 py-12">
           <Faq
             title={ui.faqTitle}
             items={faq}
@@ -97,24 +122,19 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
               )
             }
           />
-        </div>
-      </section>
-
-      <section className="bg-sand-50">
-        <div className="mx-auto grid max-w-3xl gap-8 px-4 py-12">
           {related.length > 0 && (
             <nav aria-labelledby="related-title">
-              <h2 id="related-title" className="font-display text-2xl font-bold">
+              <h2 id="related-title" className="font-display text-2xl font-semibold sm:text-3xl">
                 {relatedTitle}
               </h2>
-              <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+              <ul className="mt-5 grid gap-2 sm:grid-cols-2">
                 {related.map((r) => (
                   <li key={r.id}>
                     <Link
                       href={routePath(r, locale)}
-                      className="flex min-h-11 items-center justify-between gap-2 rounded-lg border border-sand-200 bg-white px-4 py-2 font-semibold text-ocean-800 hover:bg-ocean-50"
+                      className="group flex min-h-12 items-center justify-between gap-2 rounded-xl border border-sand-200 bg-white px-4 py-2.5 font-semibold text-ocean-800 shadow-soft transition hover:border-ocean-600 hover:bg-ocean-50"
                     >
-                      {r.name[locale]} <span aria-hidden="true">→</span>
+                      {r.name[locale]} <ArrowIcon className="h-4 w-4 shrink-0 text-clay-500 transition group-hover:translate-x-1" />
                     </Link>
                   </li>
                 ))}
@@ -136,14 +156,14 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
             </div>
           )}
         </div>
-      </section>
+      </div>
 
       {/* Mobile: the booking action stays on screen (tracked as placement "sticky"). Only when bookable. */}
       {booking.state !== "unavailable" && (
         <>
           <div className="h-24 lg:hidden" aria-hidden="true" />
           <div
-            className="fixed inset-x-0 bottom-0 z-20 border-t border-sand-200 bg-white/95 px-4 pt-2 backdrop-blur lg:hidden"
+            className="fixed inset-x-0 bottom-0 z-20 border-t border-sand-200 bg-white/90 px-4 pt-2.5 shadow-[0_-8px_24px_-12px_rgb(23_34_44/0.25)] backdrop-blur-md lg:hidden"
             style={{ paddingBottom: "calc(env(safe-area-inset-bottom, 0px) + 0.5rem)" }}
           >
             <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement="sticky" compact />

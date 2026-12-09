@@ -9,6 +9,7 @@ import { getDestination } from "@/data/airports";
 import { BookingButton } from "@/components/BookingButton";
 import { DirectBooking } from "@/components/DirectBooking";
 import { COMPANY, VEHICLE_TYPES, telHref, whatsappHref } from "@/data/company";
+import { CarIcon } from "@/components/Icons";
 
 interface Props {
   route: Route;
@@ -117,32 +118,43 @@ export function BookingPanel({ route, booking, locale, pageType, placement }: Pr
   if (booking.state === "direct") {
     const d = UI[locale].direct;
     return (
-      <div className="rounded-2xl border border-sand-200 bg-white p-5 shadow-sm">
-        <p className="font-bold text-ink">{d.title}</p>
-        <p className="mt-1 text-sm text-ink-soft">
-          {COMPANY.openingHours[locale]} · {COMPANY.phoneDisplay}
-        </p>
-        <div className="mt-4">
+      <div className="overflow-hidden rounded-card border border-sand-200 bg-white shadow-lift">
+        <div className="zellige-light relative bg-ocean-800 px-5 pb-5 pt-5 text-white">
+          <p className="font-display text-xl font-semibold">{d.title}</p>
+          <p className="mt-1 flex items-center gap-2 text-sm text-ocean-100">
+            <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-saffron-400 opacity-60" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-saffron-400" />
+            </span>
+            {COMPANY.openingHours[locale]} · {COMPANY.phoneDisplay}
+          </p>
+        </div>
+        <div className="p-5">
+        <div>
           <BookingCta route={route} booking={booking} locale={locale} pageType={pageType} placement={placement} />
         </div>
-        <p className="mt-2 text-sm text-ink-soft">{d.note}</p>
-        <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-ink-soft">{d.vehiclesTitle}</h3>
+        <p className="mt-3 text-sm leading-relaxed text-ink-soft">{d.note}</p>
+        <h3 className="mt-5 text-xs font-bold uppercase tracking-[0.16em] text-ink-soft">{d.vehiclesTitle}</h3>
         <ul className="mt-2 grid gap-2">
           {VEHICLE_TYPES.map((v) => (
-            <li key={v.id} className="rounded-lg bg-sand-50 px-4 py-2">
-              <span className="font-semibold">{v.name[locale]}</span>
-              <span className="block text-sm text-ink-soft">{v.forWhom[locale]}</span>
-              <span className="block text-xs text-ink-soft">{d.examples(v.examples)}</span>
+            <li key={v.id} className="flex gap-3 rounded-xl bg-sand-50 px-3.5 py-2.5">
+              <CarIcon className="mt-0.5 h-5 w-5 shrink-0 text-ocean-700" />
+              <span>
+                <span className="font-semibold">{v.name[locale]}</span>
+                <span className="block text-sm text-ink-soft">{v.forWhom[locale]}</span>
+                <span className="block text-xs text-ink-soft">{d.examples(v.examples)}</span>
+              </span>
             </li>
           ))}
         </ul>
-        <p className="mt-2 text-sm text-ink-soft">{d.vehicleNote}</p>
+        <p className="mt-2 text-xs leading-relaxed text-ink-soft">{d.vehicleNote}</p>
         <p className="mt-4 border-t border-sand-200 pt-3 text-xs text-ink-soft">
           {d.operated}{" "}
           <Link href={pathFor("how", locale)} className="underline underline-offset-2">
             {ui.disclosureLink}
           </Link>
         </p>
+        </div>
       </div>
     );
   }

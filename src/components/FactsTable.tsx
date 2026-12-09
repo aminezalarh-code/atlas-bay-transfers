@@ -10,22 +10,22 @@ export function FactsTable({ facts, locale, extraRows = [] }: { facts: Fact[]; l
   const dateFmt = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : "fr-FR", { dateStyle: "long" });
   return (
     <section aria-labelledby="facts-title">
-      <h2 id="facts-title" className="font-display text-2xl font-bold">{ui.title}</h2>
-      <div className="mt-4 overflow-x-auto rounded-2xl border border-sand-200 bg-white">
+      <h2 id="facts-title" className="font-display text-2xl font-semibold sm:text-3xl">{ui.title}</h2>
+      <div className="mt-5 overflow-x-auto rounded-card border border-sand-200 bg-white shadow-soft">
         <table className="w-full text-left text-sm">
           <tbody className="divide-y divide-sand-200">
             {extraRows.map(([label, value]) => (
               <tr key={label}>
-                <th scope="row" className="w-2/5 px-4 py-3 align-top font-semibold">{label}</th>
-                <td className="px-4 py-3">{value}</td>
+                <th scope="row" className="w-2/5 bg-sand-50/60 px-5 py-3.5 align-top font-semibold">{label}</th>
+                <td className="px-5 py-3.5">{value}</td>
               </tr>
             ))}
             {visible.map((f) => {
               const source = getSource(f.sourceId);
               return (
                 <tr key={f.label.en}>
-                  <th scope="row" className="w-2/5 px-4 py-3 align-top font-semibold">{f.label[locale]}</th>
-                  <td className="px-4 py-3">
+                  <th scope="row" className="w-2/5 bg-sand-50/60 px-5 py-3.5 align-top font-semibold">{f.label[locale]}</th>
+                  <td className="px-5 py-3.5">
                     {f.value[locale]}
                     {f.status === "estimate" && <span className="ml-2 text-xs text-ink-soft">({ui.estimate})</span>}
                     {source && (

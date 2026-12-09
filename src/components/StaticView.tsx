@@ -7,23 +7,25 @@ import { breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContentSections } from "@/components/ContentSections";
 import { JsonLd } from "@/components/JsonLd";
+import { CallToAction } from "@/components/CallToAction";
 
 export function StaticView({ page, locale, content }: { page: PageDef; locale: Locale; content: StaticContent }) {
   const crumbs = breadcrumbs(page, locale, content.h1);
   const introClass = content.draft
     ? "mt-4 rounded-lg border-2 border-dashed border-warn-700 bg-warn-50 p-3 font-semibold text-warn-700"
-    : "mt-4 text-lg leading-relaxed text-ink-soft";
+    : "mt-5 text-lg leading-relaxed text-ink-soft sm:text-xl";
   return (
     <>
-      <section className="bg-sand-100">
-        <div className="mx-auto max-w-3xl px-4 pb-10 pt-4 sm:pt-8">
+      <section className="zellige relative overflow-hidden bg-sand-100">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-saffron-300/40 blur-3xl" />
+        <div className="relative mx-auto max-w-3xl px-4 pb-12 pt-5 sm:pt-8">
           <Breadcrumbs crumbs={crumbs} label={UI[locale].nav.breadcrumb} />
-          <h1 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">{content.h1}</h1>
+          <h1 className="mt-4 animate-rise font-display text-[2.1rem] font-semibold leading-[1.08] sm:text-5xl">{content.h1}</h1>
           <p className={introClass}>{content.intro}</p>
         </div>
       </section>
       <section className="bg-sand-50">
-        <div className="mx-auto grid max-w-3xl gap-10 px-4 py-12">
+        <div className="mx-auto grid max-w-3xl gap-12 px-4 py-14">
           <ContentSections sections={content.sections} />
           {page.kind === "contact" && BRAND.contactEmail && (
             <p className="text-lg">
@@ -34,6 +36,7 @@ export function StaticView({ page, locale, content }: { page: PageDef; locale: L
           )}
         </div>
       </section>
+      <CallToAction locale={locale} title={UI[locale].direct.title} body={UI[locale].direct.note} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
     </>
   );
