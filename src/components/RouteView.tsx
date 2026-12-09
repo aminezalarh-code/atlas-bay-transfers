@@ -11,7 +11,9 @@ import { resolveBooking } from "@/lib/booking";
 import { resolveFaq } from "@/lib/faq";
 import { isLinkable } from "@/lib/launch";
 import { airportLabel, breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
-import { routePath } from "@/lib/pages";
+import { pathFor, routePath } from "@/lib/pages";
+import { FlightBoard } from "@/components/FlightBoard";
+import { getFlightAirport } from "@/data/morocco-airports";
 import { tripOptions, selectorLabels } from "@/lib/trips";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BookingPanel, BookingCta } from "@/components/BookingPanel";
@@ -111,6 +113,20 @@ export function RouteView({ page, locale }: { page: PageDef; locale: Locale }) {
 
         <div className="grid min-w-0 gap-12 pb-16 pt-10 lg:col-start-1">
           <FactsTable facts={facts} locale={locale} />
+          {route.isHub && getFlightAirport(route.airport) && (
+            <section aria-labelledby="flights-title">
+              <h2 id="flights-title" className="font-display text-2xl font-semibold sm:text-3xl">
+                {en ? `${airport.city.en} airport: live arrivals and departures` : `Aéroport ${airport.cityOf.fr} : arrivées et départs en direct`}
+              </h2>
+              <div className="mt-5">
+                <FlightBoard lang={locale} code={route.airport} />
+              </div>
+              <Link href={pathFor(`flights:${route.airport}`, locale)} className="mt-4 inline-flex min-h-11 items-center gap-2 font-bold text-ocean-700 underline-offset-4 hover:underline">
+                {en ? `${airport.city.en} airport departures and arrivals today` : `Aéroport ${airport.cityOf.fr} : départs et arrivées du jour`}
+                <ArrowIcon className="h-4 w-4" />
+              </Link>
+            </section>
+          )}
           <ContentSections sections={content.sections} />
           <Faq
             title={ui.faqTitle}

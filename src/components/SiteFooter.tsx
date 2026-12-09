@@ -76,6 +76,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href={pathFor("flights", locale)} className={`${linkClass} font-bold text-saffron-300`}>
+                {en ? "Live arrivals & departures" : "Arrivées et départs en direct"}
+              </Link>
+            </li>
           </ul>
         </nav>
         <nav aria-labelledby="footer-towns">

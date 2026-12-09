@@ -94,7 +94,7 @@ export const HOME: Localized<HomeContent> = {
   },
 };
 
-export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "privacy" | "legal", Localized<StaticContent>> = {
+export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights", Localized<StaticContent>> = {
   driver: {
     en: {
       title: "Private Driver Between Towns in Morocco | AtlasTaxiTransfers",
@@ -467,6 +467,64 @@ export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "priv
           heading: "Nature du service",
           paragraphs: [
             "AtlasTaxiTransfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
+          ],
+        },
+      ],
+    },
+  },
+  flights: {
+    en: {
+      title: "Morocco Airports Live Arrivals & Departures | AtlasTaxiTransfers",
+      description:
+        "Live arrivals and departures of Agadir, Marrakech, Casablanca, Rabat, Tangier, Fes and every Moroccan airport, then book your private transfer on WhatsApp 24/7.",
+      h1: "Morocco airports: live arrivals and departures",
+      intro:
+        "Choose an airport to see its flights of the day, updated live. Landing soon? Book your private transfer: your driver takes you from the airport to your hotel, riad or address.",
+      sections: [
+        {
+          heading: "How to read the board",
+          paragraphs: [
+            "Switch between Arrivals and Departures at the top of the board. Each line shows the scheduled time, the city, the flight number and the status. Times can change: always check with your airline before you travel.",
+          ],
+        },
+        {
+          heading: "Arriving in Morocco? Book your transfer",
+          paragraphs: [
+            "Send us your flight number on WhatsApp or by phone with your drop-off address and the number of passengers. We confirm the vehicle and the price before the ride. Our drivers start from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes.",
+          ],
+        },
+        {
+          heading: "Where the flight times come from",
+          paragraphs: [
+            "The boards are a free service of Avionio.com, shown inside this page. AtlasTaxiTransfers does not publish or change these times.",
+          ],
+        },
+      ],
+    },
+    fr: {
+      title: "Aéroports du Maroc : arrivées et départs en direct | AtlasTaxiTransfers",
+      description:
+        "Arrivées et départs en direct des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger, Fès et de tout le Maroc, puis réservez votre transfert privé sur WhatsApp 24h/24.",
+      h1: "Aéroports du Maroc : arrivées et départs en direct",
+      intro:
+        "Choisissez un aéroport pour voir ses vols du jour, mis à jour en direct. Vous atterrissez bientôt ? Réservez votre transfert privé : votre chauffeur vous conduit de l'aéroport à votre hôtel, riad ou adresse.",
+      sections: [
+        {
+          heading: "Comment lire le tableau",
+          paragraphs: [
+            "Passez des Arrivées aux Départs en haut du tableau. Chaque ligne indique l'heure prévue, la ville, le numéro de vol et le statut. Les horaires peuvent changer : vérifiez toujours auprès de votre compagnie avant de partir.",
+          ],
+        },
+        {
+          heading: "Vous arrivez au Maroc ? Réservez votre transfert",
+          paragraphs: [
+            "Envoyez-nous votre numéro de vol sur WhatsApp ou par téléphone avec votre adresse d'arrivée et le nombre de passagers. Nous confirmons le véhicule et le prix avant le trajet. Nos chauffeurs partent de bases proches des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
+          ],
+        },
+        {
+          heading: "D'où viennent les horaires",
+          paragraphs: [
+            "Les tableaux sont un service gratuit d'Avionio.com, affiché dans cette page. AtlasTaxiTransfers ne publie ni ne modifie ces horaires.",
           ],
         },
       ],

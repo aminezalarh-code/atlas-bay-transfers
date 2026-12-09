@@ -13,6 +13,8 @@ import { ROUTES, getRoute } from "@/data/routes";
 import { AIRPORTS } from "@/data/airports";
 import { routeContent } from "@/content/template";
 import { STATIC_PAGES, HOME } from "@/content/pages";
+import { airportFlightsContent } from "@/content/airport-flights";
+import { getFlightAirport, FLIGHT_AIRPORTS } from "@/data/morocco-airports";
 import { LOCALES } from "@/types";
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true", DEMO_FIXTURES: "false" });
@@ -158,7 +160,9 @@ describe("SEO metadata", () => {
             ? routeContent(getRoute(p.routeId)!, l)
             : p.kind === "town"
               ? TOWN_CONTENT[p.townId!][l]
-              : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
+              : p.kind === "airport-flights"
+                ? airportFlightsContent(getFlightAirport(p.flightCode!)!, l)
+                : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
       const titles = texts.map((t) => fitTitle(t.title));
       expect(new Set(titles).size).toBe(titles.length);
@@ -211,6 +215,21 @@ describe("town-to-town pages", () => {
     for (const l of ["en", "fr"] as const) {
       const slugs = PAGES.map((p) => p.slugs[l]).filter(Boolean);
       expect(new Set(slugs).size, l).toBe(slugs.length);
+    }
+  });
+});
+
+describe("airport flights pages", () => {
+  it("has one page per airport with keyword titles and no unconfirmed claims", () => {
+    for (const a of FLIGHT_AIRPORTS) {
+      for (const l of LOCALES) {
+        const c = airportFlightsContent(a, l);
+        expect(c.title).toContain(a.code);
+        expect(l === "en" ? /arrivals & departures/i.test(c.title) : /départs et arrivées/.test(c.title)).toBe(true);
+        expect(c.description.length).toBeGreaterThanOrEqual(110);
+        expect(c.description.length).toBeLessThanOrEqual(175);
+        expect(/€|\bMAD\b|\bEUR\b|dirham|\buber\b/i.test(JSON.stringify(c))).toBe(false);
+      }
     }
   });
 });

@@ -50,6 +50,9 @@ const PAGES = [
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
+  ["/en/morocco-airports-arrivals-departures/", "/fr/aeroports-maroc-arrivees-departs/"],
+  ["/en/agadir-airport-arrivals-departures/", "/fr/aeroport-agadir-depart-arrivee/"],
+  ["/en/oujda-airport-arrivals-departures/", "/fr/aeroport-oujda-depart-arrivee/"],
 ];
 const ROUTE_PAGES = new Set(PAGES.slice(1, 27).flat());
 // Airports without an AtlasTaxiTransfers base (partner or unavailable state). Empty since the Fès base (2026-12-09).

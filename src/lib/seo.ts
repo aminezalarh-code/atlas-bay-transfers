@@ -90,6 +90,7 @@ export function breadcrumbs(page: PageDef, locale: Locale, currentName: string):
     const hub = route && !route.isHub && hubLinkable ? getPage(hubPageId(route.airport)) : undefined;
     if (hub && route) crumbs.push({ name: airportLabel(route.airport, locale), path: pagePath(hub, locale) });
   }
+  if (page.kind === "airport-flights") crumbs.push({ name: locale === "en" ? "Live flights" : "Vols en direct", path: pagePath(getPage("flights")!, locale) });
   if (page.kind === "town") crumbs.push({ name: UI[locale].nav.driver, path: pagePath(getPage("driver")!, locale) });
   crumbs.push({ name: currentName, path: pagePath(page, locale) });
   return crumbs;

@@ -12,6 +12,9 @@ import { RouteView } from "@/components/RouteView";
 import { StaticView } from "@/components/StaticView";
 import { TownRouteView } from "@/components/TownRouteView";
 import { TOWN_CONTENT } from "@/content/town-routes";
+import { AirportFlightsView } from "@/components/AirportFlightsView";
+import { airportFlightsContent } from "@/content/airport-flights";
+import { getFlightAirport } from "@/data/morocco-airports";
 
 export const dynamicParams = false;
 
@@ -42,7 +45,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       ? routeContent(getRoute(page.routeId)!, lang)
       : page.kind === "town"
         ? TOWN_CONTENT[page.townId!][lang]
-        : staticContent(page, lang);
+        : page.kind === "airport-flights"
+          ? airportFlightsContent(getFlightAirport(page.flightCode!)!, lang)
+          : staticContent(page, lang);
   return buildMetadata(page, lang, text);
 }
 
@@ -55,6 +60,8 @@ export default async function Page({ params }: Params) {
         <RouteView page={page} locale={lang} />
       ) : page.kind === "town" ? (
         <TownRouteView page={page} locale={lang} />
+      ) : page.kind === "airport-flights" ? (
+        <AirportFlightsView page={page} locale={lang} />
       ) : (
         <StaticView page={page} locale={lang} content={staticContent(page, lang)} />
       )}

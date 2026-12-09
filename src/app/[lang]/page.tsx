@@ -233,7 +233,12 @@ export default async function HomePage({ params }: Params) {
       {/* AIRPORTS */}
       <section id="airports" aria-labelledby="cities" className="bg-white">
         <div className="mx-auto max-w-6xl px-4 py-14">
-          <h2 id="cities" className="font-display text-3xl sm:text-4xl">{c.citiesTitle}</h2>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 id="cities" className="font-display text-3xl sm:text-4xl">{c.citiesTitle}</h2>
+            <Link href={pathFor("flights", lang)} className="inline-flex min-h-11 items-center gap-2 rounded-xl border-2 border-ink px-4 font-bold transition hover:bg-ink hover:text-saffron-600">
+              <PlaneIcon className="h-4 w-4" /> {en ? "Live arrivals & departures" : "Arrivées et départs en direct"}
+            </Link>
+          </div>
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {cities.map((city) => (
               <article key={city.code} className="flex flex-col rounded-2xl border border-sand-200 bg-white p-5 shadow-soft">

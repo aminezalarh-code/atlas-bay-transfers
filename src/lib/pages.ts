@@ -2,12 +2,13 @@ import type { Locale, Localized, Route } from "@/types";
 import { LOCALES } from "@/types";
 import { ROUTES } from "@/data/routes";
 import { TOWN_ROUTES } from "@/data/town-routes";
+import { FLIGHT_AIRPORTS } from "@/data/morocco-airports";
 
 /**
  * Page registry: every URL of the site, with localized slugs.
  * The language switcher and hreflang both use `pageId` to find the equivalent page.
  */
-export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal";
+export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights" | "airport-flights";
 
 export interface PageDef {
   id: string;
@@ -17,6 +18,8 @@ export interface PageDef {
   routeId?: string;
   /** Town-to-town page: ID in src/data/town-routes.ts. */
   townId?: string;
+  /** Airport departures/arrivals page: IATA code in src/data/morocco-airports.ts. */
+  flightCode?: string;
 }
 
 const STATIC_PAGES: PageDef[] = [
@@ -29,6 +32,8 @@ const STATIC_PAGES: PageDef[] = [
     kind: "how",
     slugs: { en: "how-booking-works", fr: "comment-fonctionne-la-reservation" },
   },
+  // Live arrivals and departures of every Moroccan airport (Avionio widget), with the transfer booking under it.
+  { id: "flights", kind: "flights", slugs: { en: "morocco-airports-arrivals-departures", fr: "aeroports-maroc-arrivees-departs" } },
   { id: "contact", kind: "contact", slugs: { en: "contact", fr: "contact" } },
   { id: "privacy", kind: "privacy", slugs: { en: "privacy", fr: "confidentialite" } },
   { id: "legal", kind: "legal", slugs: { en: "legal-notice", fr: "mentions-legales" } },
@@ -47,7 +52,24 @@ function townPages(): PageDef[] {
   return TOWN_ROUTES.map((t) => ({ id: `town:${t.id}`, kind: "town", slugs: t.slugs, townId: t.id }));
 }
 
-export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages()];
+const slugPart = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z]+/g, "-");
+
+/** One "departures and arrivals today" page per Moroccan airport (searches like "aéroport agadir départ"). */
+function flightPages(): PageDef[] {
+  return FLIGHT_AIRPORTS.map((a) => ({
+    id: `flights:${a.code}`,
+    kind: "airport-flights",
+    slugs: { en: `${slugPart(a.city.en)}-airport-arrivals-departures`, fr: `aeroport-${slugPart(a.city.fr)}-depart-arrivee` },
+    flightCode: a.code,
+  }));
+}
+
+export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages(), ...flightPages()];
 
 export function getPage(id: string): PageDef | undefined {
   return PAGES.find((p) => p.id === id);

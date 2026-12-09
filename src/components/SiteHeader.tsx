@@ -8,8 +8,8 @@ import { ChatIcon } from "@/components/Icons";
 import { Logo } from "@/components/Logo";
 
 /**
- * Sticky white header: logo, the four things people look for (airport transfers, between towns,
- * how booking works, contact), language and a WhatsApp button with the number on it.
+ * Sticky white header: logo, the five things people look for (airport transfers, between towns,
+ * live flights, how booking works, contact), language and a WhatsApp button with the number on it.
  * The header WhatsApp link has NO prefilled text on purpose: on route pages the first prefilled
  * link must stay the trip-specific one (checked by scripts/smoke.mjs).
  */
@@ -19,7 +19,8 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
   const links = [
     { href: `${pathFor("home", locale)}#airports`, label: en ? "Airport transfers" : "Transferts aéroport" },
     { href: pathFor("driver", locale), label: en ? "Between towns" : "Entre villes" },
-    { href: pathFor("how", locale), label: ui.nav.how },
+    { href: pathFor("flights", locale), label: en ? "Live flights" : "Vols en direct" },
+    { href: pathFor("how", locale), label: en ? "How it works" : "Comment réserver" },
     { href: pathFor("contact", locale), label: ui.nav.contact },
   ];
   const waPlain = `https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`;
@@ -31,18 +32,18 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
       >
         {ui.skip}
       </a>
-      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5 lg:gap-6">
+      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5 xl:gap-6">
         <Link href={pathFor("home", locale)} className="shrink-0" aria-label="AtlasTaxiTransfers">
           <Logo />
         </Link>
 
-        <nav aria-label={ui.nav.menu} className="ml-auto hidden lg:block">
+        <nav aria-label={ui.nav.menu} className="ml-auto hidden xl:block">
           <ul className="flex items-center gap-1 text-[0.95rem]">
             {links.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="inline-flex min-h-11 items-center rounded-lg px-3 font-semibold text-ink-soft transition-colors hover:bg-sand-100 hover:text-ocean-800"
+                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 font-semibold text-ink-soft transition-colors hover:bg-sand-100 hover:text-ocean-800"
                 >
                   {l.label}
                 </Link>
@@ -51,13 +52,13 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center gap-2 lg:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-2 xl:ml-0">
           <LanguageSwitcher pageId={pageId} locale={locale} />
           <a
             href={waPlain}
             rel="nofollow noopener"
             target="_blank"
-            className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-clay-600 px-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-clay-700"
+            className="inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-clay-600 px-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-clay-700"
           >
             <ChatIcon className="h-5 w-5" />
             <span className="hidden sm:inline">{COMPANY.phoneDisplay}</span>
@@ -67,7 +68,7 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
       </div>
 
       {/* Small screens: the same links, scrollable, under the logo row. */}
-      <nav aria-label={ui.nav.menu} className="border-t border-sand-200 lg:hidden">
+      <nav aria-label={ui.nav.menu} className="border-t border-sand-200 xl:hidden">
         <ul className="mx-auto flex max-w-6xl gap-1 overflow-x-auto whitespace-nowrap px-3 py-1 text-sm">
           {links.map((l) => (
             <li key={l.href}>
