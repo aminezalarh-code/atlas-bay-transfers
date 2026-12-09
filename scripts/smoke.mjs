@@ -54,6 +54,7 @@ const INDEXED_ROUTES = new Set([
   "/en/fes-airport-transfer/", "/fr/transfert-aeroport-fes/",
   "/en/fes-airport-to-meknes/", "/fr/transfert-aeroport-fes-meknes/",
   "/en/fes-airport-to-chefchaouen/", "/fr/transfert-aeroport-fes-chefchaouen/",
+  "/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/",
   "/en/marrakech-airport-to-taghazout/", "/fr/transfert-aeroport-marrakech-taghazout/",
   "/en/agadir-airport-to-essaouira/", "/fr/transfert-aeroport-agadir-essaouira/",
   "/en/tangier-airport-to-chefchaouen/", "/fr/transfert-aeroport-tanger-chefchaouen/",

@@ -6392,6 +6392,252 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-ifrane": {
+    en: {
+      title: "Fes Airport to Ifrane Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Ifrane in the Middle Atlas: about an hour by road, door to door, winter snow advice. Book on WhatsApp, 24/7.",
+      h1: "Fes airport to Ifrane transfer",
+      answer:
+        "Ifrane is a mountain town in the Middle Atlas, south of Fes, known for its cedar forests, its winter snow and Al Akhawayn University. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you straight to your hotel, residence or the university. Sources put the drive at roughly 57 to 65 km and about an hour, climbing to around 1,650 m. There is no direct public transport from the airport to Ifrane. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road up to Ifrane",
+          paragraphs: [
+            "From the airport, the road crosses the Saïss plain and climbs south into the Middle Atlas on the N8. Sources put the trip at roughly 57 to 65 km and about an hour; we give you the expected journey time when you book.",
+            "Ifrane is well signposted and the town is easy to reach by car: the driver takes you to the entrance of your hotel, residence or the university gate.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "Ifrane sits high in the mountains and gets snow in winter, usually between December and February. Heavy snowfall can close roads around Ifrane and Azrou for a while until snowploughs clear them.",
+            "If you travel in winter, tell us your flight time when you book. If snow is forecast, we tell you before the ride whether the trip time may change, and we keep in touch with you on WhatsApp on the day.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or private transfer?",
+          paragraphs: [
+            "Without a booked car, you first go from the airport into Fes by city bus 16 or taxi, then take a grand taxi or a coach from Fes to Ifrane. It costs less per person, but it means a change in Fes with your luggage, and bus 16 runs in the daytime only.",
+            "A private transfer leaves when you land and goes door to door with no change. It is the simple choice for students arriving with luggage, families, groups and late arrivals.",
+          ],
+        },
+        {
+          heading: "Vehicles, luggage and stops",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking. Want to see the cedar forest near Azrou on the way? Ask; we confirm whether a stop is possible and any extra cost before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Ifrane?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Ifrane?",
+          a: "Sources put it at roughly 57 to 65 km and about an hour, depending on traffic and the weather. In winter, snow can slow the mountain road.",
+        },
+        {
+          q: "Is there a bus from Fes airport to Ifrane?",
+          a: "Not directly. You go into Fes first (city bus 16 or a taxi), then take a grand taxi or a coach from Fes to Ifrane.",
+        },
+        {
+          q: "Can you take me to Al Akhawayn University?",
+          topic: "coverage",
+          a: "Yes: give us the university or residence address when you book and the driver takes you to the entrance.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, address in Ifrane, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride. The trip back to the airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Ifrane | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Ifrane, dans le Moyen Atlas : environ une heure de route, de porte à porte, conseils neige en hiver. WhatsApp 24h/24.",
+      h1: "Transfert de l'aéroport de Fès à Ifrane",
+      answer:
+        "Ifrane est une ville de montagne du Moyen Atlas, au sud de Fès, connue pour ses forêts de cèdres, sa neige en hiver et l'université Al Akhawayn. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous conduit directement à votre hôtel, votre résidence ou l'université. Selon les sources, comptez environ 57 à 65 km et une heure de route, en montant jusqu'à environ 1 650 m. Il n'y a pas de transport public direct de l'aéroport à Ifrane. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route vers Ifrane",
+          paragraphs: [
+            "Depuis l'aéroport, la route traverse la plaine du Saïss puis monte vers le sud dans le Moyen Atlas par la N8. Selon les sources, comptez environ 57 à 65 km et une heure ; nous vous donnons la durée prévue à la réservation.",
+            "Ifrane est bien indiquée et la ville est facile d'accès en voiture : le chauffeur vous dépose à l'entrée de votre hôtel, de votre résidence ou de l'université.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "Ifrane est en altitude et reçoit de la neige en hiver, en général entre décembre et février. De fortes chutes de neige peuvent fermer pendant un temps les routes autour d'Ifrane et d'Azrou, jusqu'au passage des chasse-neige.",
+            "Si vous voyagez en hiver, indiquez l'heure de votre vol à la réservation. Si de la neige est annoncée, nous vous disons avant le trajet si la durée peut changer, et nous restons en contact avec vous sur WhatsApp le jour même.",
+          ],
+        },
+        {
+          heading: "Taxi, car ou transfert privé ?",
+          paragraphs: [
+            "Sans voiture réservée, il faut d'abord rejoindre Fès en bus urbain 16 ou en taxi, puis prendre un grand taxi ou un car de Fès à Ifrane. C'est moins cher par personne, mais cela fait un changement à Fès avec les bagages, et le bus 16 ne circule qu'en journée.",
+            "Un transfert privé part à votre arrivée et va de porte à porte, sans changement. C'est le choix simple pour les étudiants qui arrivent avec des bagages, les familles, les groupes et les arrivées tardives.",
+          ],
+        },
+        {
+          heading: "Véhicules, bagages et arrêts",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle. Envie de voir la forêt de cèdres près d'Azrou en route ? Demandez-nous : nous confirmons si l'arrêt est possible et son coût éventuel avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Ifrane ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Ifrane ?",
+          a: "Selon les sources, environ 57 à 65 km et une heure, selon la circulation et la météo. En hiver, la neige peut ralentir la route de montagne.",
+        },
+        {
+          q: "Y a-t-il un bus de l'aéroport de Fès à Ifrane ?",
+          a: "Pas en direct. Il faut d'abord rejoindre Fès (bus urbain 16 ou taxi), puis prendre un grand taxi ou un car de Fès à Ifrane.",
+        },
+        {
+          q: "Pouvez-vous me déposer à l'université Al Akhawayn ?",
+          topic: "coverage",
+          a: "Oui : indiquez l'adresse de l'université ou de la résidence à la réservation, et le chauffeur vous dépose à l'entrée.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, adresse à Ifrane, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet. Le retour vers l'aéroport a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+      ],
+    },
+  },
+
+  "ifrane-fez": {
+    en: {
+      title: "Ifrane to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Ifrane to Fes-Saïss Airport (FEZ): about an hour by road, pickup at your hotel, residence or the university, winter snow advice. WhatsApp.",
+      h1: "Ifrane to Fes airport transfer",
+      answer:
+        "A private transfer from Ifrane to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel, residence or Al Akhawayn University to the departures area. Sources put the drive at roughly 57 to 65 km and about an hour, coming down from the Middle Atlas to the Saïss plain. We agree the pickup time with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Ifrane",
+          paragraphs: [
+            "The driver collects you at the entrance of your hotel or residence, or at the university gate. Put the exact address and a phone number in your booking; the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you, allowing for about an hour on the road and the queues at the airport. Your airline's advice on check-in time comes first.",
+            "In winter, snow can slow or briefly close the roads around Ifrane. If snow is forecast, we tell you before the ride whether to leave earlier.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or private transfer?",
+          paragraphs: [
+            "By public transport, you take a grand taxi or a coach from Ifrane to Fes, then a taxi or city bus 16 to the airport: a change in Fes with your luggage, and bus 16 runs in the daytime only. A private transfer goes straight from your door to the terminal at the time you choose.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Ifrane to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Ifrane to Fes airport?",
+          a: "Sources put it at roughly 57 to 65 km and about an hour, depending on traffic and the weather.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp. In winter, we may suggest leaving earlier if snow is forecast.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Ifrane has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Ifrane, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Ifrane – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé d'Ifrane vers l'aéroport Fès-Saïss (FEZ) : environ une heure de route, prise en charge à l'hôtel, la résidence ou l'université, conseils neige. WhatsApp.",
+      h1: "Transfert d'Ifrane à l'aéroport de Fès",
+      answer:
+        "Un transfert privé d'Ifrane à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel, votre résidence ou l'université Al Akhawayn jusqu'aux départs. Selon les sources, comptez environ 57 à 65 km et une heure de route, en descendant du Moyen Atlas vers la plaine du Saïss. Nous fixons avec vous l'heure de départ selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Ifrane",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de votre hôtel ou de votre résidence, ou à l'entrée de l'université. Indiquez l'adresse exacte et un numéro de téléphone dans la réservation ; le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge, en comptant environ une heure de route et les files d'attente à l'aéroport. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut ralentir ou fermer brièvement les routes autour d'Ifrane. Si de la neige est annoncée, nous vous disons avant le trajet s'il vaut mieux partir plus tôt.",
+          ],
+        },
+        {
+          heading: "Taxi, car ou transfert privé ?",
+          paragraphs: [
+            "En transport public, on prend un grand taxi ou un car d'Ifrane à Fès, puis un taxi ou le bus urbain 16 jusqu'à l'aéroport : un changement à Fès avec les bagages, et le bus 16 ne circule qu'en journée. Un transfert privé va directement de votre porte au terminal à l'heure choisie.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert d'Ifrane à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Ifrane à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 57 à 65 km et une heure, selon la circulation et la météo.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp. En hiver, nous pouvons conseiller de partir plus tôt si de la neige est annoncée.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Ifrane a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de départ à Ifrane, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",
