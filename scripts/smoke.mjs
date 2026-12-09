@@ -2,9 +2,9 @@
 /**
  * HTML smoke test against a running server (no dependencies).
  *   node scripts/smoke.mjs http://localhost:3000 [--expect=staging|demo|production]
- * Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA and TNG (src/data/company.ts):
- * those route pages show "Book on WhatsApp" + "Call" in every mode. Fès has no base: its routes are unavailable
- * in production (demo mode shows the partner fixture). In production, hand-written route pages are indexable;
+ * Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ (src/data/company.ts):
+ * every route page shows "Book on WhatsApp" + "Call" in every mode (no partner route is left; the partner
+ * path stays in the code for airports without a base). In production, hand-written route pages are indexable;
  * template pages and the Agadir return page are bookable and linked but noindex.
  * Checks every page: 200, one H1, title, description, self canonical, reciprocal hreflang,
  * robots meta matching the mode, language switch link, booking actions, sitemap/robots rules and /go.
@@ -29,6 +29,7 @@ const PAGES = [
   ["/en/marrakech-airport-to-imsouane/", "/fr/transfert-aeroport-marrakech-imsouane/"],
   ["/en/marrakech-airport-to-taghazout/", "/fr/transfert-aeroport-marrakech-taghazout/"],
   ["/en/agadir-airport-to-essaouira/", "/fr/transfert-aeroport-agadir-essaouira/"],
+  ["/en/fes-airport-to-meknes/", "/fr/transfert-aeroport-fes-meknes/"],
   ["/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
@@ -36,10 +37,11 @@ const PAGES = [
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 17).flat());
-// Fès airport: no Atlas Bay base. Ifrane is draft-only (never bookable).
-const UNSERVED = new Set(["/en/fes-airport-transfer/", "/fr/transfert-aeroport-fes/", "/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"]);
-const DRAFT_ONLY = new Set(["/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"]);
+const ROUTE_PAGES = new Set(PAGES.slice(1, 18).flat());
+// Airports without an Atlas Bay base (partner or unavailable state). Empty since the Fès base (2026-12-09).
+const UNSERVED = new Set();
+// Draft-only pages (never bookable). Ifrane left this list when Atlas Bay opened its Fès base.
+const DRAFT_ONLY = new Set();
 // Production: route pages with hand-written copy (src/content/routes.ts) that are search targets.
 const INDEXED_ROUTES = new Set([
   "/en/agadir-airport-transfer/", "/fr/transfert-aeroport-agadir/",
@@ -48,6 +50,8 @@ const INDEXED_ROUTES = new Set([
   "/en/casablanca-airport-transfer/", "/fr/transfert-aeroport-casablanca/",
   "/en/rabat-airport-transfer/", "/fr/transfert-aeroport-rabat/",
   "/en/tangier-airport-transfer/", "/fr/transfert-aeroport-tanger/",
+  "/en/fes-airport-transfer/", "/fr/transfert-aeroport-fes/",
+  "/en/fes-airport-to-meknes/", "/fr/transfert-aeroport-fes-meknes/",
   "/en/marrakech-airport-to-taghazout/", "/fr/transfert-aeroport-marrakech-taghazout/",
   "/en/agadir-airport-to-essaouira/", "/fr/transfert-aeroport-agadir-essaouira/",
   "/en/tangier-airport-to-chefchaouen/", "/fr/transfert-aeroport-tanger-chefchaouen/",
@@ -169,24 +173,20 @@ if (mode === "production") {
   if (sitemapUrls.length !== 0) fail(`staging sitemap should be empty, has ${sitemapUrls.length}`);
 }
 
-// /go/ handoff: only for partner routes (demo fixture on Fès). Atlas Bay routes and unknown routes go back to a page.
+// /go/ handoff: only for partner routes (none left). Atlas Bay routes and unknown routes go back to a page.
 const noindexHeader = (r) => r.headers.get("x-robots-tag")?.includes("noindex") === true;
 const direct = await fetch(base + "/go/aga-taghazout/?lang=fr&placement=hero", { redirect: "manual" });
 if (direct.status !== 302 || !noindexHeader(direct)) fail(`/go direct route: status ${direct.status} / X-Robots-Tag missing`);
 if (!(direct.headers.get("location") ?? "").endsWith("/fr/transfert-aeroport-agadir-taghazout/")) fail(`/go for an Atlas Bay route should return to its page, got ${direct.headers.get("location")}`);
 const fes = await fetch(base + "/go/fez-fes/?lang=fr&placement=hero", { redirect: "manual" });
 const fesLoc = fes.headers.get("location") ?? "";
-if (mode === "demo") {
-  const u = new URL(fesLoc, base);
-  if (u.pathname !== "/demo-partner/") fail(`/go demo should land on fixture, got ${fesLoc}`);
-  if (!/^ab\.fr\.fez-fes\.hero\.[a-z0-9]{10}$/.test(u.searchParams.get("sub_id") ?? "")) fail(`bad sub_id in ${fesLoc}`);
-} else {
-  if (!fesLoc.endsWith("/fr/transfert-aeroport-fes/")) fail(`/go without partner should return to the route page, got ${fesLoc}`);
+if (!fesLoc.endsWith("/fr/transfert-aeroport-fes/")) fail(`/go for the Fès route (Atlas Bay base) should return to its page, got ${fesLoc}`);
+if (mode !== "demo") {
   const demo = await fetch(base + "/demo-partner/");
   if (demo.status !== 404) fail(`/demo-partner/ should 404 outside demo mode, got ${demo.status}`);
 }
 const draftGo = await fetch(base + "/go/fez-ifrane/?lang=en&placement=hero", { redirect: "manual" });
-if (!(draftGo.headers.get("location") ?? "").endsWith("/en/fes-airport-to-ifrane/")) fail("/go for a draft-only route should return to its page");
+if (!(draftGo.headers.get("location") ?? "").endsWith("/en/fes-airport-to-ifrane/")) fail("/go for the Ifrane route should return to its page");
 // Production: every /go/ redirect must use the configured public origin, never localhost.
 if (mode === "production" && process.env.SITE_URL) {
   for (const path of ["/go/aga-taghazout/?lang=en&placement=hero", "/go/fez-fes/?lang=fr&placement=hero", "/go/no-such-route/?lang=en"]) {

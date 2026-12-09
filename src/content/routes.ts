@@ -5636,6 +5636,508 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-fes": {
+    en: {
+      title: "Fes Airport Transfer to the Medina & Hotels | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Fes riad or hotel: meeting point, medina gates, drive time. Own drivers, 24/7. Book on WhatsApp.",
+      h1: "Fes airport transfer to your riad or hotel",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Fes is a car booked in advance for your group only, with a driver waiting for your flight. The airport is south of the city: sources put the drive at roughly 13 to 18 km and about 20 to 40 minutes, depending on traffic and on where you stay. Hotels in the new town are reached at the entrance; for a riad in the medina (Fes el-Bali), the car stops at the nearest gate or point it can reach and you walk the last stretch. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Arriving at a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of Fes el-Bali. Drop-offs happen at gates and squares on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point is closest and whether someone can meet you there with a cart for your luggage.",
+            "Put the riad's name, its phone number and the meeting point it recommends in your booking: we pass them to the driver.",
+          ],
+          list: [
+            "Tell us your riad's name and the drop-off point it recommends.",
+            "Ask your riad to send someone to meet you, especially after dark.",
+          ],
+        },
+        {
+          heading: "Bus 16, grand taxi or a booked transfer",
+          paragraphs: [
+            "City bus 16 links the airport with the new town near the train station. It is the cheapest option, but it runs in the daytime only, it does not go into the medina, and with suitcases you still need a taxi for the last part. Grand taxis wait outside the terminal; agree the fare before you leave.",
+            "A booked transfer costs more than the bus, but the driver is waiting when you land, the price is fixed before the ride, and you go straight to your hotel or the nearest medina gate. It is the simple choice for late arrivals, families and travelers with a lot of luggage.",
+          ],
+        },
+        {
+          heading: "Meeting your driver",
+          paragraphs: [
+            "Send your flight number when you book. We confirm the meeting point on WhatsApp before you land, and the driver follows your flight, so a delay does not mean a missed pickup. Keep your phone on after landing so the driver can reach you.",
+          ],
+        },
+        {
+          heading: "Vehicles and luggage",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. You book the vehicle type; the model depends on which driver is available. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to the medina?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to the city?",
+          a: "Sources put it at roughly 13 to 18 km and about 20 to 40 minutes, depending on traffic and on where you stay in Fes.",
+        },
+        {
+          q: "Can the driver take me to my riad door?",
+          a: "Usually not: cars cannot enter the lanes of the Fes medina. The driver stops at the nearest gate or point a car can reach; ask your riad which one and whether someone can meet you there.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: the trip to the airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, riad or hotel name and address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – médina et hôtels | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre riad ou hôtel à Fès : point de rencontre, portes de la médina, durée. Chauffeurs 24h/24, réservation WhatsApp.",
+      h1: "Transfert de l'aéroport de Fès à votre riad ou hôtel",
+      answer:
+        "Un transfert privé de l'aéroport Fès-Saïss (FEZ) vers Fès, c'est une voiture réservée à l'avance pour votre seul groupe, avec un chauffeur qui attend votre vol. L'aéroport est au sud de la ville : selon les sources, comptez environ 13 à 18 km et 20 à 40 minutes de route, selon la circulation et votre quartier. Dans la ville nouvelle, le chauffeur vous dépose à l'entrée de l'hôtel ; pour un riad de la médina (Fès el-Bali), la voiture s'arrête à la porte ou au point accessible le plus proche et vous faites les derniers mètres à pied. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Arriver à un riad de la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali. Les déposes se font aux portes et places en bordure de la médina, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement du riad. Demandez à votre riad le point le plus proche et si quelqu'un peut vous y attendre avec une charrette pour les bagages.",
+            "Indiquez dans la réservation le nom du riad, son téléphone et le point de rendez-vous qu'il recommande : nous les transmettons au chauffeur.",
+          ],
+          list: [
+            "Donnez-nous le nom du riad et le point de dépose qu'il recommande.",
+            "Demandez au riad d'envoyer quelqu'un vous accueillir, surtout le soir.",
+          ],
+        },
+        {
+          heading: "Bus 16, grand taxi ou transfert réservé",
+          paragraphs: [
+            "Le bus urbain 16 relie l'aéroport à la ville nouvelle, près de la gare. C'est l'option la moins chère, mais il ne circule qu'en journée, il ne va pas jusqu'à la médina et, avec des valises, il faut encore un taxi pour la fin du trajet. Des grands taxis attendent devant le terminal : mettez-vous d'accord sur le tarif avant de partir.",
+            "Un transfert réservé coûte plus cher que le bus, mais le chauffeur vous attend à l'arrivée, le prix est fixé avant le trajet et vous allez directement à votre hôtel ou à la porte de la médina la plus proche. C'est le choix simple pour une arrivée tardive, en famille ou avec beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Retrouver votre chauffeur",
+          paragraphs: [
+            "Envoyez votre numéro de vol à la réservation. Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage, et le chauffeur suit votre vol : un retard ne vous fait pas manquer la prise en charge. Gardez votre téléphone allumé après l'atterrissage.",
+          ],
+        },
+        {
+          heading: "Véhicules et bagages",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Vous réservez le type de véhicule ; le modèle dépend du chauffeur disponible. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à la médina ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps dure le trajet de l'aéroport à Fès ?",
+          a: "Selon les sources, environ 13 à 18 km et 20 à 40 minutes de route, selon la circulation et votre quartier.",
+        },
+        {
+          q: "Le chauffeur peut-il me déposer devant mon riad ?",
+          a: "En général non : les voitures ne peuvent pas entrer dans les ruelles de la médina. Le chauffeur s'arrête à la porte ou au point accessible le plus proche ; demandez à votre riad lequel et si quelqu'un peut vous y attendre.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet vers l'aéroport a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, nom et adresse du riad ou de l'hôtel, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-fez": {
+    en: {
+      title: "Fes Riad & Hotel to Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Fes riad or hotel to Fes-Saïss Airport (FEZ): pickup at the nearest medina gate, luggage, pickup time. Book on WhatsApp, 24/7.",
+      h1: "Fes riad or hotel to airport transfer",
+      answer:
+        "A private transfer from your Fes riad or hotel to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only. Sources put the drive at roughly 13 to 18 km and about 20 to 40 minutes. If you stay in the medina, the car waits at the nearest gate or point it can reach and you walk there with your luggage; hotels in the new town are collected at the entrance. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Leaving a riad in the medina",
+          paragraphs: [
+            "Cars cannot enter the lanes of Fes el-Bali, so the driver waits at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif. Ask your riad which point it uses and arrange for someone to carry your bags there; put that point in your booking.",
+          ],
+          list: [
+            "Tell us the riad's name and the pickup point it recommends.",
+            "Allow extra time for the walk through the medina with luggage.",
+            "Keep your phone on: the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you. Count the walk to the car, the drive and the queues at the airport; your airline's advice on check-in time comes first.",
+          ],
+        },
+        {
+          heading: "Vehicles and luggage",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from my Fes riad to the airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does the drive to Fes airport take?",
+          a: "Sources put it at roughly 20 to 40 minutes for about 13 to 18 km, plus the walk from a medina riad to the car.",
+        },
+        {
+          q: "What time should I leave for my flight?",
+          topic: "meeting",
+          a: "It depends on your flight and on the walk from your riad to the car. We agree the pickup time with you when you book and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: the arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel name and address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert riad ou hôtel Fès – aéroport Fès-Saïss | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport Fès-Saïss (FEZ) : prise en charge à la porte de la médina, bagages, heure de départ. WhatsApp 24h/24.",
+      h1: "Transfert de votre riad ou hôtel à Fès vers l'aéroport",
+      answer:
+        "Un transfert privé de votre riad ou hôtel à Fès vers l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe. Selon les sources, comptez environ 13 à 18 km et 20 à 40 minutes de route. Si vous logez dans la médina, la voiture attend à la porte ou au point accessible le plus proche, où vous la rejoignez avec vos bagages ; dans la ville nouvelle, le chauffeur vous prend à l'entrée de l'hôtel. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Quitter un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali : le chauffeur attend à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif. Demandez à votre riad quel point il utilise et organisez le transport des bagages jusque-là ; indiquez ce point dans la réservation.",
+          ],
+          list: [
+            "Donnez-nous le nom du riad et le point de prise en charge qu'il recommande.",
+            "Prévoyez du temps pour traverser la médina avec vos bagages.",
+            "Gardez votre téléphone allumé : le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge. Comptez la marche jusqu'à la voiture, la route et les files d'attente à l'aéroport ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+        {
+          heading: "Véhicules et bagages",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de mon riad à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il pour aller à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 20 à 40 minutes pour 13 à 18 km, plus la marche entre le riad et la voiture.",
+        },
+        {
+          q: "À quelle heure partir pour mon vol ?",
+          topic: "meeting",
+          a: "Cela dépend de votre vol et de la marche entre le riad et la voiture. Nous convenons avec vous de l'heure de prise en charge à la réservation et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, nom et adresse du riad ou de l'hôtel, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-meknes": {
+    en: {
+      title: "Fes Airport to Meknes Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Meknes: about an hour by road, door to door, no change in Fes. Own drivers, 24/7. Book on WhatsApp.",
+      h1: "Fes airport to Meknes transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Meknes is a car booked in advance for your group only, from the arrivals area to your hotel or riad in Meknes. Sources put the drive at roughly 66 to 76 km and about 50 minutes to 1 hour 15. There is no direct public transport from the airport to Meknes, so the car saves a change in Fes. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Train or private transfer",
+          paragraphs: [
+            "Without a car, the usual way is the city bus 16 from the airport to the Fes new town, then an ONCF train from Fes to Meknes. It is cheaper per person, but it means two changes with your luggage, and the bus runs in the daytime only. Check current train times on the ONCF website.",
+            "A private transfer goes straight from the airport to your address in Meknes, at any hour. It is the simple choice for late arrivals, families, groups and travelers with a lot of luggage.",
+          ],
+        },
+        {
+          heading: "Arriving in the Meknes medina",
+          paragraphs: [
+            "If your riad is inside the old medina, the car stops at the nearest point it can reach, often near Place el-Hedim or one of the gates, and you walk the last stretch. Ask your riad which point is closest and put it in your booking.",
+          ],
+        },
+        {
+          heading: "Meeting your driver",
+          paragraphs: [
+            "Send your flight number when you book. We confirm the meeting point on WhatsApp before you land, and the driver follows your flight. Keep your phone on after landing.",
+          ],
+        },
+        {
+          heading: "Vehicles and luggage",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking. Want to stop on the way? Ask; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Meknes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Meknes?",
+          a: "Sources put it at roughly 66 to 76 km and about 50 minutes to 1 hour 15, depending on traffic and your address in Meknes.",
+        },
+        {
+          q: "Is there a bus or train from Fes airport to Meknes?",
+          a: "Not directly. You take bus 16 to the Fes new town, then the train from Fes to Meknes. Check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Meknes to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, address in Meknes, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Meknès | Atlas Bay Transfers",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Meknès : environ une heure de route, de porte à porte, sans changement à Fès. Chauffeurs 24h/24, réservation WhatsApp.",
+      h1: "Transfert de l'aéroport de Fès à Meknès",
+      answer:
+        "Un transfert privé de l'aéroport Fès-Saïss (FEZ) à Meknès, c'est une voiture réservée à l'avance pour votre seul groupe, de l'aéroport jusqu'à votre hôtel ou riad à Meknès. Selon les sources, comptez environ 66 à 76 km et entre 50 minutes et 1 h 15 de route. Il n'y a pas de transport public direct de l'aéroport à Meknès : la voiture vous évite un changement à Fès. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Train ou transfert privé",
+          paragraphs: [
+            "Sans voiture, on prend en général le bus urbain 16 jusqu'à la ville nouvelle de Fès, puis un train ONCF de Fès à Meknès. C'est moins cher par personne, mais cela fait deux changements avec les bagages, et le bus ne circule qu'en journée. Vérifiez les horaires actuels sur le site de l'ONCF.",
+            "Un transfert privé va directement de l'aéroport à votre adresse à Meknès, à toute heure. C'est le choix simple pour une arrivée tardive, en famille, en groupe ou avec beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina de Meknès",
+          paragraphs: [
+            "Si votre riad est dans la médina, la voiture s'arrête au point accessible le plus proche, souvent près de la place el-Hedim ou d'une des portes, et vous faites les derniers mètres à pied. Demandez à votre riad le point le plus proche et indiquez-le dans la réservation.",
+          ],
+        },
+        {
+          heading: "Retrouver votre chauffeur",
+          paragraphs: [
+            "Envoyez votre numéro de vol à la réservation. Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage, et le chauffeur suit votre vol. Gardez votre téléphone allumé après l'atterrissage.",
+          ],
+        },
+        {
+          heading: "Véhicules et bagages",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle. Envie d'un arrêt en route ? Demandez-nous : nous confirmons si c'est possible et le coût éventuel.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Meknès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Meknès ?",
+          a: "Selon les sources, environ 66 à 76 km et entre 50 minutes et 1 h 15, selon la circulation et votre adresse à Meknès.",
+        },
+        {
+          q: "Y a-t-il un bus ou un train de l'aéroport de Fès à Meknès ?",
+          a: "Pas en direct. Il faut prendre le bus 16 jusqu'à la ville nouvelle de Fès, puis le train de Fès à Meknès. Vérifiez les horaires sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Meknès – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, adresse à Meknès, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "meknes-fez": {
+    en: {
+      title: "Meknes to Fes Airport Transfer | Atlas Bay Transfers",
+      description:
+        "Private transfer from your Meknes hotel or riad to Fes-Saïss Airport (FEZ): about an hour by road, pickup time agreed when you book. Book on WhatsApp, 24/7.",
+      h1: "Meknes to Fes airport transfer",
+      answer:
+        "A private transfer from Meknes to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel or riad in Meknes to the departures area. Sources put the drive at roughly 66 to 76 km and about 50 minutes to 1 hour 15. We agree the pickup time with you from your flight time. The price depends on the vehicle type, and we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Train or private transfer",
+          paragraphs: [
+            "By public transport you take the ONCF train from Meknes to Fes, then city bus 16 or a taxi to the airport: two changes with luggage, and the bus runs in the daytime only. Check current train times on the ONCF website.",
+            "A private transfer goes straight from your door to the airport, including early in the morning. It is the simple choice for families, groups and travelers with a lot of luggage.",
+          ],
+        },
+        {
+          heading: "Pickup in Meknes",
+          paragraphs: [
+            "Hotels are collected at the entrance. If your riad is inside the medina, the driver waits at the nearest point a car can reach; ask your riad which one and put it in your booking.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you, allowing for the drive of about an hour and the queues at the airport. Your airline's advice on check-in time comes first.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Meknes to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Meknes to Fes airport?",
+          a: "Sources put it at roughly 66 to 76 km and about 50 minutes to 1 hour 15, depending on traffic and your pickup address.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Meknes has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Meknes, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Meknès – aéroport de Fès | Atlas Bay Transfers",
+      description:
+        "Transfert privé de votre hôtel ou riad à Meknès vers l'aéroport Fès-Saïss (FEZ) : environ une heure de route, heure de départ fixée à la réservation. WhatsApp 24h/24.",
+      h1: "Transfert de Meknès à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Meknès à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel ou riad à Meknès jusqu'aux départs. Selon les sources, comptez environ 66 à 76 km et entre 50 minutes et 1 h 15 de route. Nous fixons avec vous l'heure de départ selon l'heure de votre vol. Le prix dépend du type de véhicule, et nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Train ou transfert privé",
+          paragraphs: [
+            "En transport public, on prend le train ONCF de Meknès à Fès, puis le bus urbain 16 ou un taxi jusqu'à l'aéroport : deux changements avec les bagages, et le bus ne circule qu'en journée. Vérifiez les horaires actuels sur le site de l'ONCF.",
+            "Un transfert privé va directement de votre porte à l'aéroport, même tôt le matin. C'est le choix simple en famille, en groupe ou avec beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Meknès",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de l'hôtel. Si votre riad est dans la médina, il attend au point accessible le plus proche ; demandez à votre riad lequel et indiquez-le dans la réservation.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge, en comptant environ une heure de route et les files d'attente à l'aéroport. Suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de Meknès à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Meknès à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 66 à 76 km et entre 50 minutes et 1 h 15, selon la circulation et votre adresse de départ.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Meknès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de départ à Meknès, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

@@ -16,6 +16,7 @@ export const NOT_SEARCH_TARGETS: Readonly<Record<string, string>> = {
   "rabat-rba": "No search demand of its own (keyword research 2026-12-06: 0 EN, 0 FR); folded into the Rabat hub. Copy is hand-written; bookable and linked.",
   "tangier-tng": "No search demand of its own (keyword research 2026-12-06: 0 EN, 0 FR); folded into the Tangier hub. Copy is hand-written; bookable and linked.",
   "marrakech-rak": "No search demand of its own (keyword research 2026-12-06: 0 EN, 0 FR; riads' own pages dominate). Copy is hand-written; bookable and linked.",
+  "fes-fez": "No search demand of its own (keyword research 2026-12-06: Fès-airport demand is on the arrival direction); folded into the Fès hub. Copy is hand-written; bookable and linked.",
 };
 
 export function isSearchTarget(routeId: string): boolean {

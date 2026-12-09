@@ -104,8 +104,8 @@ export function organizationJsonLd(locale: Locale) {
     telephone: COMPANY.phoneE164,
     description:
       locale === "en"
-        ? "Tourist-transport company: private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat and Tangier airports."
-        : "Société de transport touristique : transferts aéroport privés avec nos chauffeurs depuis les aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger.",
+        ? "Tourist-transport company: private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes airports."
+        : "Société de transport touristique : transferts aéroport privés avec nos chauffeurs depuis les aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
     address: { "@type": "PostalAddress", streetAddress: "Bloc G1 B5 Dakhla", addressLocality: "Agadir", postalCode: "80000", addressCountry: "MA" },
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
@@ -113,7 +113,7 @@ export function organizationJsonLd(locale: Locale) {
       opens: "00:00",
       closes: "23:59",
     },
-    areaServed: ["Agadir", "Marrakech", "Casablanca", "Rabat", "Tangier"],
+    areaServed: ["Agadir", "Marrakech", "Casablanca", "Rabat", "Tangier", "Fes"],
     ...(BRAND.contactEmail ? { email: BRAND.contactEmail } : {}),
   };
 }

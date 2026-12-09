@@ -96,7 +96,7 @@ Vehicle type (sedan/SUV, minivan or van): `,
   backHome: "Back to the home page",
   footer: {
     tagline:
-      "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Private transfers with our own drivers, 24/7.",
+      "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Private transfers with our own drivers, 24/7.",
     rights: "Atlas Bay Transfers",
     staging: "Staging build — not indexed by search engines.",
   },
@@ -202,7 +202,7 @@ Type de véhicule (berline/SUV, minivan ou van) : `,
   backHome: "Retour à l'accueil",
   footer: {
     tagline:
-      "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Transferts privés avec nos propres chauffeurs, 24h/24 et 7j/7.",
+      "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Transferts privés avec nos propres chauffeurs, 24h/24 et 7j/7.",
     rights: "Atlas Bay Transfers",
     staging: "Version de test — non indexée par les moteurs de recherche.",
   },

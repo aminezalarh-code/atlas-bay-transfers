@@ -133,11 +133,12 @@ describe("indexability", () => {
     // Every hand-written route page that is a search target, and nothing else.
     const expected = Object.keys(ROUTE_CONTENT).filter((id) => isSearchTarget(id)).sort();
     expect(indexed).toEqual(expected);
-    expect(indexed.length).toBe(38);
+    expect(indexed.length).toBe(41);
     for (const id of ["cmn-rabat", "rak-agadir", "tng-chefchaouen", "aga-essaouira"]) expect(indexed).toContain(id);
-    // Not indexed: the Agadir return page (no search demand), template pages, and Fès (no base).
+    // Not indexed: the Agadir return page (no search demand) and template pages. Fès (base since 2026-12-09) is indexed.
     expect(isPageIndexable(getPage("route:agadir-aga")!, prod)).toBe(false);
-    expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(false);
+    expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(true);
+    expect(isPageIndexable(getPage("route:fes-fez")!, prod)).toBe(false);
   });
 });
 

@@ -12,26 +12,26 @@ import { ROUTE_CONTENT } from "@/content/routes";
 import { UI } from "@/content/ui";
 import { HOME, STATIC_PAGES } from "@/content/pages";
 
-/** Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA and TNG airports. */
+/** Atlas Bay operates the rides itself from bases near AGA, RAK, CMN, RBA, TNG and FEZ airports. */
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true" });
 
 describe("direct booking with Atlas Bay", () => {
-  it("covers every route from or to an airport with a base, and nothing else", () => {
-    expect([...SERVED_AIRPORTS].sort()).toEqual(["AGA", "CMN", "RAK", "RBA", "TNG"]);
+  it("covers every route: Atlas Bay has a base at all six airports", () => {
+    expect([...SERVED_AIRPORTS].sort()).toEqual(["AGA", "CMN", "FEZ", "RAK", "RBA", "TNG"]);
     for (const r of ROUTES) {
-      const expected = SERVED_AIRPORTS.has(r.airport) && r.id !== "fez-ifrane" && r.id !== "ifrane-fez";
-      expect(isDirect(r), r.id).toBe(expected);
+      expect(isDirect(r), r.id).toBe(true);
     }
   });
 
-  it("is bookable, launched and linked in production; Fès (no base) is not", () => {
+  it("is bookable, launched and linked in production, Fès included", () => {
     const agadir = getRoute("aga-agadir")!;
     expect(resolveBooking(agadir, prod).state).toBe("direct");
     expect(isLaunched(agadir)).toBe(true);
     expect(isLinkable(agadir, prod)).toBe(true);
     const fes = getRoute("fez-fes")!;
-    expect(resolveBooking(fes, prod).state).toBe("unavailable");
-    expect(isLinkable(fes, prod)).toBe(false);
+    expect(resolveBooking(fes, prod).state).toBe("direct");
+    expect(isLinkable(fes, prod)).toBe(true);
+    expect(resolveBooking(getRoute("fez-ifrane")!, prod).state).toBe("direct");
   });
 
   it("indexes hand-written pages only; template pages stay bookable but out of search", () => {

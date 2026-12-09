@@ -29,9 +29,9 @@ export const HOME: Localized<HomeContent> = {
   en: {
     title: "Morocco Airport Transfers: Agadir, Marrakech & more | Atlas Bay",
     description:
-      "Private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat and Tangier airports: hotels, riads, surf towns. Book on WhatsApp, 24/7.",
+      "Private airport transfers with our own drivers from Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes airports: hotels, riads, surf towns. Book on WhatsApp, 24/7.",
     h1: "Private airport transfers in Morocco",
-    lead: "We are a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Pick your trip, then book with us on WhatsApp or by phone.",
+    lead: "We are a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Pick your trip, then book with us on WhatsApp or by phone.",
     citiesTitle: "Choose your airport",
     agadirBlurb:
       "Al Massira Airport (AGA), about 25 km from the city. Transfers to Agadir hotels and to the surf coast at Taghazout.",
@@ -62,9 +62,9 @@ export const HOME: Localized<HomeContent> = {
   fr: {
     title: "Transferts aéroport au Maroc : Agadir, Marrakech… | Atlas Bay",
     description:
-      "Transferts aéroport privés avec nos chauffeurs depuis Agadir, Marrakech, Casablanca, Rabat et Tanger : hôtels, riads, spots de surf. Réservation WhatsApp 24h/24.",
+      "Transferts aéroport privés avec nos chauffeurs depuis Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès : hôtels, riads, spots de surf. Réservation WhatsApp 24h/24.",
     h1: "Transferts aéroport privés au Maroc",
-    lead: "Nous sommes une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Choisissez votre trajet, puis réservez avec nous sur WhatsApp ou par téléphone.",
+    lead: "Nous sommes une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Choisissez votre trajet, puis réservez avec nous sur WhatsApp ou par téléphone.",
     citiesTitle: "Choisissez votre aéroport",
     agadirBlurb:
       "Aéroport Al Massira (AGA), à environ 25 km de la ville. Transferts vers les hôtels d'Agadir et la côte surf de Taghazout.",
@@ -99,10 +99,10 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
     en: {
       title: "About Atlas Bay Transfers | Private Airport Transfers in Morocco",
       description:
-        "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier. Our drivers, our vehicles.",
+        "Atlas Bay Transfers is a tourist-transport company with bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes. Our drivers, our vehicles.",
       h1: "About Atlas Bay Transfers",
       intro:
-        "Atlas Bay Transfers is a tourist-transport company. We run private transfers with our own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier, 24 hours a day.",
+        "Atlas Bay Transfers is a tourist-transport company. We run private transfers with our own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes, 24 hours a day.",
       sections: [
         {
           heading: "What we do",
@@ -131,10 +131,10 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
     fr: {
       title: "À propos d'Atlas Bay Transfers | Transferts aéroport au Maroc",
       description:
-        "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger. Nos chauffeurs, nos véhicules.",
+        "Atlas Bay Transfers est une société de transport touristique installée près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès. Nos chauffeurs, nos véhicules.",
       h1: "À propos d'Atlas Bay Transfers",
       intro:
-        "Atlas Bay Transfers est une société de transport touristique. Nous assurons des transferts privés avec nos propres chauffeurs, depuis nos bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger, 24h/24.",
+        "Atlas Bay Transfers est une société de transport touristique. Nous assurons des transferts privés avec nos propres chauffeurs, depuis nos bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès, 24h/24.",
       sections: [
         {
           heading: "Ce que nous faisons",
@@ -355,7 +355,7 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         {
           heading: "Nature of the service",
           paragraphs: [
-            "Atlas Bay Transfers is a tourist-transport company. It operates private transfers with its own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat and Tangier.",
+            "Atlas Bay Transfers is a tourist-transport company. It operates private transfers with its own drivers from bases near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes.",
           ],
         },
       ],
@@ -380,7 +380,7 @@ export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "leg
         {
           heading: "Nature du service",
           paragraphs: [
-            "Atlas Bay Transfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat et Tanger.",
+            "Atlas Bay Transfers est une société de transport touristique. Elle assure des transferts privés avec ses propres chauffeurs, depuis ses bases près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès.",
           ],
         },
       ],

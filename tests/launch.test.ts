@@ -142,7 +142,7 @@ describe("live-quote partner deep link (QA fixture)", () => {
 
 describe("hub return pages (searchTarget:false)", () => {
   it("keep a self canonical and stay noindex even when live, until their own content is verified", () => {
-    expect(Object.keys(NOT_SEARCH_TARGETS).sort()).toEqual(["agadir-aga", "casablanca-cmn", "marrakech-rak", "rabat-rba", "tangier-tng"]);
+    expect(Object.keys(NOT_SEARCH_TARGETS).sort()).toEqual(["agadir-aga", "casablanca-cmn", "fes-fez", "marrakech-rak", "rabat-rba", "tangier-tng"]);
     withOffers(SLUG_PARTNER, [slugOffer({ routeId: "agadir-aga" }), slugOffer({ routeId: "aga-agadir" })], () => {
       expect(resolveBooking(getRoute("agadir-aga")!, prod).state).toBe("live");
       expect(isPageIndexable(getPage("route:agadir-aga")!, prod)).toBe(false);

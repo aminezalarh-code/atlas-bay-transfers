@@ -16,7 +16,7 @@ export type Bookable = Exclude<BookingState, { state: "unavailable" }>;
 
 /** Atlas Bay runs this direction itself: the route starts or ends at an airport where it has a base. */
 export function isDirect(route: Route): boolean {
-  return SERVED_AIRPORTS.has(route.airport) && !DRAFT_ONLY_ROUTES.has(route.id);
+  return SERVED_AIRPORTS.has(route.airport);
 }
 
 /**

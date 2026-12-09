@@ -16,8 +16,12 @@ airports of **Agadir, Marrakech, Casablanca, Rabat and Tangier**. Atlas Bay runs
 - **Indexing:** a direct route page is indexable only when it has hand-written EN/FR copy in `src/content/routes.ts`
   and is a search target (`src/data/search-targets.ts`). Pages on the generic template stay bookable and linked but
   noindex until their own copy is written.
-- **Fès** has no base: its routes are unavailable in production. The partner path below (offers, launch approvals,
-  `/go/`, revenue reconciliation) is kept only for routes Atlas Bay does not run.
+- **Bases (2026-12-09):** Agadir, Marrakech, Casablanca, Rabat, Tangier and Fès airports (Fès confirmed by the owner on
+  2026-12-09; Ifrane, previously draft-only, is now booked directly from the Fès base). Every route is direct today.
+  The partner path below (offers, launch approvals, `/go/`, revenue reconciliation) stays in the code for an airport
+  without a base; `DRAFT_ONLY_ROUTES` and the demo fixture only apply on that path.
+- **Indexable route pages in production:** 41 (hand-written copy and search target), including Fès airport → Fès and
+  Fès airport ↔ Meknès. Return pages without demand of their own (incl. Fès → airport) stay noindex.
 - Analytics events: `whatsapp_booking_clicked`, `phone_booking_clicked` (route, language, placement; no personal data).
 
 ## Stack
@@ -89,7 +93,7 @@ pages, one per direction. The launch URLs are unchanged:
 | Marrakech Menara (RAK) | `/en/marrakech-airport-transfer/` | Marrakech, Essaouira, Imsouane, Taghazout & Tamraght |
 | Casablanca Mohammed V (CMN) | `/en/casablanca-airport-transfer/` | Casablanca, Imsouane |
 | Rabat-Salé (RBA) | `/en/rabat-airport-transfer/` | Rabat |
-| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes, Chefchaouen, Ifrane (**draft only**: `/en/fes-airport-to-ifrane/`, `/fr/transfert-aeroport-fes-ifrane/` + return; never bookable, not even in demo, until a licensed FEZ operator confirms both directions) |
+| Fes-Saïss (FEZ) | `/en/fes-airport-transfer/` | Fes, Meknes, Chefchaouen, Ifrane (`/en/fes-airport-to-ifrane/`; booked directly since the Fès base, 2026-12-09; on the partner path it would stay draft-only) |
 | Tangier Ibn Battouta (TNG) | `/en/tangier-airport-transfer/` (FR `/fr/transfert-aeroport-tanger/`) | Tangier, Asilah, Tetouan, Chefchaouen |
 
 **Big-city network:** every airport also serves the five other airport cities, both ways

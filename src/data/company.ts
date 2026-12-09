@@ -24,7 +24,7 @@ export const COMPANY = {
  * booked directly with Atlas Bay (WhatsApp / phone). Exported as a mutable Set so tests of the
  * partner path can clear it (same pattern as OFFERS).
  */
-export const SERVED_AIRPORTS: Set<AirportCode> = new Set<AirportCode>(["AGA", "RAK", "CMN", "RBA", "TNG"]);
+export const SERVED_AIRPORTS: Set<AirportCode> = new Set<AirportCode>(["AGA", "RAK", "CMN", "RBA", "TNG", "FEZ"]);
 
 export interface VehicleType {
   id: "sedan" | "minivan" | "van";
