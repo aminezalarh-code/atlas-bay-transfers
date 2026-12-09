@@ -7380,6 +7380,254 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-erfoud": {
+    en: {
+      title: "Fes Airport to Erfoud Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Erfoud: about 5.5 to 6.5 hours via Midelt and the Ziz valley, door to door, stops on request. Book on WhatsApp.",
+      h1: "Fes airport to Erfoud transfer",
+      answer:
+        "Erfoud is an oasis town in the Tafilalet, in south-east Morocco, known for its dates and its fossil workshops, and a common base for the Erg Chebbi dunes about an hour further on. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you there in one day, through the Middle Atlas, Midelt and the Ziz valley. Sources put the trip at roughly 400 to 420 km and about 5.5 to 6.5 hours of driving, more with stops. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road to the Tafilalet",
+          paragraphs: [
+            "From the airport, the road climbs into the Middle Atlas past Ifrane and Azrou, crosses the Col du Zad to Midelt, then goes down through the Ziz gorges and the palm groves to Errachidia and Erfoud. Sources put the trip at roughly 400 to 420 km and about 5.5 to 6.5 hours of driving; we give you the expected journey time when you book.",
+            "It is a long day on the road. Ask for the stops you want, for example the cedar forest near Azrou, a meal in Midelt or a view over the Ziz valley: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Arriving in Erfoud",
+          paragraphs: [
+            "The road is paved all the way, so the driver takes you to the entrance of your hotel, kasbah or guesthouse, in town or in the palm grove around it. For a place on a track outside town, send us the location when you book so we can confirm the access.",
+            "Going on to Merzouga and the dunes the next day, or staying in a desert camp? Tell us your full plan: Merzouga is about 50 to 55 km further, and Fes airport to Merzouga has its own page.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "The road crosses the Middle Atlas, where snow can close the Col du Zad for a day or more in winter, usually between December and February. If you travel in winter, tell us your plans when you book. If snow is forecast or the pass is closed, we tell you as soon as we know and agree with you what to do.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches run from Fes towards Erfoud, but they leave from the city, not from the airport, and the trip takes most of a day. It costs less per person.",
+            "A private transfer leaves when you land, goes door to door with no change and stops where you ask. Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Erfoud?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Erfoud?",
+          a: "Sources put it at roughly 400 to 420 km and about 5.5 to 6.5 hours of driving, plus the stops you make. In winter, snow in the Middle Atlas can slow or close the road.",
+        },
+        {
+          q: "Can you take us on to Merzouga?",
+          topic: "coverage",
+          a: "Send us your full plan on WhatsApp. Merzouga is about 50 to 55 km beyond Erfoud; we tell you which trips we can do and confirm the price before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Erfoud to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, hotel or address in Erfoud, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Erfoud | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Erfoud : environ 5 h 30 à 6 h 30 par Midelt et la vallée du Ziz, de porte à porte, arrêts sur demande. WhatsApp.",
+      h1: "Transfert de l'aéroport de Fès à Erfoud",
+      answer:
+        "Erfoud est une ville d'oasis du Tafilalet, dans le sud-est du Maroc, connue pour ses dattes et ses ateliers de fossiles, et une étape fréquente avant les dunes de l'Erg Chebbi, à environ une heure de route. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous y conduit en une journée, par le Moyen Atlas, Midelt et la vallée du Ziz. Selon les sources, comptez environ 400 à 420 km et 5 h 30 à 6 h 30 de route, davantage avec les arrêts. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route du Tafilalet",
+          paragraphs: [
+            "Depuis l'aéroport, la route monte dans le Moyen Atlas par Ifrane et Azrou, franchit le col du Zad jusqu'à Midelt, puis descend par les gorges du Ziz et les palmeraies vers Errachidia et Erfoud. Selon les sources, comptez environ 400 à 420 km et 5 h 30 à 6 h 30 de route ; nous vous donnons la durée prévue à la réservation.",
+            "C'est une longue journée de route. Demandez les arrêts que vous souhaitez, par exemple la forêt de cèdres près d'Azrou, un repas à Midelt ou un point de vue sur la vallée du Ziz : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+        {
+          heading: "Arriver à Erfoud",
+          paragraphs: [
+            "La route est goudronnée jusqu'au bout : le chauffeur vous dépose à l'entrée de votre hôtel, kasbah ou maison d'hôtes, en ville ou dans la palmeraie. Pour un établissement sur une piste hors de la ville, envoyez-nous la localisation à la réservation pour que nous confirmions l'accès.",
+            "Vous continuez vers Merzouga et les dunes le lendemain, ou vous dormez en bivouac ? Indiquez-nous votre programme complet : Merzouga est à environ 50 à 55 km plus loin, et le trajet aéroport de Fès – Merzouga a sa propre page.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "La route traverse le Moyen Atlas, où la neige peut fermer le col du Zad pendant un jour ou plus en hiver, en général entre décembre et février. Si vous voyagez en hiver, indiquez votre programme à la réservation. Si de la neige est annoncée ou si le col est fermé, nous vous prévenons dès que nous le savons et convenons avec vous de la suite.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Des cars relient Fès à Erfoud, mais ils partent de la ville, pas de l'aéroport, et le trajet prend la plus grande partie de la journée. C'est moins cher par personne.",
+            "Un transfert privé part à votre arrivée, va de porte à porte sans changement et s'arrête où vous le demandez. Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Erfoud ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Erfoud ?",
+          a: "Selon les sources, environ 400 à 420 km et 5 h 30 à 6 h 30 de route, plus les arrêts. En hiver, la neige dans le Moyen Atlas peut ralentir ou fermer la route.",
+        },
+        {
+          q: "Pouvez-vous nous emmener ensuite à Merzouga ?",
+          topic: "coverage",
+          a: "Envoyez-nous votre programme complet sur WhatsApp. Merzouga est à environ 50 à 55 km après Erfoud ; nous vous disons quels trajets nous pouvons assurer et confirmons le prix avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Erfoud – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, hôtel ou adresse à Erfoud, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "erfoud-fez": {
+    en: {
+      title: "Erfoud to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Erfoud to Fes-Saïss Airport (FEZ): about 5.5 to 6.5 hours via the Ziz valley and Midelt, pickup at your hotel, time planned from your flight.",
+      h1: "Erfoud to Fes airport transfer",
+      answer:
+        "A private transfer from Erfoud to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel, kasbah or guesthouse to the departures area. Sources put the trip at roughly 400 to 420 km and about 5.5 to 6.5 hours of driving, through the Ziz valley, Midelt and the Middle Atlas. Because the drive is long, we plan the departure with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Erfoud",
+          paragraphs: [
+            "The driver collects you at the entrance of your hotel, kasbah or guesthouse, in town or in the palm grove. For a place on a track outside town, send us the location when you book. Put a phone number in your booking; the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Planning around your flight",
+          paragraphs: [
+            "Enter your flight time when you book. With 5.5 to 6.5 hours of driving, stops and the queues at the airport, a same-day trip suits an afternoon or evening flight; for a morning flight, many travelers stop for a night in Midelt or near Fes. We agree the pickup time and any overnight stop with you. Your airline's advice on check-in time comes first.",
+            "In winter, snow can close the Col du Zad for a day or more. If snow is forecast, we tell you before the ride, and for a winter flight it can be safer to leave a day earlier.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches go from Erfoud to Fes city, not to the airport, so you would still need a taxi or city bus 16 to the terminal. A private transfer goes straight from Erfoud to the airport and stops where you ask: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Erfoud to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Erfoud to Fes airport?",
+          a: "Sources put it at roughly 400 to 420 km and about 5.5 to 6.5 hours of driving, plus the stops you make and the weather in the Middle Atlas.",
+        },
+        {
+          q: "Can I catch a flight on the same day I leave Erfoud?",
+          topic: "meeting",
+          a: "Yes for an afternoon or evening flight, given 5.5 to 6.5 hours of driving. We agree the pickup time with you when you book, from your flight time, and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Erfoud has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, hotel or address in Erfoud, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Erfoud – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé d'Erfoud vers l'aéroport Fès-Saïss (FEZ) : environ 5 h 30 à 6 h 30 par la vallée du Ziz et Midelt, prise en charge à l'hôtel, départ selon votre vol.",
+      h1: "Transfert d'Erfoud à l'aéroport de Fès",
+      answer:
+        "Un transfert privé d'Erfoud à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel, kasbah ou maison d'hôtes jusqu'aux départs. Selon les sources, comptez environ 400 à 420 km et 5 h 30 à 6 h 30 de route, par la vallée du Ziz, Midelt et le Moyen Atlas. Le trajet étant long, nous organisons le départ avec vous selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Erfoud",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de votre hôtel, kasbah ou maison d'hôtes, en ville ou dans la palmeraie. Pour un établissement sur une piste hors de la ville, envoyez-nous la localisation à la réservation. Indiquez un numéro de téléphone ; le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "S'organiser selon votre vol",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation. Avec 5 h 30 à 6 h 30 de route, les arrêts et les files d'attente à l'aéroport, un trajet le jour même convient à un vol l'après-midi ou le soir ; pour un vol le matin, beaucoup de voyageurs passent une nuit à Midelt ou près de Fès. Nous convenons avec vous de l'heure de départ et d'une éventuelle étape. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut fermer le col du Zad pendant un jour ou plus. Si de la neige est annoncée, nous vous prévenons avant le trajet ; pour un vol en hiver, partir un jour plus tôt peut être plus sûr.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Les cars vont d'Erfoud à la ville de Fès, pas à l'aéroport : il faut encore un taxi ou le bus urbain 16 jusqu'au terminal. Un transfert privé va directement d'Erfoud à l'aéroport et s'arrête où vous le demandez : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert d'Erfoud à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Erfoud à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 400 à 420 km et 5 h 30 à 6 h 30 de route, plus les arrêts et selon la météo dans le Moyen Atlas.",
+        },
+        {
+          q: "Puis-je prendre un vol le jour où je quitte Erfoud ?",
+          topic: "meeting",
+          a: "Oui pour un vol l'après-midi ou le soir, avec 5 h 30 à 6 h 30 de route. Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Erfoud a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, hôtel ou adresse à Erfoud, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

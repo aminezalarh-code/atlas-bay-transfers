@@ -136,6 +136,8 @@ const LOCAL: Destination[] = [
   d("FEZ", "midelt", { en: "Midelt", fr: "Midelt" }, []),
   // Merzouga: desert village at the Erg Chebbi dunes, a full day from Fès (2026-12-09). The car stops in the
   // village or at the camp meeting point; camps take guests into the dunes themselves.
+  // Erfoud: Tafilalet oasis town (dates, fossils), about 50-55 km before Merzouga (2026-12-09).
+  d("FEZ", "erfoud", { en: "Erfoud", fr: "Erfoud" }, []),
   d("FEZ", "merzouga", { en: "Merzouga", fr: "Merzouga" }, []),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),
