@@ -4,6 +4,8 @@ import { join } from "node:path";
 import { readConfig } from "@/lib/config";
 import { isPageIndexable } from "@/lib/indexability";
 import { PAGES, getPage, pagePath } from "@/lib/pages";
+import { ROUTE_CONTENT } from "@/content/routes";
+import { isSearchTarget } from "@/data/search-targets";
 import { alternates, buildMetadata } from "@/lib/seo";
 import { ROUTES, getRoute } from "@/data/routes";
 import { AIRPORTS } from "@/data/airports";
@@ -128,9 +130,11 @@ describe("indexability", () => {
     expect(isPageIndexable(how, prod)).toBe(true);
     expect(isPageIndexable(privacy, prod)).toBe(false);
     const indexed = PAGES.filter((x) => x.kind === "route" && isPageIndexable(x, prod)).map((x) => x.routeId).sort();
-    expect(indexed).toEqual(
-      ["aga-agadir", "aga-imsouane", "cmn-casablanca", "aga-taghazout", "cmn-marrakech", "essaouira-rak", "marrakech-cmn", "rak-essaouira", "rak-marrakech", "rba-rabat", "taghazout-aga", "tng-tangier"].sort(),
-    );
+    // Every hand-written route page that is a search target, and nothing else.
+    const expected = Object.keys(ROUTE_CONTENT).filter((id) => isSearchTarget(id)).sort();
+    expect(indexed).toEqual(expected);
+    expect(indexed.length).toBe(38);
+    for (const id of ["cmn-rabat", "rak-agadir", "tng-chefchaouen", "aga-essaouira"]) expect(indexed).toContain(id);
     // Not indexed: the Agadir return page (no search demand), template pages, and Fès (no base).
     expect(isPageIndexable(getPage("route:agadir-aga")!, prod)).toBe(false);
     expect(isPageIndexable(getPage("route:fez-fes")!, prod)).toBe(false);
