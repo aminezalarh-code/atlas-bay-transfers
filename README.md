@@ -20,8 +20,8 @@ airports of **Agadir, Marrakech, Casablanca, Rabat and Tangier**. Atlas Bay runs
   2026-12-09; Ifrane, previously draft-only, is now booked directly from the Fès base). Every route is direct today.
   The partner path below (offers, launch approvals, `/go/`, revenue reconciliation) stays in the code for an airport
   without a base; `DRAFT_ONLY_ROUTES` and the demo fixture only apply on that path.
-- **Indexable route pages in production:** 57 (hand-written copy and search target), including Fès airport → Fès,
-  Fès airport ↔ Meknès, Chefchaouen, Ifrane, Azrou, Midelt, Errachidia, Erfoud, Rissani and Merzouga. Return pages without demand of their own (incl. Fès → airport) stay noindex.
+- **Indexable route pages in production:** 104 (hand-written copy and search target). Since 2026-12-09 every route,
+  in both directions, has its own hand-written EN/FR copy (no page uses the generic template). Return pages without demand of their own (incl. Fès → airport) stay noindex.
 - Analytics events: `whatsapp_booking_clicked`, `phone_booking_clicked` (route, language, placement; no personal data).
 
 ## Stack

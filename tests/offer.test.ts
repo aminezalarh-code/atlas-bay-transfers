@@ -13,6 +13,7 @@ import { ROUTE_CONTENT } from "@/content/routes";
 import { routeContent } from "@/content/template";
 import type { DirectionOffer, Partner } from "@/types";
 import { withPartnerMode } from "./helpers/partner-mode";
+import { withoutContent } from "./helpers/without-content";
 
 // Partner-path tests: Atlas Bay bases switched off (see tests/direct.test.ts for direct booking).
 withPartnerMode();
@@ -101,10 +102,12 @@ describe("per-direction offers", () => {
   });
 
   it("keeps a launched page on the generic template out of search until its own copy is written", () => {
-    withOffers([offer("rak-imsouane")], () => {
-      expect(isLinkable(getRoute("rak-imsouane")!, prod)).toBe(true);
-      expect(isPageIndexable(getPage("route:rak-imsouane")!, prod)).toBe(false);
-    });
+    withOffers([offer("rak-imsouane")], () =>
+      withoutContent("rak-imsouane", () => {
+        expect(isLinkable(getRoute("rak-imsouane")!, prod)).toBe(true);
+        expect(isPageIndexable(getPage("route:rak-imsouane")!, prod)).toBe(false);
+      }),
+    );
   });
 });
 

@@ -8124,6 +8124,6473 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "rak-imsouane": {
+    en: {
+      title: "Marrakech Airport to Imsouane Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from Marrakech Menara Airport (RAK) to Imsouane: around four hours to the coast, drop-off at the Bay or the harbour, surfboards, price confirmed.",
+      h1: "Marrakech airport to Imsouane transfer",
+      answer:
+        "Imsouane is a small fishing and surf village on the Atlantic coast between Essaouira and Agadir. A private transfer collects you at Marrakech Menara Airport (RAK) and drives you straight to your hotel, guesthouse or surf camp in the village. Sources put the drive at roughly 230 to 270 km and about three and a half to four and a half hours, depending on the route, traffic and stops. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The drive from Marrakech to the coast",
+          paragraphs: [
+            "The car leaves Marrakech heading west across the plain, then reaches the coast and the last stretch down to the village, which is narrow and winding as it drops from the cliffs to the sea. Sources put the trip at roughly 230 to 270 km and three and a half to four and a half hours; we give you the expected time when you book.",
+            "A long ride after a flight is easier with a break. If you want a stop for a meal or to stretch your legs, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Where in Imsouane? The Bay or the harbour",
+          paragraphs: [
+            "The village has two ends: the harbour side, with the Cathedral Point headland, and the long bay where many surf camps are. Give the exact name of your accommodation and a phone number so the driver stops at the right end.",
+            "Some guesthouses sit on lanes a car cannot use, so the driver stops at the nearest point the car can reach. Ask your host where cars drop guests and whether someone can help with luggage and boards.",
+          ],
+        },
+        {
+          heading: "Surfboards and bulky luggage",
+          paragraphs: [
+            "Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them. Tell us too how many passengers and suitcases you have, so we send the right vehicle type: sedan or SUV, minivan or van.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train to Imsouane and no direct public bus from Marrakech airport. By coach, you first take a taxi into Marrakech, then a coach towards the coast, usually with a change and a local taxi for the last part. It costs less per person but takes much longer.",
+          ],
+          list: [
+            "The coach suits a solo traveler with light luggage, a daytime arrival and flexible plans.",
+            "A private car goes door to door with no change, which suits families, groups, boards, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Going back to the airport",
+          paragraphs: [
+            "The reverse trip, from Imsouane to Marrakech airport, has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message. If you have not booked your flights yet, note that Agadir airport is much closer to Imsouane.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Marrakech airport to Imsouane?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech airport to Imsouane?",
+          a: "Sources put it at roughly 230 to 270 km and about three and a half to four and a half hours, depending on the route, traffic and stops. We give you the expected time when you book.",
+        },
+        {
+          q: "Where do I meet the driver at Marrakech airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I bring my surfboard?",
+          topic: "boards",
+          a: "Tell us about boards when you book, with their number and length; we confirm whether and how we can carry them.",
+        },
+        {
+          q: "Can I book the trip back to Marrakech airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Marrakech – Imsouane : transfert privé",
+      description:
+        "Transfert privé de l'aéroport Marrakech Menara (RAK) à Imsouane : environ quatre heures de route, dépose côté baie ou côté port, planches de surf, prix confirmé.",
+      h1: "Transfert de l'aéroport de Marrakech à Imsouane",
+      answer:
+        "Imsouane est un petit village de pêcheurs et de surf sur la côte atlantique, entre Essaouira et Agadir. Le transfert privé vous prend en charge à l'aéroport Marrakech Menara (RAK) et vous conduit directement à votre hôtel, maison d'hôtes ou surf camp au village. Les sources indiquent environ 230 à 270 km, soit trois heures et demie à quatre heures et demie de route selon l'itinéraire, la circulation et les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de Marrakech vers la côte",
+          paragraphs: [
+            "La voiture quitte Marrakech vers l'ouest à travers la plaine, rejoint la côte puis la dernière portion vers le village, étroite et sinueuse, qui descend de la falaise jusqu'à la mer. Les sources indiquent environ 230 à 270 km et trois heures et demie à quatre heures et demie ; nous vous indiquons la durée prévue à la réservation.",
+            "Après un vol, un long trajet passe mieux avec une pause. Si vous souhaitez vous arrêter pour manger ou vous dégourdir les jambes, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Où à Imsouane ? La baie ou le port",
+          paragraphs: [
+            "Le village a deux côtés : le port, avec la pointe de Cathedral, et la longue baie où se trouvent beaucoup de surf camps. Indiquez le nom exact de votre hébergement et un téléphone pour que le chauffeur s'arrête du bon côté.",
+            "Certaines maisons d'hôtes donnent sur des ruelles non carrossables : le chauffeur s'arrête alors au point le plus proche accessible en voiture. Demandez à votre hôte où les voitures déposent les clients et si quelqu'un peut aider pour les bagages et les planches.",
+          ],
+        },
+        {
+          heading: "Planches de surf et bagages encombrants",
+          paragraphs: [
+            "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter. Indiquez aussi le nombre de passagers et de valises, pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Imsouane ni de bus direct depuis l'aéroport de Marrakech. En car, il faut d'abord un taxi jusqu'à Marrakech, puis un car vers la côte, en général avec une correspondance et un taxi local pour la fin. C'est moins cher par personne, mais bien plus long.",
+          ],
+          list: [
+            "Le car convient à un voyageur seul, avec peu de bagages, une arrivée de jour et un programme flexible.",
+            "La voiture privée va de porte à porte, sans changement : idéale pour une famille, un groupe, des planches, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport",
+          paragraphs: [
+            "Le trajet inverse, d'Imsouane à l'aéroport de Marrakech, a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp. Si vos vols ne sont pas encore réservés, sachez que l'aéroport d'Agadir est bien plus proche d'Imsouane.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Marrakech à Imsouane ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Marrakech à Imsouane ?",
+          a: "Les sources indiquent environ 230 à 270 km, soit trois heures et demie à quatre heures et demie selon l'itinéraire, la circulation et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Marrakech ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
+          a: "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "imsouane-rak": {
+    en: {
+      title: "Imsouane to Marrakech Airport Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from Imsouane to Marrakech Menara Airport (RAK): pickup at the Bay or the harbour, around four hours by road, surfboards and your pickup time.",
+      h1: "Imsouane to Marrakech airport transfer",
+      answer:
+        "A private transfer from Imsouane to Marrakech Menara Airport (RAK) is a car booked in advance for your group only. The driver collects you at your guesthouse or surf camp, or at the nearest point a car can reach, climbs the narrow road out of the village and drives inland to the airport, which sits about 3.5 km from central Marrakech. Sources put the drive at roughly 230 to 270 km and about three and a half to four and a half hours, so choose a pickup time with a wide margin. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup at the Bay or the harbour",
+          paragraphs: [
+            "Imsouane has two ends: the harbour side, with the Cathedral Point headland, and the long bay. Give the exact name of your accommodation and a phone number so the driver goes to the right end.",
+            "Some guesthouses sit on lanes a car cannot use, so the driver waits at the nearest point the car can reach. Ask your host where cars usually collect guests and whether someone can help with luggage and boards.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Count roughly three and a half to four and a half hours of driving, plus a margin for the slow road out of the village and for any break on the way. Most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. Give your flight time when you book; we agree the pickup time with you then.",
+            "If you want a stop on the way, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Surfboards on the way home",
+          paragraphs: [
+            "Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them. Boards and bags decide the vehicle type: sedan or SUV, minivan or van.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train from Imsouane and no direct public bus to Marrakech airport. Public transport usually means a local taxi, a coach with a change towards Marrakech and a taxi from the bus station to the airport: cheaper per person, but slow and hard to time with a flight. A private car goes door to door with no change, which is simpler with an early flight, a group or boards.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Imsouane to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Imsouane to Marrakech airport?",
+          a: "Sources put the drive at roughly 230 to 270 km and about three and a half to four and a half hours, depending on the route, traffic and stops. We give you the expected time when you book.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time and the exact pickup point (Bay or harbour side) with you when you book, based on your flight time.",
+        },
+        {
+          q: "Can I bring my surfboard?",
+          topic: "boards",
+          a: "Tell us about boards when you book, with their number and length; we confirm whether and how we can carry them.",
+        },
+        {
+          q: "Can I book the trip from the airport at the same time?",
+          topic: "return",
+          a: "The trip from Marrakech airport to Imsouane has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Imsouane – aéroport de Marrakech : transfert | Atlas Bay",
+      description:
+        "Transfert privé d'Imsouane vers l'aéroport Marrakech Menara (RAK) : prise en charge côté baie ou côté port, environ quatre heures de route, planches, horaire.",
+      h1: "Transfert d'Imsouane à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé d'Imsouane vers l'aéroport Marrakech Menara (RAK), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre maison d'hôtes ou surf camp, ou au point le plus proche accessible en voiture, remonte la petite route qui sort du village et file vers l'intérieur jusqu'à l'aéroport, à environ 3,5 km du centre de Marrakech. Les sources indiquent environ 230 à 270 km, soit trois heures et demie à quatre heures et demie de route : choisissez une heure de départ avec une large marge. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge côté baie ou côté port",
+          paragraphs: [
+            "Imsouane a deux côtés : le port, avec la pointe de Cathedral, et la longue baie. Indiquez le nom exact de votre hébergement et un téléphone pour que le chauffeur aille du bon côté.",
+            "Certaines maisons d'hôtes donnent sur des ruelles non carrossables : le chauffeur attend alors au point le plus proche accessible en voiture. Demandez à votre hôte où les voitures prennent habituellement les clients et si quelqu'un peut aider pour les bagages et les planches.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Comptez trois heures et demie à quatre heures et demie de route, plus une marge pour la sortie lente du village et une éventuelle pause. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie. Indiquez l'heure de votre vol à la réservation : nous convenons alors avec vous de l'heure de prise en charge.",
+            "Si vous souhaitez un arrêt en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Planches de surf au retour",
+          paragraphs: [
+            "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter. Planches et sacs déterminent le type de véhicule : berline ou SUV, minivan ou van.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a ni train à Imsouane ni bus direct vers l'aéroport de Marrakech. En transport public, il faut en général un taxi local, un car avec correspondance vers Marrakech, puis un taxi de la gare routière à l'aéroport : moins cher par personne, mais lent et difficile à caler sur un vol. La voiture privée va de porte à porte sans changement, plus simple pour un vol matinal, un groupe ou des planches.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Imsouane à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il d'Imsouane à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 230 à 270 km, soit trois heures et demie à quatre heures et demie selon l'itinéraire, la circulation et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure et du lieu exact de prise en charge (côté baie ou côté port) à la réservation, selon l'heure de votre vol.",
+        },
+        {
+          q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
+          a: "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+        },
+        {
+          q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Le trajet de l'aéroport de Marrakech à Imsouane a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-imsouane": {
+    en: {
+      title: "Casablanca Airport to Imsouane Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to Imsouane: a long day of about five hours or more by road, breaks, surfboards and price confirmed first.",
+      h1: "Casablanca airport to Imsouane transfer",
+      answer:
+        "Imsouane is a small fishing and surf village on the Atlantic coast between Essaouira and Agadir, a long way south of Casablanca. A private transfer collects you at Casablanca Mohammed V Airport (CMN) and drives you all the way to your hotel, guesthouse or surf camp in the village. Sources put the drive at roughly 440 to 480 km and about five to five and a half hours without breaks, so plan for most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long drive: what to expect",
+          paragraphs: [
+            "Most of the trip follows the toll motorway south past Marrakech, then the roads west to the coast and the narrow, winding last stretch down to the village. Sources put it at roughly 440 to 480 km and five to five and a half hours of driving; with breaks, expect longer. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Ask for the breaks you want when you book. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Split the trip, or fly closer?",
+          paragraphs: [
+            "After a long flight, some travelers prefer to spend a night on the way, for example in Marrakech, and continue to the coast the next day. Ask us and we plan it with you.",
+            "If you have not booked your flights yet, Agadir airport is much closer to Imsouane, at around two hours by road. Flying there can save most of the drive.",
+          ],
+        },
+        {
+          heading: "Train, coach or private transfer?",
+          paragraphs: [
+            "Casablanca airport has its own train station, but no train goes anywhere near Imsouane. Rail and coach together mean the train towards Marrakech, then a coach towards the coast, usually a change, and a local taxi for the last part. It costs less per person but takes most of a day; check current train times on the ONCF website.",
+          ],
+          list: [
+            "Train and coach suit a solo traveler with light luggage and a flexible day.",
+            "A private car goes door to door with no change, which suits families, groups, boards, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving in Imsouane with boards",
+          paragraphs: [
+            "The village has two ends, the harbour with the Cathedral Point headland and the long bay; give the exact name of your accommodation and a phone number. Some guesthouses sit on lanes a car cannot use, so the driver stops at the nearest point the car can reach.",
+            "Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them. Tell us how many passengers and suitcases you have, so we send the right vehicle type: sedan or SUV, minivan or van.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca airport to Imsouane?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Imsouane?",
+          a: "Sources put it at roughly 440 to 480 km and about five to five and a half hours without breaks. With stops, plan for most of a day; we give you the expected time when you book.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can we stop for a night on the way?",
+          a: "Yes, many travelers split such a long trip. Ask us and we plan it with you; we confirm each stop, and any extra cost, before the ride.",
+        },
+        {
+          q: "Can I book the trip back to Casablanca airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Casablanca – Imsouane : taxi privé",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Imsouane : une longue journée d'environ cinq heures de route ou plus, pauses, planches, prix confirmé.",
+      h1: "Transfert de l'aéroport de Casablanca à Imsouane",
+      answer:
+        "Imsouane est un petit village de pêcheurs et de surf sur la côte atlantique, entre Essaouira et Agadir, loin au sud de Casablanca. Le transfert privé vous prend en charge à l'aéroport Mohammed V de Casablanca (CMN) et vous conduit jusqu'à votre hôtel, maison d'hôtes ou surf camp au village. Les sources indiquent environ 440 à 480 km, soit cinq heures à cinq heures et demie de route sans pause : prévoyez l'essentiel d'une journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un long trajet : à quoi s'attendre",
+          paragraphs: [
+            "L'essentiel du trajet suit l'autoroute à péage vers le sud jusqu'au-delà de Marrakech, puis les routes vers la côte et la dernière portion, étroite et sinueuse, qui descend au village. Les sources indiquent environ 440 à 480 km et cinq heures à cinq heures et demie de conduite ; avec les pauses, comptez davantage. Nous vous indiquons la durée prévue à la réservation, et nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Indiquez les pauses souhaitées à la réservation. Nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Couper le trajet, ou atterrir plus près ?",
+          paragraphs: [
+            "Après un long vol, certains voyageurs préfèrent passer une nuit en route, par exemple à Marrakech, et rejoindre la côte le lendemain. Demandez-nous : nous l'organisons avec vous.",
+            "Si vos vols ne sont pas encore réservés, l'aéroport d'Agadir est bien plus proche d'Imsouane, à environ deux heures de route. Y atterrir évite l'essentiel du trajet.",
+          ],
+        },
+        {
+          heading: "Train, car ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport de Casablanca a sa propre gare, mais aucun train ne va près d'Imsouane. En train puis en car, il faut rejoindre Marrakech, prendre un car vers la côte, en général avec une correspondance, puis un taxi local pour la fin. C'est moins cher par personne, mais cela prend l'essentiel d'une journée ; vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "Train et car conviennent à un voyageur seul, avec peu de bagages et une journée flexible.",
+            "La voiture privée va de porte à porte, sans changement : idéale pour une famille, un groupe, des planches, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver à Imsouane avec des planches",
+          paragraphs: [
+            "Le village a deux côtés, le port avec la pointe de Cathedral et la longue baie : indiquez le nom exact de votre hébergement et un téléphone. Certaines maisons d'hôtes donnent sur des ruelles non carrossables ; le chauffeur s'arrête alors au point le plus proche accessible en voiture.",
+            "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter. Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Casablanca à Imsouane ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Casablanca à Imsouane ?",
+          a: "Les sources indiquent environ 440 à 480 km, soit cinq heures à cinq heures et demie sans pause. Avec les arrêts, prévoyez l'essentiel d'une journée ; nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Peut-on faire étape une nuit en route ?",
+          a: "Oui, beaucoup de voyageurs coupent un trajet aussi long. Demandez-nous : nous l'organisons avec vous et vous confirmons chaque arrêt, et son prix éventuel, avant le trajet.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "imsouane-cmn": {
+    en: {
+      title: "Imsouane to Casablanca Airport (CMN) Transfer | Atlas Bay",
+      description:
+        "Private transfer from Imsouane to Casablanca Mohammed V Airport (CMN): about five hours or more by road, pickup time for your flight, breaks and surfboards.",
+      h1: "Imsouane to Casablanca airport transfer",
+      answer:
+        "A private transfer from Imsouane to Casablanca Mohammed V Airport (CMN) is a car booked in advance for your group only. The driver collects you at your guesthouse or surf camp, or at the nearest point a car can reach, and drives north to the airport, which lies about 30 km south of Casablanca according to ONDA. Sources put the drive at roughly 440 to 480 km and about five to five and a half hours without breaks, so plan a very early start or a night on the way. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add five to five and a half hours of driving, breaks, a margin for traffic and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure. Give your flight time when you book; we agree the pickup time with you then.",
+            "Most of the way north is on the toll motorway; we tell you whether tolls are included when we confirm the price. Ask for the breaks you want; we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Split the trip, or fly from closer?",
+          paragraphs: [
+            "With an early flight, some travelers leave the coast the day before and spend a night on the way, for example in Marrakech or near Casablanca airport. Ask us and we plan it with you.",
+            "If your flight is not booked yet, Agadir airport is about two hours from Imsouane and Marrakech airport roughly four; either can save a long day on the road.",
+          ],
+        },
+        {
+          heading: "Pickup in Imsouane and surfboards",
+          paragraphs: [
+            "Give the exact name of your accommodation, the Bay or the harbour side, and a phone number. Some guesthouses sit on lanes a car cannot use, so the driver waits at the nearest point the car can reach.",
+            "Tell us about boards when you book, with their number and length, and we confirm whether and how we can carry them.",
+          ],
+        },
+        {
+          heading: "Coach and train, or private transfer?",
+          paragraphs: [
+            "No train serves Imsouane. Public transport means a local taxi, a coach towards Marrakech, usually with a change, then the train to Casablanca airport, the only airport here with its own station. It costs less per person but takes most of a day; check current train times on the ONCF website. A private car goes door to door with no change.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Imsouane to Casablanca airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Imsouane to Casablanca airport?",
+          a: "Sources put the drive at roughly 440 to 480 km and about five to five and a half hours without breaks. We give you the expected time when you book.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time and the exact pickup point (Bay or harbour side) with you when you book, based on your flight time.",
+        },
+        {
+          q: "Can I bring my surfboard?",
+          topic: "boards",
+          a: "Tell us about boards when you book, with their number and length; we confirm whether and how we can carry them.",
+        },
+        {
+          q: "Can I book the trip from the airport at the same time?",
+          topic: "return",
+          a: "The trip from Casablanca airport to Imsouane has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Imsouane – aéroport de Casablanca : transfert privé",
+      description:
+        "Transfert privé d'Imsouane vers l'aéroport Mohammed V de Casablanca (CMN) : environ cinq heures de route ou plus, heure de départ, pauses et planches de surf.",
+      h1: "Transfert d'Imsouane à l'aéroport de Casablanca",
+      answer:
+        "Un transfert privé d'Imsouane vers l'aéroport Mohammed V de Casablanca (CMN), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre maison d'hôtes ou surf camp, ou au point le plus proche accessible en voiture, et remonte vers le nord jusqu'à l'aéroport, situé à environ 30 km au sud de Casablanca selon l'ONDA. Les sources indiquent environ 440 à 480 km, soit cinq heures à cinq heures et demie de route sans pause : prévoyez un départ très matinal ou une nuit en route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez cinq heures à cinq heures et demie de route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Indiquez l'heure de votre vol à la réservation : nous convenons alors avec vous de l'heure de prise en charge.",
+            "L'essentiel du trajet vers le nord se fait sur l'autoroute à péage ; nous vous précisons si les péages sont inclus en confirmant le prix. Indiquez les pauses souhaitées : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Couper le trajet, ou partir d'un aéroport plus proche ?",
+          paragraphs: [
+            "Avec un vol matinal, certains voyageurs quittent la côte la veille et passent une nuit en route, par exemple à Marrakech ou près de l'aéroport de Casablanca. Demandez-nous : nous l'organisons avec vous.",
+            "Si votre vol n'est pas encore réservé, l'aéroport d'Agadir est à environ deux heures d'Imsouane et celui de Marrakech à environ quatre : de quoi éviter une longue journée de route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Imsouane et planches de surf",
+          paragraphs: [
+            "Indiquez le nom exact de votre hébergement, côté baie ou côté port, et un téléphone. Certaines maisons d'hôtes donnent sur des ruelles non carrossables : le chauffeur attend alors au point le plus proche accessible en voiture.",
+            "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+          ],
+        },
+        {
+          heading: "Car et train, ou transfert privé ?",
+          paragraphs: [
+            "Aucun train ne dessert Imsouane. En transport public, il faut un taxi local, un car vers Marrakech, en général avec une correspondance, puis le train jusqu'à l'aéroport de Casablanca, le seul de la région à avoir sa gare. C'est moins cher par personne, mais cela prend l'essentiel d'une journée ; vérifiez les horaires du jour sur le site de l'ONCF. La voiture privée va de porte à porte, sans changement.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Imsouane à l'aéroport de Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il d'Imsouane à l'aéroport de Casablanca ?",
+          a: "Les sources indiquent environ 440 à 480 km, soit cinq heures à cinq heures et demie de route sans pause. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure et du lieu exact de prise en charge (côté baie ou côté port) à la réservation, selon l'heure de votre vol.",
+        },
+        {
+          q: "Puis-je emporter ma planche de surf ?",
+          topic: "boards",
+          a: "Parlez-nous de vos planches à la réservation, avec leur nombre et leur longueur : nous vous confirmons si et comment nous pouvons les transporter.",
+        },
+        {
+          q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Le trajet de l'aéroport de Casablanca à Imsouane a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-aga": {
+    en: {
+      title: "Marrakech to Agadir Airport (AGA) Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from your Marrakech hotel or riad to Agadir Al Massira Airport (AGA): about three hours by motorway, medina pickup points and your pickup time.",
+      h1: "Marrakech to Agadir airport transfer",
+      answer:
+        "A private transfer from Marrakech to Agadir Al Massira Airport (AGA) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest car-accessible point for a medina riad, and drives by motorway over the High Atlas to the airport, which lies about 25 km from Agadir on the far, south-east side of the city. Sources put the drive at roughly 240 to 270 km and about two and a half to three and a half hours, so choose a pickup time with a wide margin. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic and mountain weather, and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. Give your flight time when you book; we agree the pickup time with you then.",
+            "Most of the trip follows the toll motorway south-west across the western High Atlas; we tell you whether tolls are included when we confirm the price. If you want a break, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Pickup from a riad in the Marrakech medina",
+          paragraphs: [
+            "Most lanes in the Marrakech medina are too narrow for cars or are pedestrian only, so the driver waits at the nearest point a car can reach. Ask your riad where cars collect guests and arrange help with luggage to that point; put the riad's name and phone number in your booking.",
+            "Hotels outside the medina, in Gueliz, Hivernage or the Palmeraie, are collected at the entrance.",
+          ],
+        },
+        {
+          heading: "Coach or private transfer?",
+          paragraphs: [
+            "There is no train to Agadir: the city has no railway station. CTM coaches run from Marrakech to Agadir, but they arrive at a bus station in the city, about 25 km from the airport, so you need a taxi for the last part. The coach costs less per person; a private car goes door to door with no change, which is simpler with a flight to catch, children or a lot of luggage.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Marrakech to Agadir airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Agadir airport?",
+          a: "Sources put it at roughly 240 to 270 km and about two and a half to three and a half hours, depending on traffic, mountain weather and stops. We give you the expected time when you book.",
+        },
+        {
+          q: "How early should I leave Marrakech for a flight from Agadir?",
+          topic: "meeting",
+          a: "Count the drive, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and the exact pickup point with you.",
+        },
+        {
+          q: "Can the driver pick me up at my riad in the medina?",
+          a: "Usually not at the door. The driver waits at the nearest point a car can reach; ask your riad which one and arrange help with luggage.",
+        },
+        {
+          q: "Can I book the trip from Agadir airport too?",
+          topic: "return",
+          a: "The trip from Agadir airport to Marrakech has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech – aéroport d'Agadir : transfert privé",
+      description:
+        "Transfert privé de votre hôtel ou riad à Marrakech vers l'aéroport Agadir Al Massira (AGA) : environ trois heures d'autoroute, prise en charge en médina, horaire.",
+      h1: "Transfert de Marrakech à l'aéroport d'Agadir",
+      answer:
+        "Un transfert privé de Marrakech vers l'aéroport Agadir Al Massira (AGA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point accessible le plus proche pour un riad de la médina, et rejoint l'aéroport par l'autoroute, à travers le Haut Atlas ; l'aéroport se trouve à environ 25 km d'Agadir, de l'autre côté de la ville, au sud-est. Les sources indiquent environ 240 à 270 km, soit deux heures et demie à trois heures et demie de route : choisissez une heure de départ avec une large marge. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation et la météo en montagne, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Indiquez l'heure de votre vol à la réservation : nous convenons alors avec vous de l'heure de prise en charge.",
+            "L'essentiel du trajet suit l'autoroute à péage vers le sud-ouest, à travers le Haut Atlas occidental ; nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Prise en charge depuis un riad de la médina",
+          paragraphs: [
+            "La plupart des ruelles de la médina de Marrakech sont trop étroites pour les voitures ou piétonnes : le chauffeur attend au point le plus proche accessible en voiture. Demandez à votre riad où les voitures prennent les clients et organisez l'aide pour les bagages jusqu'à ce point ; indiquez le nom et le téléphone du riad dans la réservation.",
+            "Les hôtels hors médina, à Guéliz, à l'Hivernage ou à la Palmeraie, sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Agadir : la ville n'a pas de gare ferroviaire. Les cars CTM relient Marrakech à Agadir, mais ils arrivent à une gare routière en ville, à environ 25 km de l'aéroport : il faut un taxi pour la fin du trajet. Le car coûte moins cher par personne ; la voiture privée va de porte à porte sans changement, plus simple avec un vol à prendre, des enfants ou beaucoup de bagages.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Marrakech à l'aéroport d'Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à l'aéroport d'Agadir ?",
+          a: "Les sources indiquent environ 240 à 270 km, soit deux heures et demie à trois heures et demie selon la circulation, la météo en montagne et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Marrakech pour un vol à Agadir ?",
+          topic: "meeting",
+          a: "Comptez la route, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation, et nous convenons avec vous de l'heure et du lieu exact de prise en charge.",
+        },
+        {
+          q: "Le chauffeur peut-il venir à mon riad dans la médina ?",
+          a: "En général, pas jusqu'à la porte. Le chauffeur attend au point le plus proche accessible en voiture ; demandez lequel à votre riad et organisez l'aide pour les bagages.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport d'Agadir ?",
+          topic: "return",
+          a: "Le trajet de l'aéroport d'Agadir à Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "agadir-rak": {
+    en: {
+      title: "Agadir to Marrakech Airport (RAK) Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from your Agadir hotel or apartment to Marrakech Menara Airport (RAK): roughly 250 km by motorway, your pickup time and no coach change.",
+      h1: "Agadir to Marrakech airport transfer",
+      answer:
+        "A private transfer from Agadir to Marrakech Menara Airport (RAK) is a car booked in advance for your group only. The driver collects you at your hotel or apartment in Agadir and drives by motorway over the High Atlas to the airport, which sits about 3.5 km from central Marrakech. Sources put the drive at roughly 250 to 260 km and about two and a half to three and a half hours, depending on traffic and stops, so choose a pickup time with a wide margin. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic and mountain weather, and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. Give your flight time when you book; we agree the pickup time with you then.",
+            "Most of the trip follows the toll motorway north-east across the western High Atlas; we tell you whether tolls are included when we confirm the price. If you want a break, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Pickup in Agadir",
+          paragraphs: [
+            "The driver collects you at the hotel entrance or reception, whether you stay on the seafront, in Founty, at the Marina or in Talborjt. For an apartment or holiday rental, put the full address and a phone number in your booking; some residences are gated, so the driver may wait at the main gate.",
+          ],
+        },
+        {
+          heading: "Coach or private transfer?",
+          paragraphs: [
+            "There is no train from Agadir: the city has no railway station. CTM coaches run from Agadir to Marrakech, but they arrive at a bus station in the city, so you need a taxi to the airport for the last part.",
+          ],
+          list: [
+            "The coach costs less per person and suits light luggage and a relaxed schedule.",
+            "A private car goes door to door with no change, which suits families, groups, heavy luggage and an early flight.",
+          ],
+        },
+        {
+          heading: "Luggage and vehicle type",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. Mention golf bags, pushchairs or surfboards; tell us about boards and we confirm whether and how we can carry them.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Agadir to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir to Marrakech airport?",
+          a: "Sources put it at roughly 250 to 260 km and about two and a half to three and a half hours, depending on traffic, mountain weather and stops. We give you the expected time when you book.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time and the exact pickup point with you when you book, based on your flight time.",
+        },
+        {
+          q: "Is there a bus from Agadir to Marrakech airport?",
+          a: "Not directly. CTM coaches go from Agadir to a bus station in Marrakech, not to the airport, so you need a taxi for the last part. Check current times with the coach company.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport too?",
+          topic: "return",
+          a: "The trip from Marrakech airport to Agadir has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Agadir – aéroport de Marrakech : taxi privé",
+      description:
+        "Transfert privé de votre hôtel ou appartement à Agadir vers l'aéroport Marrakech Menara (RAK) : environ 250 km d'autoroute, heure de départ, sans changement.",
+      h1: "Transfert d'Agadir à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé d'Agadir vers l'aéroport Marrakech Menara (RAK), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou appartement à Agadir et rejoint l'aéroport par l'autoroute, à travers le Haut Atlas ; l'aéroport se trouve à environ 3,5 km du centre de Marrakech. Les sources indiquent environ 250 à 260 km, soit deux heures et demie à trois heures et demie de route selon la circulation et les pauses : choisissez une heure de départ avec une large marge. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation et la météo en montagne, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Indiquez l'heure de votre vol à la réservation : nous convenons alors avec vous de l'heure de prise en charge.",
+            "L'essentiel du trajet suit l'autoroute à péage vers le nord-est, à travers le Haut Atlas occidental ; nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Agadir",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée ou à la réception de l'hôtel, que vous logiez sur le front de mer, à Founty, à la Marina ou à Talborjt. Pour un appartement ou une location de vacances, indiquez l'adresse complète et un téléphone ; certaines résidences sont fermées, le chauffeur peut alors attendre au portail.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train au départ d'Agadir : la ville n'a pas de gare ferroviaire. Les cars CTM relient Agadir à Marrakech, mais ils arrivent à une gare routière en ville : il faut ensuite un taxi jusqu'à l'aéroport.",
+          ],
+          list: [
+            "Le car coûte moins cher par personne et convient avec peu de bagages et un horaire souple.",
+            "La voiture privée va de porte à porte, sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Bagages et type de véhicule",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Signalez sacs de golf, poussettes ou planches de surf : parlez-nous des planches et nous vous confirmons si et comment nous pouvons les transporter.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Agadir à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Agadir à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 250 à 260 km, soit deux heures et demie à trois heures et demie selon la circulation, la météo en montagne et les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure et du lieu exact de prise en charge à la réservation, selon l'heure de votre vol.",
+        },
+        {
+          q: "Y a-t-il un bus d'Agadir à l'aéroport de Marrakech ?",
+          a: "Pas en direct. Les cars CTM vont d'Agadir à une gare routière de Marrakech, pas à l'aéroport : il faut un taxi pour la fin du trajet. Vérifiez les horaires auprès de la compagnie.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Le trajet de l'aéroport de Marrakech à Agadir a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-asilah": {
+    en: {
+      title: "Tangier Airport to Asilah Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to Asilah: under an hour by road, drop-off outside the medina walls, hotels by the sea, price confirmed.",
+      h1: "Tangier airport to Asilah transfer",
+      answer:
+        "Asilah is a small walled town on the Atlantic coast south of Tangier, known for its whitewashed medina and its beaches. A private transfer collects you at Tangier Ibn Battouta Airport (TNG) and drives you straight to your hotel, riad or apartment. Sources put the drive at roughly 40 to 45 km and about 35 to 50 minutes, depending on traffic. Cars cannot drive into the medina, so for a riad the driver stops at the nearest point the car can reach. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The drive from the airport",
+          paragraphs: [
+            "Tangier airport sits at Boukhalef, south-west of Tangier, on the side of the city facing Asilah, so the car heads south without crossing the city centre. Sources put the road at roughly 40 to 45 km and 35 to 50 minutes; we give you the expected time when you book.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Asilah medina",
+          paragraphs: [
+            "The walled medina of Asilah is closed to cars. The driver stops at the nearest gate or car park outside the walls, and you walk the last stretch on the lanes of the old town.",
+            "Ask your riad which gate to use and whether someone can meet you there, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Hotels and apartments outside the walls",
+          paragraphs: [
+            "Hotels, apartments and holiday rentals in the newer parts of town and along the seafront are reached by car up to the entrance. Give the full address and the host's phone number when you book; some residences are gated, so the driver may stop at the main gate.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi or private transfer?",
+          paragraphs: [
+            "Asilah has an ONCF train station on the line from Tangier, and shared grand taxis link the two towns, but both start in Tangier, not at the airport, which has no train station. That means a taxi into Tangier first, and the Asilah station lies outside the old town. Check current train times on the ONCF website. Train and grand taxi cost less per person.",
+            "A private transfer leaves when you land and goes door to door with no change, which suits families, groups, a lot of luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Going back to the airport",
+          paragraphs: [
+            "The trip from Asilah to Tangier airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Tangier airport to Asilah?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier airport to Asilah?",
+          a: "Sources put it at roughly 40 to 45 km and about 35 to 50 minutes, depending on traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Can the car reach my riad in the Asilah medina?",
+          a: "No. The walled medina is closed to cars, so the driver stops at the nearest gate or car park. Ask your riad which gate to use and whether someone can meet you.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the return trip at the same time?",
+          topic: "return",
+          a: "The trip from Asilah to Tangier airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Tanger – Asilah : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à Asilah : moins d'une heure de route, dépose aux portes de la médina, hôtels en bord de mer, prix confirmé.",
+      h1: "Transfert de l'aéroport de Tanger à Asilah",
+      answer:
+        "Asilah est une petite ville fortifiée de la côte atlantique, au sud de Tanger, connue pour sa médina blanchie à la chaux et ses plages. Le transfert privé vous prend en charge à l'aéroport Tanger Ibn Battouta (TNG) et vous conduit directement à votre hôtel, riad ou appartement. Les sources indiquent environ 40 à 45 km, soit 35 à 50 minutes de route selon la circulation. Les voitures n'entrent pas dans la médina : pour un riad, le chauffeur s'arrête au point accessible le plus proche. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route depuis l'aéroport",
+          paragraphs: [
+            "L'aéroport de Tanger se trouve à Boukhalef, au sud-ouest de la ville, du côté d'Asilah : la voiture part vers le sud sans traverser le centre de Tanger. Les sources indiquent environ 40 à 45 km et 35 à 50 minutes de route ; nous vous indiquons la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina d'Asilah",
+          paragraphs: [
+            "La médina fortifiée d'Asilah est fermée aux voitures. Le chauffeur s'arrête à la porte ou au parking le plus proche, hors des remparts, et vous finissez à pied dans les ruelles de la vieille ville.",
+            "Demandez à votre riad quelle porte utiliser et si quelqu'un peut venir vous y chercher, et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Hôtels et appartements hors des remparts",
+          paragraphs: [
+            "Les hôtels, appartements et locations de vacances des quartiers récents et du front de mer sont accessibles en voiture jusqu'à l'entrée. Indiquez l'adresse complète et le téléphone de l'hôte à la réservation ; certaines résidences sont fermées, le chauffeur peut alors s'arrêter au portail.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi ou transfert privé ?",
+          paragraphs: [
+            "Asilah a une gare ONCF sur la ligne venant de Tanger, et des grands taxis collectifs relient les deux villes, mais tous partent de Tanger, pas de l'aéroport, qui n'a pas de gare. Il faut donc d'abord un taxi jusqu'à Tanger, et la gare d'Asilah est en dehors de la vieille ville. Vérifiez les horaires du jour sur le site de l'ONCF. Train et grand taxi coûtent moins cher par personne.",
+            "Le transfert privé part à votre arrivée et va de porte à porte sans changement, pratique pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport",
+          paragraphs: [
+            "Le trajet d'Asilah à l'aéroport de Tanger a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Tanger à Asilah ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps dure le trajet de l'aéroport de Tanger à Asilah ?",
+          a: "Les sources indiquent environ 40 à 45 km, soit 35 à 50 minutes selon la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "La voiture peut-elle aller jusqu'à mon riad dans la médina d'Asilah ?",
+          a: "Non. La médina fortifiée est fermée aux voitures : le chauffeur s'arrête à la porte ou au parking le plus proche. Demandez à votre riad quelle porte utiliser et si quelqu'un peut vous y attendre.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver aussi le trajet retour ?",
+          topic: "return",
+          a: "Le trajet d'Asilah à l'aéroport de Tanger a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "asilah-tng": {
+    en: {
+      title: "Asilah to Tangier Airport Transfer & Taxi | Atlas Bay",
+      description:
+        "Private transfer from your Asilah riad, hotel or apartment to Tangier Ibn Battouta Airport (TNG): pickup outside the medina walls, under an hour, pickup time.",
+      h1: "Asilah to Tangier airport transfer",
+      answer:
+        "A private transfer from Asilah to Tangier Ibn Battouta Airport (TNG) is a car booked in advance for your group only. If you stay in the walled medina, the driver collects you at the nearest gate or car park, because cars cannot enter; hotels and apartments outside the walls are collected at the door. Sources put the drive at roughly 40 to 45 km and about 35 to 50 minutes, and the airport lies at Boukhalef, south-west of Tangier, so you do not cross the city. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Cars cannot drive into the Asilah medina. Ask your riad which gate is closest and put that gate, the riad's name and a phone number in your booking.",
+            "Plan the walk to the gate with your luggage: riad staff can often help if you arrange it the day before.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Count about 35 to 50 minutes of driving, plus the walk to the gate if you stay in the medina, a margin for traffic and the time your airline asks for check-in. Most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. Give your flight time when you book; we agree the pickup time with you then.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi or private transfer?",
+          paragraphs: [
+            "Trains from Asilah station and shared grand taxis go to Tangier, not to the airport, which has no train station, so you would need another taxi for the last part. Check current train times on the ONCF website. They cost less per person; a private car goes door to door with no change, which is simpler with an early flight, children or a lot of luggage.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Asilah to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take from Asilah to Tangier airport?",
+          a: "Sources put the drive at roughly 40 to 45 km and about 35 to 50 minutes, depending on traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time and the exact pickup point (your door, or the nearest medina gate) with you when you book, based on your flight time.",
+        },
+        {
+          q: "Can the driver pick me up at my riad door?",
+          a: "Not inside the medina, which is closed to cars. The driver uses the nearest gate or car park; ask your riad which one and arrange help with luggage.",
+        },
+        {
+          q: "Can I book the trip from the airport at the same time?",
+          topic: "return",
+          a: "The trip from Tangier airport to Asilah has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Asilah – aéroport de Tanger : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad, hôtel ou appartement à Asilah vers l'aéroport Tanger Ibn Battouta (TNG) : prise en charge aux portes de la médina, moins d'une heure.",
+      h1: "Transfert d'Asilah à l'aéroport de Tanger",
+      answer:
+        "Un transfert privé d'Asilah vers l'aéroport Tanger Ibn Battouta (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Si vous logez dans la médina fortifiée, le chauffeur vous prend à la porte ou au parking le plus proche, car les voitures n'y entrent pas ; les hôtels et appartements hors des remparts sont desservis jusqu'à l'entrée. Les sources indiquent environ 40 à 45 km, soit 35 à 50 minutes de route, et l'aéroport se trouve à Boukhalef, au sud-ouest de Tanger : inutile de traverser la ville. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge depuis un riad de la médina",
+          paragraphs: [
+            "Les voitures n'entrent pas dans la médina d'Asilah. Demandez à votre riad quelle porte est la plus proche et indiquez cette porte, le nom du riad et un téléphone dans la réservation.",
+            "Prévoyez le trajet à pied jusqu'à la porte avec vos bagages : le personnel du riad peut souvent aider si vous l'organisez la veille.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Comptez environ 35 à 50 minutes de route, plus le trajet à pied jusqu'à la porte si vous logez dans la médina, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; suivez d'abord les consignes de votre compagnie. Indiquez l'heure de votre vol à la réservation : nous convenons alors avec vous de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Train, grand taxi ou transfert privé ?",
+          paragraphs: [
+            "Les trains au départ de la gare d'Asilah et les grands taxis collectifs vont à Tanger, pas à l'aéroport, qui n'a pas de gare : il faudrait un autre taxi pour la fin du trajet. Vérifiez les horaires du jour sur le site de l'ONCF. Ils coûtent moins cher par personne ; la voiture privée va de porte à porte sans changement, plus simple avec un vol matinal, des enfants ou beaucoup de bagages.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Asilah à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps faut-il d'Asilah à l'aéroport de Tanger ?",
+          a: "Les sources indiquent environ 40 à 45 km, soit 35 à 50 minutes de route selon la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous convenons avec vous de l'heure et du lieu exact de prise en charge (votre porte, ou la porte de la médina la plus proche) à la réservation, selon l'heure de votre vol.",
+        },
+        {
+          q: "Le chauffeur peut-il venir jusqu'à la porte de mon riad ?",
+          a: "Pas dans la médina, fermée aux voitures. Le chauffeur utilise la porte ou le parking le plus proche ; demandez lequel à votre riad et organisez l'aide pour les bagages.",
+        },
+        {
+          q: "Puis-je réserver aussi le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Le trajet de l'aéroport de Tanger à Asilah a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "aga-casablanca": {
+    en: {
+      title: "Agadir Airport to Casablanca Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Agadir Al Massira Airport (AGA) to your Casablanca hotel or address: roughly 450 to 470 km by motorway, about five hours, price confirmed.",
+      h1: "Agadir airport to Casablanca transfer",
+      answer:
+        "A private transfer from Agadir Al Massira Airport (AGA) to Casablanca is a long road trip in a car booked for your group only. The driver meets you at the airport and drives north by motorway, past Marrakech, to your hotel or address in Casablanca. Sources put the drive at roughly 450 to 470 km and about four and a half to five hours of driving, more with breaks and city traffic. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long-distance motorway transfer",
+          paragraphs: [
+            "From the airport, the route joins the toll motorway, crosses the western High Atlas to Marrakech and continues north to Casablanca. Journey time depends on traffic, especially when you enter Casablanca, and on your address in the city; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "On a trip this long, most travelers want a break for a meal or a coffee. Ask when you book; we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train, or private car?",
+          paragraphs: [
+            "Domestic flights link Agadir and Casablanca, and the flight itself is much shorter than the drive; check current schedules with the airlines. There is no train from Agadir, which has no railway station. CTM coaches run from Agadir to Casablanca, leaving from the city, not from the airport.",
+          ],
+          list: [
+            "A flight or a coach can be faster or cheaper per person, but you need to reach the airport or station and then get to your address.",
+            "A private car leaves when you land and goes door to door with no change, which suits families, groups, heavy luggage, late arrivals and stops on the way.",
+          ],
+        },
+        {
+          heading: "Arriving in Casablanca",
+          paragraphs: [
+            "The driver takes you to the hotel entrance or to your address. For an apartment, put the full address and the host's phone number in your booking. Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van.",
+          ],
+        },
+        {
+          heading: "The trip back to Agadir airport",
+          paragraphs: [
+            "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi or transfer from Agadir airport to Casablanca?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir airport to Casablanca?",
+          a: "Sources put it at roughly 450 to 470 km and about four and a half to five hours of driving, more with breaks and traffic in Casablanca. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it faster to fly from Agadir to Casablanca?",
+          a: "The flight is shorter than the drive, but you add check-in, waiting and the trip from Casablanca airport to your address. A private car suits travelers who want door to door with luggage or a group; compare both before you choose.",
+        },
+        {
+          q: "Where do I meet the driver at Agadir airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Agadir airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Agadir – Casablanca : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou adresse à Casablanca : environ 450 à 470 km d'autoroute, cinq heures, prix confirmé.",
+      h1: "Transfert de l'aéroport d'Agadir à Casablanca",
+      answer:
+        "Un transfert privé de l'aéroport Agadir Al Massira (AGA) à Casablanca, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport et remonte l'autoroute, en passant par Marrakech, jusqu'à votre hôtel ou votre adresse à Casablanca. Les sources indiquent environ 450 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses et la circulation en ville. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un transfert longue distance par l'autoroute",
+          paragraphs: [
+            "Depuis l'aéroport, la route rejoint l'autoroute à péage, traverse le Haut Atlas occidental jusqu'à Marrakech puis continue vers Casablanca. La durée dépend de la circulation, surtout à l'entrée de Casablanca, et de votre adresse en ville ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Sur un trajet aussi long, la plupart des voyageurs souhaitent une pause pour manger ou boire un café. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Avion, car et train, ou voiture privée ?",
+          paragraphs: [
+            "Des vols intérieurs relient Agadir à Casablanca, et le vol lui-même est bien plus court que la route ; vérifiez les horaires auprès des compagnies. Il n'y a pas de train au départ d'Agadir, qui n'a pas de gare ferroviaire. Les cars CTM relient Agadir à Casablanca, au départ de la ville et non de l'aéroport.",
+          ],
+          list: [
+            "L'avion ou le car peuvent être plus rapides ou moins chers par personne, mais il faut rejoindre l'aéroport ou la gare, puis votre adresse.",
+            "La voiture privée part à votre arrivée et va de porte à porte sans changement : idéale pour une famille, un groupe, beaucoup de bagages, une arrivée tardive ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Arrivée à Casablanca",
+          paragraphs: [
+            "Le chauffeur vous dépose à l'entrée de l'hôtel ou à votre adresse. Pour un appartement, indiquez l'adresse complète et le téléphone de l'hôte. Précisez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport d'Agadir",
+          paragraphs: [
+            "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport d'Agadir à Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport d'Agadir à Casablanca ?",
+          a: "Les sources indiquent environ 450 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses et la circulation à Casablanca. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Est-ce plus rapide de prendre l'avion d'Agadir à Casablanca ?",
+          a: "Le vol est plus court que la route, mais il faut ajouter l'enregistrement, l'attente et le trajet de l'aéroport de Casablanca à votre adresse. La voiture privée convient si vous voulez aller de porte à porte avec des bagages ou en groupe : comparez avant de choisir.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport d'Agadir ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-aga": {
+    en: {
+      title: "Casablanca to Agadir Airport (AGA) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Casablanca hotel or address to Agadir Al Massira Airport (AGA): roughly 450 to 470 km by motorway, pickup time set for your flight.",
+      h1: "Casablanca to Agadir airport transfer",
+      answer:
+        "A private transfer from Casablanca to Agadir Al Massira Airport (AGA) is a long road trip in a car booked for your group only. The driver collects you at your hotel or address in Casablanca and drives south by motorway, past Marrakech, to the airport, which lies about 25 km from Agadir on the south-east side of the city. Sources put the drive at roughly 450 to 470 km and about four and a half to five hours of driving, more with breaks, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long-distance motorway transfer",
+          paragraphs: [
+            "The route leaves Casablanca on the toll motorway south, passes Marrakech and crosses the western High Atlas down to the Souss plain and the airport. Leaving Casablanca can be slow at busy hours; we give you the expected journey time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Ask for a break on the way when you book; we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, a break, possible traffic and the time your airline asks for check-in; your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach or private car?",
+          paragraphs: [
+            "Domestic flights link Casablanca and Agadir; check current schedules with the airlines. There is no train to Agadir. CTM coaches run from Casablanca to Agadir, arriving in the city, so you would still need a taxi to the airport, which is outside the city.",
+          ],
+          list: [
+            "A flight or a coach can cost less per person, but you add transfers at both ends.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup in Casablanca and the reverse trip",
+          paragraphs: [
+            "The driver collects you at the hotel entrance or at your address. Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Agadir airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Agadir airport?",
+          a: "Sources put it at roughly 450 to 470 km and about four and a half to five hours of driving, more with breaks and traffic leaving Casablanca. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Casablanca for a flight from Agadir?",
+          topic: "meeting",
+          a: "Count the drive, at least one break, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a bus from Casablanca to Agadir airport?",
+          a: "CTM coaches go from Casablanca to Agadir, not to the airport, so you need a taxi for the last part. Check current times with the coach company.",
+        },
+        {
+          q: "Can I book the trip from Agadir airport to Casablanca too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Casablanca – aéroport d'Agadir (AGA) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Agadir Al Massira (AGA) : environ 450 à 470 km d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Casablanca à l'aéroport d'Agadir",
+      answer:
+        "Un transfert privé de Casablanca vers l'aéroport Agadir Al Massira (AGA), c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Casablanca et descend l'autoroute, en passant par Marrakech, jusqu'à l'aéroport, situé à environ 25 km d'Agadir, au sud-est de la ville. Les sources indiquent environ 450 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses : prévoyez une marge large avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un transfert longue distance par l'autoroute",
+          paragraphs: [
+            "La route quitte Casablanca par l'autoroute à péage vers le sud, passe à hauteur de Marrakech et traverse le Haut Atlas occidental jusqu'à la plaine du Souss et l'aéroport. La sortie de Casablanca peut être lente aux heures de pointe ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Demandez une pause en route à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, une pause, la circulation possible et le délai d'enregistrement de votre compagnie ; suivez d'abord ses consignes. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, car ou voiture privée ?",
+          paragraphs: [
+            "Des vols intérieurs relient Casablanca à Agadir ; vérifiez les horaires auprès des compagnies. Il n'y a pas de train pour Agadir. Les cars CTM relient Casablanca à Agadir, en ville : il faut ensuite un taxi jusqu'à l'aéroport, situé hors de la ville.",
+          ],
+          list: [
+            "L'avion ou le car peuvent coûter moins cher par personne, mais il faut ajouter un trajet à chaque bout.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Casablanca et trajet inverse",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse. Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à l'aéroport d'Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à l'aéroport d'Agadir ?",
+          a: "Les sources indiquent environ 450 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses et la circulation à la sortie de Casablanca. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Casablanca pour un vol à Agadir ?",
+          topic: "meeting",
+          a: "Comptez la route, au moins une pause, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un bus de Casablanca à l'aéroport d'Agadir ?",
+          a: "Les cars CTM vont de Casablanca à Agadir, pas à l'aéroport : il faut un taxi pour finir. Vérifiez les horaires auprès de la compagnie.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport d'Agadir à Casablanca ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "aga-rabat": {
+    en: {
+      title: "Agadir Airport to Rabat Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Agadir Al Massira Airport (AGA) to your Rabat hotel or riad: roughly 530 to 550 km by motorway, about five to six hours, breaks on request.",
+      h1: "Agadir airport to Rabat transfer",
+      answer:
+        "A private transfer from Agadir Al Massira Airport (AGA) to Rabat is a long road trip in a car booked for your group only. The driver meets you at the airport and drives north by motorway, past Marrakech and Casablanca, to your hotel in Rabat, or to the nearest point a car can reach for a medina riad. Sources put the drive at roughly 530 to 550 km and about five to six hours of driving, more with breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Most of a day on the motorway",
+          paragraphs: [
+            "The route follows toll motorways across the western High Atlas to Marrakech, then north past Casablanca to Rabat. Journey time depends on traffic around Casablanca and Rabat and on your address; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Plan at least one break for a meal. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. If you land late, some travelers prefer to split the trip with a night in Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train, or private car?",
+          paragraphs: [
+            "Direct flights are listed between Agadir and Rabat-Salé, which can be faster than the road; schedules vary, so check them with the airline. Agadir has no railway station: by public transport you would take a coach north, for example to Marrakech and then an ONCF train, or a long-distance coach. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, coach or train can be faster or cheaper per person, but none of them starts at the airport arrivals hall or ends at your door.",
+            "A private car goes door to door with no change, which suits families, groups, heavy luggage, late arrivals and stops on the way.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Rabat medina or the Kasbah of the Udayas",
+          paragraphs: [
+            "Cars cannot drive through the lanes of the Rabat medina or the Kasbah of the Udayas. The driver stops at the nearest point a car can reach; ask your riad which gate or street it uses and whether someone can help with luggage, and put its phone number in your booking. Hotels in the new town and Agdal are reached at the entrance.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the trip back",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Agadir airport to Rabat?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir airport to Rabat?",
+          a: "Sources put it at roughly 530 to 550 km and about five to six hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Should I fly or drive from Agadir to Rabat?",
+          a: "A flight can be faster if the schedule suits you, but you add check-in and the trip from Rabat-Salé Airport to your address. A private car suits families, groups, heavy luggage or a late arrival; compare both before you choose.",
+        },
+        {
+          q: "Where do I meet the driver at Agadir airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Agadir airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Agadir – Rabat : voiture privée | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Rabat : environ 530 à 550 km d'autoroute, cinq à six heures, pauses sur demande.",
+      h1: "Transfert de l'aéroport d'Agadir à Rabat",
+      answer:
+        "Un transfert privé de l'aéroport Agadir Al Massira (AGA) à Rabat, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport et remonte l'autoroute, en passant par Marrakech et Casablanca, jusqu'à votre hôtel à Rabat, ou jusqu'au point le plus proche accessible en voiture pour un riad de la médina. Les sources indiquent environ 530 à 550 km, soit cinq à six heures de conduite, davantage avec les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une bonne partie de la journée sur l'autoroute",
+          paragraphs: [
+            "Le trajet suit les autoroutes à péage par le Haut Atlas occidental jusqu'à Marrakech, puis vers le nord en passant par Casablanca jusqu'à Rabat. La durée dépend de la circulation autour de Casablanca et de Rabat et de votre adresse ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez au moins une pause repas. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Si vous atterrissez tard, certains voyageurs préfèrent couper le trajet par une nuit à Marrakech ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, car et train, ou voiture privée ?",
+          paragraphs: [
+            "Des vols directs sont proposés entre Agadir et Rabat-Salé, parfois plus rapides que la route ; les horaires varient, vérifiez-les auprès de la compagnie. Agadir n'a pas de gare ferroviaire : en transports en commun, il faut prendre un car vers le nord, par exemple jusqu'à Marrakech puis un train ONCF, ou un car longue distance. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion, le car ou le train peuvent être plus rapides ou moins chers par personne, mais aucun ne part du hall des arrivées ni ne vous dépose à votre porte.",
+            "La voiture privée va de porte à porte sans changement : idéale pour une famille, un groupe, beaucoup de bagages, une arrivée tardive ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad de la médina ou de la kasbah des Oudayas",
+          paragraphs: [
+            "Les voitures ne circulent pas dans les ruelles de la médina de Rabat ni de la kasbah des Oudayas. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad quelle porte ou quelle rue il utilise et si quelqu'un peut aider pour les bagages, puis indiquez son téléphone dans la réservation. Les hôtels de la ville nouvelle et de l'Agdal sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et retour",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport d'Agadir à Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport d'Agadir à Rabat ?",
+          a: "Les sources indiquent environ 530 à 550 km, soit cinq à six heures de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Avion ou voiture d'Agadir à Rabat ?",
+          a: "L'avion peut être plus rapide si les horaires vous conviennent, mais il faut ajouter l'enregistrement et le trajet de l'aéroport de Rabat-Salé à votre adresse. La voiture privée convient à une famille, un groupe, beaucoup de bagages ou une arrivée tardive : comparez avant de choisir.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport d'Agadir ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-aga": {
+    en: {
+      title: "Rabat to Agadir Airport (AGA) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Rabat hotel or riad to Agadir Al Massira Airport (AGA): roughly 530 to 550 km by motorway, five to six hours, pickup set for your flight.",
+      h1: "Rabat to Agadir airport transfer",
+      answer:
+        "A private transfer from Rabat to Agadir Al Massira Airport (AGA) is a long road trip in a car booked for your group only. The driver collects you at your hotel, or at the nearest point a car can reach if you stay in a medina riad, and drives south by motorway, past Casablanca and Marrakech, to the airport, about 25 km from Agadir on the south-east side of the city. Sources put the drive at roughly 530 to 550 km and about five to six hours of driving, more with breaks, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Most of a day on the motorway",
+          paragraphs: [
+            "The route follows toll motorways south past Casablanca and Marrakech, then across the western High Atlas to the Souss plain and the airport. Traffic around Rabat and Casablanca can add time; we give you the expected journey time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Plan at least one break. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. For an early flight, some travelers prefer to split the trip with a night in Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, breaks, possible traffic and the time your airline asks for check-in; your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach, or private car?",
+          paragraphs: [
+            "Direct flights are listed between Rabat-Salé and Agadir; check current schedules with the airlines. There is no train to Agadir: by public transport you would combine an ONCF train to Marrakech with a coach, or take a long-distance coach, and then a taxi to the airport, which is outside the city. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, train or coach can be faster or cheaper per person, but you add changes and transfers.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup at a Rabat riad, and the reverse trip",
+          paragraphs: [
+            "Cars cannot drive through the lanes of the Rabat medina or the Kasbah of the Udayas, so the driver waits at the nearest point a car can reach. Ask your riad which gate or street it uses and arrange help with your bags; put that point in your booking. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Rabat to Agadir airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rabat to Agadir airport?",
+          a: "Sources put it at roughly 530 to 550 km and about five to six hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Rabat for a flight from Agadir?",
+          topic: "meeting",
+          a: "Count the drive, breaks, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I go from Rabat to Agadir by train?",
+          a: "Not all the way: Agadir has no railway station. You can take an ONCF train to Marrakech and continue by coach, then a taxi to the airport. Check current times on the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Agadir airport to Rabat too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Rabat – aéroport d'Agadir (AGA) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Rabat vers l'aéroport Agadir Al Massira (AGA) : environ 530 à 550 km d'autoroute, cinq à six heures, départ calé sur le vol.",
+      h1: "Transfert de Rabat à l'aéroport d'Agadir",
+      answer:
+        "Un transfert privé de Rabat vers l'aéroport Agadir Al Massira (AGA), c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point le plus proche accessible en voiture si vous logez dans un riad de la médina, et descend l'autoroute, par Casablanca et Marrakech, jusqu'à l'aéroport, situé à environ 25 km d'Agadir, au sud-est de la ville. Les sources indiquent environ 530 à 550 km, soit cinq à six heures de conduite, davantage avec les pauses : prévoyez une marge large avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une bonne partie de la journée sur l'autoroute",
+          paragraphs: [
+            "Le trajet suit les autoroutes à péage vers le sud, par Casablanca et Marrakech, puis traverse le Haut Atlas occidental jusqu'à la plaine du Souss et l'aéroport. La circulation autour de Rabat et de Casablanca peut rallonger la route ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez au moins une pause. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol matinal, certains voyageurs préfèrent couper le trajet par une nuit à Marrakech ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible et le délai d'enregistrement de votre compagnie ; suivez d'abord ses consignes. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, train et car, ou voiture privée ?",
+          paragraphs: [
+            "Des vols directs sont proposés entre Rabat-Salé et Agadir ; vérifiez les horaires auprès des compagnies. Il n'y a pas de train pour Agadir : en transports en commun, il faut combiner un train ONCF jusqu'à Marrakech et un car, ou prendre un car longue distance, puis un taxi jusqu'à l'aéroport, situé hors de la ville. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion, le train ou le car peuvent être plus rapides ou moins chers par personne, mais avec des changements et des trajets en plus.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à un riad de Rabat, et trajet inverse",
+          paragraphs: [
+            "Les voitures ne circulent pas dans les ruelles de la médina de Rabat ni de la kasbah des Oudayas : le chauffeur attend au point le plus proche accessible en voiture. Demandez à votre riad quelle porte ou quelle rue il utilise et organisez le transport des bagages ; indiquez ce point dans la réservation. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Rabat à l'aéroport d'Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Rabat à l'aéroport d'Agadir ?",
+          a: "Les sources indiquent environ 530 à 550 km, soit cinq à six heures de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Rabat pour un vol à Agadir ?",
+          topic: "meeting",
+          a: "Comptez la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Peut-on aller de Rabat à Agadir en train ?",
+          a: "Pas jusqu'au bout : Agadir n'a pas de gare ferroviaire. Vous pouvez prendre un train ONCF jusqu'à Marrakech et continuer en car, puis en taxi jusqu'à l'aéroport. Vérifiez les horaires du jour sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport d'Agadir à Rabat ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "aga-fes": {
+    en: {
+      title: "Agadir Airport to Fes Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Agadir Al Massira Airport (AGA) to your Fes hotel or riad: roughly 735 to 760 km, a full day by motorway, stops or a night on the way.",
+      h1: "Agadir airport to Fes transfer",
+      answer:
+        "A private transfer from Agadir Al Massira Airport (AGA) to Fes is a full day on the road in a car booked for your group only. The driver meets you at the airport and drives north by motorway, past Marrakech, Casablanca and Rabat, then east to your hotel in Fes, or to the nearest medina gate a car can reach for a riad. Sources put the trip at roughly 735 to 760 km and about seven and a half to eight and a half hours of driving, more with breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The usual route follows toll motorways across the western High Atlas to Marrakech, north past Casablanca and Rabat, then east past Meknes to Fes. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan several breaks. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. Many travelers prefer to split the trip with a night on the way, for example in Marrakech, Casablanca or Rabat; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train, or private car?",
+          paragraphs: [
+            "Be honest with yourself about the time: a direct flight is much faster. Direct flights are listed between Agadir and Fes-Saïss on some days; check current schedules with the airlines. Agadir has no railway station, so by public transport you would take a coach, or a coach to Marrakech and then an ONCF train with at least one change. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight is the fastest option; a coach or train costs less per person but takes most of a day.",
+            "A private car goes door to door with no change and stops where you ask, which suits families, groups, heavy luggage and travelers who want to see the country on the way.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of Fes el-Bali. The driver stops at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point is closest and whether someone can meet you there to help with luggage, and put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the trip back",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Agadir airport to Fes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir airport to Fes?",
+          a: "Sources put it at roughly 735 to 760 km and about seven and a half to eight and a half hours of driving, plus breaks. It is a full day; some travelers split it with a night on the way.",
+        },
+        {
+          q: "Is it better to fly from Agadir to Fes?",
+          a: "If a direct flight suits your dates, it is much faster. A private car makes sense for door to door with heavy luggage, for a family or group, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Agadir airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Agadir airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address or riad, number of passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Agadir – Fès : longue distance | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Fès : environ 735 à 760 km, une journée d'autoroute, arrêts ou nuit en route.",
+      h1: "Transfert de l'aéroport d'Agadir à Fès",
+      answer:
+        "Un transfert privé de l'aéroport Agadir Al Massira (AGA) à Fès, c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport et remonte l'autoroute par Marrakech, Casablanca et Rabat, puis vers l'est jusqu'à votre hôtel à Fès, ou jusqu'à la porte de la médina la plus proche accessible en voiture pour un riad. Les sources indiquent environ 735 à 760 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière de route",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage par le Haut Atlas occidental jusqu'à Marrakech, remonte par Casablanca et Rabat, puis part vers l'est par Meknès jusqu'à Fès. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Beaucoup de voyageurs préfèrent couper le trajet par une nuit en route, par exemple à Marrakech, Casablanca ou Rabat ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, car et train, ou voiture privée ?",
+          paragraphs: [
+            "Soyons honnêtes sur le temps : un vol direct est bien plus rapide. des vols directs sont proposés certains jours entre Agadir et Fès-Saïss ; vérifiez les horaires auprès des compagnies. Agadir n'a pas de gare ferroviaire : en transports en commun, il faut un car, ou un car jusqu'à Marrakech puis un train ONCF avec au moins un changement. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion est le plus rapide ; le car ou le train coûtent moins cher par personne mais prennent la plus grande partie de la journée.",
+            "La voiture privée va de porte à porte sans changement et s'arrête où vous le demandez : idéale pour une famille, un groupe, beaucoup de bagages ou pour découvrir le pays en route.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad de la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali. Le chauffeur s'arrête à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement du riad. Demandez à votre riad le point le plus proche et si quelqu'un peut vous y attendre pour les bagages, puis indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et retour",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport d'Agadir à Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport d'Agadir à Fès ?",
+          a: "Les sources indiquent environ 735 à 760 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses. C'est une journée entière ; certains voyageurs la coupent par une nuit en route.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion d'Agadir à Fès ?",
+          a: "Si un vol direct correspond à vos dates, il est bien plus rapide. La voiture privée a du sens pour aller de porte à porte avec beaucoup de bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport d'Agadir ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse ou riad, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-aga": {
+    en: {
+      title: "Fes to Agadir Airport (AGA) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Fes hotel or riad to Agadir Al Massira Airport (AGA): roughly 735 to 760 km, a full day by motorway, pickup set for your flight.",
+      h1: "Fes to Agadir airport transfer",
+      answer:
+        "A private transfer from Fes to Agadir Al Massira Airport (AGA) is a full day on the road in a car booked for your group only. The driver collects you at your hotel, or at a gate on the edge of the medina if you stay in a riad, and drives west past Meknes, then south by motorway past Rabat, Casablanca and Marrakech to the airport, about 25 km from Agadir on the south-east side of the city. Sources put the trip at roughly 735 to 760 km and about seven and a half to eight and a half hours of driving, more with breaks, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The usual route follows toll motorways west past Meknes, south past Rabat, Casablanca and Marrakech, then across the western High Atlas to the Souss plain. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan several breaks. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. For a morning flight, a same-day drive is hard to fit in: many travelers split the trip with a night on the way, for example in Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, several breaks, possible traffic and the time your airline asks for check-in; your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach, or private car?",
+          paragraphs: [
+            "A direct flight is much faster: flights are listed between Fes-Saïss and Agadir on some days; check current schedules with the airlines. There is no train to Agadir: by public transport you would combine an ONCF train to Marrakech with a coach, or take a long-distance coach, and then a taxi to the airport. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight is the fastest option; a train and coach cost less per person but take most of a day with changes.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup at a Fes riad, and the reverse trip",
+          paragraphs: [
+            "Cars cannot enter the lanes of Fes el-Bali, so the driver waits at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif. Ask your riad which point it uses and arrange for someone to carry your bags there; put that point in your booking. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Fes to Agadir airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes to Agadir airport?",
+          a: "Sources put it at roughly 735 to 760 km and about seven and a half to eight and a half hours of driving, plus breaks. It is a full day; some travelers split it with a night on the way.",
+        },
+        {
+          q: "What time should I leave Fes for a flight from Agadir?",
+          topic: "meeting",
+          a: "Count the full drive, several breaks, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Is it better to fly from Fes to Agadir?",
+          a: "If a direct flight suits your dates, it is much faster. A private car makes sense for door to door with heavy luggage, for a family or group, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Can I book the trip from Agadir airport to Fes too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address or riad, number of passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Fès – aéroport d'Agadir (AGA) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Fès vers l'aéroport Agadir Al Massira (AGA) : environ 735 à 760 km, une journée d'autoroute, départ prévu selon votre vol.",
+      h1: "Transfert de Fès à l'aéroport d'Agadir",
+      answer:
+        "Un transfert privé de Fès vers l'aéroport Agadir Al Massira (AGA), c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou à une porte en bordure de la médina si vous logez dans un riad, puis roule vers l'ouest par Meknès et descend l'autoroute par Rabat, Casablanca et Marrakech jusqu'à l'aéroport, situé à environ 25 km d'Agadir, au sud-est de la ville. Les sources indiquent environ 735 à 760 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses : prévoyez une marge large avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière de route",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage vers l'ouest par Meknès, puis vers le sud par Rabat, Casablanca et Marrakech, avant de traverser le Haut Atlas occidental jusqu'à la plaine du Souss. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol du matin, faire la route le jour même est difficile : beaucoup de voyageurs coupent le trajet par une nuit en route, par exemple à Marrakech ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, plusieurs pauses, la circulation possible et le délai d'enregistrement de votre compagnie ; suivez d'abord ses consignes. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, train et car, ou voiture privée ?",
+          paragraphs: [
+            "Un vol direct est bien plus rapide : des vols sont proposés certains jours entre Fès-Saïss et Agadir ; vérifiez les horaires auprès des compagnies. Il n'y a pas de train pour Agadir : en transports en commun, il faut combiner un train ONCF jusqu'à Marrakech et un car, ou prendre un car longue distance, puis un taxi jusqu'à l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion est le plus rapide ; le train et le car coûtent moins cher par personne mais prennent la plus grande partie de la journée, avec des changements.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à un riad de Fès, et trajet inverse",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali : le chauffeur attend à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif. Demandez à votre riad quel point il utilise et organisez le transport des bagages jusque-là ; indiquez ce point dans la réservation. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Fès à l'aéroport d'Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Fès à l'aéroport d'Agadir ?",
+          a: "Les sources indiquent environ 735 à 760 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses. C'est une journée entière ; certains voyageurs la coupent par une nuit en route.",
+        },
+        {
+          q: "À quelle heure partir de Fès pour un vol à Agadir ?",
+          topic: "meeting",
+          a: "Comptez toute la route, plusieurs pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion de Fès à Agadir ?",
+          a: "Si un vol direct correspond à vos dates, il est bien plus rapide. La voiture privée a du sens pour aller de porte à porte avec beaucoup de bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport d'Agadir à Fès ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse ou riad, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "aga-tangier": {
+    en: {
+      title: "Agadir Airport to Tangier Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Agadir Al Massira Airport (AGA) to your Tangier hotel or riad: roughly 780 to 800 km, a full day by motorway, stops or a night on the way.",
+      h1: "Agadir airport to Tangier transfer",
+      answer:
+        "A private transfer from Agadir Al Massira Airport (AGA) to Tangier is a full day on the road in a car booked for your group only. The driver meets you at the airport and drives north by motorway, past Marrakech, Casablanca and Rabat, to your hotel in Tangier, or to the nearest point a car can reach for a medina riad. Sources put the trip at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, more with breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The route follows toll motorways almost all the way: across the western High Atlas to Marrakech, then north past Casablanca, Rabat and Kenitra to Tangier. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan several breaks. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. Many travelers prefer to split the trip with a night on the way, for example in Marrakech, Casablanca or Rabat; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train, or private car?",
+          paragraphs: [
+            "A direct flight is much faster than the road: flights are listed between Agadir and Tangier Ibn Battouta on some days; check current schedules with the airlines. Agadir has no railway station. By public transport you would take a CTM coach, or a coach to Marrakech and then ONCF trains north, with a change; the Al Boraq high-speed line links Casablanca, Rabat-Agdal, Kenitra and Tangier. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight is the fastest option; a coach or train costs less per person but takes most of a day.",
+            "A private car goes door to door with no change and stops where you ask, which suits families, groups, heavy luggage and travelers who want a night on the way.",
+          ],
+        },
+        {
+          heading: "Arriving in the Tangier medina or kasbah",
+          paragraphs: [
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put its phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the trip back",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Agadir airport to Tangier?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir airport to Tangier?",
+          a: "Sources put it at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, plus breaks. It is a full day; some travelers split it with a night on the way.",
+        },
+        {
+          q: "Is it better to fly from Agadir to Tangier?",
+          a: "If a direct flight suits your dates, it is much faster. A private car makes sense for door to door with heavy luggage, for a family or group, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Agadir airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals hall after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Agadir airport too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address or riad, number of passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Agadir – Tanger : voiture privée | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Agadir Al Massira (AGA) à votre hôtel ou riad à Tanger : environ 780 à 800 km, une journée d'autoroute, arrêts ou nuit en route.",
+      h1: "Transfert de l'aéroport d'Agadir à Tanger",
+      answer:
+        "Un transfert privé de l'aéroport Agadir Al Massira (AGA) à Tanger, c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport et remonte l'autoroute par Marrakech, Casablanca et Rabat jusqu'à votre hôtel à Tanger, ou jusqu'au point le plus proche accessible en voiture pour un riad de la médina. Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière de route",
+          paragraphs: [
+            "Le trajet suit presque entièrement les autoroutes à péage : traversée du Haut Atlas occidental jusqu'à Marrakech, puis remontée par Casablanca, Rabat et Kénitra jusqu'à Tanger. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Beaucoup de voyageurs préfèrent couper le trajet par une nuit en route, par exemple à Marrakech, Casablanca ou Rabat ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, car et train, ou voiture privée ?",
+          paragraphs: [
+            "Un vol direct est bien plus rapide que la route : des vols sont proposés certains jours entre Agadir et Tanger Ibn Battouta ; vérifiez les horaires auprès des compagnies. Agadir n'a pas de gare ferroviaire. En transports en commun, il faut un car CTM, ou un car jusqu'à Marrakech puis des trains ONCF vers le nord, avec un changement ; la ligne à grande vitesse Al Boraq relie Casablanca, Rabat-Agdal, Kénitra et Tanger. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion est le plus rapide ; le car ou le train coûtent moins cher par personne mais prennent la plus grande partie de la journée.",
+            "La voiture privée va de porte à porte sans changement et s'arrête où vous le demandez : idéale pour une famille, un groupe, beaucoup de bagages ou une nuit en route.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina ou la kasbah de Tanger",
+          paragraphs: [
+            "Beaucoup de ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop raides pour les voitures. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, puis indiquez son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et retour",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport d'Agadir à Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport d'Agadir à Tanger ?",
+          a: "Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses. C'est une journée entière ; certains voyageurs la coupent par une nuit en route.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion d'Agadir à Tanger ?",
+          a: "Si un vol direct correspond à vos dates, il est bien plus rapide. La voiture privée a du sens pour aller de porte à porte avec beaucoup de bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport d'Agadir ?",
+          topic: "meeting",
+          a: "Vous sortez dans le hall public des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport d'Agadir ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse ou riad, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-aga": {
+    en: {
+      title: "Tangier to Agadir Airport (AGA) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tangier hotel or riad to Agadir Al Massira Airport (AGA): roughly 780 to 800 km, a full day by motorway, pickup set for your flight.",
+      h1: "Tangier to Agadir airport transfer",
+      answer:
+        "A private transfer from Tangier to Agadir Al Massira Airport (AGA) is a full day on the road in a car booked for your group only. The driver collects you at your hotel, or at the nearest point a car can reach if you stay in a medina riad, and drives south by motorway, past Rabat, Casablanca and Marrakech, to the airport, about 25 km from Agadir on the south-east side of the city. Sources put the trip at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, more with breaks, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The route follows toll motorways almost all the way: south past Kenitra, Rabat, Casablanca and Marrakech, then across the western High Atlas to the Souss plain. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan several breaks. Ask for the stops you want when you book; we confirm whether each stop is possible, and any extra cost, before the ride. For a morning flight, a same-day drive is hard to fit in: many travelers split the trip with a night on the way, for example in Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, several breaks, possible traffic and the time your airline asks for check-in; your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach, or private car?",
+          paragraphs: [
+            "A direct flight is much faster: flights are listed between Tangier Ibn Battouta and Agadir on some days; check current schedules with the airlines. There is no train to Agadir: by public transport you would take ONCF trains south to Marrakech and a coach on to Agadir, or a CTM coach, and then a taxi to the airport. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight is the fastest option; a train and coach cost less per person but take most of a day with changes.",
+            "A private car goes from your door to the terminal with no change, which suits families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup at a Tangier riad, and the reverse trip",
+          paragraphs: [
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars, so the driver waits at the nearest point a car can reach. Ask your riad where cars pick up guests and arrange help with your bags; put that point in your booking. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Tangier to Agadir airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier to Agadir airport?",
+          a: "Sources put it at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, plus breaks. It is a full day; some travelers split it with a night on the way.",
+        },
+        {
+          q: "What time should I leave Tangier for a flight from Agadir?",
+          topic: "meeting",
+          a: "Count the full drive, several breaks, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Is it better to fly from Tangier to Agadir?",
+          a: "If a direct flight suits your dates, it is much faster. A private car makes sense for door to door with heavy luggage, for a family or group, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Can I book the trip from Agadir airport to Tangier too?",
+          topic: "return",
+          a: "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address or riad, number of passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Tanger – aéroport d'Agadir (AGA) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport Agadir Al Massira (AGA) : environ 780 à 800 km, une journée d'autoroute, départ prévu selon le vol.",
+      h1: "Transfert de Tanger à l'aéroport d'Agadir",
+      answer:
+        "Un transfert privé de Tanger vers l'aéroport Agadir Al Massira (AGA), c'est une journée entière de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point le plus proche accessible en voiture si vous logez dans un riad de la médina, et descend l'autoroute par Rabat, Casablanca et Marrakech jusqu'à l'aéroport, situé à environ 25 km d'Agadir, au sud-est de la ville. Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses : prévoyez une marge large avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière de route",
+          paragraphs: [
+            "Le trajet suit presque entièrement les autoroutes à péage : vers le sud par Kénitra, Rabat, Casablanca et Marrakech, puis à travers le Haut Atlas occidental jusqu'à la plaine du Souss. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Demandez les arrêts souhaités à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol du matin, faire la route le jour même est difficile : beaucoup de voyageurs coupent le trajet par une nuit en route, par exemple à Marrakech ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, plusieurs pauses, la circulation possible et le délai d'enregistrement de votre compagnie ; suivez d'abord ses consignes. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, train et car, ou voiture privée ?",
+          paragraphs: [
+            "Un vol direct est bien plus rapide : des vols sont proposés certains jours entre Tanger Ibn Battouta et Agadir ; vérifiez les horaires auprès des compagnies. Il n'y a pas de train pour Agadir : en transports en commun, il faut prendre des trains ONCF jusqu'à Marrakech puis un car jusqu'à Agadir, ou un car CTM, et enfin un taxi jusqu'à l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion est le plus rapide ; le train et le car coûtent moins cher par personne mais prennent la plus grande partie de la journée, avec des changements.",
+            "La voiture privée va de votre porte au terminal sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à un riad de Tanger, et trajet inverse",
+          paragraphs: [
+            "Beaucoup de ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop raides pour les voitures : le chauffeur attend au point le plus proche accessible en voiture. Demandez à votre riad où les voitures prennent les clients et organisez le transport des bagages ; indiquez ce point dans la réservation. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tanger à l'aéroport d'Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tanger à l'aéroport d'Agadir ?",
+          a: "Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses. C'est une journée entière ; certains voyageurs la coupent par une nuit en route.",
+        },
+        {
+          q: "À quelle heure partir de Tanger pour un vol à Agadir ?",
+          topic: "meeting",
+          a: "Comptez toute la route, plusieurs pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion de Tanger à Agadir ?",
+          a: "Si un vol direct correspond à vos dates, il est bien plus rapide. La voiture privée a du sens pour aller de porte à porte avec beaucoup de bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport d'Agadir à Tanger ?",
+          topic: "return",
+          a: "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse ou riad, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-rak": {
+    en: {
+      title: "Rabat to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Rabat hotel or address to Marrakech Menara Airport (RAK): roughly 320–345 km by motorway, pickup time set from your flight.",
+      h1: "Rabat to Marrakech airport transfer",
+      answer:
+        "A private transfer from Rabat to Marrakech Menara Airport (RAK) is a car booked in advance for your group only. The driver collects you at your hotel or address in Rabat, or at the nearest car-accessible point for the medina, and drives south by motorway via Casablanca to the airport, about 3.5 km from the centre of Marrakech. Sources put the drive at roughly 320 to 345 km and about three and a quarter to four hours, depending on traffic around Rabat and Casablanca. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the motorway drive, possible traffic around Rabat and Casablanca and the time your airline asks for check-in. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first. We agree the pickup time with you when you book, from your flight time.",
+            "The route follows toll motorways south along the coast to Casablanca, then inland to Marrakech. We tell you whether tolls are included when we confirm the price. If you want a break on the way, ask; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Pickup in the Rabat medina",
+          paragraphs: [
+            "Lanes in the Rabat medina and the Kasbah of the Udayas are too narrow for cars. The driver waits at the nearest point a car can reach; ask your guesthouse where cars collect guests and whether someone can help with luggage, and put its phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "There is no train station at Marrakech airport. By rail, you take an ONCF train from Rabat to Marrakech, then a taxi from Marrakech station to the airport. Coach companies such as CTM also run between the two cities from their own stations. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and a relaxed schedule.",
+            "A private car goes door to terminal with no change: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Marrakech airport to Rabat has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Rabat to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rabat to Marrakech airport?",
+          a: "Sources put it at roughly 320 to 345 km and about three and a quarter to four hours by motorway, depending on traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Rabat for my flight from Marrakech?",
+          topic: "meeting",
+          a: "Count the drive, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Rabat to Marrakech airport?",
+          a: "Not to the airport itself. ONCF trains run from Rabat to Marrakech station, and you need a taxi from there. Timetables changed in 2026 because of rail works; check current times on the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport to Rabat too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Rabat – aéroport de Marrakech : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou adresse à Rabat vers l'aéroport de Marrakech-Ménara (RAK) : environ 320 à 345 km d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Rabat à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé de Rabat à l'aéroport de Marrakech-Ménara (RAK), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Rabat, ou au point accessible le plus proche pour la médina, et descend l'autoroute via Casablanca jusqu'à l'aéroport, à environ 3,5 km du centre de Marrakech. Les sources indiquent environ 320 à 345 km, soit trois heures et quart à quatre heures de route selon la circulation autour de Rabat et de Casablanca. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible autour de Rabat et de Casablanca et le délai d'enregistrement de votre compagnie. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; les consignes de votre compagnie priment. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Le trajet suit les autoroutes à péage le long de la côte jusqu'à Casablanca, puis vers l'intérieur jusqu'à Marrakech. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-nous : nous confirmons avant le trajet si l'arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Prise en charge dans la médina de Rabat",
+          paragraphs: [
+            "Les ruelles de la médina et de la Kasbah des Oudayas sont trop étroites pour les voitures. Le chauffeur vous attend au point le plus proche accessible en voiture ; demandez à votre maison d'hôtes où les voitures prennent les clients et si quelqu'un peut aider pour les bagages, et indiquez son numéro dans la réservation.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à l'aéroport de Marrakech. En train, vous prenez un train de l'ONCF de Rabat à Marrakech, puis un taxi de la gare jusqu'à l'aéroport. Des compagnies de cars comme la CTM relient aussi les deux villes depuis leurs propres gares. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un horaire souple.",
+            "La voiture privée va de votre porte au terminal, sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Marrakech à Rabat a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Rabat à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Rabat à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 320 à 345 km, soit trois heures et quart à quatre heures d'autoroute selon la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Rabat pour un vol à Marrakech ?",
+          topic: "meeting",
+          a: "Comptez la route, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Rabat à l'aéroport de Marrakech ?",
+          a: "Pas jusqu'à l'aéroport. Les trains de l'ONCF vont de Rabat à la gare de Marrakech, puis il faut un taxi. Les horaires ont changé en 2026 à cause des travaux : vérifiez-les sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Marrakech à Rabat ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rak-fes": {
+    en: {
+      title: "Marrakech Airport to Fes Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Marrakech Menara Airport (RAK) to your Fes riad or hotel: about 520–535 km by motorway or a slower Middle Atlas road, a full day's drive.",
+      h1: "Marrakech airport to Fes transfer",
+      answer:
+        "A private transfer from Marrakech Menara Airport (RAK) to Fes is a long road trip in a car booked for your group only. The driver meets you in the arrivals area and drives you to your hotel in Fes, or to the nearest gate a car can reach for a medina riad. By motorway via Casablanca and Rabat, sources put it at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving; the inland Middle Atlas road is shorter on the map but slower. Count most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Two roads to Fes",
+          paragraphs: [
+            "The usual route follows toll motorways north via Casablanca and Rabat, then east past Meknes to Fes. It is the faster option; we tell you whether tolls are included when we confirm the price.",
+            "The scenic alternative crosses the Middle Atlas via Beni Mellal, Khenifra, Azrou and Ifrane, with cedar forests and mountain views. Distance calculators put it at roughly 480 to 485 km, but on national roads it usually takes longer than the motorway, often seven hours or more before stops. In winter, snow can close the higher sections for a while. Tell us which road you prefer; we confirm the route and the expected time when you book.",
+          ],
+        },
+        {
+          heading: "A full day on the road: is it right for you?",
+          paragraphs: [
+            "This is a long trip, especially after a flight. ONCF runs trains between Marrakech and Fes, some of them direct, and sources put them at about six and a half to seven hours; check current times on the ONCF website, as timetables changed in 2026 because of rail works. Depending on the season, a domestic flight, often with a connection in Casablanca, may also be quicker; check airline schedules. There is no train station at Marrakech airport, so you need a taxi to the station first.",
+            "A private car makes sense when you want to go door to door with luggage, travel as a family or group, land late, or stop on the way. Some travelers split the trip with a night on the way, for example on the Middle Atlas road: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car means no station transfer and no change: better for families, groups, heavy luggage and stops.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of the Fes medina (Fes el-Bali). The driver stops at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point is closest and whether someone can meet you there with a cart for luggage, and put its name and phone number in your booking. Hotels in the new town are reached at the entrance.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Fes to Marrakech airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech airport to Fes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech airport to Fes?",
+          a: "By motorway, sources put it at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving, plus breaks. The Middle Atlas road is shorter but usually slower. We give you the expected time when you book.",
+        },
+        {
+          q: "Can we take the scenic Middle Atlas road instead?",
+          a: "Ask when you book. The road via Beni Mellal, Azrou and Ifrane is slower than the motorway, and snow can close higher sections in winter. We confirm the route, the expected time and any stops before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Marrakech airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Fes back to Marrakech airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address or riad in Fes, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Marrakech – Fès : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à votre riad ou hôtel à Fès : environ 520 à 535 km d'autoroute ou la route du Moyen Atlas, une journée.",
+      h1: "Transfert de l'aéroport de Marrakech à Fès",
+      answer:
+        "Un transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Fès, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille aux arrivées et vous conduit à votre hôtel à Fès, ou à la porte accessible la plus proche pour un riad de la médina. Par l'autoroute via Casablanca et Rabat, les sources indiquent environ 520 à 535 km, soit cinq heures et quart à six heures et demie de conduite ; la route du Moyen Atlas est plus courte sur la carte mais plus lente. Comptez la majeure partie d'une journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Deux routes vers Fès",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage vers le nord via Casablanca et Rabat, puis vers l'est par Meknès jusqu'à Fès. C'est l'option la plus rapide ; nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "L'alternative panoramique traverse le Moyen Atlas par Béni Mellal, Khénifra, Azrou et Ifrane, entre forêts de cèdres et paysages de montagne. Les calculateurs d'itinéraire l'estiment à environ 480 à 485 km, mais sur routes nationales le trajet est en général plus long que par l'autoroute, souvent sept heures ou plus sans les arrêts. En hiver, la neige peut fermer un temps les passages les plus hauts. Dites-nous quelle route vous préférez : nous confirmons l'itinéraire et la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Une journée de route : est-ce le bon choix ?",
+          paragraphs: [
+            "C'est un long trajet, surtout après un vol. L'ONCF relie Marrakech et Fès en train, certains sans changement, et les sources indiquent environ six heures et demie à sept heures ; l'ONCF a modifié ses horaires en 2026 en raison de travaux, vérifiez-les sur son site. Selon la saison, un vol intérieur, souvent avec correspondance à Casablanca, peut aussi être plus rapide : consultez les horaires des compagnies. Il n'y a pas de gare à l'aéroport de Marrakech : il faut d'abord un taxi jusqu'à la gare.",
+            "La voiture privée a du sens pour aller de porte à porte avec des bagages, voyager en famille ou en groupe, arriver tard ou s'arrêter en chemin. Certains voyageurs coupent le trajet avec une nuit en route, par exemple sur la route du Moyen Atlas : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée évite le transfert vers la gare et les changements : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de la médina de Fès (Fès el-Bali). Le chauffeur s'arrête à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement de votre riad. Demandez à votre riad quel point est le plus proche et si quelqu'un peut vous y attendre avec un chariot pour les bagages, et indiquez son nom et son téléphone dans la réservation. Les hôtels de la ville nouvelle sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Fès à l'aéroport de Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Marrakech à Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Marrakech à Fès ?",
+          a: "Par l'autoroute, les sources indiquent environ 520 à 535 km, soit cinq heures et quart à six heures et demie de conduite, plus les pauses. La route du Moyen Atlas est plus courte mais en général plus lente. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on prendre la route panoramique du Moyen Atlas ?",
+          a: "Demandez-le à la réservation. La route par Béni Mellal, Azrou et Ifrane est plus lente que l'autoroute, et la neige peut fermer les passages les plus hauts en hiver. Nous confirmons l'itinéraire, la durée prévue et les arrêts avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Marrakech ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour de Fès vers l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse ou riad à Fès, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-rak": {
+    en: {
+      title: "Fes to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Fes riad or hotel to Marrakech Menara Airport (RAK): about 520–535 km by motorway, a long day's drive, pickup time set from your flight.",
+      h1: "Fes to Marrakech airport transfer",
+      answer:
+        "A private transfer from Fes to Marrakech Menara Airport (RAK) is a long road trip in a car booked for your group only. The driver collects you at your hotel in Fes, or at the nearest gate a car can reach for a medina riad, and drives to the departures area at Marrakech airport. By motorway via Rabat and Casablanca, sources put it at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving, so leave with a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, breaks, possible traffic around Rabat and Casablanca and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure. For an early flight, some travelers prefer to spend the last night in Marrakech. We agree the pickup time with you when you book, from your flight time.",
+          ],
+        },
+        {
+          heading: "Motorway or Middle Atlas road?",
+          paragraphs: [
+            "The usual route follows toll motorways west past Meknes to Rabat, then south via Casablanca to Marrakech. We tell you whether tolls are included when we confirm the price.",
+            "The scenic road through Ifrane, Azrou, Khenifra and Beni Mellal is shorter on the map, roughly 480 to 485 km according to distance calculators, but usually slower, and snow can close its higher sections in winter. With a flight to catch, the motorway is the safer choice; if you want the mountain road, ask and we confirm the route and timing when you book.",
+          ],
+        },
+        {
+          heading: "Train, flight or private transfer?",
+          paragraphs: [
+            "ONCF runs trains between Fes and Marrakech, some of them direct, and sources put them at about six and a half to seven hours; you then need a taxi from Marrakech station to the airport. Timetables changed in 2026 because of rail works, so check current times on the ONCF website. Depending on the season, a domestic flight, often with a connection in Casablanca, may be quicker; check airline schedules.",
+            "A private car makes sense for door to terminal with luggage, for families and groups, or if you want stops on the way. Some travelers split the trip with a night on the way: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage.",
+            "A private car means no change and no station transfer: easier for families, groups and heavy luggage.",
+          ],
+        },
+        {
+          heading: "Leaving a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot enter the lanes of Fes el-Bali. The driver waits at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif. Ask your riad which point is closest and arrange help with your luggage; put the riad's name and phone number in your booking. The trip from Marrakech airport to Fes has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes to Marrakech airport?",
+          a: "By motorway, sources put it at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving, plus breaks. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Fes for my flight from Marrakech?",
+          topic: "meeting",
+          a: "Count the drive, breaks, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a direct train from Fes to Marrakech airport?",
+          a: "Not to the airport. ONCF trains run between Fes and Marrakech station, and you need a taxi from there. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport to Fes too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel in Fes, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Fès – aéroport de Marrakech : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport de Marrakech-Ménara (RAK) : environ 520 à 535 km d'autoroute, départ calé sur l'heure du vol.",
+      h1: "Transfert de Fès à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé de Fès à l'aéroport de Marrakech-Ménara (RAK), c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel à Fès, ou à la porte accessible la plus proche pour un riad de la médina, et vous conduit jusqu'aux départs de l'aéroport de Marrakech. Par l'autoroute via Rabat et Casablanca, les sources indiquent environ 520 à 535 km, soit cinq heures et quart à six heures et demie de conduite : partez avec une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Rabat et de Casablanca et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Pour un vol matinal, certains voyageurs préfèrent passer la dernière nuit à Marrakech. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+          ],
+        },
+        {
+          heading: "Autoroute ou route du Moyen Atlas ?",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage vers l'ouest par Meknès jusqu'à Rabat, puis vers le sud via Casablanca jusqu'à Marrakech. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "La route panoramique par Ifrane, Azrou, Khénifra et Béni Mellal est plus courte sur la carte, environ 480 à 485 km selon les calculateurs d'itinéraire, mais en général plus lente, et la neige peut fermer ses passages les plus hauts en hiver. Avec un vol à prendre, l'autoroute est le choix le plus sûr ; si vous tenez à la route de montagne, demandez-nous et nous confirmons l'itinéraire et les horaires à la réservation.",
+          ],
+        },
+        {
+          heading: "Train, avion ou transfert privé ?",
+          paragraphs: [
+            "L'ONCF relie Fès et Marrakech en train, certains sans changement, et les sources indiquent environ six heures et demie à sept heures ; il faut ensuite un taxi de la gare de Marrakech jusqu'à l'aéroport. Les horaires ont changé en 2026 en raison de travaux : vérifiez-les sur le site de l'ONCF. Selon la saison, un vol intérieur, souvent avec correspondance à Casablanca, peut être plus rapide : consultez les horaires des compagnies.",
+            "La voiture privée a du sens pour aller de votre porte au terminal avec des bagages, en famille ou en groupe, ou pour vous arrêter en chemin. Certains voyageurs coupent le trajet avec une nuit en route : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages.",
+            "La voiture privée évite les changements et le transfert depuis la gare : plus simple pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Quitter un riad de la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali. Le chauffeur vous attend à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif. Demandez à votre riad quel point est le plus proche et organisez l'aide pour les bagages ; indiquez le nom et le téléphone du riad dans la réservation. Le trajet de l'aéroport de Marrakech à Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Fès à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Fès à l'aéroport de Marrakech ?",
+          a: "Par l'autoroute, les sources indiquent environ 520 à 535 km, soit cinq heures et quart à six heures et demie de conduite, plus les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Fès pour un vol à Marrakech ?",
+          topic: "meeting",
+          a: "Comptez la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train direct de Fès à l'aéroport de Marrakech ?",
+          a: "Pas jusqu'à l'aéroport. Les trains de l'ONCF relient Fès à la gare de Marrakech, puis il faut un taxi. Vérifiez les horaires sur le site de l'ONCF : ils ont changé en 2026.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Marrakech à Fès ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, riad ou hôtel à Fès, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rak-tangier": {
+    en: {
+      title: "Marrakech Airport to Tangier Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Marrakech Menara Airport (RAK) to your Tangier hotel or riad: roughly 570–590 km by motorway, a full day's drive, door to door.",
+      h1: "Marrakech airport to Tangier transfer",
+      answer:
+        "A private transfer from Marrakech Menara Airport (RAK) to Tangier is a full day's road trip in a car booked for your group only. The driver meets you in the arrivals area and drives north by motorway via Casablanca and Rabat to your hotel in Tangier, or to the nearest point a car can reach for a medina riad. Sources put the distance at roughly 570 to 590 km and the driving at about six to seven hours, before breaks. The train or a domestic flight may be faster for some travelers. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the motorway",
+          paragraphs: [
+            "The route follows toll motorways north from Marrakech to Casablanca, then along the coast past Rabat and Kenitra to Tangier. With breaks and traffic around Casablanca and Rabat, many travelers count seven to eight hours door to door. We give you the expected time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Some travelers split the trip with a night on the way, for example in Rabat or on the coast: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Train, flight or private transfer?",
+          paragraphs: [
+            "There is no train station at Marrakech airport. By rail, you take a taxi to Marrakech station, an ONCF train to Casablanca and then the Al Boraq high-speed train to Tangier; sources put the whole rail journey at about five and a half to six and a half hours. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Depending on the season, a domestic flight, often with a connection in Casablanca, may also be quicker; check airline schedules.",
+            "A private car makes sense when you want to go door to door with luggage, travel as a family or group, land late, or stop on the way.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car means no station transfer and no change of train: better for families, groups, heavy luggage and stops.",
+          ],
+        },
+        {
+          heading: "Arriving in the Tangier medina or kasbah",
+          paragraphs: [
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put its phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Tangier to Marrakech airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech airport to Tangier?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech airport to Tangier?",
+          a: "Sources put it at roughly 570 to 590 km and about six to seven hours of driving; with breaks, count seven to eight hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "Is the train faster from Marrakech to Tangier?",
+          a: "Often, yes. You change in Casablanca for the Al Boraq high-speed train, and sources put the rail journey at about five and a half to six and a half hours, plus a taxi from the airport to Marrakech station. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Where do I meet the driver at Marrakech airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip from Tangier back to Marrakech airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address in Tangier, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Marrakech – Tanger : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Marrakech-Ménara (RAK) à votre hôtel ou riad à Tanger : environ 570 à 590 km d'autoroute, une journée de route, porte à porte.",
+      h1: "Transfert de l'aéroport de Marrakech à Tanger",
+      answer:
+        "Un transfert privé de l'aéroport de Marrakech-Ménara (RAK) à Tanger, c'est une journée de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille aux arrivées et remonte l'autoroute via Casablanca et Rabat jusqu'à votre hôtel à Tanger, ou au point accessible le plus proche pour un riad de la médina. Les sources indiquent environ 570 à 590 km et six à sept heures de conduite, sans les pauses. Le train ou un vol intérieur peuvent être plus rapides pour certains voyageurs. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée d'autoroute",
+          paragraphs: [
+            "Le trajet suit les autoroutes à péage de Marrakech à Casablanca, puis la côte par Rabat et Kénitra jusqu'à Tanger. Avec les pauses et la circulation autour de Casablanca et de Rabat, beaucoup de voyageurs comptent sept à huit heures de porte à porte. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Certains voyageurs coupent le trajet avec une nuit en route, par exemple à Rabat ou sur la côte : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Train, avion ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à l'aéroport de Marrakech. En train, il faut un taxi jusqu'à la gare de Marrakech, un train de l'ONCF jusqu'à Casablanca puis le train à grande vitesse Al Boraq jusqu'à Tanger ; les sources indiquent environ cinq heures et demie à six heures et demie pour l'ensemble. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Selon la saison, un vol intérieur, souvent avec correspondance à Casablanca, peut aussi être plus rapide : consultez les horaires des compagnies.",
+            "La voiture privée a du sens pour aller de porte à porte avec des bagages, voyager en famille ou en groupe, arriver tard ou s'arrêter en chemin.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée évite le transfert vers la gare et le changement de train : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina ou la kasbah de Tanger",
+          paragraphs: [
+            "Beaucoup de ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop raides pour les voitures. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, et indiquez son numéro dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Tanger à l'aéroport de Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Marrakech à Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Marrakech à Tanger ?",
+          a: "Les sources indiquent environ 570 à 590 km et six à sept heures de conduite ; avec les pauses, comptez sept à huit heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Le train est-il plus rapide entre Marrakech et Tanger ?",
+          a: "Souvent, oui. Il faut changer à Casablanca pour l'Al Boraq, et les sources indiquent environ cinq heures et demie à six heures et demie de train, plus un taxi de l'aéroport à la gare de Marrakech. Vérifiez les horaires sur le site de l'ONCF : ils ont changé en 2026.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Marrakech ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour de Tanger vers l'aéroport de Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse à Tanger, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-rak": {
+    en: {
+      title: "Tangier to Marrakech Airport (RAK) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tangier hotel or riad to Marrakech Menara Airport (RAK): roughly 570–590 km by motorway, a full day's drive, pickup set from your flight.",
+      h1: "Tangier to Marrakech airport transfer",
+      answer:
+        "A private transfer from Tangier to Marrakech Menara Airport (RAK) is a full day's road trip in a car booked for your group only. The driver collects you at your hotel in Tangier, or at the nearest point a car can reach for a medina riad, and drives south by motorway via Rabat and Casablanca to the departures area. Sources put the distance at roughly 570 to 590 km and the driving at about six to seven hours, before breaks, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "With breaks and traffic around Rabat and Casablanca, many travelers count seven to eight hours door to door. Add the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure. For a morning flight, spending the last night in Marrakech is often simpler. We agree the pickup time with you when you book, from your flight time.",
+            "The route follows toll motorways south along the coast via Kenitra, Rabat and Casablanca, then inland to Marrakech. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Train, flight or private transfer?",
+          paragraphs: [
+            "By rail, you take the Al Boraq high-speed train from Tangier to Casablanca, change for an ONCF train to Marrakech, then take a taxi to the airport; sources put the rail journey at about five and a half to six and a half hours. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Depending on the season, a domestic flight, often with a connection in Casablanca, may also be quicker; check airline schedules.",
+            "A private car makes sense for door to terminal with luggage, for families and groups, or if you want stops on the way. Some travelers split the trip with a night on the way: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage.",
+            "A private car means no change of train and no station transfer: easier for families, groups and heavy luggage.",
+          ],
+        },
+        {
+          heading: "Pickup in the Tangier medina or kasbah",
+          paragraphs: [
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars. The driver waits at the nearest point a car can reach; ask your riad where cars collect guests and arrange help with luggage, and put its name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Marrakech airport to Tangier has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier to Marrakech airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier to Marrakech airport?",
+          a: "Sources put it at roughly 570 to 590 km and about six to seven hours of driving; with breaks, count seven to eight hours door to door. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Tangier for my flight from Marrakech?",
+          topic: "meeting",
+          a: "Count the full drive, breaks, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is the train an option from Tangier to Marrakech airport?",
+          a: "Yes: Al Boraq to Casablanca, a change for Marrakech, then a taxi to the airport. Sources put the rail part at about five and a half to six and a half hours. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Can I book the trip from Marrakech airport to Tangier too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Tangier, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Tanger – aéroport de Marrakech : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport de Marrakech-Ménara (RAK) : environ 570 à 590 km d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Tanger à l'aéroport de Marrakech",
+      answer:
+        "Un transfert privé de Tanger à l'aéroport de Marrakech-Ménara (RAK), c'est une journée de route dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel à Tanger, ou au point accessible le plus proche pour un riad de la médina, et descend l'autoroute via Rabat et Casablanca jusqu'aux départs. Les sources indiquent environ 570 à 590 km et six à sept heures de conduite, sans les pauses : prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Avec les pauses et la circulation autour de Rabat et de Casablanca, beaucoup de voyageurs comptent sept à huit heures de porte à porte. Ajoutez le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Pour un vol le matin, passer la dernière nuit à Marrakech est souvent plus simple. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Le trajet suit les autoroutes à péage le long de la côte par Kénitra, Rabat et Casablanca, puis vers l'intérieur jusqu'à Marrakech. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Train, avion ou transfert privé ?",
+          paragraphs: [
+            "En train, vous prenez l'Al Boraq de Tanger à Casablanca, changez pour un train de l'ONCF vers Marrakech, puis prenez un taxi jusqu'à l'aéroport ; les sources indiquent environ cinq heures et demie à six heures et demie de train. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Selon la saison, un vol intérieur, souvent avec correspondance à Casablanca, peut aussi être plus rapide : consultez les horaires des compagnies.",
+            "La voiture privée a du sens pour aller de votre porte au terminal avec des bagages, en famille ou en groupe, ou pour vous arrêter en chemin. Certains voyageurs coupent le trajet avec une nuit en route : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages.",
+            "La voiture privée évite le changement de train et le transfert depuis la gare : plus simple pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Prise en charge dans la médina ou la kasbah de Tanger",
+          paragraphs: [
+            "Beaucoup de ruelles de la médina et de la kasbah de Tanger sont trop étroites ou trop raides pour les voitures. Le chauffeur vous attend au point le plus proche accessible en voiture ; demandez à votre riad où les voitures prennent les clients, organisez l'aide pour les bagages et indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Marrakech à Tanger a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Tanger à l'aéroport de Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Tanger à l'aéroport de Marrakech ?",
+          a: "Les sources indiquent environ 570 à 590 km et six à sept heures de conduite ; avec les pauses, comptez sept à huit heures de porte à porte. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Tanger pour un vol à Marrakech ?",
+          topic: "meeting",
+          a: "Comptez toute la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Peut-on faire le trajet en train jusqu'à l'aéroport de Marrakech ?",
+          a: "Oui : l'Al Boraq jusqu'à Casablanca, un changement pour Marrakech, puis un taxi jusqu'à l'aéroport. Les sources indiquent environ cinq heures et demie à six heures et demie de train. Vérifiez les horaires sur le site de l'ONCF : ils ont changé en 2026.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Marrakech à Tanger ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de prise en charge à Tanger, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-rba": {
+    en: {
+      title: "Marrakech to Rabat Airport (RBA) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Marrakech riad or hotel to Rabat-Salé Airport (RBA): roughly 320–345 km by motorway, medina pickup point, pickup time from your flight.",
+      h1: "Marrakech to Rabat airport transfer",
+      answer:
+        "A private transfer from Marrakech to Rabat-Salé Airport (RBA) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest car-accessible point for a medina riad, and drives north by motorway via Casablanca to the airport in Salé, about 10 km north-east of central Rabat. Sources put Marrakech to Rabat at roughly 320 to 345 km and about three and a quarter to four hours; allow a little more to reach the airport. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the motorway drive, possible traffic around Casablanca and Rabat and the time your airline asks for check-in. Most travelers plan to reach the airport two to three hours before an international departure; your airline's advice comes first. We agree the pickup time with you when you book, from your flight time.",
+            "The route follows toll motorways north to Casablanca, then up the coast towards Rabat and Salé. We tell you whether tolls are included when we confirm the price. If you want a break on the way, ask; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Pickup from a riad in the medina",
+          paragraphs: [
+            "Most lanes in the Marrakech medina are too narrow for cars or are pedestrian only. Ask your riad where cars collect guests and arrange help with luggage to that point; put the riad's name and phone number in your booking. Hotels in Gueliz, Hivernage or the Palmeraie are collected at the entrance.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "There is no train station at Rabat-Salé Airport. By rail, you take an ONCF train from Marrakech to Rabat, then a taxi or the airport bus to the terminal. CTM coaches also run between the two cities from city stations. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and a relaxed schedule.",
+            "A private car goes door to terminal with no change: easier for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "The trip from the airport",
+          paragraphs: [
+            "The trip from Rabat airport to Marrakech has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Rabat airport?",
+          a: "Sources put Marrakech to Rabat at roughly 320 to 345 km and about three and a quarter to four hours by motorway; the airport in Salé adds a little more. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Marrakech for my flight from Rabat?",
+          topic: "meeting",
+          a: "Count the drive, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can the driver come to my riad door?",
+          a: "Usually not: most medina lanes are closed to cars. The driver waits at the nearest point a car can reach; ask your riad which one, and arrange help with your luggage.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Marrakech too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel name and address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech – aéroport de Rabat : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Rabat-Salé (RBA) : environ 320 à 345 km d'autoroute, prise en charge en médina.",
+      h1: "Transfert de Marrakech à l'aéroport de Rabat",
+      answer:
+        "Un transfert privé de Marrakech à l'aéroport Rabat-Salé (RBA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point accessible le plus proche pour un riad de la médina, et remonte l'autoroute via Casablanca jusqu'à l'aéroport, à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 320 à 345 km entre Marrakech et Rabat, soit trois heures et quart à quatre heures ; comptez un peu plus jusqu'à l'aéroport. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible autour de Casablanca et de Rabat et le délai d'enregistrement de votre compagnie. Pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ ; les consignes de votre compagnie priment. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+            "Le trajet suit les autoroutes à péage jusqu'à Casablanca, puis la côte vers Rabat et Salé. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-nous : nous confirmons avant le trajet si l'arrêt est possible, et son coût éventuel.",
+          ],
+        },
+        {
+          heading: "Prise en charge depuis un riad de la médina",
+          paragraphs: [
+            "La plupart des ruelles de la médina de Marrakech sont trop étroites pour les voitures ou piétonnes. Demandez à votre riad où les voitures prennent les clients et organisez l'aide pour les bagages jusqu'à ce point ; indiquez le nom et le téléphone du riad dans la réservation. Les hôtels de Guéliz, de l'Hivernage ou de la Palmeraie sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à l'aéroport de Rabat-Salé. En train, vous prenez un train de l'ONCF de Marrakech à Rabat, puis un taxi ou le bus de l'aéroport jusqu'au terminal. Les cars CTM relient aussi les deux villes depuis des gares en ville. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un horaire souple.",
+            "La voiture privée va de votre porte au terminal, sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Le trajet depuis l'aéroport",
+          paragraphs: [
+            "Le trajet de l'aéroport de Rabat à Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Marrakech à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 320 à 345 km entre Marrakech et Rabat, soit trois heures et quart à quatre heures d'autoroute ; l'aéroport, à Salé, ajoute un peu de route. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Marrakech pour un vol à Rabat ?",
+          topic: "meeting",
+          a: "Comptez la route, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Le chauffeur peut-il venir jusqu'à la porte de mon riad ?",
+          a: "En général, non : la plupart des ruelles de la médina sont fermées aux voitures. Le chauffeur attend au point le plus proche accessible en voiture ; demandez à votre riad lequel, et organisez l'aide pour les bagages.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Rabat à Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, nom et adresse du riad ou de l'hôtel, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-fez": {
+    en: {
+      title: "Marrakech to Fes Airport (FEZ) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Marrakech riad or hotel to Fes-Saïss Airport (FEZ): about 520–535 km by motorway, a long day's drive, pickup time set from your flight.",
+      h1: "Marrakech to Fes airport transfer",
+      answer:
+        "A private transfer from Marrakech to Fes-Saïss Airport (FEZ) is a long road trip in a car booked for your group only. The driver collects you at your hotel, or at the nearest car-accessible point for a medina riad, and drives north by motorway via Casablanca and Rabat, then east to the airport, which lies south of Fes. Sources put Marrakech to Fes at roughly 520 to 535 km by motorway and about five and a quarter to six and a half hours of driving, so leave with a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, breaks, possible traffic around Casablanca and Rabat and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure. For an early flight, spending the last night in Fes is often simpler. We agree the pickup time with you when you book, from your flight time.",
+          ],
+        },
+        {
+          heading: "Motorway or Middle Atlas road?",
+          paragraphs: [
+            "The usual route follows toll motorways via Casablanca and Rabat, then east past Meknes. We tell you whether tolls are included when we confirm the price.",
+            "The scenic road via Beni Mellal, Khenifra, Azrou and Ifrane is shorter on the map, roughly 480 to 485 km according to distance calculators, but usually slower, and snow can close its higher sections in winter. With a flight to catch, the motorway is the safer choice; ask if you want the mountain road and we confirm the route and timing when you book.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF runs trains between Marrakech and Fes, some of them direct, and sources put them at about six and a half to seven hours. There is no train station at Fes airport, so you then need a taxi, or city bus 16 in the daytime, from the new town to the terminal. Timetables changed in 2026 because of rail works; check current times on the ONCF website.",
+            "A private car makes sense for door to terminal with luggage, for families and groups, or if you want stops on the way. Some travelers split the trip with a night on the way: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage.",
+            "A private car means no change and no station transfer: easier for families, groups and heavy luggage.",
+          ],
+        },
+        {
+          heading: "Leaving a riad in the Marrakech medina",
+          paragraphs: [
+            "Cars cannot reach most riads in the Marrakech medina. Ask your riad where cars collect guests and arrange help with luggage to that point; put the riad's name and phone number in your booking. The trip from Fes airport to Marrakech has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Fes airport?",
+          a: "By motorway, sources put Marrakech to Fes at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving, plus breaks. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Marrakech for my flight from Fes?",
+          topic: "meeting",
+          a: "Count the full drive, breaks, a margin for traffic and your airline's check-in time. We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Marrakech to Fes airport?",
+          a: "Not to the airport: there is no station there. ONCF trains run from Marrakech to Fes, then you need a taxi, or bus 16 in the daytime. Check current times on the ONCF website, as timetables changed in 2026.",
+        },
+        {
+          q: "Can I book the trip from Fes airport to Marrakech too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel name and address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Marrakech – aéroport de Fès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Marrakech vers l'aéroport Fès-Saïss (FEZ) : environ 520 à 535 km d'autoroute, une longue journée, départ selon votre vol.",
+      h1: "Transfert de Marrakech à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Marrakech à l'aéroport Fès-Saïss (FEZ), c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point accessible le plus proche pour un riad de la médina, et remonte l'autoroute via Casablanca et Rabat, puis vers l'est jusqu'à l'aéroport, situé au sud de Fès. Les sources indiquent environ 520 à 535 km d'autoroute entre Marrakech et Fès, soit cinq heures et quart à six heures et demie de conduite : partez avec une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Casablanca et de Rabat et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Pour un vol matinal, passer la dernière nuit à Fès est souvent plus simple. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol.",
+          ],
+        },
+        {
+          heading: "Autoroute ou route du Moyen Atlas ?",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage via Casablanca et Rabat, puis vers l'est par Meknès. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "La route panoramique par Béni Mellal, Khénifra, Azrou et Ifrane est plus courte sur la carte, environ 480 à 485 km selon les calculateurs d'itinéraire, mais en général plus lente, et la neige peut fermer ses passages les plus hauts en hiver. Avec un vol à prendre, l'autoroute est le choix le plus sûr ; si vous tenez à la route de montagne, demandez-nous et nous confirmons l'itinéraire et les horaires à la réservation.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "L'ONCF relie Marrakech et Fès en train, certains sans changement, et les sources indiquent environ six heures et demie à sept heures. Il n'y a pas de gare à l'aéroport de Fès : il faut ensuite un taxi, ou le bus urbain 16 en journée, depuis la ville nouvelle jusqu'au terminal. Les horaires ont changé en 2026 en raison de travaux : vérifiez-les sur le site de l'ONCF.",
+            "La voiture privée a du sens pour aller de votre porte au terminal avec des bagages, en famille ou en groupe, ou pour vous arrêter en chemin. Certains voyageurs coupent le trajet avec une nuit en route : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages.",
+            "La voiture privée évite les changements et le transfert depuis la gare : plus simple pour une famille, un groupe ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Quitter un riad de la médina de Marrakech",
+          paragraphs: [
+            "Les voitures n'accèdent pas à la plupart des riads de la médina. Demandez à votre riad où les voitures prennent les clients et organisez l'aide pour les bagages jusqu'à ce point ; indiquez le nom et le téléphone du riad dans la réservation. Le trajet de l'aéroport de Fès à Marrakech a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Marrakech à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à l'aéroport de Fès ?",
+          a: "Par l'autoroute, les sources indiquent environ 520 à 535 km entre Marrakech et Fès, soit cinq heures et quart à six heures et demie de conduite, plus les pauses. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Marrakech pour un vol à Fès ?",
+          topic: "meeting",
+          a: "Comptez toute la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Nous fixons avec vous l'heure de prise en charge à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Marrakech à l'aéroport de Fès ?",
+          a: "Pas jusqu'à l'aéroport : il n'y a pas de gare. Les trains de l'ONCF vont de Marrakech à Fès, puis il faut un taxi, ou le bus 16 en journée. Vérifiez les horaires sur le site de l'ONCF : ils ont changé en 2026.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Fès à Marrakech ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, nom et adresse du riad ou de l'hôtel, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-marrakech": {
+    en: {
+      title: "Fes Airport to Marrakech Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Marrakech riad or hotel: about 520–535 km by motorway or a slower Middle Atlas road, a full day's drive.",
+      h1: "Fes airport to Marrakech transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Marrakech is a long road trip in a car booked for your group only. The driver meets you at the airport, south of Fes, and drives you to your hotel in Marrakech, or to the nearest car-accessible point for a medina riad. By motorway via Rabat and Casablanca, sources put Fes to Marrakech at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving; the inland Middle Atlas road is shorter on the map but slower. Count most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Two roads to Marrakech",
+          paragraphs: [
+            "The usual route follows toll motorways west past Meknes to Rabat, then south via Casablanca to Marrakech. It is the faster option; we tell you whether tolls are included when we confirm the price.",
+            "The scenic alternative heads south from the Saïss plain into the Middle Atlas via Ifrane, Azrou, Khenifra and Beni Mellal, with cedar forests and mountain views. Distance calculators put it at roughly 480 to 485 km, but on national roads it usually takes longer than the motorway, often seven hours or more before stops. In winter, snow can close the higher sections for a while. Tell us which road you prefer; we confirm the route and the expected time when you book.",
+          ],
+        },
+        {
+          heading: "A full day on the road: is it right for you?",
+          paragraphs: [
+            "This is a long trip, especially after a flight. ONCF runs trains between Fes and Marrakech, some of them direct, and sources put them at about six and a half to seven hours; check current times on the ONCF website, as timetables changed in 2026 because of rail works. There is no train station at Fes airport, so you first need a taxi, or city bus 16 in the daytime, to the new town near the station. Depending on the season, a domestic flight, often with a connection in Casablanca, may also be quicker; check airline schedules.",
+            "A private car makes sense when you want to go door to door with luggage, travel as a family or group, land late, or stop on the way. Some travelers split the trip with a night on the way, for example on the Middle Atlas road: ask us and we plan it with you. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car means no station transfer and no change: better for families, groups, heavy luggage and stops.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Marrakech medina",
+          paragraphs: [
+            "Most lanes in the Marrakech medina are too narrow for cars or are pedestrian only. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put the riad's name and phone number in your booking. Hotels in Gueliz, Hivernage or the Palmeraie are reached up to the entrance.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Marrakech to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Marrakech?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Marrakech?",
+          a: "By motorway, sources put Fes to Marrakech at roughly 520 to 535 km and about five and a quarter to six and a half hours of driving, plus breaks. The Middle Atlas road is shorter but usually slower. We give you the expected time when you book.",
+        },
+        {
+          q: "Can we take the Middle Atlas road via Ifrane and Azrou?",
+          a: "Ask when you book. The road via Ifrane, Azrou and Beni Mellal is slower than the motorway, and snow can close higher sections in winter. We confirm the route, the expected time and any stops before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip from Marrakech back to Fes airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, riad or hotel in Marrakech, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport de Fès – Marrakech : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre riad ou hôtel à Marrakech : environ 520 à 535 km d'autoroute ou la route du Moyen Atlas, une journée.",
+      h1: "Transfert de l'aéroport de Fès à Marrakech",
+      answer:
+        "Un transfert privé de l'aéroport Fès-Saïss (FEZ) à Marrakech, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport, au sud de Fès, et vous conduit à votre hôtel à Marrakech, ou au point accessible le plus proche pour un riad de la médina. Par l'autoroute via Rabat et Casablanca, les sources indiquent environ 520 à 535 km entre Fès et Marrakech, soit cinq heures et quart à six heures et demie de conduite ; la route du Moyen Atlas est plus courte sur la carte mais plus lente. Comptez la majeure partie d'une journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Deux routes vers Marrakech",
+          paragraphs: [
+            "L'itinéraire habituel suit les autoroutes à péage vers l'ouest par Meknès jusqu'à Rabat, puis vers le sud via Casablanca jusqu'à Marrakech. C'est l'option la plus rapide ; nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "L'alternative panoramique part de la plaine du Saïss vers le Moyen Atlas par Ifrane, Azrou, Khénifra et Béni Mellal, entre forêts de cèdres et paysages de montagne. Les calculateurs d'itinéraire l'estiment à environ 480 à 485 km, mais sur routes nationales le trajet est en général plus long que par l'autoroute, souvent sept heures ou plus sans les arrêts. En hiver, la neige peut fermer un temps les passages les plus hauts. Dites-nous quelle route vous préférez : nous confirmons l'itinéraire et la durée prévue à la réservation.",
+          ],
+        },
+        {
+          heading: "Une journée de route : est-ce le bon choix ?",
+          paragraphs: [
+            "C'est un long trajet, surtout après un vol. L'ONCF relie Fès et Marrakech en train, certains sans changement, et les sources indiquent environ six heures et demie à sept heures ; l'ONCF a modifié ses horaires en 2026 en raison de travaux, vérifiez-les sur son site. Il n'y a pas de gare à l'aéroport de Fès : il faut d'abord un taxi, ou le bus urbain 16 en journée, jusqu'à la ville nouvelle près de la gare. Selon la saison, un vol intérieur, souvent avec correspondance à Casablanca, peut aussi être plus rapide : consultez les horaires des compagnies.",
+            "La voiture privée a du sens pour aller de porte à porte avec des bagages, voyager en famille ou en groupe, arriver tard ou s'arrêter en chemin. Certains voyageurs coupent le trajet avec une nuit en route, par exemple sur la route du Moyen Atlas : demandez-nous et nous l'organisons avec vous. Nous confirmons avant le trajet si chaque arrêt est possible, et son coût éventuel.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée évite le transfert vers la gare et les changements : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina de Marrakech",
+          paragraphs: [
+            "La plupart des ruelles de la médina de Marrakech sont trop étroites pour les voitures ou piétonnes. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, et indiquez son nom et son téléphone dans la réservation. Les hôtels de Guéliz, de l'Hivernage ou de la Palmeraie sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Marrakech à l'aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Fès à Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Marrakech ?",
+          a: "Par l'autoroute, les sources indiquent environ 520 à 535 km entre Fès et Marrakech, soit cinq heures et quart à six heures et demie de conduite, plus les pauses. La route du Moyen Atlas est plus courte mais en général plus lente. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on passer par le Moyen Atlas, Ifrane et Azrou ?",
+          a: "Demandez-le à la réservation. La route par Ifrane, Azrou et Béni Mellal est plus lente que l'autoroute, et la neige peut fermer les passages les plus hauts en hiver. Nous confirmons l'itinéraire, la durée prévue et les arrêts avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous vous confirmons le point de rencontre sur WhatsApp avant votre atterrissage. Indiquez votre numéro de vol à la réservation et gardez votre téléphone allumé après l'atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour de Marrakech vers l'aéroport de Fès ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, riad ou hôtel à Marrakech, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "cmn-agadir": {
+    en: {
+      title: "Casablanca Airport to Agadir Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from Casablanca Mohammed V Airport (CMN) to your Agadir hotel: roughly 440 to 470 km by motorway via Marrakech, door to door, price confirmed.",
+      h1: "Casablanca airport to Agadir transfer",
+      answer:
+        "A private transfer from Casablanca Mohammed V Airport (CMN) to Agadir is a long road trip in a car booked for your group only. The driver meets you in the arrivals area and drives south by motorway, past Marrakech and over the western High Atlas, to your hotel or address in Agadir. Sources put the drive at roughly 440 to 470 km and about four and a half to five hours of driving, more with breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long-distance motorway transfer",
+          paragraphs: [
+            "The airport lies about 30 km south of Casablanca, according to the airport operator ONDA, so the car joins the motorway south without crossing the city. The A7 toll motorway runs past Marrakech, crosses the western High Atlas and comes down to the Souss plain and Agadir. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "On a trip this long, most travelers want a break. Ask when you book; we confirm whether each stop is possible, and any extra cost, before the ride. If you land late or want to see Marrakech on the way, some travelers split the trip with a night there; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach or private transfer?",
+          paragraphs: [
+            "Domestic flights link Casablanca and Agadir and are the fastest option in the air, but you add check-in, a second landing and a taxi at the other end. There is no train to Agadir, which has no railway station: by public transport you would take the airport train into Casablanca or an ONCF train towards Marrakech, then a CTM coach to Agadir. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight or train and coach costs less per person and suits light luggage.",
+            "A private car goes from the terminal to your door with no change, which suits families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Drop-off in Agadir",
+          paragraphs: [
+            "Drivers take you to the hotel entrance or reception, whether you stay on the seafront, in Founty, at the Marina or in Talborjt. For an apartment or holiday rental, put the full address and the host's phone number in your booking; some residences are gated, so the driver may stop at the main gate.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the reverse trip",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. Mention golf bags, pushchairs or surfboards; tell us about boards and we confirm whether and how we can carry them. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca airport to Agadir?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca airport to Agadir?",
+          a: "Sources put it at roughly 440 to 470 km and about four and a half to five hours of driving, more with breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it better to fly from Casablanca to Agadir?",
+          a: "A domestic flight is shorter in the air, but with check-in, connection time and the taxi at the other end the day is not always shorter. The car makes sense for door to door with luggage, families, groups or stops on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Casablanca airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Casablanca airport too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi aéroport Casablanca – Agadir : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à votre hôtel à Agadir : environ 440 à 470 km d'autoroute par Marrakech, prix confirmé avant.",
+      h1: "Transfert de l'aéroport de Casablanca à Agadir",
+      answer:
+        "Un transfert privé de l'aéroport Mohammed V de Casablanca (CMN) à Agadir, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille aux arrivées et descend l'autoroute vers le sud, en passant par Marrakech et le Haut Atlas occidental, jusqu'à votre hôtel ou votre adresse à Agadir. Les sources indiquent environ 440 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un transfert longue distance par l'autoroute",
+          paragraphs: [
+            "L'aéroport se trouve à environ 30 km au sud de Casablanca selon l'ONDA : la voiture rejoint l'autoroute vers le sud sans traverser la ville. L'autoroute à péage A7 passe à hauteur de Marrakech, franchit le Haut Atlas occidental et descend vers la plaine du Souss et Agadir. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Sur un trajet aussi long, la plupart des voyageurs souhaitent une pause. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Si vous atterrissez tard ou voulez voir Marrakech, certains voyageurs coupent le trajet avec une nuit sur place ; demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, train et car ou transfert privé ?",
+          paragraphs: [
+            "Des vols intérieurs relient Casablanca et Agadir : c'est le plus rapide en vol, mais il faut ajouter l'enregistrement, un second atterrissage et un taxi à l'arrivée. Il n'y a pas de train pour Agadir, qui n'a pas de gare ferroviaire : en transports publics, il faut prendre la navette ferroviaire vers Casablanca ou un train de l'ONCF vers Marrakech, puis un car CTM jusqu'à Agadir. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF.",
+          ],
+          list: [
+            "L'avion, ou le train et le car, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée va du terminal à votre porte, sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arrivée à Agadir",
+          paragraphs: [
+            "Le chauffeur vous dépose à l'entrée ou à la réception de l'hôtel, que vous logiez sur le front de mer, à Founty, à la Marina ou à Talborjt. Pour un appartement ou une location de vacances, indiquez l'adresse complète et le téléphone de l'hôte ; certaines résidences sont fermées, le chauffeur peut alors s'arrêter au portail.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et trajet inverse",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Signalez sacs de golf, poussettes ou planches de surf : parlez-nous des planches et nous vous confirmons si et comment nous pouvons les transporter. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de l'aéroport de Casablanca à Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Casablanca à Agadir ?",
+          a: "Les sources indiquent environ 440 à 470 km, soit quatre heures et demie à cinq heures de conduite, davantage avec les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion de Casablanca à Agadir ?",
+          a: "Le vol intérieur est plus court, mais avec l'enregistrement, la correspondance et le taxi à l'arrivée, la journée n'est pas toujours plus courte. La voiture se justifie pour le porte-à-porte avec bagages, en famille, en groupe ou avec des arrêts en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Casablanca ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Casablanca ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rba-agadir": {
+    en: {
+      title: "Rabat Airport to Agadir Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Rabat-Salé Airport (RBA) to your Agadir hotel or address: roughly 540 to 560 km by motorway, a full day, stops on request, price confirmed.",
+      h1: "Rabat airport to Agadir transfer",
+      answer:
+        "A private transfer from Rabat-Salé Airport (RBA) to Agadir is a long road trip in a car booked for your group only. The driver meets you in the arrivals area and drives south by motorway, past Casablanca and Marrakech, to your hotel or address in Agadir. Sources put the drive at roughly 540 to 560 km and about five to six hours of driving, more with breaks, so plan for most of a day. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the motorway",
+          paragraphs: [
+            "Rabat-Salé Airport is in Salé, about 10 km north-east of central Rabat. From there the toll motorway runs south along the coast to Casablanca, then inland past Marrakech, over the western High Atlas and down to Agadir. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Most travelers want at least one break for a meal and to stretch their legs. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. Some travelers prefer to split the trip with a night in Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach or private transfer?",
+          paragraphs: [
+            "Direct domestic flights between Rabat and Agadir run on some days and take about an hour in the air; check current schedules with the airlines. There is no train to Agadir and no station at Rabat-Salé Airport: by public transport you would reach a station in Rabat, take an ONCF train to Marrakech, then a CTM coach to Agadir. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or train plus coach, costs less per person and suits light luggage.",
+            "A private car goes from the terminal to your door with no change: better for families, groups, heavy luggage, late arrivals and stops on the way.",
+          ],
+        },
+        {
+          heading: "Drop-off in Agadir",
+          paragraphs: [
+            "Drivers take you to the hotel entrance or reception, whether you stay on the seafront, in Founty, at the Marina or in Talborjt. For an apartment or holiday rental, put the full address and the host's phone number in your booking; some residences are gated, so the driver may stop at the main gate.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the reverse trip",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. Mention golf bags, pushchairs or surfboards; tell us about boards and we confirm whether and how we can carry them. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Rabat airport to Agadir?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rabat airport to Agadir?",
+          a: "Sources put it at roughly 540 to 560 km and about five to six hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it faster to fly from Rabat to Agadir?",
+          a: "Often, yes: direct flights run on some days and take about an hour in the air. A car makes sense when you want to go door to door with luggage, travel as a family or group, or stop on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Rabat airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Rabat airport too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Rabat – Agadir : voiture privée | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport de Rabat-Salé (RBA) à votre hôtel à Agadir : environ 540 à 560 km d'autoroute, une journée de route, pauses sur demande, prix confirmé.",
+      h1: "Transfert de l'aéroport de Rabat à Agadir",
+      answer:
+        "Un transfert privé de l'aéroport de Rabat-Salé (RBA) à Agadir, c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille aux arrivées et descend l'autoroute vers le sud, en passant par Casablanca et Marrakech, jusqu'à votre hôtel ou votre adresse à Agadir. Les sources indiquent environ 540 à 560 km, soit cinq à six heures de conduite, davantage avec les pauses : comptez l'essentiel d'une journée. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée sur l'autoroute",
+          paragraphs: [
+            "L'aéroport de Rabat-Salé se trouve à Salé, à environ 10 km au nord-est du centre de Rabat. L'autoroute à péage descend la côte jusqu'à Casablanca, puis passe à hauteur de Marrakech, franchit le Haut Atlas occidental et rejoint Agadir. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "La plupart des voyageurs font au moins une pause pour manger et se dégourdir les jambes. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Certains préfèrent couper le trajet avec une nuit à Marrakech ; demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, train et car ou transfert privé ?",
+          paragraphs: [
+            "Des vols intérieurs directs relient Rabat et Agadir certains jours, en une heure environ de vol ; vérifiez les horaires auprès des compagnies. Il n'y a ni train pour Agadir ni gare à l'aéroport de Rabat-Salé : en transports publics, il faut rejoindre une gare de Rabat, prendre un train de l'ONCF jusqu'à Marrakech, puis un car CTM jusqu'à Agadir. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le train et le car, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée va du terminal à votre porte, sans changement : idéale pour une famille, un groupe, beaucoup de bagages, une arrivée tardive ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Arrivée à Agadir",
+          paragraphs: [
+            "Le chauffeur vous dépose à l'entrée ou à la réception de l'hôtel, que vous logiez sur le front de mer, à Founty, à la Marina ou à Talborjt. Pour un appartement ou une location de vacances, indiquez l'adresse complète et le téléphone de l'hôte ; certaines résidences sont fermées, le chauffeur peut alors s'arrêter au portail.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et trajet inverse",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Signalez sacs de golf, poussettes ou planches de surf : parlez-nous des planches et nous vous confirmons si et comment nous pouvons les transporter. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Rabat à Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Rabat à Agadir ?",
+          a: "Les sources indiquent environ 540 à 560 km, soit cinq à six heures de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Est-ce plus rapide en avion de Rabat à Agadir ?",
+          a: "Souvent, oui : des vols directs partent certains jours, pour une heure environ de vol. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou pour s'arrêter en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Rabat ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Rabat ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "agadir-rba": {
+    en: {
+      title: "Agadir to Rabat Airport (RBA) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Agadir hotel to Rabat-Salé Airport (RBA): roughly 540 to 560 km by motorway, most of a day, pickup time agreed from your flight time.",
+      h1: "Agadir to Rabat airport transfer",
+      answer:
+        "A private transfer from Agadir to Rabat-Salé Airport (RBA) is a long road trip in a car booked for your group only. The driver collects you at your hotel or address in Agadir and drives north by motorway, past Marrakech and Casablanca, to the airport in Salé, about 10 km north-east of central Rabat. Sources put the drive at roughly 540 to 560 km and about five to six hours of driving, more with breaks. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the motorway",
+          paragraphs: [
+            "The toll motorway climbs over the western High Atlas, passes Marrakech, continues to Casablanca and follows the coast north to Rabat and Salé. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Most travelers want at least one break. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. For an early flight, some travelers split the trip with a night in Marrakech or near Rabat; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, your breaks, possible traffic around Casablanca and Rabat, and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train or private transfer?",
+          paragraphs: [
+            "Direct domestic flights between Agadir and Rabat run on some days and take about an hour in the air; if you are only connecting at Rabat, check whether a flight from Agadir suits you better. By land, Agadir has no railway station: you would take a CTM coach to Marrakech, an ONCF train to Rabat, then a taxi or the airport bus to the airport. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or coach plus train, costs less per person and suits light luggage.",
+            "A private car goes from your door to the terminal with no change: better for families, groups, heavy luggage and stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup in Agadir and the reverse trip",
+          paragraphs: [
+            "The driver collects you at the hotel entrance or at your address; for a gated residence, the driver may wait at the main gate. Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Agadir to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir to Rabat airport?",
+          a: "Sources put it at roughly 540 to 560 km and about five to six hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Agadir for a flight from Rabat?",
+          topic: "meeting",
+          a: "Count the drive, your breaks, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Is it faster to fly from Agadir to Rabat?",
+          a: "Often, yes: direct flights run on some days and take about an hour in the air. A car makes sense when you want to go door to door with luggage, travel as a family or group, or stop on the way.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Agadir too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time and flight number, address, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Agadir – aéroport de Rabat (RBA) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel à Agadir vers l'aéroport de Rabat-Salé (RBA) : environ 540 à 560 km d'autoroute, une journée de route, départ fixé selon votre vol.",
+      h1: "Transfert d'Agadir à l'aéroport de Rabat",
+      answer:
+        "Un transfert privé d'Agadir vers l'aéroport de Rabat-Salé (RBA), c'est un long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Agadir et remonte l'autoroute, en passant par Marrakech et Casablanca, jusqu'à l'aéroport, situé à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 540 à 560 km, soit cinq à six heures de conduite, davantage avec les pauses. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée sur l'autoroute",
+          paragraphs: [
+            "L'autoroute à péage franchit le Haut Atlas occidental, passe à hauteur de Marrakech, continue jusqu'à Casablanca puis longe la côte jusqu'à Rabat et Salé. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "La plupart des voyageurs font au moins une pause. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol matinal, certains coupent le trajet avec une nuit à Marrakech ou près de Rabat ; demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Casablanca et de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, car et train ou transfert privé ?",
+          paragraphs: [
+            "Des vols intérieurs directs relient Agadir et Rabat certains jours, en une heure environ de vol ; si vous ne faites que prendre une correspondance à Rabat, voyez si un vol au départ d'Agadir vous convient mieux. Par la route, Agadir n'a pas de gare ferroviaire : il faut un car CTM jusqu'à Marrakech, un train de l'ONCF jusqu'à Rabat, puis un taxi ou le bus de l'aéroport. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le car et le train, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée va de votre porte au terminal, sans changement : idéale pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Agadir et trajet inverse",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse ; pour une résidence fermée, il peut attendre au portail. Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Agadir à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Agadir à l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 540 à 560 km, soit cinq à six heures de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir d'Agadir pour un vol à Rabat ?",
+          topic: "meeting",
+          a: "Comptez la route, les pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Est-ce plus rapide en avion d'Agadir à Rabat ?",
+          a: "Souvent, oui : des vols directs partent certains jours, pour une heure environ de vol. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou pour s'arrêter en route.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Rabat à Agadir ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure et numéro de vol, adresse, nombre de passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-agadir": {
+    en: {
+      title: "Fes Airport to Agadir Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Agadir hotel: roughly 740 to 760 km by motorway, a full day, stops or a night on the way on request.",
+      h1: "Fes airport to Agadir transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Agadir is a very long road trip in a car booked for your group only. The driver meets you at the airport, south of Fes, and drives by motorway via Rabat, Casablanca and Marrakech to your hotel or address in Agadir. Sources put the drive at roughly 740 to 760 km and about seven to eight and a half hours of driving, more with breaks: a full day in the car. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day across Morocco",
+          paragraphs: [
+            "The route crosses the country from north-east to south-west: motorway towards Rabat, then south along the coast to Casablanca, inland past Marrakech and over the western High Atlas to Agadir. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan for several breaks. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. Many travelers prefer to split the trip with a night on the way, for example in Casablanca or Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach or private transfer?",
+          paragraphs: [
+            "Be honest with yourself about the time: direct flights between Fes and Agadir run on some days and take far less time than the road, so check current schedules with the airlines. There is no train station at Fes airport and no railway to Agadir: by public transport you would go into Fes, take an ONCF train to Marrakech, then a CTM coach to Agadir. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or train plus coach, costs less per person and suits light luggage.",
+            "A private car makes sense for door to door with luggage, for families and groups, and for stops or a night on the way.",
+          ],
+        },
+        {
+          heading: "Drop-off in Agadir",
+          paragraphs: [
+            "Drivers take you to the hotel entrance or reception, whether you stay on the seafront, in Founty, at the Marina or in Talborjt. For an apartment or holiday rental, put the full address and the host's phone number in your booking; some residences are gated, so the driver may stop at the main gate.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the reverse trip",
+          paragraphs: [
+            "On a day this long, comfort matters: tell us how many passengers and suitcases you have so we send the right vehicle type, sedan or SUV, minivan or van. Mention golf bags, pushchairs or surfboards; tell us about boards and we confirm whether and how we can carry them. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Agadir?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Agadir?",
+          a: "Sources put it at roughly 740 to 760 km and about seven to eight and a half hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Should I fly or drive from Fes to Agadir?",
+          a: "If speed matters most, check the direct flights, which run on some days. The car makes sense for door to door with luggage, for families and groups, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Fes airport too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage, the stops or overnight you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Agadir : voiture privée | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel à Agadir : environ 740 à 760 km d'autoroute, une journée entière, pauses ou nuit en route sur demande.",
+      h1: "Transfert de l'aéroport de Fès à Agadir",
+      answer:
+        "Un transfert privé de l'aéroport Fès-Saïss (FEZ) à Agadir, c'est un très long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport, au sud de Fès, et vous conduit par l'autoroute, via Rabat, Casablanca et Marrakech, jusqu'à votre hôtel ou votre adresse à Agadir. Les sources indiquent environ 740 à 760 km, soit sept heures à huit heures et demie de conduite, davantage avec les pauses : une journée entière en voiture. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée pour traverser le Maroc",
+          paragraphs: [
+            "Le trajet traverse le pays du nord-est au sud-ouest : autoroute vers Rabat, puis vers le sud le long de la côte jusqu'à Casablanca, puis à l'intérieur des terres, par Marrakech et le Haut Atlas occidental, jusqu'à Agadir. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Beaucoup de voyageurs préfèrent couper le trajet avec une nuit en route, par exemple à Casablanca ou à Marrakech ; demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, train et car ou transfert privé ?",
+          paragraphs: [
+            "Soyons honnêtes sur le temps : des vols directs relient Fès et Agadir certains jours, bien plus vite que la route ; vérifiez les horaires auprès des compagnies. Il n'y a pas de gare à l'aéroport de Fès ni de train pour Agadir : en transports publics, il faut rejoindre Fès, prendre un train de l'ONCF jusqu'à Marrakech, puis un car CTM jusqu'à Agadir. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le train et le car, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, et pour des arrêts ou une nuit en route.",
+          ],
+        },
+        {
+          heading: "Arrivée à Agadir",
+          paragraphs: [
+            "Le chauffeur vous dépose à l'entrée ou à la réception de l'hôtel, que vous logiez sur le front de mer, à Founty, à la Marina ou à Talborjt. Pour un appartement ou une location de vacances, indiquez l'adresse complète et le téléphone de l'hôte ; certaines résidences sont fermées, le chauffeur peut alors s'arrêter au portail.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et trajet inverse",
+          paragraphs: [
+            "Sur une journée aussi longue, le confort compte : indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule, berline ou SUV, minivan ou van. Signalez sacs de golf, poussettes ou planches de surf : parlez-nous des planches et nous vous confirmons si et comment nous pouvons les transporter. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Fès à Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Agadir ?",
+          a: "Les sources indiquent environ 740 à 760 km, soit sept heures à huit heures et demie de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Avion ou voiture entre Fès et Agadir ?",
+          a: "Si la rapidité compte avant tout, regardez les vols directs, qui partent certains jours. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Fès ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages, arrêts ou nuit en route souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "agadir-fez": {
+    en: {
+      title: "Agadir to Fes Airport (FEZ) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Agadir hotel to Fes-Saïss Airport (FEZ): roughly 740 to 760 km by motorway, a full day on the road, pickup time agreed from your flight.",
+      h1: "Agadir to Fes airport transfer",
+      answer:
+        "A private transfer from Agadir to Fes-Saïss Airport (FEZ) is a very long road trip in a car booked for your group only. The driver collects you at your hotel or address in Agadir and drives by motorway via Marrakech, Casablanca and Rabat to the airport, which lies south of Fes. Sources put the drive at roughly 740 to 760 km and about seven to eight and a half hours of driving, more with breaks: a full day in the car. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day across Morocco",
+          paragraphs: [
+            "The route climbs over the western High Atlas, passes Marrakech, continues to Casablanca, follows the coast to Rabat and then turns inland to Fes. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan for several breaks. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. For a morning flight, leaving Agadir in the middle of the night is hard on everyone: many travelers split the trip with a night on the way, or in Fes before the flight. Ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, your breaks, possible traffic around Casablanca and Rabat, and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train or private transfer?",
+          paragraphs: [
+            "Direct flights between Agadir and Fes run on some days and are far quicker than the road, so check current schedules with the airlines. By land, Agadir has no railway station: you would take a CTM coach to Marrakech, an ONCF train to Fes, then a taxi to the airport, which has no train station. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or coach plus train, costs less per person and suits light luggage.",
+            "A private car makes sense for door to door with luggage, for families and groups, and for stops or a night on the way.",
+          ],
+        },
+        {
+          heading: "Pickup in Agadir and the reverse trip",
+          paragraphs: [
+            "The driver collects you at the hotel entrance or at your address; for a gated residence, the driver may wait at the main gate. Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Agadir to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir to Fes airport?",
+          a: "Sources put it at roughly 740 to 760 km and about seven to eight and a half hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Agadir for a flight from Fes?",
+          topic: "meeting",
+          a: "Count the drive, several breaks, a margin for traffic and your airline's check-in time; for a morning flight, consider a night on the way. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Should I fly or drive from Agadir to Fes?",
+          a: "If speed matters most, check the direct flights, which run on some days. The car makes sense for door to door with luggage, for families and groups, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Can I book the trip from Fes airport to Agadir too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time and flight number, address, number of passengers, luggage, the stops or overnight you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Agadir – aéroport de Fès (FEZ) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel à Agadir vers l'aéroport Fès-Saïss (FEZ) : environ 740 à 760 km d'autoroute, une journée de route, départ fixé selon votre vol.",
+      h1: "Transfert d'Agadir à l'aéroport de Fès",
+      answer:
+        "Un transfert privé d'Agadir vers l'aéroport Fès-Saïss (FEZ), c'est un très long trajet routier dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Agadir et vous conduit par l'autoroute, via Marrakech, Casablanca et Rabat, jusqu'à l'aéroport, situé au sud de Fès. Les sources indiquent environ 740 à 760 km, soit sept heures à huit heures et demie de conduite, davantage avec les pauses : une journée entière en voiture. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée pour traverser le Maroc",
+          paragraphs: [
+            "Le trajet franchit le Haut Atlas occidental, passe à hauteur de Marrakech, continue jusqu'à Casablanca, longe la côte jusqu'à Rabat puis rejoint Fès à l'intérieur des terres. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Pour un vol du matin, partir d'Agadir en pleine nuit est éprouvant : beaucoup de voyageurs coupent le trajet avec une nuit en route, ou à Fès la veille du vol. Demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Casablanca et de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, car et train ou transfert privé ?",
+          paragraphs: [
+            "Des vols directs relient Agadir et Fès certains jours, bien plus vite que la route ; vérifiez les horaires auprès des compagnies. Par la route, Agadir n'a pas de gare ferroviaire : il faut un car CTM jusqu'à Marrakech, un train de l'ONCF jusqu'à Fès, puis un taxi jusqu'à l'aéroport, qui n'a pas de gare. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le car et le train, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, et pour des arrêts ou une nuit en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Agadir et trajet inverse",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse ; pour une résidence fermée, il peut attendre au portail. Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Agadir à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Agadir à l'aéroport de Fès ?",
+          a: "Les sources indiquent environ 740 à 760 km, soit sept heures à huit heures et demie de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir d'Agadir pour un vol à Fès ?",
+          topic: "meeting",
+          a: "Comptez la route, plusieurs pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie ; pour un vol du matin, pensez à une nuit en route. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Avion ou voiture d'Agadir à Fès ?",
+          a: "Si la rapidité compte avant tout, regardez les vols directs, qui partent certains jours. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Fès à Agadir ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure et numéro de vol, adresse, nombre de passagers, bagages, arrêts ou nuit en route souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-agadir": {
+    en: {
+      title: "Tangier Airport to Agadir Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Agadir hotel: roughly 780 to 800 km by motorway, a full day, stops or a night on the way on request.",
+      h1: "Tangier airport to Agadir transfer",
+      answer:
+        "A private transfer from Tangier Ibn Battouta Airport (TNG) to Agadir is one of the longest road trips in Morocco, in a car booked for your group only. The driver meets you at the airport, south-west of Tangier, and drives south by motorway via Rabat, Casablanca and Marrakech to your hotel or address in Agadir. Sources put the drive at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, more with breaks: a full day in the car. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "From the Strait of Gibraltar to the Souss",
+          paragraphs: [
+            "The toll motorway runs down the Atlantic side of the country to Rabat and Casablanca, then inland past Marrakech and over the western High Atlas to Agadir. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan for several breaks. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. Many travelers split the trip with a night on the way, for example in Rabat, Casablanca or Marrakech; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Flight, train and coach or private transfer?",
+          paragraphs: [
+            "Direct flights between Tangier and Agadir run on some days and take about an hour and a half in the air, far less than the road; check current schedules with the airlines. By land, there is no station at Tangier airport and no railway to Agadir: you would go into Tangier, take an ONCF train (Al Boraq high-speed trains run to Rabat and Casablanca) and another train on to Marrakech, then a CTM coach to Agadir. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or train plus coach, costs less per person and suits light luggage.",
+            "A private car makes sense for door to door with luggage, for families and groups, and for stops or a night on the way.",
+          ],
+        },
+        {
+          heading: "Drop-off in Agadir",
+          paragraphs: [
+            "Drivers take you to the hotel entrance or reception, whether you stay on the seafront, in Founty, at the Marina or in Talborjt. For an apartment or holiday rental, put the full address and the host's phone number in your booking; some residences are gated, so the driver may stop at the main gate.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the reverse trip",
+          paragraphs: [
+            "On a day this long, comfort matters: tell us how many passengers and suitcases you have so we send the right vehicle type, sedan or SUV, minivan or van. Mention golf bags, pushchairs or surfboards; tell us about boards and we confirm whether and how we can carry them. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier airport to Agadir?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier airport to Agadir?",
+          a: "Sources put it at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Should I fly or drive from Tangier to Agadir?",
+          a: "If speed matters most, check the direct flights, which run on some days. The car makes sense for door to door with luggage, for families and groups, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Tangier airport too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage, the stops or overnight you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Tanger – Agadir : voiture privée | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à votre hôtel à Agadir : environ 780 à 800 km d'autoroute, une journée, pauses ou nuit en route sur demande.",
+      h1: "Transfert de l'aéroport de Tanger à Agadir",
+      answer:
+        "Un transfert privé de l'aéroport Tanger Ibn Battouta (TNG) à Agadir, c'est l'un des plus longs trajets routiers du Maroc, dans une voiture réservée pour votre seul groupe. Le chauffeur vous accueille à l'aéroport, au sud-ouest de Tanger, et descend l'autoroute via Rabat, Casablanca et Marrakech jusqu'à votre hôtel ou votre adresse à Agadir. Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses : une journée entière en voiture. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Du détroit de Gibraltar au Souss",
+          paragraphs: [
+            "L'autoroute à péage descend la façade atlantique jusqu'à Rabat et Casablanca, puis passe à hauteur de Marrakech et franchit le Haut Atlas occidental jusqu'à Agadir. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Beaucoup de voyageurs coupent le trajet avec une nuit en route, par exemple à Rabat, à Casablanca ou à Marrakech ; demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Avion, train et car ou transfert privé ?",
+          paragraphs: [
+            "Des vols directs relient Tanger et Agadir certains jours, en une heure et demie environ de vol, bien moins que la route ; vérifiez les horaires auprès des compagnies. Par la route, il n'y a ni gare à l'aéroport de Tanger ni train pour Agadir : il faut rejoindre Tanger, prendre un train de l'ONCF (Al Boraq, la ligne à grande vitesse, dessert Rabat et Casablanca) puis un autre train jusqu'à Marrakech, et enfin un car CTM jusqu'à Agadir. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le train et le car, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, et pour des arrêts ou une nuit en route.",
+          ],
+        },
+        {
+          heading: "Arrivée à Agadir",
+          paragraphs: [
+            "Le chauffeur vous dépose à l'entrée ou à la réception de l'hôtel, que vous logiez sur le front de mer, à Founty, à la Marina ou à Talborjt. Pour un appartement ou une location de vacances, indiquez l'adresse complète et le téléphone de l'hôte ; certaines résidences sont fermées, le chauffeur peut alors s'arrêter au portail.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et trajet inverse",
+          paragraphs: [
+            "Sur une journée aussi longue, le confort compte : indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule, berline ou SUV, minivan ou van. Signalez sacs de golf, poussettes ou planches de surf : parlez-nous des planches et nous vous confirmons si et comment nous pouvons les transporter. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Tanger à Agadir ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Tanger à Agadir ?",
+          a: "Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Avion ou voiture entre Tanger et Agadir ?",
+          a: "Si la rapidité compte avant tout, regardez les vols directs, qui partent certains jours. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Tanger ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages, arrêts ou nuit en route souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "agadir-tng": {
+    en: {
+      title: "Agadir to Tangier Airport (TNG) Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Agadir hotel to Tangier Ibn Battouta Airport (TNG): roughly 780 to 800 km by motorway, a full day, pickup time agreed from your flight.",
+      h1: "Agadir to Tangier airport transfer",
+      answer:
+        "A private transfer from Agadir to Tangier Ibn Battouta Airport (TNG) is one of the longest road trips in Morocco, in a car booked for your group only. The driver collects you at your hotel or address in Agadir and drives north by motorway via Marrakech, Casablanca and Rabat to the airport, south-west of Tangier. Sources put the drive at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, more with breaks: a full day in the car. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "From the Souss to the Strait of Gibraltar",
+          paragraphs: [
+            "The toll motorway climbs over the western High Atlas, passes Marrakech, continues to Casablanca and runs up the Atlantic side of the country via Rabat to Tangier. We give you the expected journey time when you book, and we tell you whether tolls are included when we confirm the price.",
+            "Plan for several breaks. Ask for the stops you want; we confirm whether each stop is possible, and any extra cost, before the ride. Leaving Agadir in the middle of the night for a morning flight is hard on everyone: many travelers split the trip with a night on the way, or in Tangier before the flight. Ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, your breaks, possible traffic around Casablanca and Rabat, and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Flight, coach and train or private transfer?",
+          paragraphs: [
+            "Direct flights between Agadir and Tangier run on some days and take about an hour and a half in the air, far less than the road; check current schedules with the airlines. By land, Agadir has no railway station: you would take a CTM coach to Marrakech, ONCF trains north to Tangier (Al Boraq high-speed trains run from Casablanca and Rabat), then a taxi to the airport, which has no train station. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "A flight, or coach plus train, costs less per person and suits light luggage.",
+            "A private car makes sense for door to door with luggage, for families and groups, and for stops or a night on the way.",
+          ],
+        },
+        {
+          heading: "Pickup in Agadir and the reverse trip",
+          paragraphs: [
+            "The driver collects you at the hotel entrance or at your address; for a gated residence, the driver may wait at the main gate. Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Agadir to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Agadir to Tangier airport?",
+          a: "Sources put it at roughly 780 to 800 km and about seven and a half to eight and a half hours of driving, plus breaks and traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Agadir for a flight from Tangier?",
+          topic: "meeting",
+          a: "Count the drive, several breaks, a margin for traffic and your airline's check-in time; for a morning flight, consider a night on the way. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Should I fly or drive from Agadir to Tangier?",
+          a: "If speed matters most, check the direct flights, which run on some days. The car makes sense for door to door with luggage, for families and groups, or if you want stops or a night on the way.",
+        },
+        {
+          q: "Can I book the trip from Tangier airport to Agadir too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time and flight number, address, number of passengers, luggage, the stops or overnight you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Agadir – aéroport de Tanger (TNG) | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel à Agadir vers l'aéroport Tanger Ibn Battouta (TNG) : environ 780 à 800 km d'autoroute, une journée, départ fixé selon votre vol.",
+      h1: "Transfert d'Agadir à l'aéroport de Tanger",
+      answer:
+        "Un transfert privé d'Agadir vers l'aéroport Tanger Ibn Battouta (TNG), c'est l'un des plus longs trajets routiers du Maroc, dans une voiture réservée pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Agadir et remonte l'autoroute via Marrakech, Casablanca et Rabat jusqu'à l'aéroport, au sud-ouest de Tanger. Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, davantage avec les pauses : une journée entière en voiture. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Du Souss au détroit de Gibraltar",
+          paragraphs: [
+            "L'autoroute à péage franchit le Haut Atlas occidental, passe à hauteur de Marrakech, continue jusqu'à Casablanca puis remonte la façade atlantique par Rabat jusqu'à Tanger. Nous vous indiquons la durée prévue à la réservation et vous précisons si les péages sont inclus en confirmant le prix.",
+            "Prévoyez plusieurs pauses. Indiquez les arrêts souhaités : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix. Partir d'Agadir en pleine nuit pour un vol du matin est éprouvant : beaucoup de voyageurs coupent le trajet avec une nuit en route, ou à Tanger la veille du vol. Demandez-nous, nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Casablanca et de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Avion, car et train ou transfert privé ?",
+          paragraphs: [
+            "Des vols directs relient Agadir et Tanger certains jours, en une heure et demie environ de vol, bien moins que la route ; vérifiez les horaires auprès des compagnies. Par la route, Agadir n'a pas de gare ferroviaire : il faut un car CTM jusqu'à Marrakech, des trains de l'ONCF jusqu'à Tanger (Al Boraq, la ligne à grande vitesse, part de Casablanca et de Rabat), puis un taxi jusqu'à l'aéroport, qui n'a pas de gare. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion, ou le car et le train, coûtent moins cher par personne et conviennent avec peu de bagages.",
+            "La voiture privée se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, et pour des arrêts ou une nuit en route.",
+          ],
+        },
+        {
+          heading: "Prise en charge à Agadir et trajet inverse",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de l'hôtel ou à votre adresse ; pour une résidence fermée, il peut attendre au portail. Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi d'Agadir à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Agadir à l'aéroport de Tanger ?",
+          a: "Les sources indiquent environ 780 à 800 km, soit sept heures et demie à huit heures et demie de conduite, plus les pauses et la circulation. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir d'Agadir pour un vol à Tanger ?",
+          topic: "meeting",
+          a: "Comptez la route, plusieurs pauses, une marge pour la circulation et le délai d'enregistrement de votre compagnie ; pour un vol du matin, pensez à une nuit en route. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Avion ou voiture d'Agadir à Tanger ?",
+          a: "Si la rapidité compte avant tout, regardez les vols directs, qui partent certains jours. La voiture se justifie pour le porte-à-porte avec bagages, en famille ou en groupe, ou si vous voulez des arrêts ou une nuit en route.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Tanger à Agadir ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure et numéro de vol, adresse, nombre de passagers, bagages, arrêts ou nuit en route souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-rba": {
+    en: {
+      title: "Casablanca to Rabat Airport (RBA) Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Casablanca hotel or address to Rabat-Salé Airport (RBA): roughly 95 to 115 km by motorway, door to door, pickup time and price confirmed.",
+      h1: "Casablanca to Rabat airport transfer",
+      answer:
+        "A private transfer from Casablanca to Rabat-Salé Airport (RBA) is a car booked in advance for your group only. The driver collects you at your hotel or address in Casablanca and drives north by motorway to the airport, which is in Salé, about 10 km north-east of central Rabat. Sources put the drive at roughly 95 to 115 km and about one hour and ten minutes to one and a half hours, depending on traffic and where you start in Casablanca. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The drive to Rabat-Salé Airport",
+          paragraphs: [
+            "The route follows the toll motorway north along the coast from Casablanca, skirts Rabat and reaches the airport on the Salé side. Getting out of Casablanca at rush hour is often the slowest part; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "The driver collects you at the hotel entrance or in front of your building. If you stay in or near the old medina, the car stops at the nearest point it can reach; put the full address and a contact number in your booking.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, a margin for Casablanca traffic and the time your airline asks for check-in; most travelers plan to reach the airport two to three hours before an international departure, and your airline's advice comes first. You give your flight time when you book, and we agree the pickup time with you.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains link Casablanca and Rabat, but there is no train station at Rabat-Salé Airport: after the train you need a taxi, or the airport bus, from a station in Rabat or Salé to the terminal. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime flights.",
+            "A private car goes from your door to the terminal in one ride: better for families, groups, heavy luggage and early flights.",
+          ],
+        },
+        {
+          heading: "Luggage, vehicle type and the reverse trip",
+          paragraphs: [
+            "Tell us how many passengers and suitcases you have so we send the right vehicle type: sedan or SUV, minivan or van. The trip from Rabat airport to Casablanca has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Rabat airport?",
+          a: "Sources put it at roughly 95 to 115 km and about one hour and ten minutes to one and a half hours, depending on traffic and your address in Casablanca. We give you the expected time when you book.",
+        },
+        {
+          q: "What time should I leave Casablanca for a flight from Rabat?",
+          topic: "meeting",
+          a: "Count the drive, a margin for traffic and your airline's check-in time. You give your flight time when you book, and we agree the pickup time and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I take the train from Casablanca to Rabat airport?",
+          a: "Not all the way: trains run from Casablanca to Rabat, but the airport has no station, so you need a taxi or the airport bus for the last part. Check current times on the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Casablanca too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time and flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca – aéroport de Rabat : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre adresse à Casablanca vers l'aéroport de Rabat-Salé (RBA) : environ 95 à 115 km d'autoroute, porte à porte, départ et prix confirmés.",
+      h1: "Transfert de Casablanca à l'aéroport de Rabat",
+      answer:
+        "Un transfert privé de Casablanca vers l'aéroport de Rabat-Salé (RBA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Casablanca et remonte l'autoroute jusqu'à l'aéroport, situé à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 95 à 115 km, soit une heure dix à une heure et demie de route, selon la circulation et votre quartier de départ. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route jusqu'à l'aéroport de Rabat-Salé",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord le long de la côte, contourne Rabat et rejoint l'aéroport côté Salé. Aux heures de pointe, la sortie de Casablanca est souvent la partie la plus lente ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Le chauffeur vous prend à l'entrée de l'hôtel ou devant votre immeuble. Si vous logez dans l'ancienne médina ou à côté, la voiture s'arrête au point le plus proche accessible ; indiquez l'adresse complète et un numéro de contact dans la réservation.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, une marge pour la circulation à Casablanca et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Suivez d'abord les consignes de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation et nous convenons ensemble de l'heure de prise en charge.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Les trains de l'ONCF relient Casablanca et Rabat, mais il n'y a pas de gare à l'aéroport de Rabat-Salé : après le train, il faut un taxi, ou le bus de l'aéroport, depuis une gare de Rabat ou de Salé. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un vol en journée.",
+            "La voiture privée va de votre porte au terminal en un seul trajet : idéale pour une famille, un groupe, beaucoup de bagages ou un vol matinal.",
+          ],
+        },
+        {
+          heading: "Bagages, type de véhicule et trajet inverse",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises pour que nous envoyions le bon type de véhicule : berline ou SUV, minivan ou van. Le trajet de l'aéroport de Rabat à Casablanca a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 95 à 115 km, soit une heure dix à une heure et demie de route selon la circulation et votre adresse à Casablanca. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "À quelle heure partir de Casablanca pour un vol à Rabat ?",
+          topic: "meeting",
+          a: "Comptez la route, une marge pour la circulation et le délai d'enregistrement de votre compagnie. Vous nous donnez l'heure de votre vol à la réservation : nous convenons de l'heure de prise en charge et vous confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Peut-on aller en train de Casablanca à l'aéroport de Rabat ?",
+          a: "Pas jusqu'au bout : les trains relient Casablanca et Rabat, mais l'aéroport n'a pas de gare ; il faut un taxi ou le bus de l'aéroport pour finir. Vérifiez les horaires du jour sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Rabat à Casablanca ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure et numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-casablanca": {
+    en: {
+      title: "Fes Airport to Casablanca Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Casablanca hotel or address: roughly 290–310 km by motorway, no bus or train change, own drivers 24/7.",
+      h1: "Fes airport to Casablanca transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Casablanca is a car booked in advance for your group only. The driver meets you in the arrivals area of the airport, which lies south of Fes, and drives west by motorway to your hotel or address in Casablanca. Sources put the drive at roughly 290 to 310 km and about three to three and a half hours, more when Casablanca traffic is heavy. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The motorway west, straight from arrivals",
+          paragraphs: [
+            "The route joins the toll motorway towards Meknes and Rabat, then continues down the coast to Casablanca. Journey time depends on traffic, especially on the approach to Casablanca, and on your address; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Want a break on the way, for example in Meknes or Rabat? Ask when you book; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+        {
+          heading: "Train, bus or private transfer?",
+          paragraphs: [
+            "There is no train station at Fes airport. Without a car, you first take city bus 16 (daytime only) or a taxi to the Fes new town near the train station, then an ONCF train to Casablanca, and another taxi at the end. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Coach companies such as CTM also run between Fes and Casablanca, from their own stations in town.",
+          ],
+          list: [
+            "Bus and train cost less per person and suit light luggage and daytime arrivals.",
+            "A private car goes from the arrivals hall to your door with no change: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Meeting your driver at Fes airport",
+          paragraphs: [
+            "Send your flight number when you book, not just your landing time. We confirm the meeting point and the driver's contact on WhatsApp before you land; keep your phone on after landing.",
+          ],
+        },
+        {
+          heading: "Going back",
+          paragraphs: [
+            "The trip from Casablanca to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Casablanca?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Casablanca?",
+          a: "Sources put it at roughly 290 to 310 km and about three to three and a half hours by motorway, longer in heavy Casablanca traffic. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the train from Fes airport to Casablanca?",
+          a: "Not from the airport itself: there is no station there. Take bus 16 or a taxi to the Fes train station, then an ONCF train to Casablanca. Timetables changed in 2026 because of rail works; check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Fes airport too?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Casablanca : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou adresse à Casablanca : environ 290 à 310 km d'autoroute, sans changement de bus ni de train.",
+      h1: "Transfert de l'aéroport de Fès à Casablanca",
+      answer:
+        "Le transfert privé de l'aéroport Fès-Saïss (FEZ) à Casablanca, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend dans la zone des arrivées de l'aéroport, situé au sud de Fès, puis rejoint Casablanca par l'autoroute jusqu'à votre hôtel ou votre adresse. Les sources indiquent environ 290 à 310 km, soit trois heures à trois heures et demie de route, davantage quand la circulation est dense à Casablanca. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "L'autoroute vers l'ouest, dès les arrivées",
+          paragraphs: [
+            "La route rejoint l'autoroute à péage vers Meknès et Rabat, puis longe la côte jusqu'à Casablanca. La durée dépend de la circulation, surtout à l'entrée de Casablanca, et de votre adresse ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie d'une pause en route, par exemple à Meknès ou à Rabat ? Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Train, autocar ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport de Fès n'a pas de gare. Sans voiture, il faut d'abord prendre le bus urbain 16 (en journée seulement) ou un taxi jusqu'à la ville nouvelle, près de la gare, puis un train ONCF pour Casablanca, et encore un taxi à l'arrivée. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF. Des compagnies comme la CTM relient aussi Fès à Casablanca en autocar, depuis leurs gares en ville.",
+          ],
+          list: [
+            "Le bus et le train coûtent moins cher par personne et conviennent avec peu de bagages et une arrivée de jour.",
+            "La voiture privée vous mène du hall des arrivées à votre porte, sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Retrouver votre chauffeur à l'aéroport de Fès",
+          paragraphs: [
+            "Envoyez votre numéro de vol à la réservation, pas seulement l'heure d'atterrissage. Nous vous confirmons le point de rencontre et le contact du chauffeur sur WhatsApp avant votre atterrissage ; gardez votre téléphone allumé à l'arrivée.",
+          ],
+        },
+        {
+          heading: "Le retour",
+          paragraphs: [
+            "Le trajet de Casablanca à l'aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Fès à Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Casablanca ?",
+          a: "Les sources indiquent environ 290 à 310 km, soit trois heures à trois heures et demie d'autoroute, davantage si la circulation est dense à Casablanca. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on aller de l'aéroport de Fès à Casablanca en train ?",
+          a: "Pas depuis l'aéroport, qui n'a pas de gare. Prenez le bus 16 ou un taxi jusqu'à la gare de Fès, puis un train ONCF pour Casablanca. Les horaires ont changé en 2026 à cause des travaux : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport de Fès ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-fez": {
+    en: {
+      title: "Casablanca to Fes Airport (FEZ) Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Casablanca hotel or address to Fes-Saïss Airport (FEZ): roughly 290–310 km by motorway, pickup time agreed from your flight time.",
+      h1: "Casablanca to Fes airport transfer",
+      answer:
+        "A private transfer from Casablanca to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only. The driver collects you at your hotel or address in Casablanca and drives east by motorway to the airport, which lies south of Fes. Sources put the trip at roughly 290 to 310 km and about three to three and a half hours, so leave a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic leaving Casablanca and around Rabat, and the check-in time your airline asks for; most travelers plan to reach the airport about two to three hours before an international departure, and your airline's advice comes first. We agree the pickup time with you when you book.",
+            "The route follows the toll motorway past Rabat and Meknes. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains run between Casablanca and Fes, but there is no train station at Fes airport: from Fes station you still need a taxi, or city bus 16 in the daytime, to reach the terminal. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website and allow for the last leg. Coach companies such as CTM also link the two cities, from their own stations.",
+          ],
+          list: [
+            "The train is cheaper per person and fine for light luggage and a relaxed schedule.",
+            "A private car takes you from your door to the terminal with no change, which helps with an early flight, children or lots of luggage.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "Some travelers like a break in Rabat or Meknes on the way. Ask when you book; we confirm whether a stop is possible and any extra cost, and we plan the pickup time around it.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Casablanca to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take to drive from Casablanca to Fes airport?",
+          a: "Sources put it at roughly 290 to 310 km and about three to three and a half hours by motorway, depending on traffic. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Casablanca to Fes airport?",
+          a: "ONCF trains link Casablanca and Fes, but Fes airport has no station, so you finish by taxi or bus. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Fes airport to Casablanca too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Casablanca – aéroport de Fès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Fès-Saïss (FEZ) : environ 290 à 310 km d'autoroute, départ calé sur l'heure de votre vol.",
+      h1: "Transfert de Casablanca à l'aéroport de Fès",
+      answer:
+        "Le transfert privé de Casablanca à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Casablanca, puis file vers l'est par l'autoroute jusqu'à l'aéroport, situé au sud de Fès. Les sources indiquent environ 290 à 310 km, soit trois heures à trois heures et demie de route : prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible à la sortie de Casablanca et autour de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+            "Le trajet suit l'autoroute à péage par Rabat et Meknès. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Les trains ONCF relient Casablanca à Fès, mais l'aéroport de Fès n'a pas de gare : depuis la gare de Fès, il faut encore un taxi, ou le bus urbain 16 en journée, pour rejoindre le terminal. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site et prévoyez ce dernier trajet. Des compagnies comme la CTM relient aussi les deux villes en autocar, depuis leurs propres gares.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et un horaire souple.",
+            "La voiture privée vous mène de votre porte au terminal sans changement : pratique pour un vol matinal, avec des enfants ou beaucoup de bagages.",
+          ],
+        },
+        {
+          heading: "Une pause en route",
+          paragraphs: [
+            "Certains voyageurs aiment s'arrêter à Rabat ou à Meknès en chemin. Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût, et nous calons l'heure de départ en conséquence.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Casablanca à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de route entre Casablanca et l'aéroport de Fès ?",
+          a: "Les sources indiquent environ 290 à 310 km, soit trois heures à trois heures et demie d'autoroute selon la circulation. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Casablanca à l'aéroport de Fès ?",
+          a: "L'ONCF relie Casablanca à Fès, mais l'aéroport de Fès n'a pas de gare : il faut finir en taxi ou en bus. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Fès à Casablanca ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-rabat": {
+    en: {
+      title: "Fes Airport to Rabat Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Rabat hotel or address: roughly 195–205 km, about two hours by motorway, medina drop-off at the nearest point.",
+      h1: "Fes airport to Rabat transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Rabat is a car booked in advance for your group only. The driver meets you in the arrivals area of the airport, south of Fes, and drives west by motorway to your hotel or address in Rabat, or to the nearest point a car can reach for the medina. Sources put the drive at roughly 195 to 205 km and about two to two and a half hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A short motorway run west",
+          paragraphs: [
+            "From the airport the route joins the toll motorway past Meknes towards Rabat. Journey time depends on traffic and on your address in Rabat; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "Want to stop in Meknes on the way? Ask when you book; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+        {
+          heading: "Train, bus or private transfer?",
+          paragraphs: [
+            "There is no train station at Fes airport. Without a car, you first take city bus 16 (daytime only) or a taxi to the Fes new town near the train station, then an ONCF train to Rabat, and a taxi from the station to your address. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Coach companies such as CTM also run between Fes and Rabat, from their own stations in town.",
+          ],
+          list: [
+            "Bus and train cost less per person and suit light luggage and daytime arrivals.",
+            "A private car goes from the arrivals hall to your door in one ride: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Staying in the Rabat medina or near the Kasbah",
+          paragraphs: [
+            "Lanes in the Rabat medina and the Kasbah of the Udayas are too narrow for cars. The driver stops at the nearest point a car can reach; ask your guesthouse where cars drop guests and put its phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back to Fes airport",
+          paragraphs: [
+            "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Rabat?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Rabat?",
+          a: "Sources put it at roughly 195 to 205 km and about two to two and a half hours by motorway. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the train from Fes airport to Rabat?",
+          a: "Not from the airport itself: there is no station there. Take bus 16 or a taxi to the Fes train station, then an ONCF train to Rabat. Timetables changed in 2026 because of rail works; check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Fes airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Rabat : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou adresse à Rabat : environ 195 à 205 km, deux heures d'autoroute, dépose au plus près de la médina.",
+      h1: "Transfert de l'aéroport de Fès à Rabat",
+      answer:
+        "Le transfert privé de l'aéroport Fès-Saïss (FEZ) à Rabat, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend dans la zone des arrivées de l'aéroport, au sud de Fès, puis prend l'autoroute vers l'ouest jusqu'à votre hôtel ou votre adresse à Rabat, ou jusqu'au point accessible le plus proche pour la médina. Les sources indiquent environ 195 à 205 km, soit deux heures à deux heures et demie de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un trajet court par l'autoroute",
+          paragraphs: [
+            "Depuis l'aéroport, la route rejoint l'autoroute à péage par Meknès en direction de Rabat. La durée dépend de la circulation et de votre adresse à Rabat ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie de vous arrêter à Meknès en chemin ? Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Train, autocar ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport de Fès n'a pas de gare. Sans voiture, il faut d'abord prendre le bus urbain 16 (en journée seulement) ou un taxi jusqu'à la ville nouvelle, près de la gare, puis un train ONCF pour Rabat, et un taxi de la gare à votre adresse. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF. Des compagnies comme la CTM relient aussi Fès à Rabat en autocar, depuis leurs gares en ville.",
+          ],
+          list: [
+            "Le bus et le train coûtent moins cher par personne et conviennent avec peu de bagages et une arrivée de jour.",
+            "La voiture privée vous mène du hall des arrivées à votre porte en un seul trajet : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Loger dans la médina de Rabat ou près de la kasbah",
+          paragraphs: [
+            "Les ruelles de la médina de Rabat et de la kasbah des Oudayas sont trop étroites pour les voitures. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre maison d'hôtes où les voitures déposent les clients et indiquez son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport de Fès",
+          paragraphs: [
+            "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Fès à Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Rabat ?",
+          a: "Les sources indiquent environ 195 à 205 km, soit deux heures à deux heures et demie d'autoroute. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on aller de l'aéroport de Fès à Rabat en train ?",
+          a: "Pas depuis l'aéroport, qui n'a pas de gare. Prenez le bus 16 ou un taxi jusqu'à la gare de Fès, puis un train ONCF pour Rabat. Les horaires ont changé en 2026 à cause des travaux : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour vers l'aéroport de Fès ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-fez": {
+    en: {
+      title: "Rabat to Fes Airport (FEZ) Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Rabat hotel or address to Fes-Saïss Airport (FEZ): roughly 195–205 km, about two hours by motorway, pickup time set for your flight.",
+      h1: "Rabat to Fes airport transfer",
+      answer:
+        "A private transfer from Rabat to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only. The driver collects you at your hotel or address in Rabat, or at the nearest point a car can reach if you stay in the medina, and drives east by motorway to the airport, south of Fes. Sources put the trip at roughly 195 to 205 km and about two to two and a half hours, so plan a margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic leaving Rabat, and your airline's check-in time; most travelers plan to reach the airport about two to three hours before an international departure, and your airline's advice comes first. We agree the pickup time with you when you book.",
+            "The route follows the toll motorway past Meknes. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Pickup in the Rabat medina",
+          paragraphs: [
+            "If you stay in the medina or the Kasbah of the Udayas, pickup is at the nearest point a car can reach. Ask your guesthouse where cars collect guests and arrange help with luggage; put its name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains run between Rabat and Fes, but there is no train station at Fes airport: from Fes station you still need a taxi, or city bus 16 in the daytime, to reach the terminal. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website and allow for the last leg.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from your door to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Rabat to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Fes airport from Rabat?",
+          a: "Sources put it at roughly 195 to 205 km by road, about two to two and a half hours of driving depending on traffic. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Rabat to Fes airport?",
+          a: "ONCF trains link Rabat and Fes, but Fes airport has no station, so you finish by taxi or bus. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Fes airport to Rabat too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Rabat – aéroport de Fès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou adresse à Rabat vers l'aéroport Fès-Saïss (FEZ) : environ 195 à 205 km, deux heures d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Rabat à l'aéroport de Fès",
+      answer:
+        "Le transfert privé de Rabat à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Rabat, ou au point le plus proche accessible en voiture si vous logez dans la médina, puis prend l'autoroute vers l'est jusqu'à l'aéroport, au sud de Fès. Les sources indiquent environ 195 à 205 km, soit deux heures à deux heures et demie de route : prévoyez une marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible à la sortie de Rabat et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+            "Le trajet suit l'autoroute à péage par Meknès. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Départ depuis la médina de Rabat",
+          paragraphs: [
+            "Si vous logez dans la médina ou dans la kasbah des Oudayas, la prise en charge se fait au point le plus proche accessible en voiture. Demandez à votre maison d'hôtes où les voitures prennent les clients et organisez l'aide pour les bagages ; indiquez son nom et son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Les trains ONCF relient Rabat à Fès, mais l'aéroport de Fès n'a pas de gare : depuis la gare de Fès, il faut encore un taxi, ou le bus urbain 16 en journée, pour rejoindre le terminal. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site et prévoyez ce dernier trajet.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Rabat à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle distance entre Rabat et l'aéroport de Fès ?",
+          a: "Les sources indiquent environ 195 à 205 km de route, soit deux heures à deux heures et demie selon la circulation. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Rabat à l'aéroport de Fès ?",
+          a: "L'ONCF relie Rabat à Fès, mais l'aéroport de Fès n'a pas de gare : il faut finir en taxi ou en bus. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Fès à Rabat ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fez-tangier": {
+    en: {
+      title: "Fes Airport to Tangier Transfer: Distance & Options | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to your Tangier hotel or riad: roughly four to five hours by road, door to door, with no change of train on the way.",
+      h1: "Fes airport to Tangier transfer",
+      answer:
+        "A private transfer from Fes-Saïss Airport (FEZ) to Tangier is a car booked in advance for your group only. The driver meets you in the arrivals area, south of Fes, and drives north to your hotel in Tangier, or to the nearest point a car can reach for a medina riad. Depending on the route, sources put the distance at roughly 270 to 300 km on the shorter inland roads or about 400 km on the motorway via Rabat, and the drive at about four to five hours either way. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A long drive north",
+          paragraphs: [
+            "There are two main ways to Tangier: shorter inland roads, or a longer toll motorway route west towards Rabat and then north along the Atlantic coast. Journey time depends on the route, traffic and your address in Tangier; we give you the expected time when you book. If the motorway is used, we tell you whether tolls are included when we confirm the price.",
+            "Want a break on the way? Ask when you book; we confirm whether a stop is possible and any extra cost.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "There is no train station at Fes airport: you first take city bus 16 (daytime only) or a taxi to the Fes train station. ONCF trains to Tangier usually involve a change, often at Kenitra for the Al Boraq high-speed train, and you need a taxi from Tangier station at the end. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Coach companies such as CTM also run between Fes and Tangier, from their own stations in town.",
+          ],
+          list: [
+            "The train costs less per person and can be quicker once you are on board; it suits light luggage and daytime arrivals.",
+            "A private car goes door to door with no change: easier for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving in the Tangier medina or kasbah",
+          paragraphs: [
+            "Many lanes in the Tangier medina and kasbah are too narrow or steep for cars. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put its phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back",
+          paragraphs: [
+            "The trip from Tangier to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Tangier?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "What is the distance from Fes airport to Tangier?",
+          a: "It depends on the route: sources put it at roughly 270 to 300 km on the shorter inland roads or about 400 km by motorway via Rabat, about four to five hours of driving either way. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the train from Fes airport to Tangier?",
+          a: "Not from the airport, which has no station. From the Fes train station, the trip to Tangier usually means a change, often at Kenitra for Al Boraq. Timetables changed in 2026; check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can the car drive to my riad in the Tangier medina?",
+          a: "Often not: many lanes are too narrow or steep. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with your bags.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Aéroport Fès – Tanger : distance et transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à votre hôtel ou riad à Tanger : quatre à cinq heures de route environ, sans changement de train, dépose au plus près.",
+      h1: "Transfert de l'aéroport de Fès à Tanger",
+      answer:
+        "Le transfert privé de l'aéroport Fès-Saïss (FEZ) à Tanger, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend dans la zone des arrivées, au sud de Fès, puis remonte vers le nord jusqu'à votre hôtel à Tanger, ou jusqu'au point le plus proche accessible en voiture pour un riad de la médina. Selon l'itinéraire, les sources indiquent environ 270 à 300 km par les routes de l'intérieur, plus courtes, ou environ 400 km par l'autoroute via Rabat, et quatre à cinq heures de route dans les deux cas. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Un long trajet vers le nord",
+          paragraphs: [
+            "Deux grands itinéraires mènent à Tanger : les routes de l'intérieur, plus courtes, ou l'autoroute à péage, plus longue, vers Rabat puis le long de la côte atlantique. La durée dépend de l'itinéraire, de la circulation et de votre adresse à Tanger ; nous vous indiquons la durée prévue à la réservation. Si l'autoroute est empruntée, nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Envie d'une pause en route ? Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "L'aéroport de Fès n'a pas de gare : il faut d'abord prendre le bus urbain 16 (en journée seulement) ou un taxi jusqu'à la gare de Fès. Les trains ONCF pour Tanger demandent en général un changement, souvent à Kénitra pour le train à grande vitesse Al Boraq, puis un taxi depuis la gare de Tanger. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur le site de l'ONCF. Des compagnies comme la CTM relient aussi Fès à Tanger en autocar, depuis leurs gares en ville.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et peut être plus rapide une fois à bord ; il convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée va de porte à porte, sans changement : plus simple pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver dans la médina ou la kasbah de Tanger",
+          paragraphs: [
+            "Beaucoup de ruelles de la médina et de la kasbah sont trop étroites ou trop raides pour les voitures. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, et indiquez son téléphone dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le trajet retour",
+          paragraphs: [
+            "Le trajet de Tanger à l'aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Fès à Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle distance entre l'aéroport de Fès et Tanger ?",
+          a: "Cela dépend de l'itinéraire : les sources indiquent environ 270 à 300 km par les routes de l'intérieur ou environ 400 km par l'autoroute via Rabat, soit quatre à cinq heures de route dans les deux cas. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on aller de l'aéroport de Fès à Tanger en train ?",
+          a: "Pas depuis l'aéroport, qui n'a pas de gare. Depuis la gare de Fès, le trajet vers Tanger demande en général un changement, souvent à Kénitra pour Al Boraq. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "La voiture peut-elle aller jusqu'à mon riad dans la médina de Tanger ?",
+          a: "Souvent non : beaucoup de ruelles sont trop étroites ou trop raides. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-fez": {
+    en: {
+      title: "Tangier to Fes Airport (FEZ) Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tangier hotel or riad to Fes-Saïss Airport (FEZ): roughly four to five hours by road, pickup time agreed from your flight time.",
+      h1: "Tangier to Fes airport transfer",
+      answer:
+        "A private transfer from Tangier to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest point a car can reach for a medina riad, and drives south to the airport, which lies south of Fes. Depending on the route, sources put the distance at roughly 270 to 300 km on the shorter inland roads or about 400 km by motorway via Rabat, and the drive at about four to five hours, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic, and your airline's check-in time; most travelers plan to reach the airport about two to three hours before an international departure, and your airline's advice comes first. We agree the pickup time with you when you book. If the motorway is used, we tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Pickup in the Tangier medina",
+          paragraphs: [
+            "If you stay in the medina or the kasbah, pickup is at the nearest point a car can reach. Ask your riad where cars collect guests and arrange help with luggage; put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains from Tangier to Fes usually involve a change, often at Kenitra after the Al Boraq high-speed train, and Fes airport has no station: from Fes station you still need a taxi, or city bus 16 in the daytime. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website and allow for the connections.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from your door to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+        {
+          heading: "Stops on the way",
+          paragraphs: [
+            "On a drive this long, some travelers like a break. Ask when you book; we confirm whether a stop is possible and any extra cost, and we plan the pickup time around it.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier to Fes airport?",
+          a: "Sources put it at about four to five hours: roughly 270 to 300 km on the shorter inland roads or about 400 km by motorway via Rabat. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Tangier to Fes airport?",
+          a: "No train goes to Fes airport. ONCF trains link Tangier and Fes, usually with a change, and you finish by taxi or bus. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Fes airport to Tangier too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Tanger – aéroport de Fès : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport Fès-Saïss (FEZ) : quatre à cinq heures de route environ, départ calé sur l'heure de votre vol.",
+      h1: "Transfert de Tanger à l'aéroport de Fès",
+      answer:
+        "Le transfert privé de Tanger à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point le plus proche accessible en voiture pour un riad de la médina, puis descend jusqu'à l'aéroport, situé au sud de Fès. Selon l'itinéraire, les sources indiquent environ 270 à 300 km par les routes de l'intérieur ou environ 400 km par l'autoroute via Rabat, et quatre à cinq heures de route : prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Nous convenons avec vous de l'heure de prise en charge à la réservation. Si l'autoroute est empruntée, nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Départ depuis la médina de Tanger",
+          paragraphs: [
+            "Si vous logez dans la médina ou la kasbah, la prise en charge se fait au point le plus proche accessible en voiture. Demandez à votre riad où les voitures prennent les clients et organisez l'aide pour les bagages ; indiquez le nom et le téléphone du riad dans la réservation.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Les trains ONCF de Tanger à Fès demandent en général un changement, souvent à Kénitra après le train à grande vitesse Al Boraq, et l'aéroport de Fès n'a pas de gare : depuis la gare de Fès, il faut encore un taxi, ou le bus urbain 16 en journée. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site et prévoyez les correspondances.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+        {
+          heading: "Une pause en route",
+          paragraphs: [
+            "Sur un trajet aussi long, certains voyageurs aiment faire une pause. Demandez-le à la réservation : nous vous confirmons si l'arrêt est possible et son éventuel coût, et nous calons l'heure de départ en conséquence.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Tanger à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de route entre Tanger et l'aéroport de Fès ?",
+          a: "Les sources indiquent environ quatre à cinq heures : 270 à 300 km par les routes de l'intérieur ou environ 400 km par l'autoroute via Rabat. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Tanger à l'aéroport de Fès ?",
+          a: "Aucun train ne dessert l'aéroport de Fès. L'ONCF relie Tanger à Fès, en général avec un changement, puis il faut finir en taxi ou en bus. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Fès à Tanger ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-rba": {
+    en: {
+      title: "Fes to Rabat Airport (RBA) Taxi & Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Fes hotel or riad to Rabat-Salé Airport (RBA): roughly 190–205 km, about two hours by motorway, pickup at the nearest medina gate.",
+      h1: "Fes to Rabat airport transfer",
+      answer:
+        "A private transfer from Fes to Rabat-Salé Airport (RBA) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest medina gate a car can reach if you stay in a riad, and drives west by motorway to the airport in Salé, about 10 km north-east of central Rabat. Sources put the trip at roughly 190 to 205 km and about two to two and a half hours, so plan a margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic, and the check-in time your airline asks for; most travelers plan to reach the airport about two to three hours before an international departure, and your airline's advice comes first. We agree the pickup time with you when you book.",
+            "The route follows the toll motorway past Meknes. We tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Pickup from a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot enter the lanes of Fes el-Bali, so pickup is at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point to use and arrange help with luggage to that point; put the riad's name and phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Train, bus or private transfer?",
+          paragraphs: [
+            "ONCF trains run from Fes to Rabat, but there is no train station at Rabat-Salé airport: from the station you still need a taxi, or the airport bus, to reach the terminal. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website and allow for the connection. Coach companies such as CTM also link Fes and Rabat, from their own stations in town.",
+          ],
+          list: [
+            "Bus and train are cheaper per person and fine for light luggage and a relaxed schedule.",
+            "A private car takes you from your door to the terminal with no change, which helps with an early flight, children or lots of luggage.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a taxi from Fes to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long does it take to drive from Fes to Rabat airport?",
+          a: "Sources put it at roughly 190 to 205 km and about two to two and a half hours by motorway, depending on traffic. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Is there a train from Fes to Rabat airport?",
+          a: "ONCF trains link Fes and Rabat, but Rabat-Salé airport has no station, so you finish by taxi or the airport bus. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Fes too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Taxi Fès – aéroport de Rabat-Salé : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Fès vers l'aéroport de Rabat-Salé (RBA) : environ 190 à 205 km, deux heures d'autoroute, départ à la porte de la médina.",
+      h1: "Transfert de Fès à l'aéroport de Rabat",
+      answer:
+        "Le transfert privé de Fès à l'aéroport de Rabat-Salé (RBA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou à la porte de la médina la plus proche accessible en voiture si vous logez dans un riad, puis rejoint par l'autoroute l'aéroport, à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 190 à 205 km, soit deux heures à deux heures et demie de route : prévoyez une marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ, mais les consignes de votre compagnie priment. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+            "Le trajet suit l'autoroute à péage par Meknès. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Départ depuis un riad de la médina de Fès",
+          paragraphs: [
+            "Les voitures n'entrent pas dans les ruelles de Fès el-Bali : la prise en charge se fait à une porte ou une place en bordure de la médina, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement du riad. Demandez à votre riad quel point utiliser et organisez l'aide pour les bagages jusque-là ; indiquez le nom et le téléphone du riad dans la réservation.",
+          ],
+        },
+        {
+          heading: "Train, autocar ou transfert privé ?",
+          paragraphs: [
+            "Les trains ONCF relient Fès à Rabat, mais l'aéroport de Rabat-Salé n'a pas de gare : depuis la gare, il faut encore un taxi, ou le bus de l'aéroport, pour rejoindre le terminal. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site et prévoyez la correspondance. Des compagnies comme la CTM relient aussi Fès à Rabat en autocar, depuis leurs gares en ville.",
+          ],
+          list: [
+            "Le bus et le train coûtent moins cher par personne et conviennent avec peu de bagages et un horaire souple.",
+            "La voiture privée vous mène de votre porte au terminal sans changement : pratique pour un vol matinal, avec des enfants ou beaucoup de bagages.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un taxi de Fès à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de route entre Fès et l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 190 à 205 km, soit deux heures à deux heures et demie d'autoroute selon la circulation. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Y a-t-il un train de Fès à l'aéroport de Rabat ?",
+          a: "L'ONCF relie Fès à Rabat, mais l'aéroport de Rabat-Salé n'a pas de gare : il faut finir en taxi ou avec le bus de l'aéroport. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Rabat à Fès ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-marrakech": {
+    en: {
+      title: "Tangier Airport to Marrakech Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Marrakech hotel or riad: roughly 565–590 km, a full day by motorway, door to door.",
+      h1: "Tangier airport to Marrakech transfer",
+      answer:
+        "Tangier Ibn Battouta Airport (TNG) is at Boukhalef, south-west of Tangier, and Marrakech lies at the other end of the country. A private transfer collects you in the arrivals area and drives you south by motorway, past Rabat and Casablanca, to your hotel in Marrakech or to the nearest car-accessible point for a medina riad. Sources put the drive at roughly 565 to 590 km and about six to seven hours at the wheel, so with breaks it is a full day on the road. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "A full day on the road",
+          paragraphs: [
+            "The route follows the toll motorway down the Atlantic coast to Rabat and Casablanca, then inland to Marrakech. Traffic around Rabat and Casablanca can add time, and most travelers want a meal and a few breaks on the way; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "If you want to stop on the way, for example for lunch or a short visit, ask when you book. We confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Splitting the trip with a night on the way",
+          paragraphs: [
+            "After a flight, six hours or more in a car is a lot. Some travelers break the journey with a night in Rabat or Casablanca and continue the next day. Ask us and we plan it with you, with the price confirmed before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train or private car?",
+          paragraphs: [
+            "For some travelers a plane or the train is faster. Some airlines fly between Tangier and Marrakech, direct or with a change in Casablanca; check current schedules with the airlines. By rail there is no station at Tangier airport: you take a taxi to Tanger Ville station, the Al Boraq high-speed train to Casablanca, then a classic train to Marrakech. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The plane or train costs less per person and suits light luggage.",
+            "A private car goes door to door with no change and no station transfer: it makes sense for families, groups, heavy luggage, late arrivals or stops on the way.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Marrakech medina",
+          paragraphs: [
+            "Most lanes in the Marrakech medina are too narrow for cars or are pedestrian only. The driver stops at the nearest point a car can reach; ask your riad where cars drop guests and whether someone can help with luggage, and put the riad's name and phone number in your booking. Hotels outside the medina, in Gueliz, Hivernage or the Palmeraie, are reached up to the entrance.",
+          ],
+        },
+        {
+          heading: "The trip back to Tangier airport",
+          paragraphs: [
+            "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier airport to Marrakech?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Marrakech from Tangier airport, and how long is the drive?",
+          a: "Sources put it at roughly 565 to 590 km and about six to seven hours of driving, more with breaks: plan a full day. We give you the expected time when you book.",
+        },
+        {
+          q: "Is it better to fly or take the train?",
+          a: "It can be faster: some airlines fly Tangier to Marrakech, direct or via Casablanca, and the train goes via Casablanca with a change. A private car makes sense for door to door with luggage, for families and groups, or if you want stops on the way.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Tangier airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Tanger – Marrakech : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou riad à Marrakech : environ 565 à 590 km d'autoroute, une journée de route.",
+      h1: "Transfert de l'aéroport de Tanger à Marrakech",
+      answer:
+        "L'aéroport Ibn Battouta de Tanger (TNG) se trouve à Boukhalef, au sud-ouest de Tanger, et Marrakech est à l'autre bout du pays. Le transfert privé vous prend en charge aux arrivées et descend l'autoroute par Rabat et Casablanca jusqu'à votre hôtel à Marrakech, ou jusqu'au point accessible le plus proche pour un riad de la médina. Les sources indiquent environ 565 à 590 km et six à sept heures de conduite : avec les pauses, comptez une journée de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Une journée entière sur la route",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage le long de la côte atlantique jusqu'à Rabat et Casablanca, puis vers l'intérieur jusqu'à Marrakech. La circulation autour de Rabat et de Casablanca peut rallonger le trajet, et la plupart des voyageurs font un repas et quelques pauses ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Pour un arrêt en route, pour déjeuner ou pour une courte visite, demandez-le à la réservation. Nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Couper le trajet avec une nuit en route",
+          paragraphs: [
+            "Après un vol, six heures de voiture ou plus, c'est long. Certains voyageurs font étape une nuit à Rabat ou à Casablanca et repartent le lendemain. Demandez-nous : nous l'organisons avec vous, avec un prix confirmé avant le trajet.",
+          ],
+        },
+        {
+          heading: "Avion, train ou voiture privée ?",
+          paragraphs: [
+            "Pour certains voyageurs, l'avion ou le train va plus vite. Des compagnies relient Tanger et Marrakech, en vol direct ou avec une escale à Casablanca ; vérifiez les horaires du moment auprès des compagnies. En train, il n'y a pas de gare à l'aéroport de Tanger : il faut un taxi jusqu'à la gare de Tanger Ville, l'Al Boraq jusqu'à Casablanca, puis un train classique jusqu'à Marrakech. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion ou le train coûte moins cher par personne et convient avec peu de bagages.",
+            "La voiture privée va de porte à porte sans changement ni taxi en gare : idéale pour une famille, un groupe, beaucoup de bagages, une arrivée tardive ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad dans la médina de Marrakech",
+          paragraphs: [
+            "La plupart des ruelles de la médina de Marrakech sont trop étroites pour les voitures ou réservées aux piétons. Le chauffeur s'arrête au point le plus proche accessible en voiture ; demandez à votre riad où les voitures déposent les clients et si quelqu'un peut aider pour les bagages, et indiquez son nom et son téléphone dans la réservation. Les hôtels hors médina, à Guéliz, à l'Hivernage ou à la Palmeraie, sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport de Tanger",
+          paragraphs: [
+            "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Tanger à Marrakech ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle distance entre l'aéroport de Tanger et Marrakech, et combien de temps ?",
+          a: "Les sources indiquent environ 565 à 590 km et six à sept heures de conduite, davantage avec les pauses : prévoyez la journée. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Vaut-il mieux prendre l'avion ou le train ?",
+          a: "Ce peut être plus rapide : des compagnies relient Tanger et Marrakech, en direct ou via Casablanca, et le train passe par Casablanca avec un changement. La voiture privée a du sens pour aller de porte à porte avec des bagages, en famille ou en groupe, ou pour s'arrêter en route.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour vers l'aéroport de Tanger ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "marrakech-tng": {
+    en: {
+      title: "Marrakech to Tangier Airport Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Marrakech hotel or riad to Tangier Ibn Battouta Airport (TNG): roughly 565–590 km, a full day by motorway, pickup set for your flight.",
+      h1: "Marrakech to Tangier airport transfer",
+      answer:
+        "A private transfer from Marrakech to Tangier Ibn Battouta Airport (TNG) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest point a car can reach for a medina riad, and drives north by motorway via Casablanca and Rabat to the airport at Boukhalef, south-west of Tangier. Sources put the drive at roughly 565 to 590 km and about six to seven hours at the wheel, so with breaks it is a full day: plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, breaks, possible traffic around Casablanca and Rabat, and your airline's check-in time; most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book.",
+            "For an early-morning flight, some travelers drive up the day before and spend a night in Tangier or on the way, in Rabat for example. Ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "The road north",
+          paragraphs: [
+            "The route follows the toll motorway from Marrakech to Casablanca, then up the Atlantic coast past Rabat to Tangier. We tell you whether tolls are included when we confirm the price. If you want a stop on the way, ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Flight, train or private car?",
+          paragraphs: [
+            "For some travelers a plane or the train is faster. Some airlines fly between Marrakech and Tangier, direct or with a change in Casablanca; check current schedules with the airlines. By rail you take a classic train to Casablanca, the Al Boraq high-speed train to Tanger Ville, then a taxi to the airport, which has no train station. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website.",
+          ],
+          list: [
+            "The plane or train costs less per person and suits light luggage.",
+            "A private car goes from your door to the terminal with no change: it makes sense for families, groups, heavy luggage or stops on the way.",
+          ],
+        },
+        {
+          heading: "Pickup from a riad in the Marrakech medina",
+          paragraphs: [
+            "Most lanes (derbs) in the medina are too narrow for cars or are pedestrian only, so the driver cannot come to the riad door. Ask your riad where cars usually collect guests and whether someone can carry your luggage there, and put that point, the riad's name and its phone number in your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Marrakech to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Marrakech to Tangier airport?",
+          a: "Sources put it at roughly 565 to 590 km and about six to seven hours of driving, more with breaks. Add your airline's check-in time and a wide margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Can we split the trip with a night on the way?",
+          a: "Yes, some travelers stop a night in Rabat or in Tangier before an early flight. Ask us and we plan it with you, with the price confirmed before the ride.",
+        },
+        {
+          q: "Can I book the trip from Tangier airport to Marrakech too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Marrakech – aéroport de Tanger : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Marrakech vers l'aéroport de Tanger (TNG) : environ 565 à 590 km, une journée de route, départ calé sur votre vol.",
+      h1: "Transfert de Marrakech à l'aéroport de Tanger",
+      answer:
+        "Le transfert privé de Marrakech à l'aéroport Ibn Battouta de Tanger (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point le plus proche accessible en voiture pour un riad de la médina, puis remonte l'autoroute par Casablanca et Rabat jusqu'à l'aéroport, à Boukhalef, au sud-ouest de Tanger. Les sources indiquent environ 565 à 590 km et six à sept heures de conduite : avec les pauses, c'est une journée de route, prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, les pauses, la circulation possible autour de Casablanca et de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+            "Pour un vol tôt le matin, certains voyageurs montent la veille et dorment à Tanger ou en route, à Rabat par exemple. Demandez-nous : nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "La route du nord",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage de Marrakech à Casablanca, puis la côte atlantique par Rabat jusqu'à Tanger. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour un arrêt en route, demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Avion, train ou voiture privée ?",
+          paragraphs: [
+            "Pour certains voyageurs, l'avion ou le train va plus vite. Des compagnies relient Marrakech et Tanger, en vol direct ou avec une escale à Casablanca ; vérifiez les horaires du moment auprès des compagnies. En train, il faut un train classique jusqu'à Casablanca, l'Al Boraq jusqu'à Tanger Ville, puis un taxi jusqu'à l'aéroport, qui n'a pas de gare. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "L'avion ou le train coûte moins cher par personne et convient avec peu de bagages.",
+            "La voiture privée va de votre porte au terminal sans changement : logique pour une famille, un groupe, beaucoup de bagages ou des arrêts en route.",
+          ],
+        },
+        {
+          heading: "Départ depuis un riad de la médina de Marrakech",
+          paragraphs: [
+            "La plupart des ruelles (derbs) de la médina sont trop étroites pour les voitures ou piétonnes : le chauffeur ne peut pas venir jusqu'à la porte du riad. Demandez à votre riad où les voitures prennent habituellement les clients et si quelqu'un peut y porter vos bagages, puis indiquez ce point, le nom du riad et son téléphone dans la réservation.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Marrakech à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Marrakech à l'aéroport de Tanger ?",
+          a: "Les sources indiquent environ 565 à 590 km et six à sept heures de conduite, davantage avec les pauses. Ajoutez le délai d'enregistrement de votre compagnie et une large marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Peut-on couper le trajet avec une nuit en route ?",
+          a: "Oui, certains voyageurs font étape une nuit à Rabat ou à Tanger avant un vol matinal. Demandez-nous : nous l'organisons avec vous, avec un prix confirmé avant le trajet.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Tanger à Marrakech ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-casablanca": {
+    en: {
+      title: "Tangier Airport to Casablanca Transfer by Road | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Casablanca hotel or address: roughly 330–355 km by motorway, one car, no train change.",
+      h1: "Tangier airport to Casablanca transfer",
+      answer:
+        "Tangier Ibn Battouta Airport (TNG) is at Boukhalef, south-west of Tangier, already on the way south. A private transfer collects you in the arrivals area and drives you by motorway down the Atlantic coast, past Rabat, to your hotel or address in Casablanca. Sources put the drive at roughly 330 to 355 km and about three and a quarter to four hours, depending on traffic, especially in Casablanca. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The drive south to Casablanca",
+          paragraphs: [
+            "The route follows the toll motorway south past Asilah, Larache, Kenitra and Rabat to Casablanca. The last stretch into Casablanca is often the slowest at peak times; we give you the expected time when you book. We tell you whether tolls are included when we confirm the price.",
+            "If you want a stop on the way, ask when you book. We confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Al Boraq train, bus or private transfer?",
+          paragraphs: [
+            "The Al Boraq high-speed line links Tangier and Casablanca and is faster than the road once you are on board, but there is no train at Tangier airport: you need a taxi to Tanger Ville station, then a taxi from the station in Casablanca to your address. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Coach companies such as CTM also run between the two cities from their own stations.",
+          ],
+          list: [
+            "The train costs less per person and suits light luggage and daytime arrivals.",
+            "A private car goes door to door in one ride: better for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Hotels and addresses in Casablanca",
+          paragraphs: [
+            "Hotels in the city centre, on the Corniche at Ain Diab or near the business districts are reached up to the entrance. For an apartment, put the full address and a contact phone number in your booking.",
+          ],
+        },
+        {
+          heading: "The trip back to Tangier airport",
+          paragraphs: [
+            "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier airport to Casablanca?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Casablanca from Tangier airport, and how long is the drive?",
+          a: "Sources put it at roughly 330 to 355 km and about three and a quarter to four hours by motorway, depending on traffic in Casablanca. We give you the expected time when you book.",
+        },
+        {
+          q: "Can I take the Al Boraq train from Tangier airport to Casablanca?",
+          a: "Not from the airport itself: take a taxi to Tanger Ville station for Al Boraq, then a taxi in Casablanca. Timetables changed in 2026 because of rail works; check current times on the ONCF website.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Tangier airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Tanger – Casablanca : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou adresse à Casablanca : environ 330 à 355 km d'autoroute, sans changement.",
+      h1: "Transfert de l'aéroport de Tanger à Casablanca",
+      answer:
+        "L'aéroport Ibn Battouta de Tanger (TNG) se trouve à Boukhalef, au sud-ouest de la ville, donc déjà sur la route du sud. Le transfert privé vous prend en charge aux arrivées et descend la côte atlantique par l'autoroute, en passant par Rabat, jusqu'à votre hôtel ou votre adresse à Casablanca. Les sources indiquent environ 330 à 355 km, soit trois heures et quart à quatre heures de route selon la circulation, surtout à Casablanca. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route vers Casablanca",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le sud, par Asilah, Larache, Kénitra et Rabat, jusqu'à Casablanca. L'entrée dans Casablanca est souvent la partie la plus lente aux heures de pointe ; nous vous indiquons la durée prévue à la réservation. Nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Si vous souhaitez une pause en route, demandez-le à la réservation. Nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Al Boraq, car ou transfert privé ?",
+          paragraphs: [
+            "La ligne à grande vitesse Al Boraq relie Tanger et Casablanca, plus vite que la route une fois à bord, mais il n'y a pas de gare à l'aéroport de Tanger : il faut un taxi jusqu'à la gare de Tanger Ville, puis un autre depuis la gare de Casablanca. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Des compagnies de cars comme la CTM relient aussi les deux villes depuis leurs propres gares.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée vous conduit de porte à porte en un seul trajet : idéale pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Hôtels et adresses à Casablanca",
+          paragraphs: [
+            "Les hôtels du centre-ville, de la Corniche à Aïn Diab ou des quartiers d'affaires sont desservis jusqu'à l'entrée. Pour un appartement, indiquez l'adresse complète et un numéro de contact dans la réservation.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport de Tanger",
+          paragraphs: [
+            "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Tanger à Casablanca ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle distance entre l'aéroport de Tanger et Casablanca, et combien de temps ?",
+          a: "Les sources indiquent environ 330 à 355 km, soit trois heures et quart à quatre heures d'autoroute selon la circulation à Casablanca. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "Peut-on prendre l'Al Boraq de l'aéroport de Tanger à Casablanca ?",
+          a: "Pas depuis l'aéroport : prenez un taxi jusqu'à la gare de Tanger Ville pour l'Al Boraq, puis un taxi à Casablanca. Les horaires ont changé en 2026 à cause des travaux : vérifiez-les sur le site de l'ONCF.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour vers l'aéroport de Tanger ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "casablanca-tng": {
+    en: {
+      title: "Casablanca to Tangier Airport Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Casablanca hotel or address to Tangier Ibn Battouta Airport (TNG): roughly 330–355 km by motorway, pickup time set for your flight.",
+      h1: "Casablanca to Tangier airport transfer",
+      answer:
+        "A private transfer from Casablanca to Tangier Ibn Battouta Airport (TNG) is a car booked in advance for your group only. The driver collects you at your hotel or address in Casablanca and drives north by motorway, past Rabat, to the airport at Boukhalef, south-west of Tangier, so you do not need to cross the city. Sources put the drive at roughly 330 to 355 km and about three and a quarter to four hours, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic leaving Casablanca and around Rabat, and your airline's check-in time; most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book.",
+          ],
+        },
+        {
+          heading: "The road north",
+          paragraphs: [
+            "The route follows the toll motorway north past Rabat, Kenitra, Larache and Asilah to Tangier airport. We tell you whether tolls are included when we confirm the price. If you want a stop on the way, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Al Boraq train or private transfer?",
+          paragraphs: [
+            "Al Boraq runs from Casablanca to Tanger Ville station quickly, but Tangier airport has no train station: you still need a taxi from the station to the terminal, with your luggage. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from your door to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Casablanca to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Casablanca to Tangier airport?",
+          a: "Sources put it at roughly 330 to 355 km and about three and a quarter to four hours by motorway, depending on traffic. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Does the Al Boraq train go to Tangier airport?",
+          a: "No. Al Boraq stops at Tanger Ville station in the city, and the airport has no train station, so you need a taxi from there. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Tangier airport to Casablanca too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Casablanca – aéroport de Tanger : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou adresse à Casablanca vers l'aéroport Ibn Battouta de Tanger (TNG) : environ 330 à 355 km d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Casablanca à l'aéroport de Tanger",
+      answer:
+        "Le transfert privé de Casablanca à l'aéroport Ibn Battouta de Tanger (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Casablanca et remonte l'autoroute, par Rabat, jusqu'à l'aéroport, à Boukhalef, au sud-ouest de Tanger : inutile de traverser la ville. Les sources indiquent environ 330 à 355 km, soit trois heures et quart à quatre heures de route : prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible à la sortie de Casablanca et autour de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+          ],
+        },
+        {
+          heading: "La route du nord",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord, par Rabat, Kénitra, Larache et Asilah, jusqu'à l'aéroport de Tanger. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Al Boraq ou transfert privé ?",
+          paragraphs: [
+            "Al Boraq relie rapidement Casablanca à la gare de Tanger Ville, mais l'aéroport de Tanger n'a pas de gare : il faut encore un taxi de la gare au terminal, avec vos bagages. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Casablanca à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Casablanca à l'aéroport de Tanger ?",
+          a: "Les sources indiquent environ 330 à 355 km, soit trois heures et quart à quatre heures d'autoroute selon la circulation. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Al Boraq va-t-il jusqu'à l'aéroport de Tanger ?",
+          a: "Non. Al Boraq s'arrête à la gare de Tanger Ville, en ville, et l'aéroport n'a pas de gare : il faut ensuite un taxi. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Tanger à Casablanca ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rabat-tng": {
+    en: {
+      title: "Rabat to Tangier Airport Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Rabat hotel, riad or address to Tangier Ibn Battouta Airport (TNG): roughly 240–255 km by coastal motorway, pickup set for your flight.",
+      h1: "Rabat to Tangier airport transfer",
+      answer:
+        "A private transfer from Rabat to Tangier Ibn Battouta Airport (TNG) is a car booked in advance for your group only. The driver collects you at your hotel or address in Rabat, or at the nearest point a car can reach if you stay in the medina, and drives north by motorway along the Atlantic coast to the airport at Boukhalef, south-west of Tangier. Sources put the drive at roughly 240 to 255 km and about two and a half to three and a quarter hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic leaving Rabat, and your airline's check-in time; most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book.",
+          ],
+        },
+        {
+          heading: "The road north",
+          paragraphs: [
+            "The route follows the toll motorway north past Kenitra, Larache and Asilah. The airport is on the south-west side of Tangier, so you reach it before the city traffic. We tell you whether tolls are included when we confirm the price. If you want a stop on the way, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Al Boraq train or private transfer?",
+          paragraphs: [
+            "Al Boraq links Rabat-Agdal station and Tanger Ville, but Tangier airport has no train station: you need a taxi from Tanger Ville to the terminal, with your luggage. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from your door to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+        {
+          heading: "Pickup in the Rabat medina or the Kasbah",
+          paragraphs: [
+            "Lanes in the Rabat medina and the Kasbah of the Udayas are too narrow for cars. Pickup is at the nearest point a car can reach; ask your guesthouse where cars collect guests and put its name and phone number in your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Rabat to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rabat to Tangier airport?",
+          a: "Sources put it at roughly 240 to 255 km and about two and a half to three and a quarter hours by motorway. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Can I take the train from Rabat to Tangier airport?",
+          a: "Not all the way: Al Boraq runs from Rabat-Agdal to Tanger Ville station, then you need a taxi to the airport. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Tangier airport to Rabat too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Rabat – aéroport de Tanger : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel, riad ou adresse à Rabat vers l'aéroport Ibn Battouta de Tanger (TNG) : environ 240 à 255 km d'autoroute, départ calé sur votre vol.",
+      h1: "Transfert de Rabat à l'aéroport de Tanger",
+      answer:
+        "Le transfert privé de Rabat à l'aéroport Ibn Battouta de Tanger (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel ou à votre adresse à Rabat, ou au point le plus proche accessible en voiture si vous logez dans la médina, puis remonte la côte atlantique par l'autoroute jusqu'à l'aéroport, à Boukhalef, au sud-ouest de Tanger. Les sources indiquent environ 240 à 255 km, soit deux heures et demie à trois heures et quart de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible à la sortie de Rabat et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+          ],
+        },
+        {
+          heading: "La route du nord",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le nord, par Kénitra, Larache et Asilah. L'aéroport est au sud-ouest de Tanger : vous l'atteignez avant la circulation de la ville. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Al Boraq ou transfert privé ?",
+          paragraphs: [
+            "Al Boraq relie la gare de Rabat-Agdal à Tanger Ville, mais l'aéroport de Tanger n'a pas de gare : il faut un taxi de Tanger Ville au terminal, avec vos bagages. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+        {
+          heading: "Départ depuis la médina de Rabat ou la Kasbah",
+          paragraphs: [
+            "Les ruelles de la médina et de la Kasbah des Oudayas sont trop étroites pour les voitures. La prise en charge se fait au point le plus proche accessible en voiture ; demandez à votre maison d'hôtes où les voitures prennent les clients et indiquez son nom et son numéro dans la réservation.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Rabat à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Rabat à l'aéroport de Tanger ?",
+          a: "Les sources indiquent environ 240 à 255 km, soit deux heures et demie à trois heures et quart d'autoroute. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Peut-on aller en train de Rabat à l'aéroport de Tanger ?",
+          a: "Pas jusqu'au bout : Al Boraq va de Rabat-Agdal à la gare de Tanger Ville, puis il faut un taxi jusqu'à l'aéroport. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Tanger à Rabat ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tng-fes": {
+    en: {
+      title: "Tangier Airport to Fes Transfer: Routes & Time | Atlas Bay",
+      description:
+        "Private transfer from Tangier Ibn Battouta Airport (TNG) to your Fes hotel or riad: about four to five and a half hours, drop-off at the nearest medina gate.",
+      h1: "Tangier airport to Fes transfer",
+      answer:
+        "A private transfer from Tangier Ibn Battouta Airport (TNG) to Fes is a car booked in advance for your group only. The driver meets you in the arrivals area and drives you to your hotel in Fes, or to the nearest gate a car can reach for a riad in the medina. There are two main roads: sources put the inland road via Ouezzane at roughly 265 to 290 km, and the longer motorway route at about 400 to 410 km, with both taking about four to five and a half hours. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Two roads to Fes",
+          paragraphs: [
+            "The inland road via Ouezzane is shorter but slower, with town crossings, bends and rural stretches. The motorway route is longer but faster per kilometre, mostly on toll motorway. We choose the route with you and give you the expected time when you book; if the route uses motorways, we tell you whether tolls are included when we confirm the price.",
+            "If you want a stop on the way, ask when you book. We confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Train, bus or private transfer?",
+          paragraphs: [
+            "There is no train at Tangier airport: you need a taxi to Tanger Ville station first. From there, ONCF trains run to Fes, some with a change, for example Al Boraq to Kenitra and then a connecting train. ONCF changed its timetables in 2026 because of rail works, so check current times on the ONCF website. Coach companies such as CTM also run between Tangier and Fes from their own stations.",
+          ],
+          list: [
+            "The train or coach costs less per person and suits light luggage and daytime arrivals.",
+            "A private car goes from the terminal to the edge of the medina in one ride: better for families, groups, heavy luggage and late arrivals.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the Fes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of Fes el-Bali. Drop-offs happen at gates and squares on its edge, such as Bab Boujloud, Bab Guissa or R'cif, depending on where your riad is. Ask your riad which point is closest and whether someone can meet you there for your luggage, and put its name and phone number in your booking. Hotels in the new town are reached up to the entrance.",
+          ],
+        },
+        {
+          heading: "The trip back to Tangier airport",
+          paragraphs: [
+            "The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier airport to Fes?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Tangier airport to Fes?",
+          a: "About four to five and a half hours, according to sources: roughly 265 to 290 km on the inland road via Ouezzane, or about 400 to 410 km on the longer motorway route. We give you the expected time when you book.",
+        },
+        {
+          q: "Can the car reach my riad in the Fes medina?",
+          a: "Usually not: cars cannot enter the lanes of the medina. The driver stops at the nearest gate or point a car can reach, such as Bab Boujloud, Bab Guissa or R'cif; ask your riad which one.",
+        },
+        {
+          q: "Where do I meet the driver at Tangier airport?",
+          topic: "meeting",
+          a: "You come out into the public arrivals area after baggage claim. We confirm the exact meeting point and the driver's contact on WhatsApp before you land.",
+        },
+        {
+          q: "Can I book the trip back to Tangier airport?",
+          topic: "return",
+          a: "Yes. The reverse trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Tanger – Fès : taxi privé | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à votre hôtel ou riad à Fès : quatre heures à cinq heures et demie, dépose à la porte de la médina.",
+      h1: "Transfert de l'aéroport de Tanger à Fès",
+      answer:
+        "Le transfert privé de l'aéroport Ibn Battouta de Tanger (TNG) à Fès, c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous attend aux arrivées et vous conduit à votre hôtel à Fès, ou à la porte la plus proche accessible en voiture pour un riad de la médina. Deux routes sont possibles : les sources indiquent environ 265 à 290 km par la route intérieure d'Ouezzane, et environ 400 à 410 km par l'itinéraire d'autoroute, plus long, avec dans les deux cas quatre heures à cinq heures et demie de route. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Deux routes vers Fès",
+          paragraphs: [
+            "La route intérieure par Ouezzane est plus courte mais plus lente, avec des traversées de villes, des virages et des tronçons ruraux. L'itinéraire par l'autoroute à péage est plus long mais plus rapide au kilomètre. Nous choisissons la route avec vous et vous indiquons la durée prévue à la réservation ; si elle passe par l'autoroute, nous vous précisons si les péages sont inclus en confirmant le prix.",
+            "Si vous souhaitez une pause en route, demandez-le à la réservation. Nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Train, car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de gare à l'aéroport de Tanger : il faut d'abord un taxi jusqu'à la gare de Tanger Ville. De là, des trains ONCF vont à Fès, certains avec un changement, par exemple l'Al Boraq jusqu'à Kénitra puis une correspondance. L'ONCF a modifié ses horaires en 2026 en raison de travaux : vérifiez les horaires du jour sur son site. Des compagnies de cars comme la CTM relient aussi Tanger et Fès depuis leurs propres gares.",
+          ],
+          list: [
+            "Le train ou le car coûte moins cher par personne et convient avec peu de bagages et une arrivée de jour.",
+            "La voiture privée va du terminal jusqu'au bord de la médina en un seul trajet : idéale pour une famille, un groupe, beaucoup de bagages ou une arrivée tardive.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad de la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali. Les déposes se font aux portes et places en bordure de la médina, comme Bab Boujloud, Bab Guissa ou R'cif, selon l'emplacement du riad. Demandez à votre riad le point le plus proche et si quelqu'un peut vous y attendre pour les bagages, et indiquez son nom et son téléphone dans la réservation. Les hôtels de la ville nouvelle sont desservis jusqu'à l'entrée.",
+          ],
+        },
+        {
+          heading: "Le retour vers l'aéroport de Tanger",
+          paragraphs: [
+            "Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de l'aéroport de Tanger à Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Tanger à Fès ?",
+          a: "Quatre heures à cinq heures et demie selon les sources : environ 265 à 290 km par la route intérieure d'Ouezzane, ou environ 400 à 410 km par l'itinéraire d'autoroute. Nous vous indiquons la durée prévue à la réservation.",
+        },
+        {
+          q: "La voiture peut-elle aller jusqu'à mon riad dans la médina ?",
+          a: "En général non : les voitures ne peuvent pas entrer dans les ruelles de la médina. Le chauffeur s'arrête à la porte ou au point accessible le plus proche, comme Bab Boujloud, Bab Guissa ou R'cif ; demandez à votre riad lequel.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Tanger ?",
+          topic: "meeting",
+          a: "Vous sortez dans la zone publique des arrivées après les bagages. Nous vous confirmons le point de rencontre exact et le contact du chauffeur sur WhatsApp avant votre atterrissage.",
+        },
+        {
+          q: "Puis-je réserver le retour vers l'aéroport de Tanger ?",
+          topic: "return",
+          a: "Oui. Le trajet inverse a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "fes-tng": {
+    en: {
+      title: "Fes to Tangier Airport Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Fes riad or hotel to Tangier Ibn Battouta Airport (TNG): about four to five and a half hours, pickup at the medina gate.",
+      h1: "Fes to Tangier airport transfer",
+      answer:
+        "A private transfer from Fes to Tangier Ibn Battouta Airport (TNG) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest gate a car can reach if you stay in the medina, and drives you to the airport at Boukhalef, south-west of Tangier. Sources put the inland road via Ouezzane at roughly 265 to 290 km and the longer motorway route at about 400 to 410 km, with both taking about four to five and a half hours, so plan a wide margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, a break on the way, and your airline's check-in time; most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time and the route with you when you book. If the route uses motorways, we tell you whether tolls are included when we confirm the price.",
+          ],
+        },
+        {
+          heading: "Pickup at the edge of the Fes medina",
+          paragraphs: [
+            "Cars cannot drive into the lanes of Fes el-Bali, so pickup is at a gate or square on its edge, such as Bab Boujloud, Bab Guissa or R'cif. Ask your riad which point is closest and whether someone can carry your luggage there, and put that point, the riad's name and its phone number in your booking. Hotels in the new town are collected at the entrance.",
+          ],
+        },
+        {
+          heading: "Train or private transfer?",
+          paragraphs: [
+            "ONCF trains run from Fes to Tanger Ville station, some with a change, for example at Kenitra for Al Boraq. Tangier airport has no train station, so you still need a taxi from Tanger Ville to the terminal, with your luggage. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from the medina gate to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes to Tangier airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes to Tangier airport?",
+          a: "About four to five and a half hours, according to sources: roughly 265 to 290 km on the inland road via Ouezzane, or about 400 to 410 km by motorway. Add your airline's check-in time and a wide margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Can the driver collect me at my riad in the medina?",
+          a: "Not at the door: cars cannot enter the lanes of the medina. Pickup is at the nearest gate or point a car can reach; ask your riad which one and whether someone can help with luggage.",
+        },
+        {
+          q: "Can I book the trip from Tangier airport to Fes too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Fès – aéroport de Tanger : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Fès vers l'aéroport Ibn Battouta de Tanger (TNG) : quatre heures à cinq heures et demie, départ calé sur votre vol.",
+      h1: "Transfert de Fès à l'aéroport de Tanger",
+      answer:
+        "Le transfert privé de Fès à l'aéroport Ibn Battouta de Tanger (TNG), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou à la porte la plus proche accessible en voiture si vous logez dans la médina, et vous conduit à l'aéroport, à Boukhalef, au sud-ouest de Tanger. Les sources indiquent environ 265 à 290 km par la route intérieure d'Ouezzane et environ 400 à 410 km par l'itinéraire d'autoroute, avec dans les deux cas quatre heures à cinq heures et demie de route : prévoyez une large marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, une pause en chemin et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous convenons avec vous de l'heure de prise en charge et de l'itinéraire à la réservation. Si la route passe par l'autoroute, nous vous précisons si les péages sont inclus en confirmant le prix.",
+          ],
+        },
+        {
+          heading: "Départ en bordure de la médina de Fès",
+          paragraphs: [
+            "Les voitures ne peuvent pas entrer dans les ruelles de Fès el-Bali : la prise en charge se fait à une porte ou une place en bordure, comme Bab Boujloud, Bab Guissa ou R'cif. Demandez à votre riad le point le plus proche et si quelqu'un peut y porter vos bagages, puis indiquez ce point, le nom du riad et son téléphone dans la réservation. Les hôtels de la ville nouvelle sont desservis à l'entrée.",
+          ],
+        },
+        {
+          heading: "Train ou transfert privé ?",
+          paragraphs: [
+            "Des trains ONCF relient Fès à la gare de Tanger Ville, certains avec un changement, par exemple à Kénitra pour l'Al Boraq. L'aéroport de Tanger n'a pas de gare : il faut encore un taxi de Tanger Ville au terminal, avec vos bagages. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de la porte de la médina au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Fès à l'aéroport de Tanger ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Fès à l'aéroport de Tanger ?",
+          a: "Quatre heures à cinq heures et demie selon les sources : environ 265 à 290 km par la route intérieure d'Ouezzane, ou environ 400 à 410 km par l'autoroute. Ajoutez le délai d'enregistrement de votre compagnie et une large marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Le chauffeur peut-il venir me chercher à mon riad dans la médina ?",
+          a: "Pas devant la porte : les voitures ne peuvent pas entrer dans les ruelles de la médina. La prise en charge se fait à la porte ou au point accessible le plus proche ; demandez à votre riad lequel et si quelqu'un peut aider pour les bagages.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Tanger à Fès ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "tangier-rba": {
+    en: {
+      title: "Tangier to Rabat Airport Private Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Tangier hotel or riad to Rabat-Salé Airport (RBA): roughly 240–255 km by coastal motorway, pickup time set for your flight.",
+      h1: "Tangier to Rabat airport transfer",
+      answer:
+        "A private transfer from Tangier to Rabat-Salé Airport (RBA) is a car booked in advance for your group only. The driver collects you at your hotel, or at the nearest point a car can reach for a medina riad, and drives south by motorway along the Atlantic coast to the airport in Salé, about 10 km north-east of central Rabat. Sources put the drive at roughly 240 to 255 km and about two and three-quarter to three and a quarter hours, so plan a margin before your flight. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Add the drive, possible traffic leaving Tangier and near Rabat, and your airline's check-in time; most travelers plan to reach the airport two to three hours before an international departure. We agree the pickup time with you when you book.",
+          ],
+        },
+        {
+          heading: "The road south",
+          paragraphs: [
+            "The route follows the toll motorway south past Asilah, Larache and Kenitra towards Rabat and Salé. We tell you whether tolls are included when we confirm the price. If you want a stop on the way, ask when you book; we confirm whether a stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Al Boraq train, airport bus or private transfer?",
+          paragraphs: [
+            "Al Boraq runs from Tanger Ville to Rabat-Agdal, but there is no train station at Rabat-Salé Airport: from Rabat you need a taxi, or the airport bus, to the terminal, with your luggage. ONCF changed its timetables in 2026 because of rail works; check current times on the ONCF website.",
+          ],
+          list: [
+            "The train is cheaper per person and works well with light luggage and time to spare.",
+            "A private car goes from your door to the terminal with no change: simpler for early flights, families and groups.",
+          ],
+        },
+        {
+          heading: "Pickup in the Tangier medina",
+          paragraphs: [
+            "If you stay in the medina or the Kasbah, pickup is at the nearest point a car can reach, because many lanes are too narrow or steep for cars. Ask your riad where cars collect guests and arrange help with luggage; put the riad's name and phone number in your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Tangier to Rabat airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How far is Rabat airport from Tangier?",
+          a: "Sources put it at roughly 240 to 255 km and about two and three-quarter to three and a quarter hours by motorway. Add your airline's check-in time and a margin.",
+        },
+        {
+          q: "When will the driver pick me up?",
+          topic: "meeting",
+          a: "You give us your flight time when you book, and we agree the pickup time and the exact pickup point with you then, confirmed on WhatsApp.",
+        },
+        {
+          q: "Does the Al Boraq train go to Rabat airport?",
+          a: "No. Al Boraq stops at Rabat-Agdal station, and Rabat-Salé Airport has no train station, so you need a taxi or the airport bus from there. Timetables changed in 2026; check the ONCF website.",
+        },
+        {
+          q: "Can I book the trip from Rabat airport to Tangier too?",
+          topic: "return",
+          a: "The arrival trip has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date and time, flight number, address, number of passengers, luggage and the vehicle type you want (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Tanger – aéroport de Rabat : transfert privé | Atlas Bay",
+      description:
+        "Transfert privé de votre hôtel ou riad à Tanger vers l'aéroport de Rabat-Salé (RBA) : environ 240 à 255 km d'autoroute côtière, départ calé sur votre vol.",
+      h1: "Transfert de Tanger à l'aéroport de Rabat",
+      answer:
+        "Le transfert privé de Tanger à l'aéroport de Rabat-Salé (RBA), c'est une voiture réservée à l'avance pour votre seul groupe. Le chauffeur vous prend à votre hôtel, ou au point le plus proche accessible en voiture pour un riad de la médina, puis descend la côte atlantique par l'autoroute jusqu'à l'aéroport, à Salé, à environ 10 km au nord-est du centre de Rabat. Les sources indiquent environ 240 à 255 km, soit deux heures trois quarts à trois heures et quart de route : prévoyez une marge avant votre vol. Le prix dépend du type de véhicule ; nous vous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Additionnez la route, la circulation possible à la sortie de Tanger et près de Rabat, et le délai d'enregistrement de votre compagnie ; pour un vol international, on prévoit souvent d'arriver deux à trois heures avant le départ. Nous convenons avec vous de l'heure de prise en charge à la réservation.",
+          ],
+        },
+        {
+          heading: "La route du sud",
+          paragraphs: [
+            "Le trajet suit l'autoroute à péage vers le sud, par Asilah, Larache et Kénitra, en direction de Rabat et Salé. Nous vous précisons si les péages sont inclus en confirmant le prix. Pour une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et à quel prix.",
+          ],
+        },
+        {
+          heading: "Al Boraq, bus de l'aéroport ou transfert privé ?",
+          paragraphs: [
+            "Al Boraq relie Tanger Ville à Rabat-Agdal, mais il n'y a pas de gare à l'aéroport de Rabat-Salé : depuis Rabat, il faut un taxi, ou le bus de l'aéroport, jusqu'au terminal, avec vos bagages. L'ONCF a modifié ses horaires en 2026 en raison des travaux : vérifiez les horaires du jour sur son site.",
+          ],
+          list: [
+            "Le train coûte moins cher par personne et convient avec peu de bagages et du temps devant soi.",
+            "La voiture privée va de votre porte au terminal sans changement : plus simple pour un vol matinal, une famille ou un groupe.",
+          ],
+        },
+        {
+          heading: "Départ depuis la médina de Tanger",
+          paragraphs: [
+            "Si vous logez dans la médina ou la Kasbah, la prise en charge se fait au point le plus proche accessible en voiture, car beaucoup de ruelles sont trop étroites ou trop raides. Demandez à votre riad où les voitures prennent les clients et organisez l'aide pour les bagages ; indiquez le nom et le téléphone du riad dans la réservation.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quel est le prix d'un transfert de Tanger à l'aéroport de Rabat ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Quelle distance entre Tanger et l'aéroport de Rabat ?",
+          a: "Les sources indiquent environ 240 à 255 km, soit deux heures trois quarts à trois heures et quart d'autoroute. Ajoutez le délai d'enregistrement de votre compagnie et une marge.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Vous nous donnez l'heure de votre vol à la réservation ; nous convenons alors avec vous de l'heure et du lieu exact de prise en charge, confirmés sur WhatsApp.",
+        },
+        {
+          q: "Al Boraq va-t-il jusqu'à l'aéroport de Rabat ?",
+          a: "Non. Al Boraq s'arrête à la gare de Rabat-Agdal, et l'aéroport de Rabat-Salé n'a pas de gare : il faut ensuite un taxi ou le bus de l'aéroport. Les horaires ont changé en 2026 : vérifiez sur le site de l'ONCF.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet de l'aéroport de Rabat à Tanger ?",
+          topic: "return",
+          a: "Le trajet d'arrivée a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date et heure, numéro de vol, adresse, nombre de passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",
