@@ -7132,6 +7132,254 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-merzouga": {
+    en: {
+      title: "Fes Airport to Merzouga Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Merzouga and the Erg Chebbi dunes: about 7 to 8 hours via Midelt and the Ziz valley, stops on request. WhatsApp.",
+      h1: "Fes airport to Merzouga transfer",
+      answer:
+        "Merzouga is the desert village at the foot of the Erg Chebbi dunes, in the south-east of Morocco. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you there in one day, through the Middle Atlas, Midelt and the Ziz valley. Sources put the trip at roughly 460 to 470 km and about 7 to 8 hours of driving, more with stops. The car takes you to your hotel or auberge in Merzouga, or to the meeting point your desert camp gives you. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road to the desert",
+          paragraphs: [
+            "From the airport, the road climbs into the Middle Atlas past Ifrane and Azrou, crosses the Col du Zad to Midelt, then goes down through the Ziz gorges to Errachidia, Erfoud and Rissani before reaching Merzouga. Sources put the trip at roughly 460 to 470 km and about 7 to 8 hours of driving; we give you the expected journey time when you book.",
+            "It is a full day on the road. Ask for the stops you want, for example the cedar forest near Azrou, a meal in Midelt or a view over the Ziz valley: we confirm whether each stop is possible, and any extra cost, before the ride. Some travelers prefer to split the trip with a night in Midelt; ask us and we plan it with you.",
+          ],
+        },
+        {
+          heading: "Arriving at your hotel or desert camp",
+          paragraphs: [
+            "The road to Merzouga is paved, so the car reaches the village, the hotels and the auberges at the edge of the dunes. Desert camps are usually further out in the sand: the camp takes you the last stretch by its own 4x4 or by camel.",
+            "If you stay in a camp, ask it where cars drop guests and where you can leave your main luggage, and put that meeting point and the camp's phone number in your booking. We pass them to the driver.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "The road crosses the Middle Atlas, where snow can close the Col du Zad for a day or more in winter, usually between December and February. If you travel in winter, tell us your plans when you book. If snow is forecast or the pass is closed, we tell you as soon as we know and agree with you what to do.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches run from Fes towards Merzouga, but they leave from the city, not from the airport, and the trip takes most of a day. It costs less per person.",
+            "A private transfer leaves when you land, goes door to door with no change and stops where you ask. Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Merzouga?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Merzouga?",
+          a: "Sources put it at roughly 460 to 470 km and about 7 to 8 hours of driving, plus the stops you make. In winter, snow in the Middle Atlas can slow or close the road.",
+        },
+        {
+          q: "Can you drive us to our desert camp?",
+          topic: "coverage",
+          a: "We drive you to Merzouga, to your hotel or to the meeting point your camp gives you. Camps in the dunes usually take guests the last stretch by their own 4x4 or by camel: ask your camp and send us its meeting point.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Merzouga to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, hotel or camp in Merzouga and its meeting point, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Merzouga | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Merzouga et aux dunes de l'Erg Chebbi : environ 7 à 8 h par Midelt et la vallée du Ziz, arrêts sur demande.",
+      h1: "Transfert de l'aéroport de Fès à Merzouga",
+      answer:
+        "Merzouga est le village du désert au pied des dunes de l'Erg Chebbi, dans le sud-est du Maroc. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous y conduit en une journée, par le Moyen Atlas, Midelt et la vallée du Ziz. Selon les sources, comptez environ 460 à 470 km et 7 à 8 h de route, davantage avec les arrêts. La voiture vous dépose à votre hôtel ou auberge à Merzouga, ou au point de rendez-vous donné par votre bivouac. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route du désert",
+          paragraphs: [
+            "Depuis l'aéroport, la route monte dans le Moyen Atlas par Ifrane et Azrou, franchit le col du Zad jusqu'à Midelt, puis descend par les gorges du Ziz vers Errachidia, Erfoud et Rissani avant d'arriver à Merzouga. Selon les sources, comptez environ 460 à 470 km et 7 à 8 h de route ; nous vous donnons la durée prévue à la réservation.",
+            "C'est une journée entière de route. Demandez les arrêts que vous souhaitez, par exemple la forêt de cèdres près d'Azrou, un repas à Midelt ou un point de vue sur la vallée du Ziz : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet. Certains voyageurs préfèrent couper le trajet par une nuit à Midelt ; demandez-nous et nous l'organisons avec vous.",
+          ],
+        },
+        {
+          heading: "Arriver à votre hôtel ou bivouac",
+          paragraphs: [
+            "La route de Merzouga est goudronnée : la voiture rejoint le village, les hôtels et les auberges en bordure des dunes. Les bivouacs sont en général plus loin dans le sable : le camp vous emmène sur la dernière partie avec son propre 4x4 ou à dos de dromadaire.",
+            "Si vous dormez en bivouac, demandez au camp où les voitures déposent les clients et où laisser les gros bagages, puis indiquez ce point de rendez-vous et le téléphone du camp dans la réservation. Nous les transmettons au chauffeur.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "La route traverse le Moyen Atlas, où la neige peut fermer le col du Zad pendant un jour ou plus en hiver, en général entre décembre et février. Si vous voyagez en hiver, indiquez votre programme à la réservation. Si de la neige est annoncée ou si le col est fermé, nous vous prévenons dès que nous le savons et convenons avec vous de la suite.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Des cars relient Fès à Merzouga, mais ils partent de la ville, pas de l'aéroport, et le trajet prend la plus grande partie de la journée. C'est moins cher par personne.",
+            "Un transfert privé part à votre arrivée, va de porte à porte sans changement et s'arrête où vous le demandez. Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Merzouga ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Merzouga ?",
+          a: "Selon les sources, environ 460 à 470 km et 7 à 8 h de route, plus les arrêts. En hiver, la neige dans le Moyen Atlas peut ralentir ou fermer la route.",
+        },
+        {
+          q: "Pouvez-vous nous conduire jusqu'à notre bivouac ?",
+          topic: "coverage",
+          a: "Nous vous conduisons à Merzouga, à votre hôtel ou au point de rendez-vous donné par votre camp. Les bivouacs dans les dunes emmènent en général leurs clients sur la dernière partie en 4x4 ou à dos de dromadaire : renseignez-vous auprès du camp et envoyez-nous son point de rendez-vous.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Merzouga – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, hôtel ou bivouac à Merzouga et son point de rendez-vous, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "merzouga-fez": {
+    en: {
+      title: "Merzouga to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Merzouga to Fes-Saïss Airport (FEZ): about 7 to 8 hours via the Ziz valley and Midelt, pickup at your hotel or camp meeting point. WhatsApp.",
+      h1: "Merzouga to Fes airport transfer",
+      answer:
+        "A private transfer from Merzouga to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel, auberge or your desert camp's meeting point to the departures area. Sources put the trip at roughly 460 to 470 km and about 7 to 8 hours of driving, through the Ziz valley, Midelt and the Middle Atlas. Because the drive is long, we plan the departure with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Merzouga",
+          paragraphs: [
+            "The driver collects you at your hotel or auberge, or at the meeting point your desert camp uses, where the camp brings guests back from the dunes by 4x4 or camel. Ask your camp what time you will be back from the dunes and put the meeting point and the camp's phone number in your booking.",
+          ],
+        },
+        {
+          heading: "Planning around your flight",
+          paragraphs: [
+            "Enter your flight time when you book. With 7 to 8 hours of driving, stops and the queues at the airport, a same-day trip only works for an evening flight; for a morning flight, many travelers stop for a night in Midelt or near Fes. We agree the pickup time and any overnight stop with you. Your airline's advice on check-in time comes first.",
+            "In winter, snow can close the Col du Zad for a day or more. If snow is forecast, we tell you before the ride, and for a winter flight it can be safer to leave a day earlier.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches go from Merzouga to Fes city, not to the airport, so you would still need a taxi or city bus 16 to the terminal. A private transfer goes straight from Merzouga to the airport and stops where you ask: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Merzouga to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Merzouga to Fes airport?",
+          a: "Sources put it at roughly 460 to 470 km and about 7 to 8 hours of driving, plus the stops you make and the weather in the Middle Atlas.",
+        },
+        {
+          q: "Can I catch a flight on the same day I leave the desert?",
+          topic: "meeting",
+          a: "Only for an evening flight, given 7 to 8 hours of driving. We agree the pickup time with you when you book, from your flight time, and confirm the meeting point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Merzouga has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, hotel or camp meeting point in Merzouga, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Merzouga – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé de Merzouga vers l'aéroport Fès-Saïss (FEZ) : environ 7 à 8 h par la vallée du Ziz et Midelt, prise en charge à l'hôtel ou au point du bivouac.",
+      h1: "Transfert de Merzouga à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Merzouga à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel, votre auberge ou le point de rendez-vous de votre bivouac jusqu'aux départs. Selon les sources, comptez environ 460 à 470 km et 7 à 8 h de route, par la vallée du Ziz, Midelt et le Moyen Atlas. Le trajet étant long, nous organisons le départ avec vous selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Merzouga",
+          paragraphs: [
+            "Le chauffeur vous prend à votre hôtel ou auberge, ou au point de rendez-vous de votre bivouac, là où le camp ramène ses clients des dunes en 4x4 ou à dos de dromadaire. Demandez au camp à quelle heure vous serez de retour des dunes et indiquez le point de rendez-vous et le téléphone du camp dans la réservation.",
+          ],
+        },
+        {
+          heading: "S'organiser selon votre vol",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation. Avec 7 à 8 h de route, les arrêts et les files d'attente à l'aéroport, un trajet le jour même ne convient qu'à un vol en soirée ; pour un vol le matin, beaucoup de voyageurs passent une nuit à Midelt ou près de Fès. Nous convenons avec vous de l'heure de départ et d'une éventuelle étape. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut fermer le col du Zad pendant un jour ou plus. Si de la neige est annoncée, nous vous prévenons avant le trajet ; pour un vol en hiver, partir un jour plus tôt peut être plus sûr.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Les cars vont de Merzouga à la ville de Fès, pas à l'aéroport : il faut encore un taxi ou le bus urbain 16 jusqu'au terminal. Un transfert privé va directement de Merzouga à l'aéroport et s'arrête où vous le demandez : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de Merzouga à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Merzouga à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 460 à 470 km et 7 à 8 h de route, plus les arrêts et selon la météo dans le Moyen Atlas.",
+        },
+        {
+          q: "Puis-je prendre un vol le jour où je quitte le désert ?",
+          topic: "meeting",
+          a: "Seulement pour un vol en soirée, avec 7 à 8 h de route. Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le point de rendez-vous sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Merzouga a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, hôtel ou point de rendez-vous du bivouac à Merzouga, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

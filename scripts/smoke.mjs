@@ -34,13 +34,14 @@ const PAGES = [
   ["/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/"],
   ["/en/fes-airport-to-azrou/", "/fr/transfert-aeroport-fes-azrou/"],
   ["/en/fes-airport-to-midelt/", "/fr/transfert-aeroport-fes-midelt/"],
+  ["/en/fes-airport-to-merzouga/", "/fr/transfert-aeroport-fes-merzouga/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],
   ["/en/privacy/", "/fr/confidentialite/"],
   ["/en/legal-notice/", "/fr/mentions-legales/"],
 ];
-const ROUTE_PAGES = new Set(PAGES.slice(1, 21).flat());
+const ROUTE_PAGES = new Set(PAGES.slice(1, 22).flat());
 // Airports without an Atlas Bay base (partner or unavailable state). Empty since the Fès base (2026-12-09).
 const UNSERVED = new Set();
 // Draft-only pages (never bookable). Ifrane left this list when Atlas Bay opened its Fès base.
@@ -59,6 +60,7 @@ const INDEXED_ROUTES = new Set([
   "/en/fes-airport-to-ifrane/", "/fr/transfert-aeroport-fes-ifrane/",
   "/en/fes-airport-to-azrou/", "/fr/transfert-aeroport-fes-azrou/",
   "/en/fes-airport-to-midelt/", "/fr/transfert-aeroport-fes-midelt/",
+  "/en/fes-airport-to-merzouga/", "/fr/transfert-aeroport-fes-merzouga/",
   "/en/marrakech-airport-to-taghazout/", "/fr/transfert-aeroport-marrakech-taghazout/",
   "/en/agadir-airport-to-essaouira/", "/fr/transfert-aeroport-agadir-essaouira/",
   "/en/tangier-airport-to-chefchaouen/", "/fr/transfert-aeroport-tanger-chefchaouen/",

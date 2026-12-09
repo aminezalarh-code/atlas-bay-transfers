@@ -134,6 +134,9 @@ const LOCAL: Destination[] = [
   d("FEZ", "azrou", { en: "Azrou", fr: "Azrou" }, []),
   // Midelt: Middle Atlas town over the Col du Zad, a stop on the road to the desert (2026-12-09).
   d("FEZ", "midelt", { en: "Midelt", fr: "Midelt" }, []),
+  // Merzouga: desert village at the Erg Chebbi dunes, a full day from Fès (2026-12-09). The car stops in the
+  // village or at the camp meeting point; camps take guests into the dunes themselves.
+  d("FEZ", "merzouga", { en: "Merzouga", fr: "Merzouga" }, []),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),
   d("TNG", "asilah", { en: "Asilah", fr: "Asilah" }, ["medina"]),
