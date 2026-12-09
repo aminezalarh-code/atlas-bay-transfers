@@ -56,6 +56,8 @@ const PAGES = [
   ["/en/places-to-visit-in-morocco/", "/fr/que-visiter-au-maroc/"],
   ["/en/things-to-do-in-marrakech/", "/fr/que-faire-a-marrakech/"],
   ["/en/things-to-do-in-al-hoceima/", "/fr/que-faire-a-al-hoceima/"],
+  ["/en/jardin-majorelle-marrakech/", "/fr/jardin-majorelle-marrakech-visite/"],
+  ["/en/anchor-point-taghazout-surf/", "/fr/anchor-point-taghazout-spot-surf/"],
 ];
 const ROUTE_PAGES = new Set(PAGES.slice(1, 27).flat());
 // Airports without an AtlasTaxiTransfers base (partner or unavailable state). Empty since the Fès base (2026-12-09).

@@ -96,7 +96,7 @@ describe("operator copy (no referral claims left)", () => {
   it("French copy elides \"de\" before a vowel (d'Agadir, d'Essaouira)", () => {
     for (const r of ROUTES) {
       const text = JSON.stringify(routeContent(r, "fr"));
-      expect(text.match(/de [AEIOUÉ][a-zé]/g), r.id).toBeNull();
+      expect(text.match(/\bde [AEIOUÉ][a-zé]/g), r.id).toBeNull();
     }
   });
 

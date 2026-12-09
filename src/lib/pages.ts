@@ -4,12 +4,14 @@ import { ROUTES } from "@/data/routes";
 import { TOWN_ROUTES } from "@/data/town-routes";
 import { FLIGHT_AIRPORTS } from "@/data/morocco-airports";
 import { MOROCCO_DESTINATIONS } from "@/data/destinations";
+import { ATTRACTIONS } from "@/data/attractions";
+import { ATTRACTION_SLUGS } from "@/content/attraction-copy";
 
 /**
  * Page registry: every URL of the site, with localized slugs.
  * The language switcher and hreflang both use `pageId` to find the equivalent page.
  */
-export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights" | "airport-flights" | "destinations" | "destination";
+export type PageKind = "home" | "route" | "town" | "driver" | "about" | "how" | "contact" | "privacy" | "legal" | "flights" | "airport-flights" | "destinations" | "destination" | "attraction";
 
 export interface PageDef {
   id: string;
@@ -23,6 +25,8 @@ export interface PageDef {
   flightCode?: string;
   /** Places-to-visit page: ID in src/data/destinations.ts. */
   destinationId?: string;
+  /** Place page: ID in src/data/attractions.ts. */
+  attractionId?: string;
 }
 
 const STATIC_PAGES: PageDef[] = [
@@ -79,7 +83,12 @@ function destinationPages(): PageDef[] {
   return MOROCCO_DESTINATIONS.map((d) => ({ id: `destination:${d.id}`, kind: "destination", slugs: d.slugs, destinationId: d.id }));
 }
 
-export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages(), ...flightPages(), ...destinationPages()];
+/** One page per famous place (photos, video, tips, taxi booking). */
+function attractionPages(): PageDef[] {
+  return ATTRACTIONS.map((x) => ({ id: `attraction:${x.id}`, kind: "attraction", slugs: ATTRACTION_SLUGS[x.id], attractionId: x.id }));
+}
+
+export const PAGES: PageDef[] = [...STATIC_PAGES, ...routePages(), ...townPages(), ...flightPages(), ...destinationPages(), ...attractionPages()];
 
 export function getPage(id: string): PageDef | undefined {
   return PAGES.find((p) => p.id === id);

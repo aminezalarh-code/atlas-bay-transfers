@@ -9,6 +9,8 @@ import { getRoute, hubRoute } from "@/data/routes";
 import { getAirport } from "@/data/airports";
 import { UI } from "@/content/ui";
 import { COMPANY } from "@/data/company";
+import { getAttraction } from "@/data/attractions";
+import { getMoroccoDestination } from "@/data/destinations";
 
 /** Page ID of an airport hub (the airport → its own city route). */
 export function hubPageId(code: AirportCode): string {
@@ -96,6 +98,12 @@ export function breadcrumbs(page: PageDef, locale: Locale, currentName: string):
   }
   if (page.kind === "airport-flights") crumbs.push({ name: locale === "en" ? "Live flights" : "Vols en direct", path: pagePath(getPage("flights")!, locale) });
   if (page.kind === "destination") crumbs.push({ name: locale === "en" ? "Places to visit" : "Que visiter", path: pagePath(getPage("destinations")!, locale) });
+  if (page.kind === "attraction") {
+    const at = getAttraction(page.attractionId);
+    const dest = getMoroccoDestination(at?.destinationId);
+    crumbs.push({ name: locale === "en" ? "Places to visit" : "Que visiter", path: pagePath(getPage("destinations")!, locale) });
+    if (dest) crumbs.push({ name: dest.name[locale], path: pagePath(getPage(`destination:${dest.id}`)!, locale) });
+  }
   if (page.kind === "town") crumbs.push({ name: UI[locale].nav.driver, path: pagePath(getPage("driver")!, locale) });
   crumbs.push({ name: currentName, path: pagePath(page, locale) });
   return crumbs;

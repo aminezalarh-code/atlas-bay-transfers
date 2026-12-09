@@ -19,6 +19,14 @@ import { LOCALES } from "@/types";
 import { destinationContent, DESTINATIONS_HUB } from "@/content/destinations";
 import { MOROCCO_DESTINATIONS, getMoroccoDestination } from "@/data/destinations";
 import { DESTINATION_PHOTOS } from "@/data/destination-photos";
+import { ATTRACTIONS, getAttraction } from "@/data/attractions";
+import { ATTRACTION_COPY } from "@/content/attraction-copy";
+import { attractionExtras } from "@/content/attractions";
+import { ATTRACTION_PHOTOS } from "@/data/attraction-photos";
+import { ATTRACTION_VIDEOS } from "@/data/attraction-videos";
+
+/** No prices, currencies, partner wording, Uber, distances or driving times on the tourist pages. */
+const FORBIDDEN = /€|\bMAD\b|\bEUR\b|dirham|uber|commission|partner|partenaire|\d+\s?(km|h|min|heures?|hours?|minutes?)\b/i;
 import { existsSync } from "node:fs";
 
 const prod = readConfig({ SITE_URL: "https://www.example.com", SITE_INDEXABLE: "true", DEMO_FIXTURES: "false" });
@@ -168,7 +176,9 @@ describe("SEO metadata", () => {
                 ? airportFlightsContent(getFlightAirport(p.flightCode!)!, l)
                 : p.kind === "destination"
                   ? destinationContent(getMoroccoDestination(p.destinationId)!, l)
-                  : p.kind === "destinations"
+                  : p.kind === "attraction"
+                    ? ATTRACTION_COPY[p.attractionId!][l]
+                    : p.kind === "destinations"
                     ? DESTINATIONS_HUB[l]
                     : STATIC_PAGES[p.kind as keyof typeof STATIC_PAGES][l],
       );
@@ -257,9 +267,32 @@ describe("places to visit pages", () => {
         expect(c.description.length, c.description).toBeGreaterThanOrEqual(110);
         expect(c.description.length, c.description).toBeLessThanOrEqual(175);
         // No prices, currencies, partner wording, distances or driving times.
-        expect(/€|MAD|EUR|dirham|uber|commission|partner|partenaire|d+s?(km|h|min)/i.test(JSON.stringify(c) + JSON.stringify(d)), d.id).toBe(false);
+        expect(FORBIDDEN.test(JSON.stringify(c) + JSON.stringify(d)), d.id).toBe(false);
       }
     }
     expect(new Set(Object.keys(DESTINATION_PHOTOS))).toEqual(new Set(MOROCCO_DESTINATIONS.map((d) => d.id)));
+  });
+
+  it("has a page for each of the 44 famous places, linked from its destination, with our own copy", () => {
+    expect(ATTRACTIONS.length).toBe(44);
+    expect(new Set(Object.keys(ATTRACTION_COPY))).toEqual(new Set(ATTRACTIONS.map((a) => a.id)));
+    for (const at of ATTRACTIONS) {
+      const d = getMoroccoDestination(at.destinationId)!;
+      expect(d.places.some((p) => p.name.en === at.place), at.id).toBe(true);
+      expect(getPage(`attraction:${at.id}`), at.id).toBeDefined();
+      if (ATTRACTION_PHOTOS[at.id]) {
+        expect(existsSync(`public/media/places/${at.id}.jpg`), at.id).toBe(true);
+        expect(existsSync(`public/media/places/${at.id}-card.jpg`), at.id).toBe(true);
+      }
+      for (const l of LOCALES) {
+        const c = ATTRACTION_COPY[at.id][l];
+        expect(c.description.length, c.description).toBeGreaterThanOrEqual(110);
+        expect(c.description.length, c.description).toBeLessThanOrEqual(175);
+        expect(c.sections.length, at.id).toBeGreaterThanOrEqual(2);
+        expect(FORBIDDEN.test(JSON.stringify(c) + JSON.stringify(attractionExtras(at, l))), `${at.id} ${l}`).toBe(false);
+      }
+    }
+    for (const id of Object.keys(ATTRACTION_VIDEOS)) expect(getAttraction(id), id).toBeDefined();
+    for (const v of Object.values(ATTRACTION_VIDEOS)) expect(v.youtubeId).toMatch(/^[\w-]{11}$/);
   });
 });
