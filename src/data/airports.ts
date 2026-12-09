@@ -138,6 +138,8 @@ const LOCAL: Destination[] = [
   // village or at the camp meeting point; camps take guests into the dunes themselves.
   // Erfoud: Tafilalet oasis town (dates, fossils), about 50-55 km before Merzouga (2026-12-09).
   d("FEZ", "erfoud", { en: "Erfoud", fr: "Erfoud" }, []),
+  // Rissani: Tafilalet town by the Sijilmassa ruins, about 20 km south of Erfoud (2026-12-09).
+  d("FEZ", "rissani", { en: "Rissani", fr: "Rissani" }, []),
   d("FEZ", "merzouga", { en: "Merzouga", fr: "Merzouga" }, []),
 
   d("TNG", "tangier", { en: "Tangier", fr: "Tanger" }, CITY_TRAITS.TNG, { en: "tangier", fr: "tanger" }, true),

@@ -7628,6 +7628,254 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-rissani": {
+    en: {
+      title: "Fes Airport to Rissani Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Rissani: about 6.5 to 7 hours via Midelt, the Ziz valley and Erfoud, door to door, stops on request. WhatsApp.",
+      h1: "Fes airport to Rissani transfer",
+      answer:
+        "Rissani is a Tafilalet town south of Erfoud, beside the ruins of the old caravan city of Sijilmassa and known for its large market. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you there in one day, through the Middle Atlas, Midelt, the Ziz valley and Erfoud. Sources put the trip at roughly 427 to 436 km and about 6.5 to 7 hours of driving, more with stops. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road to Rissani",
+          paragraphs: [
+            "From the airport, the road climbs into the Middle Atlas past Ifrane and Azrou, crosses the Col du Zad to Midelt, goes down through the Ziz gorges to Errachidia and Erfoud, then continues about 20 km south to Rissani. Sources put the trip at roughly 427 to 436 km and about 6.5 to 7 hours of driving; we give you the expected journey time when you book.",
+            "It is a long day on the road. Ask for the stops you want, for example the cedar forest near Azrou, a meal in Midelt or a view over the Ziz valley: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Arriving in Rissani",
+          paragraphs: [
+            "The road is paved all the way, so the driver takes you to the entrance of your hotel, guesthouse or ksar. For a place on a track outside town, send us the location when you book so we can confirm the access.",
+            "Rissani's market is busiest on its main souk days, which most sources give as Tuesday, Thursday and Sunday; the ruins of Sijilmassa and the mausoleum of Moulay Ali Cherif are close to town. Going on to Merzouga and the dunes? It is about 35 to 40 km further: tell us your full plan.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "The road crosses the Middle Atlas, where snow can close the Col du Zad for a day or more in winter, usually between December and February. If you travel in winter, tell us your plans when you book. If snow is forecast or the pass is closed, we tell you as soon as we know and agree with you what to do.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches run from Fes to Rissani, but they leave from the city, not from the airport, and the trip takes the best part of a day or a night. It costs less per person.",
+            "A private transfer leaves when you land, goes door to door with no change and stops where you ask. Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Rissani?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Rissani?",
+          a: "Sources put it at roughly 427 to 436 km and about 6.5 to 7 hours of driving, plus the stops you make. In winter, snow in the Middle Atlas can slow or close the road.",
+        },
+        {
+          q: "Can you take us on to Merzouga?",
+          topic: "coverage",
+          a: "Send us your full plan on WhatsApp. Merzouga is about 35 to 40 km beyond Rissani; we tell you which trips we can do and confirm the price before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Rissani to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, hotel or address in Rissani, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Rissani | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Rissani : environ 6 h 30 à 7 h par Midelt, la vallée du Ziz et Erfoud, de porte à porte, arrêts sur demande.",
+      h1: "Transfert de l'aéroport de Fès à Rissani",
+      answer:
+        "Rissani est une ville du Tafilalet au sud d'Erfoud, à côté des ruines de l'ancienne cité caravanière de Sijilmassa, connue pour son grand souk. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous y conduit en une journée, par le Moyen Atlas, Midelt, la vallée du Ziz et Erfoud. Selon les sources, comptez environ 427 à 436 km et 6 h 30 à 7 h de route, davantage avec les arrêts. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route de Rissani",
+          paragraphs: [
+            "Depuis l'aéroport, la route monte dans le Moyen Atlas par Ifrane et Azrou, franchit le col du Zad jusqu'à Midelt, descend par les gorges du Ziz vers Errachidia et Erfoud, puis continue une vingtaine de kilomètres au sud jusqu'à Rissani. Selon les sources, comptez environ 427 à 436 km et 6 h 30 à 7 h de route ; nous vous donnons la durée prévue à la réservation.",
+            "C'est une longue journée de route. Demandez les arrêts que vous souhaitez, par exemple la forêt de cèdres près d'Azrou, un repas à Midelt ou un point de vue sur la vallée du Ziz : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+        {
+          heading: "Arriver à Rissani",
+          paragraphs: [
+            "La route est goudronnée jusqu'au bout : le chauffeur vous dépose à l'entrée de votre hôtel, maison d'hôtes ou ksar. Pour un établissement sur une piste hors de la ville, envoyez-nous la localisation à la réservation pour que nous confirmions l'accès.",
+            "Le souk de Rissani est le plus animé ses grands jours de marché, que la plupart des sources situent le mardi, le jeudi et le dimanche ; les ruines de Sijilmassa et le mausolée de Moulay Ali Cherif sont proches de la ville. Vous continuez vers Merzouga et les dunes ? C'est à environ 35 à 40 km : indiquez-nous votre programme complet.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "La route traverse le Moyen Atlas, où la neige peut fermer le col du Zad pendant un jour ou plus en hiver, en général entre décembre et février. Si vous voyagez en hiver, indiquez votre programme à la réservation. Si de la neige est annoncée ou si le col est fermé, nous vous prévenons dès que nous le savons et convenons avec vous de la suite.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Des cars relient Fès à Rissani, mais ils partent de la ville, pas de l'aéroport, et le trajet prend presque une journée ou une nuit. C'est moins cher par personne.",
+            "Un transfert privé part à votre arrivée, va de porte à porte sans changement et s'arrête où vous le demandez. Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Rissani ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Rissani ?",
+          a: "Selon les sources, environ 427 à 436 km et 6 h 30 à 7 h de route, plus les arrêts. En hiver, la neige dans le Moyen Atlas peut ralentir ou fermer la route.",
+        },
+        {
+          q: "Pouvez-vous nous emmener ensuite à Merzouga ?",
+          topic: "coverage",
+          a: "Envoyez-nous votre programme complet sur WhatsApp. Merzouga est à environ 35 à 40 km après Rissani ; nous vous disons quels trajets nous pouvons assurer et confirmons le prix avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Rissani – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, hôtel ou adresse à Rissani, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "rissani-fez": {
+    en: {
+      title: "Rissani to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Rissani to Fes-Saïss Airport (FEZ): about 6.5 to 7 hours via Erfoud, the Ziz valley and Midelt, pickup at your hotel, planned from your flight.",
+      h1: "Rissani to Fes airport transfer",
+      answer:
+        "A private transfer from Rissani to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel, guesthouse or ksar to the departures area. Sources put the trip at roughly 427 to 436 km and about 6.5 to 7 hours of driving, through Erfoud, the Ziz valley, Midelt and the Middle Atlas. Because the drive is long, we plan the departure with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Rissani",
+          paragraphs: [
+            "The driver collects you at the entrance of your hotel, guesthouse or ksar. For a place on a track outside town, send us the location when you book. Put a phone number in your booking; the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Planning around your flight",
+          paragraphs: [
+            "Enter your flight time when you book. With 6.5 to 7 hours of driving, stops and the queues at the airport, a same-day trip only suits a late afternoon or evening flight; for a morning flight, many travelers stop for a night in Midelt or near Fes. We agree the pickup time and any overnight stop with you. Your airline's advice on check-in time comes first.",
+            "In winter, snow can close the Col du Zad for a day or more. If snow is forecast, we tell you before the ride, and for a winter flight it can be safer to leave a day earlier.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "Coaches go from Rissani to Fes city, not to the airport, so you would still need a taxi or city bus 16 to the terminal. A private transfer goes straight from Rissani to the airport and stops where you ask: we confirm whether each stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Rissani to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Rissani to Fes airport?",
+          a: "Sources put it at roughly 427 to 436 km and about 6.5 to 7 hours of driving, plus the stops you make and the weather in the Middle Atlas.",
+        },
+        {
+          q: "Can I catch a flight on the same day I leave Rissani?",
+          topic: "meeting",
+          a: "Only for a late afternoon or evening flight, given 6.5 to 7 hours of driving. We agree the pickup time with you when you book, from your flight time, and confirm the pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Rissani has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, hotel or address in Rissani, passengers, luggage, the stops you want and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Rissani – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé de Rissani vers l'aéroport Fès-Saïss (FEZ) : environ 6 h 30 à 7 h par Erfoud, la vallée du Ziz et Midelt, prise en charge à l'hôtel, départ selon votre vol.",
+      h1: "Transfert de Rissani à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Rissani à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel, maison d'hôtes ou ksar jusqu'aux départs. Selon les sources, comptez environ 427 à 436 km et 6 h 30 à 7 h de route, par Erfoud, la vallée du Ziz, Midelt et le Moyen Atlas. Le trajet étant long, nous organisons le départ avec vous selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Rissani",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de votre hôtel, maison d'hôtes ou ksar. Pour un établissement sur une piste hors de la ville, envoyez-nous la localisation à la réservation. Indiquez un numéro de téléphone ; le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "S'organiser selon votre vol",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation. Avec 6 h 30 à 7 h de route, les arrêts et les files d'attente à l'aéroport, un trajet le jour même ne convient qu'à un vol en fin d'après-midi ou le soir ; pour un vol le matin, beaucoup de voyageurs passent une nuit à Midelt ou près de Fès. Nous convenons avec vous de l'heure de départ et d'une éventuelle étape. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut fermer le col du Zad pendant un jour ou plus. Si de la neige est annoncée, nous vous prévenons avant le trajet ; pour un vol en hiver, partir un jour plus tôt peut être plus sûr.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Les cars vont de Rissani à la ville de Fès, pas à l'aéroport : il faut encore un taxi ou le bus urbain 16 jusqu'au terminal. Un transfert privé va directement de Rissani à l'aéroport et s'arrête où vous le demandez : nous confirmons si chaque arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de Rissani à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Rissani à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 427 à 436 km et 6 h 30 à 7 h de route, plus les arrêts et selon la météo dans le Moyen Atlas.",
+        },
+        {
+          q: "Puis-je prendre un vol le jour où je quitte Rissani ?",
+          topic: "meeting",
+          a: "Seulement pour un vol en fin d'après-midi ou le soir, avec 6 h 30 à 7 h de route. Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Rissani a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, hôtel ou adresse à Rissani, passagers, bagages, arrêts souhaités et type de véhicule (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",
