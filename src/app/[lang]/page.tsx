@@ -165,6 +165,31 @@ export default async function HomePage({ params }: Params) {
         </div>
       </section>
 
+      {/* TOWN TO TOWN */}
+      <section aria-labelledby="towns" className="bg-sand-50">
+        <div className="mx-auto max-w-6xl px-4 py-14">
+          <div className="grid gap-6 rounded-card border border-sand-200 bg-white p-6 shadow-soft sm:p-8 md:grid-cols-[1fr_auto] md:items-center">
+            <div>
+              <h2 id="towns" className="font-display text-3xl font-semibold">
+                {en ? "Not going to the airport?" : "Vous n'allez pas à l'aéroport ?"}
+              </h2>
+              <p className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
+                {en
+                  ? "Our drivers also take you from one town to another: Taghazout to Essaouira, Chefchaouen to Akchour, Meknes to Ifrane and more."
+                  : "Nos chauffeurs vous conduisent aussi d'une ville à l'autre : Taghazout–Essaouira, Chefchaouen–Akchour, Meknès–Ifrane et plus."}
+              </p>
+            </div>
+            <Link
+              href={pathFor("driver", lang)}
+              className="inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-ocean-700 px-6 font-bold text-white shadow-soft transition hover:bg-ocean-800"
+            >
+              {en ? "Private driver between towns" : "Chauffeur privé entre villes"}
+              <ArrowIcon className="h-5 w-5" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* HOW IT WORKS */}
       <section aria-labelledby="how" className="relative overflow-hidden bg-ocean-800 text-white">
         <div aria-hidden="true" className="zellige-light absolute inset-0" />

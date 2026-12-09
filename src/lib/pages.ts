@@ -6,7 +6,7 @@ import { ROUTES } from "@/data/routes";
  * Page registry: every URL of the site, with localized slugs.
  * The language switcher and hreflang both use `pageId` to find the equivalent page.
  */
-export type PageKind = "home" | "route" | "about" | "how" | "contact" | "privacy" | "legal";
+export type PageKind = "home" | "route" | "driver" | "about" | "how" | "contact" | "privacy" | "legal";
 
 export interface PageDef {
   id: string;
@@ -18,6 +18,8 @@ export interface PageDef {
 
 const STATIC_PAGES: PageDef[] = [
   { id: "home", kind: "home", slugs: { en: "", fr: "" } },
+  // Town-to-town private driver (no airport): searches like "taxi Taghazout Essaouira" (keyword research 2026-12-06).
+  { id: "driver", kind: "driver", slugs: { en: "private-driver-between-towns", fr: "chauffeur-prive-entre-villes" } },
   { id: "about", kind: "about", slugs: { en: "about", fr: "a-propos" } },
   {
     id: "how",

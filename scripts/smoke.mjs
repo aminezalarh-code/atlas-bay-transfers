@@ -40,6 +40,7 @@ const PAGES = [
   ["/en/fes-airport-to-errachidia/", "/fr/transfert-aeroport-fes-errachidia/"],
   ["/en/casablanca-airport-to-meknes/", "/fr/transfert-aeroport-casablanca-meknes/"],
   ["/en/chefchaouen-to-marrakech-airport/", "/fr/transfert-chefchaouen-aeroport-marrakech/"],
+  ["/en/private-driver-between-towns/", "/fr/chauffeur-prive-entre-villes/"],
   ["/en/about/", "/fr/a-propos/"],
   ["/en/how-booking-works/", "/fr/comment-fonctionne-la-reservation/"],
   ["/en/contact/", "/fr/contact/"],

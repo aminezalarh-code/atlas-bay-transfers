@@ -129,6 +129,8 @@ describe("indexability", () => {
     expect(isPageIndexable(home, prod)).toBe(true);
     expect(isPageIndexable(how, prod)).toBe(true);
     expect(isPageIndexable(privacy, prod)).toBe(false);
+    // Town-to-town private driver page (2026-12-09): evergreen, indexable.
+    expect(isPageIndexable(getPage("driver")!, prod)).toBe(true);
     const indexed = PAGES.filter((x) => x.kind === "route" && isPageIndexable(x, prod)).map((x) => x.routeId).sort();
     // Every hand-written route page that is a search target, and nothing else.
     const expected = Object.keys(ROUTE_CONTENT).filter((id) => isSearchTarget(id)).sort();

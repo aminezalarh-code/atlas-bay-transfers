@@ -94,7 +94,93 @@ export const HOME: Localized<HomeContent> = {
   },
 };
 
-export const STATIC_PAGES: Record<"about" | "how" | "contact" | "privacy" | "legal", Localized<StaticContent>> = {
+export const STATIC_PAGES: Record<"driver" | "about" | "how" | "contact" | "privacy" | "legal", Localized<StaticContent>> = {
+  driver: {
+    en: {
+      title: "Private Driver Between Towns in Morocco | Atlas Bay",
+      description:
+        "Private driver from one Moroccan town to another: Taghazout to Essaouira, Chefchaouen to Akchour, Meknes to Ifrane and more. Book on WhatsApp, price confirmed first.",
+      h1: "Private driver between towns",
+      intro:
+        "Not going to an airport? Our drivers also take you from one town to another in Morocco, in a car booked for your group only. Type the two towns below and send your trip on WhatsApp: we confirm whether we can do it, the vehicle type and the price before the ride.",
+      sections: [
+        {
+          heading: "Where we drive",
+          paragraphs: [
+            "Our drivers are based near the airports of Agadir, Marrakech, Casablanca, Rabat, Tangier and Fes, so trips around those regions are the easiest for us: along the surf coast north of Agadir, between Marrakech and the Atlantic coast, around Tangier and the Rif, and between Fes, Meknes and the Middle Atlas.",
+            "For a trip that starts far from our bases, send it anyway: we tell you honestly whether we can do it before you commit.",
+          ],
+        },
+        {
+          heading: "Trips travelers ask for",
+          paragraphs: ["Some of the town-to-town trips travelers look for most:"],
+          list: [
+            "between the surf towns: Taghazout or Tamraght to Imsouane, Taghazout to Essaouira, Essaouira to Imsouane;",
+            "from Marrakech to Essaouira, or back;",
+            "in the north: Tangier to Asilah, Asilah or Tetouan to Chefchaouen, Tetouan to Martil;",
+            "day trips such as Chefchaouen to Akchour: tell us if the driver should wait and bring you back, and we confirm whether that is possible and the price;",
+            "between Fes, Meknes, Ifrane and Chefchaouen.",
+          ],
+        },
+        {
+          heading: "Private driver or grand taxi?",
+          paragraphs: [
+            "Shared grand taxis and coaches cost less per seat, and they work well if you travel light. A shared grand taxi usually leaves when it is full, from its own taxi stand, and you share the car with other passengers.",
+            "A private driver picks you up at your door at the time you choose, takes only your group and luggage, and drops you at your next hotel or riad, or at the nearest point a car can reach.",
+          ],
+        },
+        {
+          heading: "How booking works",
+          paragraphs: [
+            "Send the two towns, the date and time, the exact pickup and drop-off addresses, the number of passengers and the luggage. Say whether you want a one-way trip or a return with the driver waiting.",
+            "You book a vehicle type: sedan or SUV, minivan or van. We confirm the vehicle type and the price before the ride, and we tell you whether tolls are included if the trip uses a motorway. If you want to stop on the way, ask: we confirm whether each stop is possible, and any extra cost.",
+          ],
+        },
+      ],
+    },
+    fr: {
+      title: "Chauffeur privé entre villes au Maroc | Atlas Bay",
+      description:
+        "Chauffeur privé d'une ville à l'autre au Maroc : Taghazout–Essaouira, Chefchaouen–Akchour, Meknès–Ifrane et plus. Réservation WhatsApp, prix confirmé avant le trajet.",
+      h1: "Chauffeur privé entre deux villes",
+      intro:
+        "Vous n'allez pas à l'aéroport ? Nos chauffeurs vous conduisent aussi d'une ville à l'autre au Maroc, dans une voiture réservée pour votre seul groupe. Indiquez les deux villes ci-dessous et envoyez votre trajet sur WhatsApp : nous confirmons si le trajet est possible, le type de véhicule et le prix avant le départ.",
+      sections: [
+        {
+          heading: "Où nous roulons",
+          paragraphs: [
+            "Nos chauffeurs sont basés près des aéroports d'Agadir, Marrakech, Casablanca, Rabat, Tanger et Fès : les trajets autour de ces régions sont les plus simples pour nous, le long de la côte surf au nord d'Agadir, entre Marrakech et la côte atlantique, autour de Tanger et du Rif, et entre Fès, Meknès et le Moyen Atlas.",
+            "Pour un trajet qui part loin de nos bases, envoyez-le quand même : nous vous disons franchement si nous pouvons le faire avant que vous vous engagiez.",
+          ],
+        },
+        {
+          heading: "Les trajets les plus demandés",
+          paragraphs: ["Quelques trajets de ville à ville que les voyageurs recherchent le plus :"],
+          list: [
+            "entre les villages de surf : Taghazout ou Tamraght vers Imsouane, Taghazout vers Essaouira, Essaouira vers Imsouane ;",
+            "de Marrakech à Essaouira, ou retour ;",
+            "dans le Nord : Tanger vers Asilah, Asilah ou Tétouan vers Chefchaouen, Tétouan vers Martil ;",
+            "les excursions comme Chefchaouen–Akchour : dites-nous si le chauffeur doit attendre et vous ramener, nous confirmons si c'est possible et le prix ;",
+            "entre Fès, Meknès, Ifrane et Chefchaouen.",
+          ],
+        },
+        {
+          heading: "Chauffeur privé ou grand taxi ?",
+          paragraphs: [
+            "Les grands taxis collectifs et les cars coûtent moins cher par place, et conviennent si vous voyagez léger. Un grand taxi collectif part en général quand il est plein, depuis sa station, et vous partagez la voiture avec d'autres passagers.",
+            "Un chauffeur privé vient vous chercher à votre porte à l'heure choisie, ne transporte que votre groupe et vos bagages, et vous dépose à votre prochain hôtel ou riad, ou au point le plus proche accessible en voiture.",
+          ],
+        },
+        {
+          heading: "Comment réserver",
+          paragraphs: [
+            "Envoyez les deux villes, la date et l'heure, les adresses exactes de départ et d'arrivée, le nombre de passagers et les bagages. Précisez s'il s'agit d'un aller simple ou d'un aller-retour avec attente du chauffeur.",
+            "Vous réservez un type de véhicule : berline ou SUV, minivan ou van. Nous confirmons le type de véhicule et le prix avant le trajet, et nous vous disons si les péages sont inclus quand le trajet passe par l'autoroute. Si vous voulez vous arrêter en chemin, demandez-le : nous confirmons si chaque arrêt est possible, et son coût éventuel.",
+          ],
+        },
+      ],
+    },
+  },
   about: {
     en: {
       title: "About Atlas Bay Transfers | Private Airport Transfers in Morocco",

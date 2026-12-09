@@ -16,6 +16,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   // Production links only to launched airport hubs; demo/staging link to all.
   const airports = AIRPORTS.filter((a) => isLinkable(hubRoute(a.code), config)).map((a) => ({ id: hubPageId(a.code), label: airportLabel(a.code, locale) }));
   const company = [
+    { id: "driver", label: en ? "Private driver between towns" : "Chauffeur privé entre villes" },
     { id: "how", label: ui.nav.how },
     { id: "about", label: ui.nav.about },
     { id: "contact", label: ui.nav.contact },

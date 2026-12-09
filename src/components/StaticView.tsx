@@ -8,6 +8,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ContentSections } from "@/components/ContentSections";
 import { JsonLd } from "@/components/JsonLd";
 import { CallToAction } from "@/components/CallToAction";
+import { TownTripForm } from "@/components/TownTripForm";
+import { COMPANY, telHref } from "@/data/company";
 
 export function StaticView({ page, locale, content }: { page: PageDef; locale: Locale; content: StaticContent }) {
   const crumbs = breadcrumbs(page, locale, content.h1);
@@ -22,6 +24,11 @@ export function StaticView({ page, locale, content }: { page: PageDef; locale: L
           <Breadcrumbs crumbs={crumbs} label={UI[locale].nav.breadcrumb} />
           <h1 className="mt-4 animate-rise font-display text-[2.1rem] font-semibold leading-[1.08] sm:text-5xl">{content.h1}</h1>
           <p className={introClass}>{content.intro}</p>
+          {page.kind === "driver" && (
+            <div className="mt-7 animate-rise [animation-delay:120ms]">
+              <TownTripForm lang={locale} waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`} telHref={telHref} />
+            </div>
+          )}
         </div>
       </section>
       <section className="bg-sand-50">
@@ -36,7 +43,7 @@ export function StaticView({ page, locale, content }: { page: PageDef; locale: L
           )}
         </div>
       </section>
-      <CallToAction locale={locale} title={UI[locale].direct.title} body={UI[locale].direct.note} />
+      {page.kind !== "driver" && <CallToAction locale={locale} title={UI[locale].direct.title} body={UI[locale].direct.note} />}
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
     </>
   );

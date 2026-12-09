@@ -18,6 +18,7 @@ export function SiteHeader({ locale, pageId }: { locale: Locale; pageId: string 
   const en = locale === "en";
   const links = [
     { href: `${pathFor("home", locale)}#airports`, label: en ? "Airports" : "Aéroports" },
+    { href: pathFor("driver", locale), label: en ? "Between towns" : "Entre villes" },
     { href: pathFor("how", locale), label: ui.nav.how },
     { href: pathFor("contact", locale), label: ui.nav.contact },
   ];
