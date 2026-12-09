@@ -18,6 +18,8 @@ export const PLANNER_UI: Localized<{
   to: string;
   fromPlaceholder: string;
   toPlaceholder: string;
+  /** For the narrower one-row bar; the list footer says addresses work too. */
+  shortPlaceholder: string;
   swap: string;
   date: string;
   time: string;
@@ -25,6 +27,8 @@ export const PLANNER_UI: Localized<{
   airports: string;
   towns: string;
   typed: (text: string) => string;
+  showAll: string;
+  anyPlace: string;
   whatsapp: string;
   call: string;
   details: string;
@@ -36,8 +40,9 @@ export const PLANNER_UI: Localized<{
     title: "Where do you want to go?",
     from: "From",
     to: "To",
-    fromPlaceholder: "Airport, town or hotel",
-    toPlaceholder: "Airport, town or hotel",
+    fromPlaceholder: "Airport, town, hotel or address",
+    toPlaceholder: "Airport, town, hotel or address",
+    shortPlaceholder: "Airport, town or hotel",
     swap: "Swap pickup and drop-off",
     date: "Date",
     time: "Time",
@@ -45,6 +50,8 @@ export const PLANNER_UI: Localized<{
     airports: "Airports",
     towns: "Towns",
     typed: (text) => `Use “${text}”`,
+    showAll: "Show all places",
+    anyPlace: "Not in the list? Type any town, hotel or address.",
     whatsapp: "Book on WhatsApp",
     call: "Call us",
     details: "See this trip: route, time and questions",
@@ -64,8 +71,9 @@ export const PLANNER_UI: Localized<{
     title: "Où voulez-vous aller ?",
     from: "Départ",
     to: "Arrivée",
-    fromPlaceholder: "Aéroport, ville ou hôtel",
-    toPlaceholder: "Aéroport, ville ou hôtel",
+    fromPlaceholder: "Aéroport, ville, hôtel ou adresse",
+    toPlaceholder: "Aéroport, ville, hôtel ou adresse",
+    shortPlaceholder: "Aéroport, ville ou hôtel",
     swap: "Inverser départ et arrivée",
     date: "Date",
     time: "Heure",
@@ -73,6 +81,8 @@ export const PLANNER_UI: Localized<{
     airports: "Aéroports",
     towns: "Villes",
     typed: (text) => `Utiliser « ${text} »`,
+    showAll: "Voir tous les lieux",
+    anyPlace: "Pas dans la liste ? Écrivez n'importe quelle ville, hôtel ou adresse.",
     whatsapp: "Réserver sur WhatsApp",
     call: "Appeler",
     details: "Voir ce trajet : itinéraire, durée et questions",

@@ -14,9 +14,12 @@ import { ArrowIcon, CarIcon, ChatIcon, ClockIcon, InfoIcon, PinIcon, PlaneIcon, 
 import { ROUTES, hubRoute } from "@/data/routes";
 import { config } from "@/lib/config";
 import { isLinkable } from "@/lib/launch";
-import { AIRPORTS, DESTINATIONS } from "@/data/airports";
+import { AIRPORTS, DESTINATIONS, getAirport } from "@/data/airports";
 import { TOWN_ROUTES } from "@/data/town-routes";
-import { COMPANY, telHref } from "@/data/company";
+import { COMPANY, VEHICLE_TYPES, telHref } from "@/data/company";
+import { BASES_ORDER, BASES_UI, FLEET_UI, HOME_FAQ } from "@/content/home-extra";
+import { Faq } from "@/components/Faq";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
 type Params = { params: Promise<{ lang: Locale }> };
 
@@ -59,37 +62,56 @@ export default async function HomePage({ params }: Params) {
   });
 
   const towns = TOWN_ROUTES.slice(0, 12);
+  const fleet = FLEET_UI[lang];
+  const basesUi = BASES_UI[lang];
+  const bases = BASES_ORDER.map((code) => ({ code, city: getAirport(code).city[lang] }));
+  const faq = HOME_FAQ[lang];
+  const wa = `https://wa.me/${COMPANY.phoneE164.slice(1)}`;
+  const media = `${config.basePath}/media`;
+  const places = "Sahara · Chefchaouen · Marrakech · Essaouira · Atlas";
 
   return (
     <PageShell locale={lang} pageId="home">
-      {/* HERO: taxi-yellow band, promise on the left, the A → B booking box on the right. */}
-      <section className="relative bg-saffron-600 text-ink">
-        <div aria-hidden="true" className="zellige absolute inset-0" />
-        <div className="relative mx-auto grid max-w-6xl gap-6 px-4 pb-12 pt-7 sm:pt-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-x-12 lg:gap-y-5 lg:pb-16">
-          <div className="animate-rise lg:col-start-1 lg:row-start-1 lg:self-end">
-            <p className="flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.2em] text-ink">
-              <span className="h-2 w-2 rounded-full bg-ink" aria-hidden="true" />
-              {COMPANY.openingHours[lang]} · {COMPANY.phoneDisplay}
-            </p>
-            <h1 className="mt-4 font-display text-[2.1rem] leading-[1.08] sm:text-5xl">{c.h1}</h1>
-          </div>
-          {/* Phones: the booking box comes right after the headline; the lead and ticks follow. */}
-          <div className="animate-rise [animation-delay:120ms] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
-            <TripPlanner lang={lang} data={planner} waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`} telHref={telHref} pageType="home" />
-          </div>
-          <div className="lg:col-start-1 lg:row-start-2 lg:self-start">
-            <p className="max-w-xl text-base font-medium leading-relaxed text-ink/80 sm:text-lg">{c.lead}</p>
-            <ul className="mt-6 grid gap-2 text-[0.95rem] font-semibold sm:grid-cols-3 lg:grid-cols-1">
-              {ticks.map((t) => (
-                <li key={t} className="flex items-center gap-2.5">
-                  <span aria-hidden="true" className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-sm font-extrabold text-saffron-600">
-                    ✓
-                  </span>
-                  {t}
-                </li>
-              ))}
-            </ul>
-          </div>
+      {/* HERO: a silent loop of Morocco (Sahara, Chefchaouen, Marrakech, Essaouira, Atlas) behind the
+          promise; the A → B booking box sits right under it. Free Pexels footage, credits in docs/media-credits.md.
+          People who ask for less motion get the still poster only. */}
+      <section className="relative isolate overflow-hidden bg-ocean-900 text-white">
+        {/* eslint-disable-next-line @next/next/no-img-element -- static export, already-sized poster */}
+        <img src={`${media}/morocco-hero.jpg`} alt="" aria-hidden="true" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <video
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 h-full w-full object-cover motion-reduce:hidden"
+          src={`${media}/morocco-hero.mp4`}
+          poster={`${media}/morocco-hero.jpg`}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+        />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-black/55 via-black/40 to-black/70" />
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1.5 bg-saffron-600" />
+        <div className="relative mx-auto flex min-h-[26rem] max-w-4xl flex-col items-center justify-center px-4 pb-28 pt-14 text-center sm:pb-32 xl:pb-44 sm:min-h-[30rem] lg:min-h-[34rem]">
+          <h1 className="animate-rise font-display text-[2.1rem] leading-[1.08] drop-shadow-sm sm:text-5xl lg:text-6xl">{c.h1}</h1>
+          <p aria-hidden="true" className="mt-4 text-xs font-bold uppercase tracking-[0.18em] text-saffron-400">{places}</p>
+          <p className="mt-5 max-w-2xl text-base font-medium leading-relaxed text-white/90 sm:text-lg">{c.lead}</p>
+          <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-[0.95rem] font-semibold">
+            {ticks.map((t) => (
+              <li key={t} className="flex items-center gap-2.5">
+                <span aria-hidden="true" className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron-600 text-sm font-extrabold text-ink">
+                  ✓
+                </span>
+                {t}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* BOOKING BOX: straddles the edge of the video, one horizontal row on computers, stacked on phones. */}
+      <section className="relative z-10 flow-root bg-sand-100">
+        <div className="animate-rise mx-auto -mt-20 max-w-7xl px-4 pb-10 [animation-delay:120ms] sm:-mt-24 sm:pb-12 xl:-mt-32">
+          <TripPlanner lang={lang} data={planner} waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`} telHref={telHref} pageType="home" layout="bar" />
         </div>
       </section>
 
@@ -147,6 +169,66 @@ export default async function HomePage({ params }: Params) {
           </div>
         </section>
       )}
+
+      {/* FLEET: the three vehicle types (no capacities or prices until the owner confirms them). */}
+      <section aria-labelledby="fleet" className="bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-14">
+          <h2 id="fleet" className="font-display text-3xl sm:text-4xl">{fleet.title}</h2>
+          <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">{fleet.intro}</p>
+          <ul className="mt-8 grid gap-4 md:grid-cols-3">
+            {VEHICLE_TYPES.map((v, i) => (
+              <li key={v.id} className="flex flex-col rounded-2xl border border-sand-200 bg-sand-50 p-6">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-ocean-900 text-saffron-600">
+                    <CarIcon className="h-6 w-6" />
+                  </span>
+                  <span aria-hidden="true" className="flex gap-1">
+                    {Array.from({ length: 3 }, (_, k) => (
+                      <span key={k} className={`h-2 w-5 rounded-full ${k <= i ? "bg-saffron-600" : "bg-sand-200"}`} />
+                    ))}
+                  </span>
+                </div>
+                <h3 className="mt-5 text-xl font-extrabold">{v.name[lang]}</h3>
+                <p className="mt-1.5 leading-relaxed text-ink-soft">{v.forWhom[lang]}</p>
+                <p className="mt-auto border-t border-sand-200 pt-4 text-sm">
+                  <span className="font-bold uppercase tracking-wider text-gold-700">{fleet.examples}</span>
+                  <br />
+                  <span className="font-semibold">{v.examples}</span> <span className="text-ink-soft">{en ? "or similar" : "ou similaire"}</span>
+                </p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 flex items-start gap-2 text-ink-soft">
+            <InfoIcon className="mt-0.5 h-5 w-5 shrink-0 text-gold-700" />
+            {fleet.note}
+          </p>
+        </div>
+      </section>
+
+      {/* BASES: the six bases north → south, like a map. */}
+      <section aria-labelledby="bases" className="relative overflow-hidden bg-saffron-600 text-ink">
+        <div aria-hidden="true" className="zellige absolute inset-0" />
+        <div className="relative mx-auto max-w-6xl px-4 py-12">
+          <div className="grid gap-3 md:grid-cols-[1fr_1.2fr] md:items-end">
+            <h2 id="bases" className="font-display text-3xl sm:text-4xl">{basesUi.title}</h2>
+            <p className="max-w-xl font-medium leading-relaxed text-ink/80">{basesUi.body}</p>
+          </div>
+          <ol className="relative mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6 lg:gap-0">
+            <span aria-hidden="true" className="absolute left-[8%] right-[8%] top-7 hidden border-t-2 border-dashed border-ink/40 lg:block" />
+            {bases.map((b) => (
+              <li key={b.code} className="relative flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-soft lg:flex-col lg:gap-2 lg:bg-transparent lg:p-0 lg:text-center lg:shadow-none">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-ink text-saffron-600 ring-4 ring-saffron-600 lg:h-14 lg:w-14">
+                  <PlaneIcon className="h-6 w-6" />
+                </span>
+                <span className="grid leading-tight">
+                  <span className="font-extrabold">{b.city}</span>
+                  <span className="text-sm font-semibold text-ink/70">{basesUi.base} · {b.code}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
       {/* AIRPORTS */}
       <section id="airports" aria-labelledby="cities" className="bg-white">
@@ -256,8 +338,23 @@ export default async function HomePage({ params }: Params) {
         </div>
       </section>
 
-      <CallToAction locale={lang} title={UI[lang].direct.title} body={UI[lang].direct.note} />
+      {/* FAQ: confirmed facts only (see src/content/home-extra.ts). */}
+      <section className="bg-sand-100">
+        <div className="mx-auto max-w-4xl px-4 py-14">
+          <Faq title={faq.title} items={faq.items.map((f) => ({ ...f, action: false }))} />
+        </div>
+      </section>
+
+      <CallToAction locale={lang} title={UI[lang].direct.title} body={UI[lang].direct.note} bg="bg-white" />
+      <FloatingWhatsApp href={wa} label={en ? "Book on WhatsApp" : "Réserver sur WhatsApp"} lang={lang} pageType="home" />
       <JsonLd data={websiteJsonLd(lang)} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faq.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }}
+      />
     </PageShell>
   );
 }

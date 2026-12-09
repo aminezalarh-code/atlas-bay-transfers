@@ -3,11 +3,12 @@ import { COMPANY, telHref } from "@/data/company";
 import { ChatIcon, PhoneIcon } from "@/components/Icons";
 
 /** Closing band on general pages: message or call us. Route pages use their trip-specific booking panel instead. */
-export function CallToAction({ locale, title, body }: { locale: Locale; title: string; body: string }) {
+/** `bg`: section background, so it never matches the section above it. */
+export function CallToAction({ locale, title, body, bg = "bg-sand-50" }: { locale: Locale; title: string; body: string; bg?: string }) {
   const en = locale === "en";
   const wa = `https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`;
   return (
-    <section aria-labelledby="cta-title" className="bg-sand-50">
+    <section aria-labelledby="cta-title" className={bg}>
       <div className="mx-auto max-w-6xl px-4 py-14">
         <div className="relative overflow-hidden rounded-2xl bg-saffron-600 px-6 py-10 text-ink shadow-lift sm:px-12 sm:py-12">
           <div aria-hidden="true" className="zellige absolute inset-0" />

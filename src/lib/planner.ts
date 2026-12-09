@@ -28,6 +28,14 @@ export interface PlannerData {
   popular: { from: string; to: string }[];
 }
 
+const t = (en: string, fr: string = en) => ({ en, fr });
+const EXTRA_TOWNS = [
+  t("Agafay Desert", "Désert d'Agafay"), t("Al Hoceima"), t("Azrou"), t("Beni Mellal"), t("Dakhla"), t("El Jadida"),
+  t("Ifrane"), t("Imsouane"), t("Inezgane"), t("Kenitra", "Kénitra"), t("Laayoune", "Laâyoune"), t("Larache"),
+  t("Martil"), t("Mirleft"), t("Mohammedia"), t("Nador"), t("Oualidia"), t("Oujda"), t("Ouzoud Waterfalls", "Cascades d'Ouzoud"),
+  t("Safi"), t("Saidia", "Saïdia"), t("Sidi Ifni"), t("Taroudant"), t("Tafraout"), t("Tiznit"), t("Zagora"),
+];
+
 const strip = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 export function plannerData(locale: Locale, cfg: Pick<SiteConfig, "indexable"> = config): PlannerData {
@@ -49,6 +57,12 @@ export function plannerData(locale: Locale, cfg: Pick<SiteConfig, "indexable"> =
     const [a, b] = t.id.split("-");
     if (!towns.has(a)) towns.set(a, t.from);
     if (!towns.has(b)) towns.set(b, t.to);
+  }
+  // More Moroccan towns travelers ask for: names only (no page, no claim), so the list covers the country.
+  const known = new Set([...towns.values()].flatMap((n) => [strip(n.en), strip(n.fr)]));
+  for (const name of EXTRA_TOWNS) {
+    const id = strip(name.en).replace(/[^a-z]+/g, "-");
+    if (!known.has(strip(name.en)) && !towns.has(id)) towns.set(id, name);
   }
   const townPlaces = [...towns.entries()]
     .map(([id, name]) => ({ key: `town:${id}`, label: name[locale].charAt(0).toUpperCase() + name[locale].slice(1), kind: "town" as const, terms: strip(`${name.en} ${name.fr}`) }))

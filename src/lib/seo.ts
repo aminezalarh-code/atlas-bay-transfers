@@ -35,6 +35,11 @@ export function alternates(page: PageDef): Record<string, string> {
 }
 
 const BRAND_SUFFIX = " | AtlasTaxiTransfers";
+/** Picture shown when a page link is shared (WhatsApp, Facebook…): public/media/og-image*.jpg, made by scripts/og-image.cjs. */
+const SHARE_ALT: Record<Locale, string> = {
+  en: "AtlasTaxiTransfers: private taxi and airport transfers in Morocco",
+  fr: "AtlasTaxiTransfers : taxi privé et transferts aéroport au Maroc",
+};
 /** Page title with the brand suffix only when it fits (≤ 65 chars); otherwise the search words win. */
 export function fitTitle(title: string): string {
   if (title.length <= 65 || !title.endsWith(BRAND_SUFFIX)) return title;
@@ -62,7 +67,9 @@ export function buildMetadata(
       locale: locale === "en" ? "en_GB" : "fr_FR",
       alternateLocale: locale === "en" ? ["fr_FR"] : ["en_GB"],
       type: "website",
+      images: [{ url: absoluteUrl(locale === "en" ? "/media/og-image.jpg" : "/media/og-image-fr.jpg"), width: 1200, height: 630, alt: SHARE_ALT[locale] }],
     },
+    twitter: { card: "summary_large_image" },
   };
 }
 
