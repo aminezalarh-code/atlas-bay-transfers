@@ -6138,6 +6138,260 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-chefchaouen": {
+    en: {
+      title: "Fes Airport to Chefchaouen Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Chefchaouen: about 3.5 to 4 hours through the Rif, no change in Fes, drop-off near the medina. Book on WhatsApp.",
+      h1: "Fes airport to Chefchaouen transfer",
+      answer:
+        "Chefchaouen, the blue town of the Rif mountains, is north of Fes. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you straight there, with no change in Fes. Sources put the drive at roughly 200 to 210 km and about 3.5 to 4 hours without stops, the last part on a winding mountain road. The medina is steep and closed to cars, so the driver stops at the nearest point the car can reach. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road to the Rif",
+          paragraphs: [
+            "From the airport, the road heads north across the plain, usually by way of Ouazzane, then climbs into the Rif mountains on a winding road. There is no motorway for the whole way. Sources put the trip at roughly 200 to 210 km and about 3.5 to 4 hours; we give you the expected journey time when you book.",
+            "It is a long drive. If you want a stop on the way for a break or a meal, ask: we confirm whether a stop is possible, and any extra cost, before the ride. If anyone in your group gets car sick on bends, tell us when you book.",
+          ],
+        },
+        {
+          heading: "Arriving at a riad in the medina",
+          paragraphs: [
+            "The Chefchaouen medina is built on a hillside, with steep lanes and steps that cars cannot use. The driver stops at the nearest gate, square or car park, and you walk the last stretch, often uphill.",
+            "Ask your riad which entrance is closest and whether someone can meet you to help with luggage, and put the riad's name and phone number in your booking. Wheeled suitcases are hard work on the steps.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train to Chefchaouen. CTM coaches run from Fes, but they leave from the city, not from the airport: you first need a bus or taxi into Fes, then a coach ride of four hours or more. Coaches cost less per person.",
+            "A private transfer leaves when you land and goes door to door with no change. It suits families, groups, a lot of luggage and late arrivals, when a long mountain road is easier in a car booked in advance.",
+          ],
+        },
+        {
+          heading: "Vehicles and luggage",
+          paragraphs: [
+            "Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. You book the vehicle type; the model depends on which driver is available. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Chefchaouen?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Chefchaouen?",
+          a: "Sources put it at roughly 200 to 210 km and about 3.5 to 4 hours without stops, depending on traffic and the mountain road. We give you the expected journey time when you book.",
+        },
+        {
+          q: "Is there a bus or train from Fes airport to Chefchaouen?",
+          a: "There is no train to Chefchaouen. CTM coaches leave from Fes city, not from the airport, so you first need to get into Fes. Check current times with CTM.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Chefchaouen to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, riad or hotel name and address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Chefchaouen | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Chefchaouen : environ 3 h 30 à 4 h de route par le Rif, sans changement à Fès, dépose près de la médina. WhatsApp.",
+      h1: "Transfert de l'aéroport de Fès à Chefchaouen",
+      answer:
+        "Chefchaouen, la ville bleue du Rif, se trouve au nord de Fès. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous y conduit directement, sans changement à Fès. Selon les sources, comptez environ 200 à 210 km et 3 h 30 à 4 h de route sans arrêt, la fin du trajet sur une route de montagne sinueuse. La médina est en pente et fermée aux voitures : le chauffeur s'arrête au point accessible le plus proche. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route du Rif",
+          paragraphs: [
+            "Depuis l'aéroport, la route part vers le nord à travers la plaine, en général par Ouazzane, puis monte dans les montagnes du Rif sur une route sinueuse. Il n'y a pas d'autoroute sur tout le trajet. Selon les sources, comptez environ 200 à 210 km et 3 h 30 à 4 h ; nous vous donnons la durée prévue à la réservation.",
+            "Le trajet est long. Pour une pause ou un repas en route, demandez-nous : nous confirmons si l'arrêt est possible, et son coût éventuel, avant le trajet. Si quelqu'un est sujet au mal des transports dans les virages, dites-le-nous à la réservation.",
+          ],
+        },
+        {
+          heading: "Arriver à un riad de la médina",
+          paragraphs: [
+            "La médina de Chefchaouen est bâtie à flanc de colline, avec des ruelles en pente et des escaliers que les voitures ne peuvent pas emprunter. Le chauffeur s'arrête à la porte, la place ou le parking le plus proche, et vous faites les derniers mètres à pied, souvent en montée.",
+            "Demandez à votre riad l'entrée la plus proche et si quelqu'un peut vous aider avec les bagages, et indiquez le nom et le téléphone du riad dans la réservation. Les valises à roulettes sont difficiles à porter dans les escaliers.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train pour Chefchaouen. Des cars CTM partent de Fès, mais de la ville, pas de l'aéroport : il faut d'abord rejoindre Fès en bus ou en taxi, puis compter quatre heures de car ou plus. Le car coûte moins cher par personne.",
+            "Un transfert privé part à votre arrivée et va de porte à porte, sans changement. C'est le choix simple en famille, en groupe, avec beaucoup de bagages ou pour une arrivée tardive, quand une longue route de montagne est plus facile dans une voiture réservée à l'avance.",
+          ],
+        },
+        {
+          heading: "Véhicules et bagages",
+          paragraphs: [
+            "Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Vous réservez le type de véhicule ; le modèle dépend du chauffeur disponible. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Chefchaouen ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Chefchaouen ?",
+          a: "Selon les sources, environ 200 à 210 km et 3 h 30 à 4 h sans arrêt, selon la circulation et la route de montagne. Nous vous donnons la durée prévue à la réservation.",
+        },
+        {
+          q: "Y a-t-il un car ou un train de l'aéroport de Fès à Chefchaouen ?",
+          a: "Il n'y a pas de train pour Chefchaouen. Les cars CTM partent de la ville de Fès, pas de l'aéroport : il faut d'abord rejoindre Fès. Vérifiez les horaires actuels auprès de la CTM.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Chefchaouen – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, nom et adresse du riad ou de l'hôtel, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "chefchaouen-fez": {
+    en: {
+      title: "Chefchaouen to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from your Chefchaouen riad or hotel to Fes-Saïss Airport (FEZ): about 3.5 to 4 hours, pickup near the medina, time agreed when you book.",
+      h1: "Chefchaouen to Fes airport transfer",
+      answer:
+        "A private transfer from Chefchaouen to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from the nearest point to your riad or hotel to the departures area. Sources put the drive at roughly 200 to 210 km and about 3.5 to 4 hours without stops, starting on a winding mountain road. Because the trip is long, we agree the pickup time with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Leaving a riad in the medina",
+          paragraphs: [
+            "Cars cannot use the steep lanes and steps of the Chefchaouen medina. The driver waits at the nearest gate, square or car park; ask your riad which one it uses and arrange for help with your bags, then put that point in your booking.",
+          ],
+          list: [
+            "Tell us the riad's name and the pickup point it recommends.",
+            "Allow extra time for the walk down to the car with luggage.",
+            "Keep your phone on: the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you, counting the walk to the car, about 3.5 to 4 hours on the road and the queues at the airport. For an early flight, that can mean leaving Chefchaouen at night or the day before; your airline's advice on check-in time comes first.",
+          ],
+        },
+        {
+          heading: "Bus or private transfer?",
+          paragraphs: [
+            "There is no train from Chefchaouen. CTM coaches go to Fes city, not to the airport, so you would still need a bus or taxi from Fes to the airport. A private transfer goes straight to the terminal at the time you choose, and you can ask for a stop on the way: we confirm whether it is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Chefchaouen to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Chefchaouen to Fes airport?",
+          a: "Sources put it at roughly 200 to 210 km and about 3.5 to 4 hours without stops, plus the walk from a medina riad to the car.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Chefchaouen has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, riad or hotel name and address, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Chefchaouen – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé de votre riad ou hôtel à Chefchaouen vers l'aéroport Fès-Saïss (FEZ) : environ 3 h 30 à 4 h, départ près de la médina, heure fixée à la réservation.",
+      h1: "Transfert de Chefchaouen à l'aéroport de Fès",
+      answer:
+        "Un transfert privé de Chefchaouen à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, du point le plus proche de votre riad ou hôtel jusqu'aux départs. Selon les sources, comptez environ 200 à 210 km et 3 h 30 à 4 h de route sans arrêt, en commençant par une route de montagne sinueuse. Le trajet étant long, nous fixons avec vous l'heure de départ selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Quitter un riad de la médina",
+          paragraphs: [
+            "Les voitures ne peuvent pas emprunter les ruelles en pente et les escaliers de la médina de Chefchaouen. Le chauffeur attend à la porte, la place ou le parking le plus proche ; demandez à votre riad lequel il utilise, organisez l'aide pour les bagages et indiquez ce point dans la réservation.",
+          ],
+          list: [
+            "Donnez-nous le nom du riad et le point de prise en charge qu'il recommande.",
+            "Prévoyez du temps pour descendre jusqu'à la voiture avec vos bagages.",
+            "Gardez votre téléphone allumé : le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge, en comptant la marche jusqu'à la voiture, environ 3 h 30 à 4 h de route et les files d'attente à l'aéroport. Pour un vol matinal, cela peut vouloir dire partir de nuit ou la veille ; suivez d'abord les consignes de votre compagnie.",
+          ],
+        },
+        {
+          heading: "Car ou transfert privé ?",
+          paragraphs: [
+            "Il n'y a pas de train au départ de Chefchaouen. Les cars CTM vont jusqu'à la ville de Fès, pas jusqu'à l'aéroport : il faut encore un bus ou un taxi de Fès à l'aéroport. Un transfert privé va directement au terminal à l'heure choisie, et vous pouvez demander un arrêt en route : nous confirmons s'il est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de Chefchaouen à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de Chefchaouen à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 200 à 210 km et 3 h 30 à 4 h sans arrêt, plus la marche entre le riad et la voiture.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Chefchaouen a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, nom et adresse du riad ou de l'hôtel, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",

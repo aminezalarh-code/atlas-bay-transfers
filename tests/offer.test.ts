@@ -101,9 +101,9 @@ describe("per-direction offers", () => {
   });
 
   it("keeps a launched page on the generic template out of search until its own copy is written", () => {
-    withOffers([offer("fez-chefchaouen")], () => {
-      expect(isLinkable(getRoute("fez-chefchaouen")!, prod)).toBe(true);
-      expect(isPageIndexable(getPage("route:fez-chefchaouen")!, prod)).toBe(false);
+    withOffers([offer("rak-imsouane")], () => {
+      expect(isLinkable(getRoute("rak-imsouane")!, prod)).toBe(true);
+      expect(isPageIndexable(getPage("route:rak-imsouane")!, prod)).toBe(false);
     });
   });
 });
