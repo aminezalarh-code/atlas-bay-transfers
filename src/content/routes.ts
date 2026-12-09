@@ -6638,6 +6638,252 @@ export const ROUTE_CONTENT: Record<string, Localized<RouteContent>> = {
     },
   },
 
+  "fez-azrou": {
+    en: {
+      title: "Fes Airport to Azrou Transfer | Atlas Bay",
+      description:
+        "Private transfer from Fes-Saïss Airport (FEZ) to Azrou in the Middle Atlas: about 1h10 to 1h30 via Ifrane, door to door, cedar forest stop on request. WhatsApp.",
+      h1: "Fes airport to Azrou transfer",
+      answer:
+        "Azrou is a Middle Atlas town south of Ifrane, at the edge of the cedar forests where Barbary macaques live. A private transfer collects you at Fes-Saïss Airport (FEZ) and drives you straight to your hotel, guesthouse or address in Azrou. Sources put the drive at roughly 70 to 80 km and about 1 hour 10 to 1 hour 30, usually by way of Ifrane. There is no direct public transport from the airport to Azrou. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "The road through Ifrane",
+          paragraphs: [
+            "From the airport, the road crosses the Saïss plain, climbs into the Middle Atlas and usually passes through Ifrane before reaching Azrou on the N8. Sources put the trip at roughly 70 to 80 km and about 1 hour 10 to 1 hour 30; we give you the expected journey time when you book.",
+            "The driver takes you to the entrance of your hotel or guesthouse. For a farm stay or a lodge outside town, send us the location when you book so we can confirm the access.",
+          ],
+        },
+        {
+          heading: "The cedar forest and the macaques",
+          paragraphs: [
+            "Between Ifrane and Azrou, the road runs through cedar forest where Barbary macaques are often seen near the roadside and car parks. Many travelers like to stop there on the way.",
+            "Want a stop in the forest or in Ifrane? Ask when you book: we confirm whether the stop is possible, and any extra cost, before the ride.",
+          ],
+        },
+        {
+          heading: "Winter trips and snow",
+          paragraphs: [
+            "Azrou and Ifrane are high in the mountains and get snow in winter, usually between December and February. Heavy snowfall can close roads around Ifrane and Azrou for a while until snowploughs clear them. If snow is forecast, we tell you before the ride whether the trip time may change, and we keep in touch with you on WhatsApp on the day.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or private transfer?",
+          paragraphs: [
+            "Without a booked car, you first go from the airport into Fes by city bus 16 or taxi, then take a grand taxi or a coach from Fes to Azrou. It costs less per person, but it means a change in Fes with your luggage, and bus 16 runs in the daytime only.",
+            "A private transfer leaves when you land and goes door to door with no change. Tell us the number of passengers and suitcases: we send a sedan or SUV, a minivan or a van to fit. Ask for child seats when you book; we confirm them with your booking.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Fes airport to Azrou?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Fes airport to Azrou?",
+          a: "Sources put it at roughly 70 to 80 km and about 1 hour 10 to 1 hour 30, depending on traffic and the weather. In winter, snow can slow the mountain road.",
+        },
+        {
+          q: "Can we stop to see the macaques on the way?",
+          a: "Ask when you book. The cedar forest between Ifrane and Azrou is on the way; we confirm whether a stop is possible, and any extra cost, before the ride.",
+        },
+        {
+          q: "Where do I meet the driver at Fes airport?",
+          topic: "meeting",
+          a: "We confirm the meeting point on WhatsApp before you land. Send your flight number when you book and keep your phone on after landing.",
+        },
+        {
+          q: "Can I book the trip back to the airport too?",
+          topic: "return",
+          a: "Yes: Azrou to Fes airport has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight number and landing time, address in Azrou, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert aéroport Fès – Azrou | Atlas Bay",
+      description:
+        "Transfert privé de l'aéroport Fès-Saïss (FEZ) à Azrou, dans le Moyen Atlas : environ 1 h 10 à 1 h 30 par Ifrane, de porte à porte, arrêt en forêt sur demande.",
+      h1: "Transfert de l'aéroport de Fès à Azrou",
+      answer:
+        "Azrou est une ville du Moyen Atlas au sud d'Ifrane, en bordure des forêts de cèdres où vivent les singes magots. Un transfert privé vous prend à l'aéroport Fès-Saïss (FEZ) et vous conduit directement à votre hôtel, votre maison d'hôtes ou votre adresse à Azrou. Selon les sources, comptez environ 70 à 80 km et 1 h 10 à 1 h 30 de route, en général en passant par Ifrane. Il n'y a pas de transport public direct de l'aéroport à Azrou. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "La route par Ifrane",
+          paragraphs: [
+            "Depuis l'aéroport, la route traverse la plaine du Saïss, monte dans le Moyen Atlas et passe en général par Ifrane avant de rejoindre Azrou par la N8. Selon les sources, comptez environ 70 à 80 km et 1 h 10 à 1 h 30 ; nous vous donnons la durée prévue à la réservation.",
+            "Le chauffeur vous dépose à l'entrée de votre hôtel ou de votre maison d'hôtes. Pour un gîte ou un lodge hors de la ville, envoyez-nous la localisation à la réservation pour que nous confirmions l'accès.",
+          ],
+        },
+        {
+          heading: "La forêt de cèdres et les singes magots",
+          paragraphs: [
+            "Entre Ifrane et Azrou, la route traverse une forêt de cèdres où l'on voit souvent des singes magots près de la route et des parkings. Beaucoup de voyageurs aiment s'y arrêter en chemin.",
+            "Envie d'un arrêt dans la forêt ou à Ifrane ? Demandez-le à la réservation : nous confirmons si l'arrêt est possible, et son coût éventuel, avant le trajet.",
+          ],
+        },
+        {
+          heading: "Trajets en hiver et neige",
+          paragraphs: [
+            "Azrou et Ifrane sont en altitude et reçoivent de la neige en hiver, en général entre décembre et février. De fortes chutes de neige peuvent fermer pendant un temps les routes autour d'Ifrane et d'Azrou, jusqu'au passage des chasse-neige. Si de la neige est annoncée, nous vous disons avant le trajet si la durée peut changer, et nous restons en contact avec vous sur WhatsApp le jour même.",
+          ],
+        },
+        {
+          heading: "Taxi, car ou transfert privé ?",
+          paragraphs: [
+            "Sans voiture réservée, il faut d'abord rejoindre Fès en bus urbain 16 ou en taxi, puis prendre un grand taxi ou un car de Fès à Azrou. C'est moins cher par personne, mais cela fait un changement à Fès avec les bagages, et le bus 16 ne circule qu'en journée.",
+            "Un transfert privé part à votre arrivée et va de porte à porte, sans changement. Indiquez le nombre de passagers et de valises : nous envoyons une berline ou un SUV, un minivan ou un van adapté. Demandez les sièges enfant à la réservation ; nous les confirmons avec elle.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert de l'aéroport de Fès à Azrou ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps de l'aéroport de Fès à Azrou ?",
+          a: "Selon les sources, environ 70 à 80 km et 1 h 10 à 1 h 30, selon la circulation et la météo. En hiver, la neige peut ralentir la route de montagne.",
+        },
+        {
+          q: "Peut-on s'arrêter voir les singes magots en route ?",
+          a: "Demandez-le à la réservation. La forêt de cèdres entre Ifrane et Azrou est sur le chemin ; nous confirmons si l'arrêt est possible, et son coût éventuel, avant le trajet.",
+        },
+        {
+          q: "Où retrouver le chauffeur à l'aéroport de Fès ?",
+          topic: "meeting",
+          a: "Nous confirmons le point de rendez-vous sur WhatsApp avant votre atterrissage. Envoyez votre numéro de vol à la réservation et gardez votre téléphone allumé.",
+        },
+        {
+          q: "Puis-je aussi réserver le retour vers l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet Azrou – aéroport de Fès a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, numéro et heure d'arrivée du vol, adresse à Azrou, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
+  "azrou-fez": {
+    en: {
+      title: "Azrou to Fes Airport Transfer | Atlas Bay",
+      description:
+        "Private transfer from Azrou to Fes-Saïss Airport (FEZ): about 1h10 to 1h30 via Ifrane, pickup at your hotel or guesthouse, winter snow advice. Book on WhatsApp.",
+      h1: "Azrou to Fes airport transfer",
+      answer:
+        "A private transfer from Azrou to Fes-Saïss Airport (FEZ) is a car booked in advance for your group only, from your hotel, guesthouse or address in Azrou to the departures area. Sources put the drive at roughly 70 to 80 km and about 1 hour 10 to 1 hour 30, usually by way of Ifrane. We agree the pickup time with you from your flight time. The price depends on the vehicle type; we confirm it before the ride.",
+      sections: [
+        {
+          heading: "Pickup in Azrou",
+          paragraphs: [
+            "The driver collects you at the entrance of your hotel or guesthouse. For a farm stay or a lodge outside town, send us the location when you book so we can confirm the access. Put a phone number in your booking; the driver calls or messages when he arrives.",
+          ],
+        },
+        {
+          heading: "Choosing your pickup time",
+          paragraphs: [
+            "Enter your flight time when you book and we agree the pickup time with you, allowing for about 1 hour 10 to 1 hour 30 on the road and the queues at the airport. Your airline's advice on check-in time comes first.",
+            "In winter, snow can slow or briefly close the roads around Azrou and Ifrane. If snow is forecast, we tell you before the ride whether to leave earlier.",
+          ],
+        },
+        {
+          heading: "Taxi, bus or private transfer?",
+          paragraphs: [
+            "By public transport, you take a grand taxi or a coach from Azrou to Fes, then a taxi or city bus 16 to the airport: a change in Fes with your luggage, and bus 16 runs in the daytime only. A private transfer goes straight from your door to the terminal at the time you choose. Want a last stop in the cedar forest or in Ifrane? Ask; we confirm whether it is possible, and any extra cost, before the ride.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "How much is a transfer from Azrou to Fes airport?",
+          topic: "cost",
+          a: "The price depends on the vehicle type and your exact address. Send your trip on WhatsApp and we confirm a fixed price before the ride.",
+        },
+        {
+          q: "How long is the drive from Azrou to Fes airport?",
+          a: "Sources put it at roughly 70 to 80 km and about 1 hour 10 to 1 hour 30, depending on traffic and the weather.",
+        },
+        {
+          q: "What time will the driver pick me up?",
+          topic: "meeting",
+          a: "We agree the pickup time with you when you book, from your flight time, and confirm the exact pickup point on WhatsApp. In winter, we may suggest leaving earlier if snow is forecast.",
+        },
+        {
+          q: "Can I book the trip from the airport too?",
+          topic: "return",
+          a: "Yes: Fes airport to Azrou has its own page (use the Reverse trip switch), or ask for both trips in the same WhatsApp message.",
+        },
+        {
+          q: "How do I book?",
+          a: "Send your trip on WhatsApp or call us: date, flight time, pickup address in Azrou, passengers, luggage and the vehicle type you prefer (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride.",
+        },
+      ],
+    },
+    fr: {
+      title: "Transfert Azrou – aéroport de Fès | Atlas Bay",
+      description:
+        "Transfert privé d'Azrou vers l'aéroport Fès-Saïss (FEZ) : environ 1 h 10 à 1 h 30 par Ifrane, prise en charge à l'hôtel ou la maison d'hôtes, conseils neige.",
+      h1: "Transfert d'Azrou à l'aéroport de Fès",
+      answer:
+        "Un transfert privé d'Azrou à l'aéroport Fès-Saïss (FEZ), c'est une voiture réservée à l'avance pour votre seul groupe, de votre hôtel, votre maison d'hôtes ou votre adresse à Azrou jusqu'aux départs. Selon les sources, comptez environ 70 à 80 km et 1 h 10 à 1 h 30 de route, en général en passant par Ifrane. Nous fixons avec vous l'heure de départ selon l'heure de votre vol. Le prix dépend du type de véhicule ; nous le confirmons avant le trajet.",
+      sections: [
+        {
+          heading: "Prise en charge à Azrou",
+          paragraphs: [
+            "Le chauffeur vous prend à l'entrée de votre hôtel ou de votre maison d'hôtes. Pour un gîte ou un lodge hors de la ville, envoyez-nous la localisation à la réservation pour que nous confirmions l'accès. Indiquez un numéro de téléphone ; le chauffeur vous appelle ou vous écrit à son arrivée.",
+          ],
+        },
+        {
+          heading: "Choisir l'heure de départ",
+          paragraphs: [
+            "Indiquez l'heure de votre vol à la réservation : nous convenons avec vous de l'heure de prise en charge, en comptant environ 1 h 10 à 1 h 30 de route et les files d'attente à l'aéroport. Suivez d'abord les consignes de votre compagnie.",
+            "En hiver, la neige peut ralentir ou fermer brièvement les routes autour d'Azrou et d'Ifrane. Si de la neige est annoncée, nous vous disons avant le trajet s'il vaut mieux partir plus tôt.",
+          ],
+        },
+        {
+          heading: "Taxi, car ou transfert privé ?",
+          paragraphs: [
+            "En transport public, on prend un grand taxi ou un car d'Azrou à Fès, puis un taxi ou le bus urbain 16 jusqu'à l'aéroport : un changement à Fès avec les bagages, et le bus 16 ne circule qu'en journée. Un transfert privé va directement de votre porte au terminal à l'heure choisie. Envie d'un dernier arrêt dans la forêt de cèdres ou à Ifrane ? Demandez-nous : nous confirmons si c'est possible, et le coût éventuel, avant le trajet.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Combien coûte un transfert d'Azrou à l'aéroport de Fès ?",
+          topic: "cost",
+          a: "Le prix dépend du type de véhicule et de votre adresse exacte. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet.",
+        },
+        {
+          q: "Combien de temps d'Azrou à l'aéroport de Fès ?",
+          a: "Selon les sources, environ 70 à 80 km et 1 h 10 à 1 h 30, selon la circulation et la météo.",
+        },
+        {
+          q: "À quelle heure le chauffeur viendra-t-il me chercher ?",
+          topic: "meeting",
+          a: "Nous fixons l'heure de prise en charge avec vous à la réservation, selon l'heure de votre vol, et confirmons le lieu exact sur WhatsApp. En hiver, nous pouvons conseiller de partir plus tôt si de la neige est annoncée.",
+        },
+        {
+          q: "Puis-je aussi réserver le trajet depuis l'aéroport ?",
+          topic: "return",
+          a: "Oui : le trajet aéroport de Fès – Azrou a sa propre page (bouton « Trajet inverse »), ou demandez les deux trajets dans le même message WhatsApp.",
+        },
+        {
+          q: "Comment réserver ?",
+          a: "Envoyez votre trajet sur WhatsApp ou appelez-nous : date, heure du vol, adresse de départ à Azrou, passagers, bagages et type de véhicule souhaité (berline ou SUV, minivan ou van). Nous confirmons le type de véhicule et le prix avant le trajet.",
+        },
+      ],
+    },
+  },
+
   "cmn-marrakech": {
     en: {
       title: "Casablanca Airport to Marrakech Transfer by Road | Atlas Bay",
