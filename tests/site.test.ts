@@ -273,8 +273,8 @@ describe("places to visit pages", () => {
     expect(new Set(Object.keys(DESTINATION_PHOTOS))).toEqual(new Set(MOROCCO_DESTINATIONS.map((d) => d.id)));
   });
 
-  it("has a page for each of the 151 places, linked from its destination, with our own copy", () => {
-    expect(ATTRACTIONS.length).toBe(151);
+  it("has a page for each of the 167 places, linked from its destination, with our own copy", () => {
+    expect(ATTRACTIONS.length).toBe(167);
     expect(new Set(Object.keys(ATTRACTION_COPY))).toEqual(new Set(ATTRACTIONS.map((a) => a.id)));
     for (const at of ATTRACTIONS) {
       const d = getMoroccoDestination(at.destinationId)!;

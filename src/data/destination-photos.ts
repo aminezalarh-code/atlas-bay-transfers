@@ -32,4 +32,5 @@ export const DESTINATION_PHOTOS: Record<string, PhotoCredit> = {
   "asilah": { author: "Hindbouqartacha", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Asilah_View.jpg" },
   "tafraout": { author: "Julian Nyča", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", source: "https://commons.wikimedia.org/wiki/File:Tafraoute_Ansicht.JPG" },
   "sidi-ifni-mirleft": { author: "Roy Egloff", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:MA.GN.Sidi_Ifni_Legzira_Beach_2018-08-13_739_16x9%2BR_8192x4608.jpg" },
+
 };

@@ -1,5 +1,5 @@
 /**
- * One page per famous place (every place of destinations.ts: 151 in all, 2026-12-10), chosen by the owner on 2026-12-09.
+ * One page per famous place (every place of destinations.ts: 167 in all, 2026-12-10), chosen by the owner on 2026-12-09.
  * `place` is the English place name exactly as written in src/data/destinations.ts, so the destination
  * page can link its place card to this page. Copy: src/content/attraction-copy.ts.
  * Photos: src/data/attraction-photos.ts (Wikimedia Commons, credited). Videos: src/data/attraction-videos.ts
@@ -167,6 +167,23 @@ export const ATTRACTIONS: Attraction[] = [
   a("sidi-ifni", "sidi-ifni-mirleft", "Sidi Ifni"),
   a("tiznit", "sidi-ifni-mirleft", "Tiznit"),
   a("guelmim", "sidi-ifni-mirleft", "Guelmim camel market"),
+  // Activities added 2026-12-10 (owner's request).
+  a("vallee-des-oiseaux", "agadir", "Birds Valley"),
+  a("agadir-quad-camel", "agadir", "Quad and camel rides in the dunes"),
+  a("agadir-boat-trip", "agadir", "Boat trips from the marina"),
+  a("agadir-hammam", "agadir", "Hammam and spa"),
+  a("marrakech-hot-air-balloon", "marrakech", "Hot-air balloon flight"),
+  a("oasiria", "marrakech", "Oasiria water park"),
+  a("terres-amanar", "marrakech", "Terres d'Amanar adventure park"),
+  a("marrakech-cooking-class", "marrakech", "Moroccan cooking class"),
+  a("marrakech-hammam", "marrakech", "Traditional hammam"),
+  a("chez-ali", "marrakech", "Chez Ali fantasia show"),
+  a("essaouira-kitesurf", "essaouira", "Kitesurfing and windsurfing"),
+  a("essaouira-horse-riding", "essaouira", "Horse and camel rides on the beach"),
+  a("dakhla-kitesurf", "dakhla", "Kitesurfing in the lagoon"),
+  a("sindibad-park", "casablanca", "Sindibad park"),
+  a("morocco-mall", "casablanca", "Morocco Mall and its aquarium"),
+  a("fes-cooking-class", "fes", "Cooking class in a riad"),
 ];
 
 export function getAttraction(id: string | undefined): Attraction | undefined {

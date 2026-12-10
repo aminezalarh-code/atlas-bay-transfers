@@ -218,3 +218,22 @@ dakhla-oyster-farms has no free photo and uses the Dakhla photo.
 | fes-mellah | [Mellah rue boukhessissatDSCF2783.jpg](https://commons.wikimedia.org/wiki/File:Mellah_rue_boukhessissatDSCF2783.jpg) | R Prazeres | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | moulay-yacoub | [Moulay yakoub, moulay yakoub.jpg](https://commons.wikimedia.org/wiki/File:Moulay_yakoub,_moulay_yakoub.jpg) | Dominiquewackercao | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ait-mansour-gorge | [Ait Mansour Gorge (Flickr)](https://www.flickr.com/photos/64084569@N02/21907760308) | Just Booked A Trip | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+
+## Activity photos added 2026-12-10
+
+| Page | File | Author | Licence |
+| --- | --- | --- | --- |
+| vallee-des-oiseaux | [Agadir 27.01.2011 18-45-57.JPG](https://commons.wikimedia.org/wiki/File:Agadir_27.01.2011_18-45-57.JPG) | Rudko | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| agadir-quad-camel | [Photos by Anthere at Wiki Indaba 2023 32.jpg](https://commons.wikimedia.org/wiki/File:Photos_by_Anthere_at_Wiki_Indaba_2023_32.jpg) | Anthere | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| agadir-boat-trip | [Boat in Agadir Marina 2020.jpg](https://commons.wikimedia.org/wiki/File:Boat_in_Agadir_Marina_2020.jpg) | Abdeaitali | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| marrakech-hot-air-balloon | [Ballooning Marrakech.jpg](https://commons.wikimedia.org/wiki/File:Ballooning_Marrakech.jpg) | Imaneb82 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| oasiria | [Tunnelveget.jpg](https://commons.wikimedia.org/wiki/File:Tunnelveget.jpg) | Miko8786 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| marrakech-cooking-class | [Marrakech Association Amal Sept 2014 - 20 (15859555891) (2).jpg](https://commons.wikimedia.org/wiki/File:Marrakech_Association_Amal_Sept_2014_-_20_(15859555891)_(2).jpg) | Andrew Nash from Vienna, Austria | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| marrakech-hammam | [Tiny windows (23470588736).jpg](https://commons.wikimedia.org/wiki/File:Tiny_windows_(23470588736).jpg) | Vladimer Shioshvili | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| chez-ali | [Fantasia Rider - Chez Ali - Marrakesh.jpg](https://commons.wikimedia.org/wiki/File:Fantasia_Rider_-_Chez_Ali_-_Marrakesh.jpg) | Anass Sedrati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| essaouira-kitesurf | [Kite surfing, Essaouira, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Kite_surfing,_Essaouira,_Morocco.jpg) | Goldfinchshuffle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| essaouira-horse-riding | [Horse riding, Essaouira, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Horse_riding,_Essaouira,_Morocco.jpg) | flowcomm | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| dakhla-kitesurf | [Kitesurf-Dakhla-Morocco (5).JPG](https://commons.wikimedia.org/wiki/File:Kitesurf-Dakhla-Morocco_(5).JPG) | Nomadz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| morocco-mall | [Casablanca Day Trip (Aquadream at Morocco Mall) - Flickr 8587110661](https://www.flickr.com/photos/shawnatregunna/8587110661/) | Shawna Tregunna | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| fes-cooking-class | [Fez, Morocco- Cooking.jpg](https://commons.wikimedia.org/wiki/File:Fez,_Morocco-_Cooking.jpg) | nathalie_r | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
