@@ -1,7 +1,7 @@
 import type { Locale } from "@/types";
 import type { Attraction } from "@/data/attractions";
 import { getMoroccoDestination } from "@/data/destinations";
-import { ATTRACTION_COPY } from "@/content/attraction-copy";
+import { ATTRACTION_COPY } from "@/content/place-copy";
 import { destinationContent, shortName } from "@/content/destinations";
 
 /**

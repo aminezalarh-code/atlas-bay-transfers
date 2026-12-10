@@ -5,7 +5,7 @@ import { TOWN_ROUTES } from "@/data/town-routes";
 import { FLIGHT_AIRPORTS } from "@/data/morocco-airports";
 import { MOROCCO_DESTINATIONS } from "@/data/destinations";
 import { ATTRACTIONS } from "@/data/attractions";
-import { ATTRACTION_SLUGS } from "@/content/attraction-copy";
+import { ATTRACTION_SLUGS } from "@/content/place-copy";
 
 /**
  * Page registry: every URL of the site, with localized slugs.

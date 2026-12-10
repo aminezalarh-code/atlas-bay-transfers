@@ -3,7 +3,7 @@ import type { Locale } from "@/types";
 import type { PageDef } from "@/lib/pages";
 import { pathFor } from "@/lib/pages";
 import { UI } from "@/content/ui";
-import { ATTRACTION_COPY } from "@/content/attraction-copy";
+import { ATTRACTION_COPY } from "@/content/place-copy";
 import { attractionExtras } from "@/content/attractions";
 import { ATTRACTIONS, getAttraction } from "@/data/attractions";
 import { ATTRACTION_PHOTOS } from "@/data/attraction-photos";

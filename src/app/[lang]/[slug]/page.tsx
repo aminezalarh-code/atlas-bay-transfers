@@ -20,7 +20,7 @@ import { DestinationsHubView } from "@/components/DestinationsHubView";
 import { destinationContent, DESTINATIONS_HUB } from "@/content/destinations";
 import { getMoroccoDestination } from "@/data/destinations";
 import { AttractionView, attractionImage } from "@/components/AttractionView";
-import { ATTRACTION_COPY } from "@/content/attraction-copy";
+import { ATTRACTION_COPY } from "@/content/place-copy";
 import { ATTRACTION_PHOTOS } from "@/data/attraction-photos";
 import { getAttraction } from "@/data/attractions";
 

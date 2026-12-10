@@ -20,7 +20,7 @@ import { destinationContent, DESTINATIONS_HUB } from "@/content/destinations";
 import { MOROCCO_DESTINATIONS, getMoroccoDestination } from "@/data/destinations";
 import { DESTINATION_PHOTOS } from "@/data/destination-photos";
 import { ATTRACTIONS, getAttraction } from "@/data/attractions";
-import { ATTRACTION_COPY } from "@/content/attraction-copy";
+import { ATTRACTION_COPY } from "@/content/place-copy";
 import { attractionExtras } from "@/content/attractions";
 import { ATTRACTION_PHOTOS } from "@/data/attraction-photos";
 import { ATTRACTION_VIDEOS } from "@/data/attraction-videos";
@@ -273,8 +273,8 @@ describe("places to visit pages", () => {
     expect(new Set(Object.keys(DESTINATION_PHOTOS))).toEqual(new Set(MOROCCO_DESTINATIONS.map((d) => d.id)));
   });
 
-  it("has a page for each of the 44 famous places, linked from its destination, with our own copy", () => {
-    expect(ATTRACTIONS.length).toBe(44);
+  it("has a page for each of the 109 places, linked from its destination, with our own copy", () => {
+    expect(ATTRACTIONS.length).toBe(109);
     expect(new Set(Object.keys(ATTRACTION_COPY))).toEqual(new Set(ATTRACTIONS.map((a) => a.id)));
     for (const at of ATTRACTIONS) {
       const d = getMoroccoDestination(at.destinationId)!;

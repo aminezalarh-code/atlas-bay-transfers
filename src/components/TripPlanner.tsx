@@ -8,6 +8,7 @@ import { PLANNER_UI } from "@/content/planner";
 import {
   ArrowIcon,
   ChatIcon,
+  CheckIcon,
   ChevronIcon,
   PhoneIcon,
   PinIcon,
@@ -286,17 +287,29 @@ function PlaceInput({
   const inputRef = useRef<HTMLInputElement>(null);
   const blurTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const q = strip(value);
-  const options = useMemo<Option[]>(() => {
-    const exact = places.some((p) => strip(p.label) === q);
-    if (showAll || exact || !q) return places;
-    const found = places.filter(
-      (p) => strip(p.label).includes(q) || p.terms.includes(q),
-    );
+  // Matching towns and airports come first: the exact name (also "Taghazout" for "Taghazout &
+  // Tamraght"), then names that start with the text, then the rest; towns before airports when equal.
+  // The exact match gets a check mark, so travelers see at once that the name is right.
+  const rank = (p: PlannerPlace) => {
+    const l = strip(p.label);
+    if (l === q || l.split(/\s*(?:&|,| et | and )\s*/).includes(q)) return 0;
+    return l.startsWith(q) ? 1 : l.split(/[\s(-]+/).some((w) => w.startsWith(q)) ? 2 : 3;
+  };
+  const exactKey = q ? places.filter((p) => rank(p) === 0).sort((x, y) => Number(x.kind !== "town") - Number(y.kind !== "town"))[0]?.key : undefined;
+  const options: Option[] = (() => {
+    if (showAll || !q) return places;
+    const found = places
+      .filter((p) => strip(p.label).includes(q) || p.terms.includes(q))
+      .map((p, i) => ({ p, i, r: rank(p), t: p.kind === "town" ? 0 : 1 }))
+      .sort((x, y) => x.r - y.r || x.t - y.t || x.i - y.i)
+      .map((x) => x.p);
+    if (exactKey) return found;
+    // Anything else (hotel, address, village) is still accepted, offered after the matching places.
     return [
-      { key: "typed", label: value.trim(), kind: "typed", terms: "" } as Option,
       ...found,
+      { key: "typed", label: value.trim(), kind: "typed", terms: "" } as Option,
     ];
-  }, [places, q, showAll, value]);
+  })();
   const listId = `${id}-list`;
   const close = () => {
     setOpen(false);
@@ -411,7 +424,7 @@ function PlaceInput({
                   tabIndex={-1}
                   onClick={() => choose(o)}
                   onMouseEnter={() => setActive(i)}
-                  className={`flex w-full items-center gap-2.5 px-3.5 py-2.5 text-left font-semibold ${i === active ? "bg-ocean-50 text-ocean-800" : "text-ink"} ${o.kind === "typed" ? "border-b border-sand-200" : ""}`}
+                  className={`flex w-full items-center gap-2.5 px-3.5 py-2.5 text-left font-semibold ${i === active ? "bg-ocean-50 text-ocean-800" : "text-ink"} ${o.kind === "typed" && i > 0 ? "border-t border-sand-200" : ""}`}
                 >
                   {o.kind === "airport" ? (
                     <PlaneIcon className="h-4 w-4 shrink-0 text-ocean-600" />
@@ -420,7 +433,8 @@ function PlaceInput({
                   ) : (
                     <ArrowIcon className="h-4 w-4 shrink-0 text-ink-soft" />
                   )}
-                  {o.kind === "typed" ? ui.typed(o.label) : o.label}
+                  <span className="flex-1">{o.kind === "typed" ? ui.typed(o.label) : o.label}</span>
+                  {o.key === exactKey && <CheckIcon className="h-5 w-5 shrink-0 text-ocean-700" />}
                 </button>
               </li>
             );
