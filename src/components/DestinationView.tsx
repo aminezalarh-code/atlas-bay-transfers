@@ -64,7 +64,9 @@ export function DestinationView({ page, locale }: { page: PageDef; locale: Local
               event={{ ...event, placement: "destination_hero" }}
               className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-saffron-600 px-5 font-extrabold text-ink shadow-soft transition hover:bg-saffron-400"
             >
-              <ChatIcon className="h-5 w-5" /> {en ? `Book a taxi to ${shortName(d, "en")}` : `Réserver un taxi pour ${shortName(d, "fr")}`}
+              <ChatIcon className="h-5 w-5" /> {d.noLocalService
+                ? en ? "Plan your Morocco trip on WhatsApp" : "Préparer mon voyage sur WhatsApp"
+                : en ? `Book a taxi to ${shortName(d, "en")}` : `Réserver un taxi pour ${shortName(d, "fr")}`}
             </TrackedWhatsApp>
             {photo && <PhotoCredit credit={photo} locale={locale} className="text-white/70" />}
           </div>

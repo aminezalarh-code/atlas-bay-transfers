@@ -69,6 +69,8 @@ export function destinationContent(d: MoroccoDestination, locale: Locale): Desti
   const whereFr = isFalls ? "autour des cascades d'Ouzoud" : aFr(short);
   const hasTrips = d.routeDestIds.length + d.townIds.length > 0;
 
+  if (d.noLocalService) return noServiceContent(d, locale, short, top);
+
   if (locale === "en") {
     const gettingThere =
       d.bases.length === 0
@@ -146,6 +148,61 @@ Bagages :`,
         q: "Le prix est-il confirmé avant le trajet ?",
         a: "Oui. Envoyez-nous votre trajet sur WhatsApp : nous confirmons le véhicule et le prix avant le trajet. La voiture est pour votre groupe seulement.",
       },
+    ],
+  };
+}
+
+/** Text shown on and around pages of a town where we do not drive (Dakhla). */
+export function noServiceText(d: MoroccoDestination, locale: Locale): string {
+  const short = shortName(d, locale);
+  return locale === "en"
+    ? `We do not offer taxis in ${short}. Most visitors fly into ${short} airport, and hotels and kite camps usually arrange local transport. For the rest of your trip in Morocco, our private taxis start from our bases in ${ALL_BASES("en")}: send us your trip on WhatsApp and we confirm the vehicle and the price before the ride.`
+    : `Nous ne proposons pas de taxi ${aFr(short)}. La plupart des voyageurs arrivent par l'aéroport de ${short}, et les hôtels et camps de kite organisent en général les déplacements sur place. Pour le reste de votre voyage au Maroc, nos taxis privés partent de nos bases (${ALL_BASES("fr")}) : envoyez-nous votre trajet sur WhatsApp, nous confirmons le véhicule et le prix avant le trajet.`;
+}
+
+function noServiceContent(d: MoroccoDestination, locale: Locale, short: string, top: string[]): DestinationContent {
+  const gettingThere = noServiceText(d, locale);
+  if (locale === "en")
+    return {
+      title: `Things to Do in ${short}: Top Places to Visit | AtlasTaxiTransfers`,
+      description: fitDescription([
+        `What to see in ${short}: ${list(top, "en")}. Our short guide to the lagoon, with tips for planning your trip to Morocco.`,
+        `What to see in ${short}: ${list(top.slice(0, 2), "en")}. Our short guide to the lagoon, with tips for planning your trip to Morocco.`,
+      ]),
+      h1: `Things to do in ${d.name.en}`,
+      intro: d.intro.en,
+      placesTitle: `Places to visit in ${short}`,
+      gettingThereTitle: `Getting to ${short}`,
+      gettingThere,
+      waMessage: `Hello AtlasTaxiTransfers, I am planning a trip in Morocco.
+From:
+To:
+Date and time:
+Passengers:`,
+      faq: [
+        { q: `What are the best places to visit in ${short}?`, a: `Start with ${list(d.places.slice(0, 4).map((p) => p.name.en), "en")}.` },
+        { q: `Do you offer taxis in ${short}?`, a: gettingThere },
+      ],
+    };
+  return {
+    title: `Que faire ${aFr(short)} : les lieux à visiter | AtlasTaxiTransfers`,
+    description: fitDescription([
+      `Que voir ${aFr(short)} : ${list(top, "fr")}. Notre petit guide de la lagune, avec nos conseils pour préparer votre voyage au Maroc.`,
+      `Que voir ${aFr(short)} : ${list(top.slice(0, 2), "fr")}. Notre petit guide de la lagune, avec nos conseils pour préparer votre voyage.`,
+    ]),
+    h1: `Que faire ${aFr(d.name.fr)}`,
+    intro: d.intro.fr,
+    placesTitle: `Les lieux à visiter ${aFr(short)}`,
+    gettingThereTitle: `Aller ${aFr(short)}`,
+    gettingThere,
+    waMessage: `Bonjour AtlasTaxiTransfers, je prépare un voyage au Maroc.
+Départ :
+Arrivée :
+Date et heure :
+Passagers :`,
+    faq: [
+      { q: `Quels sont les plus beaux endroits à visiter ${aFr(short)} ?`, a: `Commencez par ${list(d.places.slice(0, 4).map((p) => p.name.fr), "fr")}.` },
+      { q: `Proposez-vous des taxis ${aFr(short)} ?`, a: gettingThere },
     ],
   };
 }

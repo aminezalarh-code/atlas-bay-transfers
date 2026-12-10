@@ -15,6 +15,13 @@ export function attractionExtras(at: Attraction, locale: Locale) {
   const gettingThere = destinationContent(d, locale).gettingThere;
   const city = shortName(d, locale);
 
+  if (d.noLocalService) {
+    const dc = destinationContent(d, locale);
+    return locale === "en"
+      ? { bookLabel: "Plan your Morocco trip on WhatsApp", gettingThereTitle: dc.gettingThereTitle, gettingThere, waMessage: dc.waMessage, taxiFaq: { q: `Can you drive me to ${name}?`, a: gettingThere } }
+      : { bookLabel: "Préparer mon voyage sur WhatsApp", gettingThereTitle: dc.gettingThereTitle, gettingThere, waMessage: dc.waMessage, taxiFaq: { q: "Pouvez-vous m'y conduire en taxi ?", a: gettingThere } };
+  }
+
   if (locale === "en") {
     return {
       bookLabel: `Book a taxi to ${name}`,

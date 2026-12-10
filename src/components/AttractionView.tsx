@@ -118,7 +118,7 @@ export function AttractionView({ page, locale }: { page: PageDef; locale: Locale
                 </div>
               )}
               {/* Booking box inside the article, drop-off already set to this place. */}
-              {i === Math.min(1, c.sections.length - 1) && (
+              {i === Math.min(1, c.sections.length - 1) && !d.noLocalService && (
                 <div id="book" className="mt-10 scroll-mt-24">
                   <TripPlanner
                     lang={locale}

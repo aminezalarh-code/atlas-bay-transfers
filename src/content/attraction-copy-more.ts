@@ -6205,7 +6205,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
     "en": {
       "name": "Dragon Island",
       "title": "Dragon Island Dakhla: Boat Trip on the Lagoon | AtlasTaxiTransfers",
-      "description": "Dragon Island in Dakhla: a small island in the lagoon, reached on a classic boat trip with turquoise water and sandbanks. Book a private taxi in Dakhla by WhatsApp.",
+      "description": "Dragon Island in Dakhla: a small island in the lagoon, reached on a classic boat trip with turquoise water and sandbanks. Plan your Morocco trip with us on WhatsApp.",
       "h1": "Dragon Island, Dakhla's classic boat trip",
       "intro": "Dragon Island in Dakhla is a small island in the middle of the great lagoon, and visiting it is one of the classic outings of the region. The boat ride across shallow turquoise water, the sandbanks and the silence of the desert horizon matter as much as the island itself.",
       "sections": [
@@ -6236,7 +6236,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "heading": "What to do in Dakhla after the island",
           "paragraphs": [
-            "Back on land, you can taste fresh oysters near the farms of the lagoon, watch the kitesurfers from the shore or take a walk on the White Dune. The town of Dakhla has seafood restaurants and a pleasant seafront for the evening. Getting there is easiest by private taxi from Dakhla or the airport."
+            "Back on land, you can taste fresh oysters near the farms of the lagoon, watch the kitesurfers from the shore or take a walk on the White Dune. The town of Dakhla has seafood restaurants and a pleasant seafront for the evening. Most visitors fly into Dakhla airport; we have no base in Dakhla, so ask your hotel or camp about getting around locally."
           ]
         }
       ],
@@ -6258,7 +6258,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
     "fr": {
       "name": "L'île du Dragon",
       "title": "Île du Dragon à Dakhla : excursion en bateau | AtlasTaxiTransfers",
-      "description": "Île du Dragon à Dakhla : un îlot au cœur de la lagune, rejoint en bateau entre eaux turquoise et bancs de sable. Réservez votre taxi privé à Dakhla sur WhatsApp.",
+      "description": "Île du Dragon à Dakhla : un îlot au cœur de la lagune, rejoint en bateau entre eaux turquoise et bancs de sable. Préparez votre voyage au Maroc avec nous sur WhatsApp.",
       "h1": "L'île du Dragon, l'excursion en bateau incontournable de Dakhla",
       "intro": "L'île du Dragon, à Dakhla, est un petit îlot posé au milieu de la grande lagune, et sa visite est l'une des sorties classiques de la région. La traversée sur une eau turquoise et peu profonde, les bancs de sable et le silence de l'horizon désertique comptent autant que l'île elle-même.",
       "sections": [
@@ -6289,7 +6289,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "heading": "Que faire à Dakhla après l'île",
           "paragraphs": [
-            "De retour sur la terre ferme, goûtez des huîtres fraîches près des parcs de la lagune, regardez les kitesurfeurs depuis la rive ou marchez sur la Dune blanche. La ville de Dakhla a ses restaurants de poisson et un front de mer agréable le soir. Le plus simple pour y aller reste le taxi privé depuis Dakhla ou l'aéroport."
+            "De retour sur la terre ferme, goûtez des huîtres fraîches près des parcs de la lagune, regardez les kitesurfeurs depuis la rive ou marchez sur la Dune blanche. La ville de Dakhla a ses restaurants de poisson et un front de mer agréable le soir. La plupart des voyageurs arrivent par l'aéroport de Dakhla ; nous n'avons pas de base à Dakhla, demandez donc à votre hôtel ou à votre camp pour vos déplacements sur place."
           ]
         }
       ],
@@ -6313,7 +6313,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
     "en": {
       "name": "Dakhla oyster farms",
       "title": "Dakhla Oysters: Visit an Oyster Farm on the Lagoon | AtlasTaxiTransfers",
-      "description": "Dakhla oysters, tasted fresh at the oyster farms of the lagoon, with tips on how to enjoy them and where else to eat seafood. Book a private taxi in Dakhla by WhatsApp.",
+      "description": "Dakhla oysters, tasted fresh at the oyster farms of the lagoon, with tips on how to enjoy them and where else to eat seafood. Plan your Morocco trip with us on WhatsApp.",
       "h1": "Dakhla oysters, fresh from the farms of the lagoon",
       "intro": "Dakhla oysters are famous across Morocco, and the best place to taste them is right where they are grown, at the oyster farms on the edge of the lagoon. A plate of oysters by the water, with the desert on the horizon, is one of the simple pleasures of a stay in Dakhla.",
       "sections": [
@@ -6344,7 +6344,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "heading": "Combining oysters with the rest of the lagoon",
           "paragraphs": [
-            "A tasting fits naturally into a day on the lagoon, after a boat trip to Dragon Island or a walk on the White Dune, or while watching the kitesurfers. In the evening, the seafood restaurants of Dakhla town continue the feast. Getting there is easiest by private taxi from Dakhla or the airport."
+            "A tasting fits naturally into a day on the lagoon, after a boat trip to Dragon Island or a walk on the White Dune, or while watching the kitesurfers. In the evening, the seafood restaurants of Dakhla town continue the feast. Most visitors fly into Dakhla airport; we have no base in Dakhla, so ask your hotel or camp about getting around locally."
           ]
         }
       ],
@@ -6366,7 +6366,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
     "fr": {
       "name": "Les parcs à huîtres de Dakhla",
       "title": "Huîtres de Dakhla : visite d'un parc à huîtres | AtlasTaxiTransfers",
-      "description": "Huîtres de Dakhla dégustées fraîches dans les parcs à huîtres de la lagune, avec nos conseils et les bonnes tables de poisson. Taxi privé à réserver sur WhatsApp.",
+      "description": "Huîtres de Dakhla dégustées fraîches dans les parcs à huîtres de la lagune, avec nos conseils et les bonnes tables de poisson. Votre voyage au Maroc sur WhatsApp.",
       "h1": "Les huîtres de Dakhla, tout droit sorties de la lagune",
       "intro": "Les huîtres de Dakhla sont réputées dans tout le Maroc, et le meilleur endroit pour les goûter est là où elles grandissent : dans les parcs à huîtres au bord de la lagune. Une assiette d'huîtres face à l'eau, le désert à l'horizon, c'est l'un des petits bonheurs d'un séjour à Dakhla.",
       "sections": [
@@ -6397,7 +6397,7 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "heading": "Que faire à Dakhla autour des huîtres",
           "paragraphs": [
-            "Une dégustation s'intègre naturellement dans une journée sur la lagune, après une sortie en bateau vers l'île du Dragon ou une balade sur la Dune blanche, ou en regardant les kitesurfeurs. Le soir, les restaurants de fruits de mer de la ville prennent le relais. Le plus simple pour y aller reste le taxi privé depuis Dakhla ou l'aéroport."
+            "Une dégustation s'intègre naturellement dans une journée sur la lagune, après une sortie en bateau vers l'île du Dragon ou une balade sur la Dune blanche, ou en regardant les kitesurfeurs. Le soir, les restaurants de fruits de mer de la ville prennent le relais. La plupart des voyageurs arrivent par l'aéroport de Dakhla ; nous n'avons pas de base à Dakhla, demandez donc à votre hôtel ou à votre camp pour vos déplacements sur place."
           ]
         }
       ],

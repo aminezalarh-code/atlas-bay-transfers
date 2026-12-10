@@ -41,7 +41,11 @@ export function GettingThere({
     .slice(0, 6);
   const townTrips = TOWN_ROUTES.filter((t) => d.townIds.includes(t.id));
   // No trip page goes there: the right column shows how booking works, so the band is never half empty.
-  const steps = en
+  const steps = d.noLocalService
+    ? en
+      ? ["We do not offer taxis in this town: your hotel or kite camp can arrange local transport.", "For the rest of your trip in Morocco, send us your pickup, drop-off, date and group size on WhatsApp.", "We confirm the vehicle and the price before the ride."]
+      : ["Nous ne proposons pas de taxi dans cette ville : votre hôtel ou votre camp de kite peut organiser vos déplacements sur place.", "Pour le reste de votre voyage au Maroc, envoyez-nous départ, arrivée, date et nombre de personnes sur WhatsApp.", "Nous confirmons le véhicule et le prix avant le trajet."]
+    : en
     ? ["Send us your pickup, the place, the date and how many you are on WhatsApp.", "We confirm the vehicle and the price before the ride.", "Your private driver takes your group there, in a car for you only."]
     : ["Envoyez-nous sur WhatsApp le départ, le lieu, la date et le nombre de personnes.", "Nous confirmons le véhicule et le prix avant le trajet.", "Votre chauffeur privé emmène votre groupe, dans une voiture rien que pour vous."];
 
@@ -63,7 +67,7 @@ export function GettingThere({
         </div>
         {airportTrips.length === 0 && townTrips.length === 0 ? (
           <div className="rounded-2xl bg-white/10 p-6 sm:p-8">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-saffron-400">{en ? "How booking works" : "Comment réserver"}</h3>
+            <h3 className="text-sm font-bold uppercase tracking-wider text-saffron-400">{d.noLocalService ? (en ? "Good to know" : "Bon à savoir") : en ? "How booking works" : "Comment réserver"}</h3>
             <ol className="mt-4 grid gap-4">
               {steps.map((st, i) => (
                 <li key={st} className="flex gap-4">

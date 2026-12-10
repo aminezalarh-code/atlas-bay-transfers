@@ -31,6 +31,8 @@ export interface MoroccoDestination {
   routeDestIds: string[];
   townIds: string[];
   alt: Localized;
+  /** We do not drive inside this town (Dakhla, owner's decision 2026-12-10): no taxi promise or booking box. */
+  noLocalService?: boolean;
 }
 
 const p = (en: string, fr: string, textEn: string, textFr: string): DestinationPlace => ({
@@ -767,6 +769,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     routeDestIds: [],
     townIds: [],
     alt: { en: "Kitesurfers on the lagoon of Dakhla", fr: "Des kitesurfeurs sur la lagune de Dakhla" },
+    noLocalService: true,
   },
   {
     id: "merzouga",

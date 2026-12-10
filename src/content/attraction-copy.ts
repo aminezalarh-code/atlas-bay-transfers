@@ -4316,7 +4316,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
     en: {
       name: "Dakhla lagoon",
       title: "Dakhla Lagoon, Morocco: Kitesurfing, Wind and Water Guide | AtlasTaxiTransfers",
-      description: "Dakhla lagoon in Morocco: flat water, steady wind and kitesurfing schools for every level, plus wind and water tips. Book your private transfer by WhatsApp.",
+      description: "Dakhla lagoon in Morocco: flat water, steady wind and kitesurfing schools for every level, plus wind and water tips. Plan your Morocco trip with us on WhatsApp.",
       h1: "Dakhla lagoon: kitesurfing, wind and water on the edge of the Sahara",
       intro: "Dakhla lagoon is a vast bay of calm, turquoise water enclosed between the Dakhla peninsula and the desert of southern Morocco. Steady wind and flat, shallow water have made it one of the great kitesurfing spots on the planet, and its wide open landscapes draw travellers who simply want space, light and silence. This guide focuses on the lagoon itself: how the wind works, what the water is like and what to do there.",
       sections: [
@@ -4351,7 +4351,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
         {
           heading: "Beyond the kite: boats, oysters and birds",
           paragraphs: [
-            "You do not need a board to enjoy the lagoon. Boat trips cross the bay to the White Dune or Dragon Island, walks along the shore reveal birds and fishermen at work, and fresh oysters are tasted right next to the farms. For a first look, a full day lets you see the lagoon at different tides and in different light. Getting around Dakhla is easiest with a private driver booked in advance.",
+            "You do not need a board to enjoy the lagoon. Boat trips cross the bay to the White Dune or Dragon Island, walks along the shore reveal birds and fishermen at work, and fresh oysters are tasted right next to the farms. For a first look, a full day lets you see the lagoon at different tides and in different light. Most visitors fly into Dakhla airport; we have no base in Dakhla, so ask your hotel or kite camp about getting around locally.",
           ],
         },
       ],
@@ -4373,7 +4373,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
     fr: {
       name: "Lagune de Dakhla",
       title: "Lagune Dakhla, Maroc : kitesurf, vent et conditions | AtlasTaxiTransfers",
-      description: "Lagune Dakhla au Maroc : eau plate, vent régulier et écoles de kitesurf pour tous niveaux, avec nos repères vent et marées. Réservez votre transfert privé sur WhatsApp.",
+      description: "Lagune Dakhla au Maroc : eau plate, vent régulier et écoles de kitesurf pour tous niveaux, avec nos repères vent et marées. Préparez votre voyage au Maroc sur WhatsApp.",
       h1: "La lagune de Dakhla : kitesurf, vent et eau turquoise aux portes du Sahara",
       intro: "La lagune de Dakhla est une immense baie d'eau calme et turquoise, enfermée entre la presqu'île de Dakhla et le désert du sud du Maroc. Son vent régulier et son eau plate et peu profonde en ont fait l'un des grands spots de kitesurf de la planète, tandis que ses paysages ouverts attirent ceux qui cherchent l'espace, la lumière et le silence. Ce guide parle de la lagune elle-même : son vent, son eau et ce qu'on y fait.",
       sections: [
@@ -4408,7 +4408,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
         {
           heading: "Au-delà du kite : bateau, huîtres et oiseaux",
           paragraphs: [
-            "Pas besoin de planche pour profiter de la lagune. Des sorties en bateau traversent la baie vers la Dune blanche ou l'île du Dragon, les balades sur le rivage font croiser oiseaux et pêcheurs, et l'on goûte les huîtres fraîches à deux pas des parcs. Pour une première découverte, une journée entière permet de voir la lagune à différentes marées et sous différentes lumières. Pour se déplacer à Dakhla, le plus simple reste un chauffeur privé réservé à l'avance.",
+            "Pas besoin de planche pour profiter de la lagune. Des sorties en bateau traversent la baie vers la Dune blanche ou l'île du Dragon, les balades sur le rivage font croiser oiseaux et pêcheurs, et l'on goûte les huîtres fraîches à deux pas des parcs. Pour une première découverte, une journée entière permet de voir la lagune à différentes marées et sous différentes lumières. La plupart des voyageurs arrivent par l'aéroport de Dakhla ; nous n'avons pas de base à Dakhla, demandez donc à votre hôtel ou à votre camp de kite pour vos déplacements sur place.",
           ],
         },
       ],
@@ -4432,7 +4432,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
     en: {
       name: "The White Dune of Dakhla",
       title: "White Dune Dakhla: Low-Tide Walk and Boat Excursion Tips | AtlasTaxiTransfers",
-      description: "White Dune Dakhla: a pale sand dune rising from the lagoon, reached on foot at low tide or by boat. Excursion and tide tips. Book a private car and driver by WhatsApp.",
+      description: "White Dune Dakhla: a pale sand dune rising from the lagoon, reached on foot at low tide or by boat. Excursion and tide tips. Plan your Morocco trip with us on WhatsApp.",
       h1: "White Dune Dakhla: a sand island in the turquoise lagoon",
       intro: "The White Dune of Dakhla is a bright, almost white sand dune that rises straight out of the turquoise water of the lagoon. Depending on the tide it looks like an island or a sandbank joined to the shore, and it has become the most photographed spot in the Dakhla region. This page is all about planning the excursion: where it is, how the tides decide your visit and what to expect once you are on the sand.",
       sections: [
@@ -4453,7 +4453,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
           heading: "How to get to the White Dune: boat or low tide",
           paragraphs: [
             "There are two ways to reach the dune. At low tide, it can be reached on foot from certain points of the shore, wading through shallow water. At high tide a boat is needed, and many visitors choose a boat excursion that also stops at other places in the lagoon, such as Dragon Island. Either way, the tide decides the timing, so check the tide table and ask locally before setting out.",
-            "Reaching the starting point is the easy part: it is easiest by private car with a driver from Dakhla town or the airport, and you can then continue by boat or on foot.",
+            "Reaching the starting point is the easy part: ask your hotel or camp in Dakhla (we have no base there), then continue by boat or on foot.",
           ],
         },
         {
@@ -4488,7 +4488,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
     fr: {
       name: "La Dune blanche de Dakhla",
       title: "Dune blanche Dakhla : excursion, marées et visite | AtlasTaxiTransfers",
-      description: "Dune blanche Dakhla : une dune de sable clair au milieu de la lagune, à rejoindre à pied à marée basse ou en bateau. Votre chauffeur privé sur WhatsApp.",
+      description: "Dune blanche Dakhla : une dune de sable clair au milieu de la lagune, à rejoindre à pied à marée basse ou en bateau. Votre voyage au Maroc sur WhatsApp.",
       h1: "La Dune blanche de Dakhla, une île de sable dans la lagune turquoise",
       intro: "La Dune blanche de Dakhla est une dune de sable clair, presque blanc, qui surgit de l'eau turquoise de la lagune. Selon la marée, elle prend l'allure d'une île ou d'un banc de sable rattaché à la rive, et c'est aujourd'hui le lieu le plus photographié de la région de Dakhla. Cette page vous aide à préparer l'excursion : localisation, rôle des marées et ce qui vous attend sur le sable.",
       sections: [
@@ -4509,7 +4509,7 @@ export const ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>> = {
           heading: "Comment aller à la Dune blanche : bateau ou marée basse",
           paragraphs: [
             "Deux options pour l'atteindre. À marée basse, on peut la rejoindre à pied depuis certains points de la rive, en marchant dans une eau peu profonde. À marée haute, il faut un bateau, et beaucoup de visiteurs choisissent une excursion qui fait aussi escale ailleurs dans la lagune, par exemple à l'île du Dragon. Dans tous les cas, c'est la marée qui fixe le moment : consultez l'annuaire des marées et renseignez-vous sur place avant de partir.",
-            "Rejoindre le point de départ est la partie facile : le plus simple est une voiture privée avec chauffeur depuis la ville de Dakhla ou l'aéroport, puis la suite en bateau ou à pied.",
+            "Rejoindre le point de départ est la partie facile : demandez à votre hôtel ou à votre camp à Dakhla (nous n'y avons pas de base), puis continuez en bateau ou à pied.",
           ],
         },
         {
