@@ -215,3 +215,4 @@ dakhla-oyster-farms has no free photo and uses the Dakhla photo.
 | destination asilah | [Asilah View.jpg](https://commons.wikimedia.org/wiki/File:Asilah_View.jpg) | Hindbouqartacha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | destination tafraout | [Tafraoute Ansicht.JPG](https://commons.wikimedia.org/wiki/File:Tafraoute_Ansicht.JPG) | Julian Nyča | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | destination sidi-ifni-mirleft | [MA.GN.Sidi Ifni Legzira Beach 2018-08-13 739 16x9+R 8192x4608.jpg](https://commons.wikimedia.org/wiki/File:MA.GN.Sidi_Ifni_Legzira_Beach_2018-08-13_739_16x9%2BR_8192x4608.jpg) | Roy Egloff | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| fes-mellah | [Mellah rue boukhessissatDSCF2783.jpg](https://commons.wikimedia.org/wiki/File:Mellah_rue_boukhessissatDSCF2783.jpg) | R Prazeres | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
