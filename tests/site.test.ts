@@ -254,7 +254,7 @@ describe("airport flights pages", () => {
 
 describe("places to visit pages", () => {
   it("has every destination with a credited photo, valid links and no unconfirmed claims", () => {
-    expect(MOROCCO_DESTINATIONS.length).toBe(22);
+    expect(MOROCCO_DESTINATIONS.length).toBe(25);
     for (const d of MOROCCO_DESTINATIONS) {
       expect(DESTINATION_PHOTOS[d.id], d.id).toBeDefined();
       expect(existsSync(`public/media/destinations/${d.id}.jpg`), d.id).toBe(true);
@@ -273,8 +273,8 @@ describe("places to visit pages", () => {
     expect(new Set(Object.keys(DESTINATION_PHOTOS))).toEqual(new Set(MOROCCO_DESTINATIONS.map((d) => d.id)));
   });
 
-  it("has a page for each of the 109 places, linked from its destination, with our own copy", () => {
-    expect(ATTRACTIONS.length).toBe(109);
+  it("has a page for each of the 151 places, linked from its destination, with our own copy", () => {
+    expect(ATTRACTIONS.length).toBe(151);
     expect(new Set(Object.keys(ATTRACTION_COPY))).toEqual(new Set(ATTRACTIONS.map((a) => a.id)));
     for (const at of ATTRACTIONS) {
       const d = getMoroccoDestination(at.destinationId)!;

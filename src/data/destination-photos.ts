@@ -29,4 +29,7 @@ export const DESTINATION_PHOTOS: Record<string, PhotoCredit> = {
   "ouarzazate": { author: "Petar Milošević", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg" },
   "imsouane": { author: "Mounir Neddi", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Imsouane_beach_Morocco_12.jpg" },
   "taghazout": { author: "AJSPARK4444", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Taghazout_2.jpg" },
+  "asilah": { author: "Hindbouqartacha", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Asilah_View.jpg" },
+  "tafraout": { author: "Julian Nyča", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", source: "https://commons.wikimedia.org/wiki/File:Tafraoute_Ansicht.JPG" },
+  "sidi-ifni-mirleft": { author: "Roy Egloff", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:MA.GN.Sidi_Ifni_Legzira_Beach_2018-08-13_739_16x9%2BR_8192x4608.jpg" },
 };

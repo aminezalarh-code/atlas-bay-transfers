@@ -89,7 +89,7 @@ Wikimedia Commons, downloaded 2026-12-09 with the owner's OK; resized and croppe
 | moulouya-mouth | [Moulouya river.jpg](https://commons.wikimedia.org/wiki/File:Moulouya_river.jpg) | Bilal026 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | dakhla-lagoon | [Kitesurf-Dakhla-Morocco (5).JPG](https://commons.wikimedia.org/wiki/File:Kitesurf-Dakhla-Morocco_(5).JPG) | Nomadz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | erg-chebbi | [Erg Chebbi in the evening light.jpg](https://commons.wikimedia.org/wiki/File:Erg_Chebbi_in_the_evening_light.jpg) | Thomas Fuhrmann | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| rissani-erfoud | [Gate rissani.jpg](https://commons.wikimedia.org/wiki/File:Gate_rissani.jpg) | Baca12 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| rissani | [Gate rissani.jpg](https://commons.wikimedia.org/wiki/File:Gate_rissani.jpg) | Baca12 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ait-benhaddou | [Aït Ben Haddou, near Ouarzazate in Morocco (29435677730).jpg](https://commons.wikimedia.org/wiki/File:A%C3%AFt_Ben_Haddou,_near_Ouarzazate_in_Morocco_(29435677730).jpg) | Carrara Guido - And family | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | todgha-gorge | [Todgha Gorge walking through 03.jpg](https://commons.wikimedia.org/wiki/File:Todgha_Gorge_walking_through_03.jpg) | Elena Tatiana Chis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | ouzoud-falls | [Ouzoud Falls, Morocco, 20250126 1218 7376.jpg](https://commons.wikimedia.org/wiki/File:Ouzoud_Falls,_Morocco,_20250126_1218_7376.jpg) | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
@@ -108,7 +108,7 @@ Wikimedia Commons, downloaded 2026-12-09 with the owner's OK; resized and croppe
 | menara-gardens | [Marrakesh Menara Garden Pavilion seen from across the basin.jpg](https://commons.wikimedia.org/wiki/File:Marrakesh_Menara_Garden_Pavilion_seen_from_across_the_basin.jpg) | Ymblanter | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | marrakech-palmeraie | [La Palmeraie de Marrakech 701.JPG](https://commons.wikimedia.org/wiki/File:La_Palmeraie_de_Marrakech_701.JPG) | Viault | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | agafay-desert | [Agafay Desert, Morocco, 20250125 1802 7284.jpg](https://commons.wikimedia.org/wiki/File:Agafay_Desert,_Morocco,_20250125_1802_7284.jpg) | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| ourika-valley-imlil | [Imlil Marakech Morocco 4.jpg](https://commons.wikimedia.org/wiki/File:Imlil_Marakech_Morocco_4.jpg) | Mounir Neddi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| imlil-toubkal | [Imlil Marakech Morocco 4.jpg](https://commons.wikimedia.org/wiki/File:Imlil_Marakech_Morocco_4.jpg) | Mounir Neddi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | bab-bou-jeloud | [Fes Bab Bou Jeloud 2011.jpg](https://commons.wikimedia.org/wiki/File:Fes_Bab_Bou_Jeloud_2011.jpg) | Bjørn Christian Tørrissen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | al-quaraouiyine | [Qarawiyyin Mosque DSCF4250.jpg](https://commons.wikimedia.org/wiki/File:Qarawiyyin_Mosque_DSCF4250.jpg) | R Prazeres | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | marinid-tombs | [Medina of Fes, Marocco.jpg](https://commons.wikimedia.org/wiki/File:Medina_of_Fes,_Marocco.jpg) | Petar Milošević | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -159,7 +159,7 @@ Wikimedia Commons, downloaded 2026-12-09 with the owner's OK; resized and croppe
 | ziz-valley-midelt | [Ziz Valley (54243669083).jpg](https://commons.wikimedia.org/wiki/File:Ziz_Valley_(54243669083).jpg) | Jorge Franganillo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | taourirt-kasbah | [Ksar of Taourirt, Ouarzazate, Morocco (قصبة تاوريرت, ⵜⴰⵡⵔⵉⵔⵜ).jpg](https://commons.wikimedia.org/wiki/File:Ksar_of_Taourirt,_Ouarzazate,_Morocco_(%D9%82%D8%B5%D8%A8%D8%A9_%D8%AA%D8%A7%D9%88%D8%B1%D9%8A%D8%B1%D8%AA,_%E2%B5%9C%E2%B4%B0%E2%B5%A1%E2%B5%94%E2%B5%89%E2%B5%94%E2%B5%9C).jpg) | Petar Milošević | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | ouarzazate-film-studios | [Cleopatra Palace (17020353334).jpg](https://commons.wikimedia.org/wiki/File:Cleopatra_Palace_(17020353334).jpg) | Benh LIEU SONG from London, United Kingdom | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
-| draa-valley-zagora | [Mountain range at the Draa Valley (17186083095).jpg](https://commons.wikimedia.org/wiki/File:Mountain_range_at_the_Draa_Valley_(17186083095).jpg) | Mario Micklisch | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| draa-valley | [Mountain range at the Draa Valley (17186083095).jpg](https://commons.wikimedia.org/wiki/File:Mountain_range_at_the_Draa_Valley_(17186083095).jpg) | Mario Micklisch | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | imi-n-ifri | [Site d'iminifri Demnate.jpg](https://commons.wikimedia.org/wiki/File:Site_d%27iminifri_Demnate.jpg) | Abakhou | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | bin-el-ouidane-lake | [Bin el Ouidane lake From above-Morocco.jpg](https://commons.wikimedia.org/wiki/File:Bin_el_Ouidane_lake_From_above-Morocco.jpg) | Kasmii | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | ifrane-lion-town | [سبع إيفران.jpg](https://commons.wikimedia.org/wiki/File:%D8%B3%D8%A8%D8%B9_%D8%A5%D9%8A%D9%81%D8%B1%D8%A7%D9%86.jpg) | Ideophagous | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -167,3 +167,51 @@ Wikimedia Commons, downloaded 2026-12-09 with the owner's OK; resized and croppe
 
 dakhla-oyster-farms has no free photo and uses the Dakhla photo.
 | timlalin-dunes (temporary, coast near Tamri) | [Tamri, Morocco - panoramio (3).jpg](https://commons.wikimedia.org/wiki/File:Tamri,_Morocco_-_panoramio_(3).jpg) | karel291 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+
+
+## Photos added 2026-12-10
+
+| Page | File | Author | Licence |
+| --- | --- | --- | --- |
+| ourika-valley | [OurikaValley.jpg](https://commons.wikimedia.org/wiki/File:OurikaValley.jpg) | User:China_Crisis | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
+| ben-youssef-madrasa | [Medersa Ben Youssef Madrasa Marrakesh 3.jpg](https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh_3.jpg) | Marco Almbauer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| saadian-tombs | [Saadian Tombs(js)3.jpg](https://commons.wikimedia.org/wiki/File:Saadian_Tombs(js)3.jpg) | Jerzy Strzelecki | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| el-badi-palace | [El Badi Palace, Marrakesh, Morocco, 20250125 0957 7116.jpg](https://commons.wikimedia.org/wiki/File:El_Badi_Palace,_Marrakesh,_Morocco,_20250125_0957_7116.jpg) | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| lalla-takerkoust | [LallaTakerkoust,lake.jpg](https://commons.wikimedia.org/wiki/File:LallaTakerkoust,lake.jpg) | Bertramz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| ouirgane | [SE Ouirgane Village Dam Al Haouz Oct25 A7CR 08497.jpg](https://commons.wikimedia.org/wiki/File:SE_Ouirgane_Village_Dam_Al_Haouz_Oct25_A7CR_08497.jpg) | Timothy A. Gonsalves | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| fes-royal-palace | [Gates of Royal Palace, Fez, Marocco (دار المخزن).jpg](https://commons.wikimedia.org/wiki/File:Gates_of_Royal_Palace,_Fez,_Marocco_(%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%86).jpg) | Petar Milošević | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| nejjarine-museum | [Nejjarine (25791929104).jpg](https://commons.wikimedia.org/wiki/File:Nejjarine_(25791929104).jpg) | Marek Kubica from Copenhagen, Denmark | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| jnan-sbil | [Jnan Sbil (Bou Jeloud Gardens), Fes (8952389349).jpg](https://commons.wikimedia.org/wiki/File:Jnan_Sbil_(Bou_Jeloud_Gardens),_Fes_(8952389349).jpg) | just_a_cheeseburger | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| sefrou-bhalil | [Bhalil, Ortsbild.jpg](https://commons.wikimedia.org/wiki/File:Bhalil,_Ortsbild.jpg) | ArnoldBetten | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| mohammed-v-mausoleum | [Morocco - Mausoleum of Mohammed V.jpg](https://commons.wikimedia.org/wiki/File:Morocco_-_Mausoleum_of_Mohammed_V.jpg) | P. Hughes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| sale | [Salé, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Sal%C3%A9,_Morocco.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| mehdia-beach | [Road to Mehdia beach.jpg](https://commons.wikimedia.org/wiki/File:Road_to_Mehdia_beach.jpg) | Soufiane Elhassani | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| moulay-bousselham | [Lagune Bleu Moulay Bousselham.jpg](https://commons.wikimedia.org/wiki/File:Lagune_Bleu_Moulay_Bousselham.jpg) | Younes MAHRACH | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| mohammedia | [Clear Water, Monica Beach, Mohammedia, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Clear_Water,_Monica_Beach,_Mohammedia,_Morocco.jpg) | Karima El Youbi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| achakar-beach | [Achakar Sunset.jpg](https://commons.wikimedia.org/wiki/File:Achakar_Sunset.jpg) | Simohnt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| ksar-sghir | [Morocco KsarelSeghir.jpg](https://commons.wikimedia.org/wiki/File:Morocco_KsarelSeghir.jpg) | Boubloub | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| cabo-negro | [Cabo Negro beach.jpg](https://commons.wikimedia.org/wiki/File:Cabo_Negro_beach.jpg) | Mustapha Bassouh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| sidi-kaouki | [Beach, Sidi Kaouki, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Beach,_Sidi_Kaouki,_Morocco.jpg) | Goldfinchshuffle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| oualidia | [Oualidia, Casablanca-Settat region, Morocco Dec 2023 - Lagoon - 1.jpg](https://commons.wikimedia.org/wiki/File:Oualidia,_Casablanca-Settat_region,_Morocco_Dec_2023_-_Lagoon_-_1.jpg) | Sharon Hahn Darlin | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| imouzzer-waterfalls | [Immouzzer cascade voile de la mariée.jpg](https://commons.wikimedia.org/wiki/File:Immouzzer_cascade_voile_de_la_mari%C3%A9e.jpg) | TerrierMichel | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| aourir | [MA.SS.Aourir 2018-08-11 (Awrir) 03.jpg](https://commons.wikimedia.org/wiki/File:MA.SS.Aourir_2018-08-11_(Awrir)_03.jpg) | Roy Egloff | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| zagora | [Extreme Environments - Desert and dunes outside Zagora, Morocco (33563949946).jpg](https://commons.wikimedia.org/wiki/File:Extreme_Environments_-_Desert_and_dunes_outside_Zagora,_Morocco_(33563949946).jpg) | Richard Allaway | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| dades-valley | [Atlas, Dades Valley, "Atlas Brain".jpg](https://commons.wikimedia.org/wiki/File:Atlas,_Dades_Valley,_%22Atlas_Brain%22.jpg) | Jerzy Strzelecki | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| skoura | [Kasbah Amridil, Marocco (قصبة امريديل).jpg](https://commons.wikimedia.org/wiki/File:Kasbah_Amridil,_Marocco_(%D9%82%D8%B5%D8%A8%D8%A9_%D8%A7%D9%85%D8%B1%D9%8A%D8%AF%D9%8A%D9%84).jpg) | Petar Milošević | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| kelaat-mgouna | [Rose fields in Kelaa Mgouna.jpg](https://commons.wikimedia.org/wiki/File:Rose_fields_in_Kelaa_Mgouna.jpg) | مصطفى ملو | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| erfoud | [Erfoud (54280087417).jpg](https://commons.wikimedia.org/wiki/File:Erfoud_(54280087417).jpg) | Jorge Franganillo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| asilah-medina | [Alley of the city of Asilah 43434.jpg](https://commons.wikimedia.org/wiki/File:Alley_of_the_city_of_Asilah_43434.jpg) | Buiobuione | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| asilah-beaches | [Playa de las cuevas, Asilah (14161726789).jpg](https://commons.wikimedia.org/wiki/File:Playa_de_las_cuevas,_Asilah_(14161726789).jpg) | Maxim Massalitin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| larache | [Larache Plaza de Espana.jpg](https://commons.wikimedia.org/wiki/File:Larache_Plaza_de_Espana.jpg) | Dans | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| lixus | [Lixus in Morocco.jpg](https://commons.wikimedia.org/wiki/File:Lixus_in_Morocco.jpg) | Maxim Massalitin / Maxim Massalitin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| tafraout-rocks | [Napoleon's Hat, near Tafraoute.jpg](https://commons.wikimedia.org/wiki/File:Napoleon%27s_Hat,_near_Tafraoute.jpg) | Just Booked A Trip | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| ammeln-valley | [Valley of Ammeln.jpg](https://commons.wikimedia.org/wiki/File:Valley_of_Ammeln.jpg) | Ayman Abdelilah | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| painted-rocks | [Colored Rocks 1.jpg](https://commons.wikimedia.org/wiki/File:Colored_Rocks_1.jpg) | Simohnt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| legzira-beach | [MA.GN.Sidi-Ifni Legzira-Beach Stone-Arch 756 16x9-R 5120x2880.jpg](https://commons.wikimedia.org/wiki/File:MA.GN.Sidi-Ifni_Legzira-Beach_Stone-Arch_756_16x9-R_5120x2880.jpg) | Roy Egloff | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| mirleft | [Mirleft plage- 2013-12-12 19-56.JPG](https://commons.wikimedia.org/wiki/File:Mirleft_plage-_2013-12-12_19-56.JPG) | User:QUAIN Didier | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| sidi-ifni | [Ciudad de Sidi Ifni.jpg](https://commons.wikimedia.org/wiki/File:Ciudad_de_Sidi_Ifni.jpg) | Erwan de Kerhister | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| tiznit | [Bab Aglou Tiznit.jpg](https://commons.wikimedia.org/wiki/File:Bab_Aglou_Tiznit.jpg) | Abdeaitali | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| guelmim | [Camels - panoramio (3).jpg](https://commons.wikimedia.org/wiki/File:Camels_-_panoramio_(3).jpg) | balepc | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| destination asilah | [Asilah View.jpg](https://commons.wikimedia.org/wiki/File:Asilah_View.jpg) | Hindbouqartacha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| destination tafraout | [Tafraoute Ansicht.JPG](https://commons.wikimedia.org/wiki/File:Tafraoute_Ansicht.JPG) | Julian Nyča | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| destination sidi-ifni-mirleft | [MA.GN.Sidi Ifni Legzira Beach 2018-08-13 739 16x9+R 8192x4608.jpg](https://commons.wikimedia.org/wiki/File:MA.GN.Sidi_Ifni_Legzira_Beach_2018-08-13_739_16x9%2BR_8192x4608.jpg) | Roy Egloff | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |

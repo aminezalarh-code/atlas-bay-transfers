@@ -14,7 +14,6 @@ export const MORE_ATTRACTION_SLUGS: Record<string, Record<Locale, string>> = {
   "menara-gardens": { en: "menara-gardens-marrakech", fr: "jardin-de-la-menara-marrakech" },
   "marrakech-palmeraie": { en: "palmeraie-marrakech-palm-grove", fr: "palmeraie-de-marrakech" },
   "agafay-desert": { en: "agafay-desert-marrakech", fr: "desert-d-agafay-marrakech" },
-  "ourika-valley-imlil": { en: "ourika-valley-imlil-from-marrakech", fr: "vallee-de-l-ourika-et-imlil" },
   "bab-bou-jeloud": { en: "bab-bou-jeloud-blue-gate-fes", fr: "bab-boujloud-porte-bleue-fes" },
   "al-quaraouiyine": { en: "al-quaraouiyine-university-fes", fr: "universite-al-quaraouiyine-fes" },
   "marinid-tombs": { en: "marinid-tombs-fes-viewpoint", fr: "tombeaux-merinides-fes" },
@@ -66,7 +65,6 @@ export const MORE_ATTRACTION_SLUGS: Record<string, Record<Locale, string>> = {
   "ziz-valley-midelt": { en: "ziz-valley-gorge-midelt", fr: "vallee-du-ziz-gorges-midelt" },
   "taourirt-kasbah": { en: "taourirt-kasbah-ouarzazate", fr: "kasbah-taourirt-ouarzazate" },
   "ouarzazate-film-studios": { en: "ouarzazate-film-studios-atlas", fr: "studios-cinema-ouarzazate-atlas" },
-  "draa-valley-zagora": { en: "draa-valley-zagora-road", fr: "vallee-du-draa-zagora" },
   "imi-n-ifri": { en: "imi-n-ifri-natural-bridge-demnate", fr: "pont-naturel-imi-n-ifri-demnate" },
   "bin-el-ouidane-lake": { en: "bin-el-ouidane-lake-azilal", fr: "lac-bin-el-ouidane-azilal" },
   "ifrane-lion-town": { en: "ifrane-lion-statue-switzerland-of-morocco", fr: "ifrane-lion-petite-suisse-du-maroc" },
@@ -934,130 +932,6 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "q": "Comment s'habiller pour aller au désert d'Agafay ?",
           "a": "Vêtements légers et couvrants, chaussures fermées, chapeau ou chèche et lunettes de soleil, plus une couche chaude pour le soir, surtout en hiver."
-        }
-      ]
-    }
-  },
-  "ourika-valley-imlil": {
-    "en": {
-      "name": "Ourika Valley and Imlil",
-      "title": "Ourika Valley and Imlil from Marrakech: Atlas Day Guide | AtlasTaxiTransfers",
-      "description": "Ourika Valley and Imlil from Marrakech: Setti Fatma waterfalls, Berber villages and High Atlas hikes near Toubkal, with tips. Book a private taxi on WhatsApp.",
-      "h1": "Ourika Valley and Imlil, the High Atlas next to Marrakech",
-      "intro": "The Ourika Valley and Imlil are the two favourite gateways to the High Atlas from Marrakech. Ourika follows a green river valley up to the waterfalls of Setti Fatma, while Imlil is a mountain village at the foot of Toubkal, the starting point for walks among Berber villages and walnut trees.",
-      "sections": [
-        {
-          "heading": "Two valleys of the High Atlas",
-          "paragraphs": [
-            "Leaving the plain of Marrakech, the road soon climbs into the foothills, and the dry landscape turns green along the rivers. Ourika and Imlil lie in two different valleys, each with its own road. Ourika is easier and more lively, with riverside cafés and a festive atmosphere at weekends; Imlil is higher, quieter and more about hiking.",
-            "Both are home to Amazigh (Berber) villages of stone and earth houses clinging to the slopes, terraced fields, orchards and small mosques, a world away from the city."
-          ]
-        },
-        {
-          "heading": "The Ourika Valley waterfalls",
-          "paragraphs": [
-            "The Ourika Valley road runs along the river, lined with cafés and restaurants where tables sometimes stand right by the water. At the end of the road, the village of Setti Fatma is the starting point of the walk to the Ourika Valley waterfalls, a series of cascades up a rocky side valley.",
-            "The first falls are fairly easy to reach, but the path then becomes steep, with rocks to climb and sometimes slippery passages. Good shoes are essential, and local guides offer to accompany visitors. Travellers sometimes ask about the Ourika waterfalls or Ouzoud: Ourika is closer to Marrakech and more of a mountain walk, while Ouzoud is a single, much bigger waterfall further away."
-          ]
-        },
-        {
-          "heading": "Imlil and the Toubkal hikes",
-          "paragraphs": [
-            "Imlil is a mountain village set among walnut trees, apple orchards and terraced fields, surrounded by high peaks. It is the base for climbs of Jebel Toubkal, the highest summit of North Africa, inside Toubkal National Park, but it is also perfect for easy day walks.",
-            "The classic Imlil hikes lead to the nearby village of Aroumd, across the valley and up to viewpoints over the mountains, with mint tea in a guesthouse along the way. Many people ask about an Imlil hike without a guide: short walks on clear paths are possible, but for longer routes, the summit or bad weather, a local mountain guide is strongly recommended."
-          ]
-        },
-        {
-          "heading": "Best time to visit and practical tips",
-          "paragraphs": [
-            "Spring is the best time to visit the Ourika Valley and Imlil, with green fields, blossoms and flowing water. Summer is a welcome escape from the heat of Marrakech, autumn is mild, and winter can bring snow on the peaks and cold days in Imlil.",
-            "Bring warm layers, as the mountains are much cooler than the city, and sturdy shoes. Mountain rivers can rise quickly after storms, so stay away from riverbeds when the weather turns. Dress modestly in the villages and ask before photographing people. You can choose one valley for a relaxed day, or combine both if you start early."
-          ]
-        },
-        {
-          "heading": "Getting there from Marrakech",
-          "paragraphs": [
-            "Both valleys are reached by mountain roads from Marrakech. They are easiest by private taxi from your hotel in Marrakech or from the airport."
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "Is the Ourika Valley waterfalls hike difficult?",
-          "a": "The first waterfalls are accessible to most people with good shoes. Going higher means climbing over rocks on steep, sometimes slippery paths, so take your time or go with a local guide."
-        },
-        {
-          "q": "Can you hike in Imlil without a guide?",
-          "a": "Short walks on clear paths around Imlil are possible on your own. For longer routes, Toubkal or uncertain weather, hire a local mountain guide."
-        },
-        {
-          "q": "Ourika waterfalls or Ouzoud: which one to choose?",
-          "a": "Ourika is closer to Marrakech and offers a mountain valley with small cascades; Ouzoud is one large, spectacular waterfall further away. Choose by the time you have and the scenery you want."
-        },
-        {
-          "q": "What is the best time to visit the Ourika Valley?",
-          "a": "Spring is ideal for green landscapes and full waterfalls. Summer offers cool air, while winter can be cold, with snow on the peaks."
-        }
-      ]
-    },
-    "fr": {
-      "name": "Vallée de l'Ourika et Imlil",
-      "title": "Vallée de l'Ourika et Imlil depuis Marrakech : guide | AtlasTaxiTransfers",
-      "description": "Vallée de l'Ourika et Imlil depuis Marrakech : cascades de Setti Fatma, villages berbères et randonnées au pied du Toubkal, avec nos conseils. Taxi sur WhatsApp.",
-      "h1": "La vallée de l'Ourika et Imlil, le Haut Atlas aux portes de Marrakech",
-      "intro": "La vallée de l'Ourika et Imlil sont les deux portes d'entrée préférées vers le Haut Atlas depuis Marrakech. L'Ourika suit une vallée verdoyante jusqu'aux cascades de Setti Fatma, tandis qu'Imlil est un village de montagne au pied du Toubkal, point de départ de balades entre villages berbères et noyers.",
-      "sections": [
-        {
-          "heading": "Deux vallées du Haut Atlas",
-          "paragraphs": [
-            "En quittant la plaine de Marrakech, la route grimpe vite dans les contreforts et le paysage sec reverdit le long des rivières. L'Ourika et Imlil se trouvent dans deux vallées différentes, chacune avec sa route. L'Ourika est plus facile et plus animée, avec ses cafés au bord de l'eau et son ambiance festive le week-end ; Imlil est plus haut, plus calme et tourné vers la randonnée.",
-            "Les deux abritent des villages amazighs (berbères) aux maisons de pierre et de terre accrochées aux pentes, des cultures en terrasses, des vergers et de petites mosquées : un autre monde que la ville."
-          ]
-        },
-        {
-          "heading": "Les cascades de l'Ourika à Setti Fatma",
-          "paragraphs": [
-            "La route de la vallée de l'Ourika longe la rivière, bordée de cafés et de restaurants dont les tables sont parfois installées au bord de l'eau. Au bout de la route, le village de Setti Fatma est le point de départ de la marche vers les cascades de l'Ourika, une succession de chutes dans un vallon rocheux.",
-            "Les premières cascades sont assez faciles d'accès, mais le sentier devient ensuite raide, avec des rochers à escalader et des passages parfois glissants. De bonnes chaussures sont indispensables, et des guides locaux proposent d'accompagner les visiteurs. On nous demande souvent : cascade de l'Ourika ou Ouzoud ? L'Ourika est plus proche de Marrakech et tient de la balade en montagne, alors qu'Ouzoud est une seule chute, bien plus grande et plus éloignée."
-          ]
-        },
-        {
-          "heading": "Que voir à Imlil : randonnées au pied du Toubkal",
-          "paragraphs": [
-            "Imlil est un village de montagne entouré de noyers, de pommiers et de cultures en terrasses, sous de hauts sommets. C'est la base pour l'ascension du Jbel Toubkal, le plus haut sommet d'Afrique du Nord, au sein du parc national du Toubkal, mais aussi un lieu parfait pour des balades à la journée.",
-            "Les randonnées classiques mènent au village voisin d'Aroumd, de l'autre côté de la vallée, et jusqu'à des points de vue sur les montagnes, avec un thé à la menthe dans un gîte en chemin. Les petites balades sur des sentiers clairs se font seul, mais pour les itinéraires plus longs, le sommet ou en cas de mauvais temps, un guide de montagne local est vivement conseillé."
-          ]
-        },
-        {
-          "heading": "Quand visiter la vallée de l'Ourika et nos conseils",
-          "paragraphs": [
-            "Le printemps est la meilleure saison pour l'Ourika et Imlil : champs verts, arbres en fleurs et rivières bien remplies. L'été offre une échappée bienvenue loin de la chaleur de Marrakech, l'automne est doux, et l'hiver peut apporter de la neige sur les sommets et des journées froides à Imlil.",
-            "Prévoyez des vêtements chauds, car la montagne est bien plus fraîche que la ville, et de bonnes chaussures. Les rivières de montagne peuvent monter vite après un orage : éloignez-vous des lits de rivière quand le temps se gâte. Portez une tenue correcte dans les villages et demandez avant de photographier les habitants. Choisissez une vallée pour une journée tranquille, ou combinez les deux en partant tôt."
-          ]
-        },
-        {
-          "heading": "Comment y aller depuis Marrakech",
-          "paragraphs": [
-            "Les deux vallées se rejoignent par des routes de montagne depuis Marrakech. Le plus simple est d'y aller en taxi privé depuis votre hôtel à Marrakech ou depuis l'aéroport."
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "La randonnée des cascades de l'Ourika est-elle difficile ?",
-          "a": "Les premières cascades sont accessibles à la plupart des visiteurs avec de bonnes chaussures. Plus haut, il faut escalader des rochers sur des sentiers raides et parfois glissants : prenez votre temps ou faites appel à un guide local."
-        },
-        {
-          "q": "Cascade de l'Ourika ou Ouzoud : laquelle choisir ?",
-          "a": "L'Ourika est plus proche de Marrakech et offre une vallée de montagne avec de petites cascades ; Ouzoud est une seule chute spectaculaire, plus éloignée. Choisissez selon votre temps et le paysage recherché."
-        },
-        {
-          "q": "Que voir à Imlil ?",
-          "a": "Le village et ses vergers, le hameau d'Aroumd, les points de vue sur le massif du Toubkal et les sentiers entre villages berbères, avec une pause thé dans un gîte."
-        },
-        {
-          "q": "Quand visiter la vallée de l'Ourika ?",
-          "a": "Le printemps est idéal pour la verdure et les cascades bien remplies. L'été apporte de la fraîcheur, l'hiver peut être froid avec de la neige sur les sommets."
         }
       ]
     }
@@ -7087,114 +6961,6 @@ export const MORE_ATTRACTION_COPY: Record<string, Record<Locale, AttractionCopy>
         {
           "q": "Le musée du cinéma de Ouarzazate vaut-il la visite ?",
           "a": "C'est un bon complément aux studios, avec caméras, costumes et accessoires, et il se trouve près de la kasbah Taourirt, en centre-ville."
-        }
-      ]
-    }
-  },
-  "draa-valley-zagora": {
-    "en": {
-      "name": "Draa valley to Zagora",
-      "title": "Draa Valley to Zagora: Palm Groves, Kasbahs and Agdz | AtlasTaxiTransfers",
-      "description": "Draa valley from Ouarzazate to Zagora: endless palm groves, earthen ksour, Agdz and Tamegroute on the road to the desert. Book a private taxi by WhatsApp.",
-      "h1": "The Draa valley to Zagora, a ribbon of palms to the desert",
-      "intro": "The Draa valley is one of the great oases of Morocco, a long green ribbon of date palms and earthen villages following the river south from Ouarzazate to Zagora. The road through it is a journey in itself, from the mountains of the Anti-Atlas to the doors of the Sahara.",
-      "sections": [
-        {
-          "heading": "A river oasis in the desert",
-          "paragraphs": [
-            "The Draa river flows down from the Atlas and crosses the desert, bringing life to a narrow strip of land on its banks. For centuries, people have grown dates, cereals, vegetables and henna in the shade of the palms, using an ancient system of channels to share the water. Along the edges of the oasis, where the green meets the stony desert, stand fortified villages called ksour and the kasbahs of local families, built of earth in the same colours as the hills."
-          ]
-        },
-        {
-          "heading": "From Ouarzazate to Agdz",
-          "paragraphs": [
-            "Leaving Ouarzazate, the road climbs into the bare, rugged mountains of the Anti-Atlas, with wide views over layered rock in shades of brown, purple and grey. It then drops towards Agdz, the first town of the Draa valley, where the palm groves begin in earnest. Agdz is a pleasant stop, with old kasbahs on the edge of the oasis, a weekly market and walks among the palms. From here, the road follows the river closely, and the views of the green valley below the mountains are constant."
-          ]
-        },
-        {
-          "heading": "Zagora and Tamegroute",
-          "paragraphs": [
-            "Zagora is the main town of the lower Draa and the traditional gateway to the desert, once a stage on the caravan routes towards Timbuktu. The town itself is modest, but its palm grove is vast and a mountain overlooks it, offering views at sunset. South of Zagora, the village of Tamegroute is famous for its green-glazed pottery, still made in traditional kilns, and for an old religious library holding precious manuscripts. Further on, small dunes give a first taste of the Sahara, and the landscape becomes ever more open, flat and silent as the valley reaches the desert."
-          ]
-        },
-        {
-          "heading": "Tips for travelling the Draa valley",
-          "paragraphs": [
-            "The drive is long and winding, so plan for a full day with stops rather than rushing. Spring and autumn are the most comfortable seasons; summer is very hot in Zagora, while winter days are bright and nights cool. Date harvest season in autumn is a beautiful time to see the palm groves at work. Bring water, sun protection and light covering clothes, and ask permission before photographing people in the villages. Morning light is particularly lovely on the palms and kasbahs, and a slow walk through one of the palm groves, with a local guide if possible, shows how the oasis really works."
-          ]
-        },
-        {
-          "heading": "Combining the Draa valley with the region",
-          "paragraphs": [
-            "The valley fits well into a loop with Ouarzazate, Taourirt Kasbah, the film studios and the ksar of Aït Benhaddou, and some travellers continue to a night in the desert beyond Zagora. Getting there is easiest by private taxi from Ouarzazate, Marrakech or the airport."
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "Where is the Draa valley?",
-          "a": "In southern Morocco, south-east of Ouarzazate. The valley follows the Draa river through Agdz to Zagora and beyond, towards the Sahara."
-        },
-        {
-          "q": "What to see in Zagora?",
-          "a": "The huge palm grove, the views from the mountain above town at sunset, and nearby Tamegroute with its green pottery and old library of manuscripts."
-        },
-        {
-          "q": "Is the Draa valley worth visiting?",
-          "a": "Yes. It is one of the most beautiful oasis landscapes in Morocco, with palm groves, earthen villages and mountain scenery along the whole route."
-        }
-      ]
-    },
-    "fr": {
-      "name": "Vallée du Drâa jusqu'à Zagora",
-      "title": "Vallée du Drâa jusqu'à Zagora : palmeraies, ksour et Agdz | AtlasTaxiTransfers",
-      "description": "Vallée du Drâa de Ouarzazate à Zagora : palmeraies à perte de vue, ksour de terre, Agdz et Tamegroute sur la route du désert. Réservez un taxi privé sur WhatsApp.",
-      "h1": "La vallée du Drâa jusqu'à Zagora, un ruban de palmiers vers le désert",
-      "intro": "La vallée du Drâa est l'une des grandes oasis du Maroc : un long ruban vert de palmiers-dattiers et de villages de terre qui suit le fleuve vers le sud, de Ouarzazate à Zagora. La route qui la traverse est un voyage à part entière, des montagnes de l'Anti-Atlas aux portes du Sahara.",
-      "sections": [
-        {
-          "heading": "Une oasis fluviale en plein désert",
-          "paragraphs": [
-            "Le Drâa descend de l'Atlas et traverse le désert en faisant vivre une étroite bande de terre sur ses rives. Depuis des siècles, on y cultive dattes, céréales, légumes et henné à l'ombre des palmiers, grâce à un ancien réseau de canaux qui partage l'eau. En lisière de l'oasis, là où le vert rencontre le désert de pierres, se dressent les villages fortifiés appelés ksour et les kasbahs des familles locales, bâtis en terre de la couleur des collines."
-          ]
-        },
-        {
-          "heading": "De Ouarzazate à Agdz",
-          "paragraphs": [
-            "En quittant Ouarzazate, la route grimpe dans les montagnes nues et découpées de l'Anti-Atlas, avec de larges vues sur des roches feuilletées brunes, violettes et grises. Elle redescend ensuite vers Agdz, première ville de la vallée du Drâa, où les palmeraies commencent vraiment. Agdz est une étape agréable, avec ses vieilles kasbahs en bordure d'oasis, son souk hebdomadaire et ses balades sous les palmiers. De là, la route longe le fleuve et la vue sur la vallée verte au pied des montagnes ne cesse plus."
-          ]
-        },
-        {
-          "heading": "Que voir à Zagora et Tamegroute",
-          "paragraphs": [
-            "Zagora est la principale ville du bas Drâa et la porte traditionnelle du désert, autrefois étape sur les routes caravanières vers Tombouctou. La ville est modeste, mais sa palmeraie est immense et une montagne la domine, offrant de belles vues au coucher du soleil. Au sud, le village de Tamegroute est célèbre pour sa poterie vernissée verte, toujours cuite dans des fours traditionnels, et pour une ancienne bibliothèque religieuse riche de précieux manuscrits. Plus loin, de petites dunes donnent un avant-goût du Sahara."
-          ]
-        },
-        {
-          "heading": "La vallée du Drâa en voiture : nos conseils",
-          "paragraphs": [
-            "La route est longue et sinueuse : prévoyez une journée complète avec des arrêts plutôt que de vous presser. Le printemps et l'automne sont les saisons les plus agréables ; l'été est très chaud à Zagora, et l'hiver offre des journées lumineuses et des nuits fraîches. La récolte des dattes, à l'automne, est un beau moment pour voir les palmeraies en activité. Prenez de l'eau, une protection solaire et des vêtements légers et couvrants, et demandez la permission avant de photographier les habitants. La lumière du matin est superbe sur les palmiers et les kasbahs."
-          ]
-        },
-        {
-          "heading": "Combiner la vallée du Drâa avec la région",
-          "paragraphs": [
-            "La vallée s'intègre bien dans une boucle avec Ouarzazate, la kasbah Taourirt, les studios de cinéma et le ksar d'Aït Benhaddou, et certains voyageurs prolongent par une nuit dans le désert au-delà de Zagora. Le plus simple pour y aller reste le taxi privé depuis Ouarzazate, Marrakech ou l'aéroport."
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "Où se trouve la vallée du Drâa ?",
-          "a": "Dans le sud du Maroc, au sud-est de Ouarzazate. Elle suit le fleuve Drâa par Agdz jusqu'à Zagora et au-delà, vers le Sahara."
-        },
-        {
-          "q": "Que voir à Zagora ?",
-          "a": "L'immense palmeraie, la vue depuis la montagne qui domine la ville au coucher du soleil, et tout près Tamegroute, avec sa poterie verte et sa bibliothèque de manuscrits anciens."
-        },
-        {
-          "q": "La vallée du Drâa vaut-elle le détour ?",
-          "a": "Oui, c'est l'un des plus beaux paysages d'oasis du Maroc, avec palmeraies, villages de terre et montagnes tout au long de la route."
         }
       ]
     }

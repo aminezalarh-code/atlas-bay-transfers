@@ -8,7 +8,8 @@ import { TOWN_ROUTES } from "@/data/town-routes";
 import { config } from "@/lib/config";
 import { isLinkable } from "@/lib/launch";
 import { TrackedWhatsApp } from "@/components/TrackedWhatsApp";
-import { ArrowIcon, CarIcon, ChatIcon, PlaneIcon } from "@/components/Icons";
+import { ArrowIcon, CarIcon, ChatIcon, PhoneIcon, PlaneIcon } from "@/components/Icons";
+import { COMPANY, telHref } from "@/data/company";
 
 /**
  * "Getting there with a private driver" band (dark): our base(s), the WhatsApp button and our airport and
@@ -39,6 +40,10 @@ export function GettingThere({
     })
     .slice(0, 6);
   const townTrips = TOWN_ROUTES.filter((t) => d.townIds.includes(t.id));
+  // No trip page goes there: the right column shows how booking works, so the band is never half empty.
+  const steps = en
+    ? ["Send us your pickup, the place, the date and how many you are on WhatsApp.", "We confirm the vehicle and the price before the ride.", "Your private driver takes your group there, in a car for you only."]
+    : ["Envoyez-nous sur WhatsApp le départ, le lieu, la date et le nombre de personnes.", "Nous confirmons le véhicule et le prix avant le trajet.", "Votre chauffeur privé emmène votre groupe, dans une voiture rien que pour vous."];
 
   return (
     <section aria-labelledby="getting-there" className="bg-ocean-800 text-white">
@@ -56,7 +61,22 @@ export function GettingThere({
             <ChatIcon className="h-5 w-5" /> {en ? "Send my trip on WhatsApp" : "Envoyer mon trajet sur WhatsApp"}
           </TrackedWhatsApp>
         </div>
-        {(airportTrips.length > 0 || townTrips.length > 0) && (
+        {airportTrips.length === 0 && townTrips.length === 0 ? (
+          <div className="rounded-2xl bg-white/10 p-6 sm:p-8">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-saffron-400">{en ? "How booking works" : "Comment réserver"}</h3>
+            <ol className="mt-4 grid gap-4">
+              {steps.map((st, i) => (
+                <li key={st} className="flex gap-4">
+                  <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-saffron-600 font-display font-semibold text-ink">{i + 1}</span>
+                  <span className="pt-1 leading-relaxed text-white/90">{st}</span>
+                </li>
+              ))}
+            </ol>
+            <a href={telHref} className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-xl border border-white/30 px-5 font-bold transition hover:bg-white/10">
+              <PhoneIcon className="h-5 w-5" /> {en ? "Or call" : "Ou appelez le"} {COMPANY.phoneDisplay}
+            </a>
+          </div>
+        ) : (
           <div className="grid gap-6">
             {airportTrips.length > 0 && (
               <div>

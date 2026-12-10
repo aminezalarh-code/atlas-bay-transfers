@@ -13,6 +13,7 @@ import { DESTINATION_PHOTOS } from "@/data/destination-photos";
 import { COMPANY, telHref } from "@/data/company";
 import { plannerData } from "@/lib/planner";
 import { shortName } from "@/content/destinations";
+import { getAirport } from "@/data/airports";
 import { TripPlanner } from "@/components/TripPlanner";
 import { config } from "@/lib/config";
 import { absoluteUrl, breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
@@ -57,6 +58,9 @@ export function AttractionView({ page, locale }: { page: PageDef; locale: Locale
   const faq = [...c.faq, x.taxiFaq];
   // Drop-off for the booking box: the place and its town ("Kasbah de Taourirt, Ouarzazate").
   const city = shortName(d, locale);
+  // Pickup: our nearest base town ("Marrakech" for Imlil, "Agadir" for Timlalin), when the place has one.
+  const base = d.bases[0] ? getAirport(d.bases[0]) : undefined;
+  const pickUp = base ? base.city[locale] : "";
   const dropOff = c.name.toLowerCase().includes(city.toLowerCase()) ? c.name : `${c.name}, ${city}`;
 
   return (
@@ -122,8 +126,9 @@ export function AttractionView({ page, locale }: { page: PageDef; locale: Locale
                     waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`}
                     telHref={telHref}
                     pageType="attraction"
+                    initialFrom={pickUp}
                     initialTo={dropOff}
-                    title={en ? `Book a taxi to ${c.name}` : `Réservez votre taxi : ${c.name}`}
+                    title={pickUp ? (en ? `Book your taxi from ${pickUp} to ${c.name}` : `Réservez votre taxi ${base!.cityOf.fr} vers ${c.name}`) : en ? `Book a taxi to ${c.name}` : `Réservez votre taxi : ${c.name}`}
                   />
                 </div>
               )}
