@@ -52,6 +52,12 @@ export const TOWN_ROUTES: TownRoute[] = [
   t("marrakech-imlil", MARRAKECH, { en: "Imlil", fr: "Imlil" }, "marrakech-to-imlil-taxi", "taxi-marrakech-imlil"),
   t("marrakech-ourika", MARRAKECH, { en: "Ourika Valley", fr: "vallée de l'Ourika" }, "marrakech-to-ourika-taxi", "taxi-marrakech-ourika"),
   t("marrakech-merzouga", MARRAKECH, { en: "Merzouga", fr: "Merzouga" }, "marrakech-to-merzouga-taxi", "taxi-marrakech-merzouga"),
+  // Added 2026-12-10: towns the owner confirmed we serve (Safi from Marrakech/Casablanca, Al Hoceima and Oujda from Fes/Tangier).
+  t("fes-al-hoceima", { en: "Fes", fr: "Fès" }, { en: "Al Hoceima", fr: "Al Hoceima" }, "fes-to-al-hoceima-taxi", "taxi-fes-al-hoceima"),
+  t("tangier-al-hoceima", { en: "Tangier", fr: "Tanger" }, { en: "Al Hoceima", fr: "Al Hoceima" }, "tangier-to-al-hoceima-taxi", "taxi-tanger-al-hoceima"),
+  t("fes-oujda", { en: "Fes", fr: "Fès" }, { en: "Oujda & Saïdia", fr: "Oujda et Saïdia" }, "fes-to-oujda-taxi", "taxi-fes-oujda"),
+  t("marrakech-safi", { en: "Marrakech", fr: "Marrakech" }, { en: "Safi", fr: "Safi" }, "marrakech-to-safi-taxi", "taxi-marrakech-safi"),
+  t("casablanca-safi", { en: "Casablanca", fr: "Casablanca" }, { en: "Safi", fr: "Safi" }, "casablanca-to-safi-taxi", "taxi-casablanca-safi"),
 ];
 
 export function getTownRoute(id: string | undefined): TownRoute | undefined {

@@ -677,7 +677,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["RAK", "CMN"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["marrakech-safi","casablanca-safi"],
     alt: { en: "Pottery market in Safi", fr: "Marché de poterie à Safi" },
   },
   {
@@ -706,7 +706,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["FEZ", "TNG"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["fes-al-hoceima","tangier-al-hoceima"],
     alt: { en: "The bay of Al Hoceima", fr: "La baie d'Al Hoceima" },
   },
   {
@@ -735,7 +735,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["FEZ"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["fes-oujda"],
     alt: { en: "Saidia beach by the marina", fr: "La plage de Saïdia près de la marina" },
   },
   {

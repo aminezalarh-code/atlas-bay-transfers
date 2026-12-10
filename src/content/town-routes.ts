@@ -3124,4 +3124,584 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ],
     },
   },
+  "fes-al-hoceima": {
+    "en": {
+      "title": "Fes to Al Hoceima Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Fes riad or hotel to Al Hoceima on the Mediterranean, across the Rif mountains. A car for your group only, price confirmed before the ride.",
+      "h1": "Fes to Al Hoceima taxi with a private driver",
+      "answer": "A private taxi from Fes to Al Hoceima is a car with a driver for your group only, from your address in Fes to your hotel or address in Al Hoceima. For a riad in the Fes medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Fes the road heads north into the Rif mountains before coming down to the Mediterranean at Al Hoceima. Much of it is a mountain road with long series of bends, villages and lorries, not a motorway, so the trip takes most of a day's light. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "A long mountain drive needs breaks. Ask when you book if you want a meal stop or a viewpoint over the Rif: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "There is no train to Al Hoceima. CTM coaches run between Fes and Al Hoceima and cost less per person; check current times with the bus company. Shared grand taxis also cover the region, but travelers sometimes have to change cars on the way, and each car leaves only when it is full. Al Hoceima also has a small airport with a few domestic and seasonal flights."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Fes, drop-off in Al Hoceima",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Fes medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "In Al Hoceima the driver takes you to your hotel, apartment or the beach area you choose, such as Quemado or the beaches east of town; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Fes to Al Hoceima?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Fes to Al Hoceima?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Al Hoceima to Fes?",
+          "topic": "return",
+          "a": "Yes, we also drive Al Hoceima to Fes: send the trip the other way on WhatsApp. We have no base in Al Hoceima, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Fès Al Hoceima : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Fès jusqu'à Al Hoceima, sur la Méditerranée, par les montagnes du Rif. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Fès – Al Hoceima avec chauffeur privé",
+      "answer": "Un taxi privé de Fès à Al Hoceima, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Fès jusqu'à votre hôtel ou votre adresse à Al Hoceima. Pour un riad dans la médina de Fès, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Fès, la route part vers le nord dans les montagnes du Rif avant de redescendre vers la Méditerranée à Al Hoceima. C'est en grande partie une route de montagne avec de longues séries de virages, des villages et des camions, pas une autoroute : comptez une bonne partie de la journée. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Un long trajet en montagne demande des pauses. Demandez à la réservation si vous voulez un arrêt repas ou un point de vue sur le Rif : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Il n'y a pas de train pour Al Hoceima. Des cars CTM relient Fès et Al Hoceima et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès de la compagnie. Des grands taxis partagés desservent aussi la région, mais il faut parfois changer de voiture en route, et chaque voiture ne part que pleine. Al Hoceima a aussi un petit aéroport avec quelques vols intérieurs et saisonniers."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Fès, arrivée à Al Hoceima",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Fès. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Al Hoceima, le chauffeur vous dépose à votre hôtel, à votre appartement ou au quartier de plage de votre choix, comme Quemado ou les plages à l'est de la ville : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Fès à Al Hoceima ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Fès à Al Hoceima en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Al Hoceima – Fès ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Al Hoceima à Fès : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Al Hoceima : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "tangier-al-hoceima": {
+    "en": {
+      "title": "Tangier to Al Hoceima Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Tangier hotel, port or station to Al Hoceima, through Tetouan and the Rif. A car for your group only, price confirmed before the ride.",
+      "h1": "Tangier to Al Hoceima taxi with a private driver",
+      "answer": "A private taxi from Tangier to Al Hoceima is a car with a driver for your group only, from your address in Tangier to your hotel or address in Al Hoceima. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Tangier the trip runs east along the north of Morocco, passing Tetouan, then follows mountain and coast roads of the Rif to Al Hoceima. Expect many bends, villages and slow stretches rather than a motorway, so plan most of a day. We give you the expected journey time and the road we suggest when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Travelers often ask for a break in Tetouan or Chefchaouen, or a viewpoint over the Mediterranean. Ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "There is no train to Al Hoceima. CTM coaches link Tangier and Al Hoceima and cost less per person; check current times with the bus company. With shared grand taxis you usually change cars on the way, for example in Tetouan, and each car leaves only when it is full."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Tangier, drop-off in Al Hoceima",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment, the port or the train station in Tangier, at the time you choose.",
+            "In Al Hoceima the driver takes you to your hotel, apartment or the beach area you choose; put the exact address in your booking. If you arrive in Tangier by ferry or train, tell us so we can plan the pickup point."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Tangier to Al Hoceima?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Tangier to Al Hoceima?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Al Hoceima to Tangier?",
+          "topic": "return",
+          "a": "Yes, we also drive Al Hoceima to Tangier: send the trip the other way on WhatsApp. We have no base in Al Hoceima, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Tanger Al Hoceima : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel, du port ou de la gare de Tanger jusqu'à Al Hoceima, par Tétouan et le Rif. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Tanger – Al Hoceima avec chauffeur privé",
+      "answer": "Un taxi privé de Tanger à Al Hoceima, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Tanger jusqu'à votre hôtel ou votre adresse à Al Hoceima. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Tanger, le trajet file vers l'est par le nord du Maroc, passe par Tétouan, puis suit les routes de montagne et de côte du Rif jusqu'à Al Hoceima. Attendez-vous à beaucoup de virages, de villages et de passages lents plutôt qu'à une autoroute : prévoyez une bonne partie de la journée. Nous vous donnons la durée prévue et la route conseillée à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Les voyageurs demandent souvent une pause à Tétouan ou à Chefchaouen, ou un point de vue sur la Méditerranée. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Il n'y a pas de train pour Al Hoceima. Des cars CTM relient Tanger et Al Hoceima et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès de la compagnie. En grand taxi partagé, on change en général de voiture en route, par exemple à Tétouan, et chaque voiture ne part que pleine."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Tanger, arrivée à Al Hoceima",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement, au port ou à la gare de Tanger, à l'heure que vous choisissez.",
+            "À Al Hoceima, le chauffeur vous dépose à votre hôtel, à votre appartement ou au quartier de plage de votre choix : indiquez l'adresse exacte dans la réservation. Si vous arrivez à Tanger en ferry ou en train, dites-le-nous pour organiser le point de prise en charge."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Tanger à Al Hoceima ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Tanger à Al Hoceima en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Al Hoceima – Tanger ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Al Hoceima à Tanger : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Al Hoceima : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "fes-oujda": {
+    "en": {
+      "title": "Fes to Oujda & Saïdia Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Fes riad or hotel to Oujda or the beaches of Saïdia, in eastern Morocco. A car for your group only, price confirmed before the ride.",
+      "h1": "Fes to Oujda & Saïdia taxi with a private driver",
+      "answer": "A private taxi from Fes to Oujda & Saïdia is a car with a driver for your group only, from your address in Fes to your hotel or address in Oujda & Saïdia. For a riad in the Fes medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Fes the road runs east through Taza towards Oujda, the main city of eastern Morocco, and most of the way is on the motorway. Saïdia, the beach resort on the Mediterranean, lies north of Oujda near Berkane, and we can drive you straight there. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "If you want a break on the way, for example in Taza, ask when you book: we confirm whether the stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "ONCF trains run between Fes and Oujda, and CTM coaches also serve the route; both cost less per person, so check current times with them. For Saïdia you then need another taxi or bus from Oujda or Berkane. A private taxi goes from your door in Fes to your hotel in Oujda or Saïdia with no change."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Fes, drop-off in Oujda & Saïdia",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Fes medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "In Oujda the driver takes you to your hotel or address; in Saïdia, to your hotel, apartment or the marina. Put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Fes to Oujda?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Fes to Oujda?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Oujda to Fes?",
+          "topic": "return",
+          "a": "Yes, we also drive Oujda to Fes: send the trip the other way on WhatsApp. We have no base in Oujda, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Fès Oujda et Saïdia : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Fès jusqu'à Oujda ou aux plages de Saïdia, dans l'Oriental. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Fès – Oujda et Saïdia avec chauffeur privé",
+      "answer": "Un taxi privé de Fès à Oujda et Saïdia, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Fès jusqu'à votre hôtel ou votre adresse à Oujda et Saïdia. Pour un riad dans la médina de Fès, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Fès, la route part vers l'est par Taza jusqu'à Oujda, la grande ville de l'Oriental, en grande partie par l'autoroute. Saïdia, la station balnéaire sur la Méditerranée, se trouve au nord d'Oujda près de Berkane, et nous pouvons vous y conduire directement. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Pour une pause en route, par exemple à Taza, demandez-le à la réservation : nous vous confirmons avant le trajet si l'arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des trains ONCF relient Fès et Oujda, et des cars CTM font aussi le trajet ; ils coûtent moins cher par personne, vérifiez les horaires en vigueur auprès d'eux. Pour Saïdia, il faut ensuite un autre taxi ou un car depuis Oujda ou Berkane. Un taxi privé va de votre porte à Fès jusqu'à votre hôtel à Oujda ou à Saïdia sans changement."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Fès, arrivée à Oujda et Saïdia",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Fès. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Oujda, le chauffeur vous dépose à votre hôtel ou à votre adresse ; à Saïdia, à votre hôtel, à votre appartement ou à la marina. Indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Fès à Oujda ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Fès à Oujda en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Oujda – Fès ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Oujda à Fès : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Oujda : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "marrakech-safi": {
+    "en": {
+      "title": "Marrakech to Safi Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Marrakech riad or hotel to Safi on the Atlantic, the town of potters and big waves. A car for your group only, price confirmed before the ride.",
+      "h1": "Marrakech to Safi taxi with a private driver",
+      "answer": "A private taxi from Marrakech to Safi is a car with a driver for your group only, from your address in Marrakech to your hotel or address in Safi. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Marrakech the road heads north-west across the farming plains towards the Atlantic and Safi, the pottery town on the coast. It is an ordinary road for much of the way, not a motorway, with villages and lorries that slow traffic. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "If you want a coffee break or a stop on the way, ask when you book: we confirm whether it is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "CTM and Supratours coaches run from Marrakech to Safi and cost less per person; check current times with the bus companies. Rail links to Safi are limited and need a change, so check ONCF before you plan around the train. Shared grand taxis leave when every seat is sold."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Marrakech, drop-off in Safi",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "In Safi the driver takes you to your hotel or address, near the medina, the potters' hill or the coast. Surfers heading to the waves north or south of town can give us the exact spot."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Marrakech to Safi?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Marrakech to Safi?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Safi to Marrakech?",
+          "topic": "return",
+          "a": "Yes, we also drive Safi to Marrakech: send the trip the other way on WhatsApp. We have no base in Safi, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Marrakech Safi : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Marrakech jusqu'à Safi, sur l'Atlantique, la ville des potiers et des grandes vagues. Prix confirmé avant le trajet.",
+      "h1": "Taxi Marrakech – Safi avec chauffeur privé",
+      "answer": "Un taxi privé de Marrakech à Safi, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Marrakech jusqu'à votre hôtel ou votre adresse à Safi. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Marrakech, la route part vers le nord-ouest à travers les plaines agricoles jusqu'à l'Atlantique et Safi, la ville de la poterie. C'est en grande partie une route ordinaire, pas une autoroute, avec des villages et des camions qui ralentissent la circulation. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Pour une pause café ou un arrêt en route, demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars CTM et Supratours relient Marrakech à Safi et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès des compagnies. Les liaisons en train vers Safi sont limitées et demandent un changement : consultez l'ONCF avant de compter sur le train. Les grands taxis partagés partent quand toutes les places sont vendues."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Marrakech, arrivée à Safi",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Safi, le chauffeur vous dépose à votre hôtel ou à votre adresse, près de la médina, de la colline des potiers ou de la côte. Les surfeurs qui vont aux vagues au nord ou au sud de la ville peuvent nous indiquer le spot exact."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Marrakech à Safi ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Marrakech à Safi en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Safi – Marrakech ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Safi à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Safi : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "casablanca-safi": {
+    "en": {
+      "title": "Casablanca to Safi Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Casablanca hotel or station to Safi, down the Atlantic coast past El Jadida. A car for your group only, price confirmed before the ride.",
+      "h1": "Casablanca to Safi taxi with a private driver",
+      "answer": "A private taxi from Casablanca to Safi is a car with a driver for your group only, from your address in Casablanca to your hotel or address in Safi. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Casablanca the trip runs south-west down the Atlantic side of Morocco, past El Jadida, to Safi. Part of the way is on the motorway and part on ordinary roads with villages and lorries. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Travelers sometimes ask for a break in El Jadida, with its Portuguese cistern and old walls, or in Oualidia by the lagoon. Ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "CTM coaches run from Casablanca to Safi and cost less per person; check current times with the bus company. Rail links to Safi are limited and may need a change, so check ONCF before you plan around the train. Shared grand taxis leave when every seat is sold."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Casablanca, drop-off in Safi",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment, the port or the train station in Casablanca, at the time you choose.",
+            "In Safi the driver takes you to your hotel or address, near the medina, the potters' hill or the coast. If your trip starts at a Casablanca train station or hotel, put it in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Casablanca to Safi?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Casablanca to Safi?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Safi to Casablanca?",
+          "topic": "return",
+          "a": "Yes, we also drive Safi to Casablanca: send the trip the other way on WhatsApp. We have no base in Safi, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Casablanca Safi : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel ou d'une gare de Casablanca jusqu'à Safi, par la côte atlantique et El Jadida. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Casablanca – Safi avec chauffeur privé",
+      "answer": "Un taxi privé de Casablanca à Safi, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Casablanca jusqu'à votre hôtel ou votre adresse à Safi. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Casablanca, le trajet descend vers le sud-ouest par la côte atlantique, en passant par El Jadida, jusqu'à Safi. Une partie se fait sur l'autoroute, le reste sur des routes ordinaires avec villages et camions. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Les voyageurs demandent parfois une pause à El Jadida, avec sa citerne portugaise et ses remparts, ou à Oualidia au bord de la lagune. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars CTM relient Casablanca à Safi et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès de la compagnie. Les liaisons en train vers Safi sont limitées et peuvent demander un changement : consultez l'ONCF avant de compter sur le train. Les grands taxis partagés partent quand toutes les places sont vendues."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Casablanca, arrivée à Safi",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement, au port ou à la gare de Casablanca, à l'heure que vous choisissez.",
+            "À Safi, le chauffeur vous dépose à votre hôtel ou à votre adresse, près de la médina, de la colline des potiers ou de la côte. Si votre trajet part d'une gare ou d'un hôtel de Casablanca, indiquez-le dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Casablanca à Safi ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Casablanca à Safi en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Safi – Casablanca ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Safi à Casablanca : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Safi : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
 };
