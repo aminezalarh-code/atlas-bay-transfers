@@ -166,3 +166,4 @@ Wikimedia Commons, downloaded 2026-12-09 with the owner's OK; resized and croppe
 | michlifen-ifrane | [Michelifen.jpg](https://commons.wikimedia.org/wiki/File:Michelifen.jpg) | Yassineab77 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 dakhla-oyster-farms has no free photo and uses the Dakhla photo.
+| timlalin-dunes (temporary, coast near Tamri) | [Tamri, Morocco - panoramio (3).jpg](https://commons.wikimedia.org/wiki/File:Tamri,_Morocco_-_panoramio_(3).jpg) | karel291 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |

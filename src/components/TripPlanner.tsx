@@ -22,7 +22,9 @@ interface Props {
   /** wa.me base without text, e.g. https://wa.me/212… */
   waBase: string;
   telHref: string;
-  pageType: "home" | "driver";
+  pageType: "home" | "driver" | "attraction";
+  /** Heading of the box (default: "Where do you want to go?"). */
+  title?: string;
   initialFrom?: string;
   initialTo?: string;
   /** "bar": on large screens every field and the WhatsApp button sit in one horizontal row. */
@@ -47,6 +49,7 @@ export function TripPlanner({
   initialFrom = "",
   initialTo = "",
   layout = "stacked",
+  title,
 }: Props) {
   const bar = layout === "bar";
   // In the bar, the group wrappers dissolve (xl:contents) so every control becomes a cell of one row.
@@ -91,7 +94,7 @@ export function TripPlanner({
   return (
     <div className="rounded-2xl bg-white p-4 text-ink shadow-lift ring-1 ring-black/5 sm:p-6">
       <h2 className="text-lg font-extrabold text-ocean-800 sm:text-xl">
-        {ui.title}
+        {title ?? ui.title}
       </h2>
 
       <div

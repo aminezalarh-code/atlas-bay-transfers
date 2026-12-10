@@ -19,6 +19,7 @@ import { DestinationCard } from "@/components/DestinationCard";
 import { ArrowIcon, ChatIcon } from "@/components/Icons";
 import { GettingThere } from "@/components/GettingThere";
 import { attractionForPlace } from "@/data/attractions";
+import { attractionImage } from "@/components/AttractionView";
 
 /**
  * "Things to do in X" page: photo, the places to see (our own words), how to get there with our drivers
@@ -78,15 +79,30 @@ export function DestinationView({ page, locale }: { page: PageDef; locale: Local
           <ol className="mt-6 grid gap-4 sm:grid-cols-2">
             {d.places.map((pl, i) => {
               const at = attractionForPlace(d.id, pl.name.en);
+              const photo = at ? attractionImage(at.id).card : `/media/destinations/${d.id}-card.jpg`;
               return (
                 <li
                   key={pl.name.en}
-                  className={`relative flex gap-4 rounded-2xl border border-sand-200 bg-sand-50 p-5 ${at ? "transition hover:border-ocean-600 hover:bg-white" : ""}`}
+                  className={`group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-sand-50 ${at ? "transition hover:border-ocean-600 hover:bg-white hover:shadow-soft" : ""}`}
                 >
-                  <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ink font-display text-lg font-semibold text-saffron-400">
-                    {i + 1}
-                  </span>
-                  <div>
+                  <div className="relative aspect-[16/9] overflow-hidden bg-ocean-900">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- static export, image already sized */}
+                    <img
+                      src={`${config.basePath}${photo}`}
+                      alt=""
+                      width={640}
+                      height={420}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-ink font-display text-lg font-semibold text-saffron-400 shadow-soft"
+                    >
+                      {i + 1}
+                    </span>
+                  </div>
+                  <div className="p-5">
                     <h3 className="text-lg font-bold text-ink">
                       {at ? (
                         <Link href={pathFor(`attraction:${at.id}`, locale)} className="after:absolute after:inset-0">

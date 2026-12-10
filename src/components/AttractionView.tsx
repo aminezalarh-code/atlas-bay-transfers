@@ -10,7 +10,10 @@ import { ATTRACTION_PHOTOS } from "@/data/attraction-photos";
 import { ATTRACTION_VIDEOS } from "@/data/attraction-videos";
 import { getMoroccoDestination } from "@/data/destinations";
 import { DESTINATION_PHOTOS } from "@/data/destination-photos";
-import { COMPANY } from "@/data/company";
+import { COMPANY, telHref } from "@/data/company";
+import { plannerData } from "@/lib/planner";
+import { shortName } from "@/content/destinations";
+import { TripPlanner } from "@/components/TripPlanner";
 import { config } from "@/lib/config";
 import { absoluteUrl, breadcrumbs, breadcrumbJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -52,6 +55,9 @@ export function AttractionView({ page, locale }: { page: PageDef; locale: Locale
   const event = { route_id: page.id, lang: locale, page_type: "attraction" as const, booking_state: "direct" };
   const siblings = ATTRACTIONS.filter((o) => o.destinationId === d.id && o.id !== at.id);
   const faq = [...c.faq, x.taxiFaq];
+  // Drop-off for the booking box: the place and its town ("Kasbah de Taourirt, Ouarzazate").
+  const city = shortName(d, locale);
+  const dropOff = c.name.toLowerCase().includes(city.toLowerCase()) ? c.name : `${c.name}, ${city}`;
 
   return (
     <>
@@ -104,6 +110,20 @@ export function AttractionView({ page, locale }: { page: PageDef; locale: Locale
                     poster={`${config.basePath}${img.card.replace("-card", "")}`}
                     playLabel={en ? "Play the video" : "Lire la vidéo"}
                     byLabel={en ? "Video by" : "Vidéo de"}
+                  />
+                </div>
+              )}
+              {/* Booking box inside the article, drop-off already set to this place. */}
+              {i === Math.min(1, c.sections.length - 1) && (
+                <div id="book" className="mt-10 scroll-mt-24">
+                  <TripPlanner
+                    lang={locale}
+                    data={plannerData(locale)}
+                    waBase={`https://wa.me/${COMPANY.phoneE164.replace(/^\+/, "")}`}
+                    telHref={telHref}
+                    pageType="attraction"
+                    initialTo={dropOff}
+                    title={en ? `Book a taxi to ${c.name}` : `Réservez votre taxi : ${c.name}`}
                   />
                 </div>
               )}
