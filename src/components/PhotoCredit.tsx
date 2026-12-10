@@ -4,6 +4,7 @@ import type { PhotoCredit as Credit } from "@/data/destination-photos";
 /** Credit line required by the photo's free licence (author, licence, source; the photo is cropped and resized). */
 export function PhotoCredit({ credit, locale, className = "" }: { credit: Credit; locale: Locale; className?: string }) {
   const en = locale === "en";
+  const via = credit.source.includes("flickr.com") ? "Flickr" : "Wikimedia Commons";
   return (
     <p className={`text-xs ${className}`}>
       {en ? "Photo" : "Photo"}:{" "}
@@ -18,7 +19,7 @@ export function PhotoCredit({ credit, locale, className = "" }: { credit: Credit
       ) : (
         credit.license
       )}
-      , {en ? "via Wikimedia Commons, cropped" : "via Wikimedia Commons, recadrée"}
+      , {en ? `via ${via}, cropped` : `via ${via}, recadrée`}
     </p>
   );
 }
