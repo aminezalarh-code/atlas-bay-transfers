@@ -58,6 +58,15 @@ export const TOWN_ROUTES: TownRoute[] = [
   t("fes-oujda", { en: "Fes", fr: "Fès" }, { en: "Oujda & Saïdia", fr: "Oujda et Saïdia" }, "fes-to-oujda-taxi", "taxi-fes-oujda"),
   t("marrakech-safi", { en: "Marrakech", fr: "Marrakech" }, { en: "Safi", fr: "Safi" }, "marrakech-to-safi-taxi", "taxi-marrakech-safi"),
   t("casablanca-safi", { en: "Casablanca", fr: "Casablanca" }, { en: "Safi", fr: "Safi" }, "casablanca-to-safi-taxi", "taxi-casablanca-safi"),
+  // Added 2026-12-10: towns served from a base that had no trip page (El Jadida, Imsouane, Taroudant, Tafraout, Mirleft/Sidi Ifni, Ouzoud, Ifrane, Merzouga from Fes).
+  t("casablanca-el-jadida", { en: "Casablanca", fr: "Casablanca" }, { en: "El Jadida", fr: "El Jadida" }, "casablanca-to-el-jadida-taxi", "taxi-casablanca-el-jadida"),
+  t("agadir-imsouane", { en: "Agadir", fr: "Agadir" }, { en: "Imsouane", fr: "Imsouane" }, "agadir-to-imsouane-taxi", "taxi-agadir-imsouane"),
+  t("agadir-taroudant", { en: "Agadir", fr: "Agadir" }, { en: "Taroudant", fr: "Taroudant" }, "agadir-to-taroudant-taxi", "taxi-agadir-taroudant"),
+  t("agadir-tafraout", { en: "Agadir", fr: "Agadir" }, { en: "Tafraout", fr: "Tafraout" }, "agadir-to-tafraout-taxi", "taxi-agadir-tafraout"),
+  t("agadir-sidi-ifni", { en: "Agadir", fr: "Agadir" }, { en: "Mirleft & Sidi Ifni", fr: "Mirleft et Sidi Ifni" }, "agadir-to-sidi-ifni-taxi", "taxi-agadir-sidi-ifni"),
+  t("marrakech-ouzoud", { en: "Marrakech", fr: "Marrakech" }, { en: "Ouzoud Falls", fr: "Ouzoud" }, "marrakech-to-ouzoud-taxi", "taxi-marrakech-ouzoud"),
+  t("fes-ifrane", { en: "Fes", fr: "Fès" }, { en: "Ifrane", fr: "Ifrane" }, "fes-to-ifrane-taxi", "taxi-fes-ifrane"),
+  t("fes-merzouga", { en: "Fes", fr: "Fès" }, { en: "Merzouga", fr: "Merzouga" }, "fes-to-merzouga-taxi", "taxi-fes-merzouga"),
 ];
 
 export function getTownRoute(id: string | undefined): TownRoute | undefined {

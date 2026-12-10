@@ -493,7 +493,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["CMN"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["casablanca-el-jadida"],
     alt: { en: "The Portuguese cistern of El Jadida", fr: "La citerne portugaise d'El Jadida" },
   },
   {
@@ -619,7 +619,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["AGA", "RAK"],
     routeDestIds: ["imsouane"],
-    townIds: [],
+    townIds: ["agadir-imsouane"],
     alt: { en: "The beach and cliffs of Imsouane", fr: "La plage et les falaises d'Imsouane" },
   },
   {
@@ -648,7 +648,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["AGA"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["agadir-taroudant"],
     alt: { en: "The earthen ramparts of Taroudant", fr: "Les remparts en terre de Taroudant" },
   },
   {
@@ -803,7 +803,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["FEZ", "RAK"],
     routeDestIds: ["merzouga", "erfoud", "rissani", "errachidia", "midelt"],
-    townIds: ["marrakech-merzouga"],
+    townIds: ["marrakech-merzouga","fes-merzouga"],
     alt: { en: "Orange sand dunes of Erg Chebbi in Merzouga", fr: "Les dunes de sable orange de l'Erg Chebbi à Merzouga" },
   },
   {
@@ -876,7 +876,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["RAK"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["marrakech-ouzoud"],
     alt: { en: "The Ouzoud waterfalls", fr: "Les cascades d'Ouzoud" },
   },
   {
@@ -905,7 +905,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["FEZ"],
     routeDestIds: ["ifrane", "azrou"],
-    townIds: [],
+    townIds: ["fes-ifrane"],
     alt: { en: "Atlas cedar forest near Ifrane", fr: "Forêt de cèdres de l'Atlas près d'Ifrane" },
   },
   {
@@ -963,7 +963,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["AGA"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["agadir-tafraout"],
     alt: { en: "Granite boulders and palm trees near Tafraout", fr: "Rochers de granit et palmiers près de Tafraout" },
   },
   {
@@ -995,7 +995,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["AGA"],
     routeDestIds: [],
-    townIds: [],
+    townIds: ["agadir-sidi-ifni"],
     alt: { en: "The red cliffs of Legzira beach", fr: "Les falaises rouges de la plage de Legzira" },
   },
 ];

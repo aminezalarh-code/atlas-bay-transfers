@@ -3704,4 +3704,932 @@ export const TOWN_CONTENT: Record<string, Localized<RouteContent>> = {
       ]
     }
   },
+  "casablanca-el-jadida": {
+    "en": {
+      "title": "Casablanca to El Jadida Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Casablanca hotel, station or address to El Jadida and its Portuguese City on the Atlantic. A car for your group only, price confirmed before the ride.",
+      "h1": "Casablanca to El Jadida taxi with a private driver",
+      "answer": "A private taxi from Casablanca to El Jadida is a car with a driver for your group only, from your address in Casablanca to your hotel or address in El Jadida. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Casablanca the trip runs south-west down the Atlantic side of Morocco to El Jadida, much of it on the motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Some travelers ask for a stop in Azemmour, the old town above the Oum Er-Rbia river, on the way. Ask when you book: we confirm whether a stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "ONCF trains and coaches run between Casablanca and El Jadida and cost less per person; check current times with ONCF and the bus companies. Shared grand taxis leave when every seat is sold."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Casablanca, drop-off in El Jadida",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment, the port or the train station in Casablanca, at the time you choose.",
+            "In El Jadida the driver takes you to your hotel or address, near the Portuguese City, the beach or the resorts north of town; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Casablanca to El Jadida?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Casablanca to El Jadida?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from El Jadida to Casablanca?",
+          "topic": "return",
+          "a": "Yes, we also drive El Jadida to Casablanca: send the trip the other way on WhatsApp. We have no base in El Jadida, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Casablanca El Jadida : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel, gare ou adresse à Casablanca jusqu'à El Jadida et sa Cité portugaise. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Casablanca – El Jadida avec chauffeur privé",
+      "answer": "Un taxi privé de Casablanca à El Jadida, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Casablanca jusqu'à votre hôtel ou votre adresse à El Jadida. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Casablanca, le trajet descend vers le sud-ouest le long de l'Atlantique jusqu'à El Jadida, en grande partie par l'autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Certains voyageurs demandent un arrêt à Azemmour, la vieille ville au-dessus de l'Oum Er-Rbia, sur la route. Demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des trains ONCF et des cars relient Casablanca à El Jadida et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès de l'ONCF et des compagnies. Les grands taxis partagés partent quand toutes les places sont vendues."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Casablanca, arrivée à El Jadida",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement, au port ou à la gare de Casablanca, à l'heure que vous choisissez.",
+            "À El Jadida, le chauffeur vous dépose à votre hôtel ou à votre adresse, près de la Cité portugaise, de la plage ou des complexes au nord de la ville : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Casablanca à El Jadida ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Casablanca à El Jadida en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet El Jadida – Casablanca ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'El Jadida à Casablanca : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à El Jadida : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "agadir-imsouane": {
+    "en": {
+      "title": "Agadir to Imsouane Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Agadir or Taghazout hotel to Imsouane, the surf village on its quiet bay. A car for your group only, price confirmed before the ride.",
+      "h1": "Agadir to Imsouane taxi with a private driver",
+      "answer": "A private taxi from Agadir to Imsouane is a car with a driver for your group only, from your address in Agadir to your hotel or address in Imsouane. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Agadir the road runs north along the Atlantic coast, past Taghazout and the surf villages, then a smaller road leads down to the bay of Imsouane. It is a coast road with bends and villages, not a motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "If you want a stop at a viewpoint over the ocean or a coffee in Taghazout on the way, ask when you book: we confirm whether it is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches and shared grand taxis use the coast road between Agadir and Essaouira, but few go down to the village itself, so travelers often need another car for the last stretch. There is no train south of Marrakech. Check current options locally."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Agadir, drop-off in Imsouane",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment or address in Agadir, or along the bay up to Taghazout, at the time you choose.",
+            "In Imsouane the driver takes you to your surf camp, guesthouse or apartment in the village or above the bay; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Agadir to Imsouane?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Agadir to Imsouane?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Imsouane to Agadir?",
+          "topic": "return",
+          "a": "Yes, we also drive Imsouane to Agadir: send the trip the other way on WhatsApp. We have no base in Imsouane, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Agadir Imsouane : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel à Agadir ou Taghazout jusqu'à Imsouane, le village de surf et sa baie. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Agadir – Imsouane avec chauffeur privé",
+      "answer": "Un taxi privé d'Agadir à Imsouane, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Agadir jusqu'à votre hôtel ou votre adresse à Imsouane. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Agadir, la route longe la côte atlantique vers le nord, passe Taghazout et les villages de surf, puis une route plus petite descend vers la baie d'Imsouane. C'est une route côtière avec des virages et des villages, pas une autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Pour un arrêt à un point de vue sur l'océan ou un café à Taghazout en route, demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars et des grands taxis partagés empruntent la route côtière entre Agadir et Essaouira, mais peu descendent jusqu'au village : il faut souvent une autre voiture pour la fin du trajet. Il n'y a pas de train au sud de Marrakech. Renseignez-vous sur place."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Agadir, arrivée à Imsouane",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement ou à votre adresse à Agadir, ou le long de la baie jusqu'à Taghazout, à l'heure que vous choisissez.",
+            "À Imsouane, le chauffeur vous dépose à votre surf camp, votre maison d'hôtes ou votre appartement, dans le village ou au-dessus de la baie : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi d'Agadir à Imsouane ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps d'Agadir à Imsouane en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Imsouane – Agadir ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Imsouane à Agadir : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Imsouane : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "agadir-taroudant": {
+    "en": {
+      "title": "Agadir to Taroudant Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Agadir hotel to Taroudant, the walled market town of the Souss valley. A car for your group only, price confirmed before the ride.",
+      "h1": "Agadir to Taroudant taxi with a private driver",
+      "answer": "A private taxi from Agadir to Taroudant is a car with a driver for your group only, from your address in Agadir to your hotel or address in Taroudant. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Agadir the road heads east across the Souss plain, among orange groves and argan trees, to the walled town of Taroudant. It is an ordinary road with villages and lorries, not a motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Travelers sometimes ask for a stop at an argan cooperative on the way. Ask when you book: we confirm whether it is possible, and any extra cost, before the ride. If you visit Taroudant for the day and want the driver to wait and drive you back, ask too."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches and shared grand taxis link Agadir, often from Inezgane, with Taroudant and cost less per person; check current times locally. There is no train south of Marrakech."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Agadir, drop-off in Taroudant",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment or address in Agadir, or along the bay up to Taghazout, at the time you choose.",
+            "Inside the ramparts some lanes of the souks are too narrow for a car. The driver takes you to your riad or hotel, or to the nearest point a car can reach, agreed when you book. Hotels outside the walls are reached at the door."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Agadir to Taroudant?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Agadir to Taroudant?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Taroudant to Agadir?",
+          "topic": "return",
+          "a": "Yes, we also drive Taroudant to Agadir: send the trip the other way on WhatsApp. We have no base in Taroudant, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Agadir Taroudant : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel à Agadir jusqu'à Taroudant, la ville fortifiée de la vallée du Souss. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Agadir – Taroudant avec chauffeur privé",
+      "answer": "Un taxi privé d'Agadir à Taroudant, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Agadir jusqu'à votre hôtel ou votre adresse à Taroudant. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Agadir, la route part vers l'est à travers la plaine du Souss, entre orangeraies et arganiers, jusqu'à la ville fortifiée de Taroudant. C'est une route ordinaire avec des villages et des camions, pas une autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Certains voyageurs demandent un arrêt dans une coopérative d'argan en route. Demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et son éventuel coût. Si vous visitez Taroudant pour la journée et voulez que le chauffeur attende pour le retour, demandez-le aussi."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars et des grands taxis partagés relient Agadir, souvent depuis Inezgane, à Taroudant et coûtent moins cher par personne : renseignez-vous sur les horaires sur place. Il n'y a pas de train au sud de Marrakech."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Agadir, arrivée à Taroudant",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement ou à votre adresse à Agadir, ou le long de la baie jusqu'à Taghazout, à l'heure que vous choisissez.",
+            "Dans les remparts, certaines ruelles des souks sont trop étroites pour une voiture. Le chauffeur vous dépose à votre riad ou hôtel, ou au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors des murs sont desservis à la porte."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi d'Agadir à Taroudant ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps d'Agadir à Taroudant en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Taroudant – Agadir ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Taroudant à Agadir : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Taroudant : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "agadir-tafraout": {
+    "en": {
+      "title": "Agadir to Tafraout Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Agadir hotel to Tafraout in the Anti-Atlas, among pink granite rocks and almond trees. A car for your group only, price confirmed before the ride.",
+      "h1": "Agadir to Tafraout taxi with a private driver",
+      "answer": "A private taxi from Agadir to Tafraout is a car with a driver for your group only, from your address in Agadir to your hotel or address in Tafraout. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Agadir the trip heads south-east into the Anti-Atlas mountains, either through Tiznit or over the mountain road by Aït Baha, to Tafraout among pink granite rocks and almond trees. Expect long series of bends rather than a motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "A mountain drive is better with breaks. Ask when you book if you want a viewpoint stop or a visit to the painted rocks near Tafraout: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "A few coaches and shared grand taxis serve Tafraout, often with a change in Tiznit, and departures are limited; check current times locally. There is no train south of Marrakech."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Agadir, drop-off in Tafraout",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment or address in Agadir, or along the bay up to Taghazout, at the time you choose.",
+            "In Tafraout the driver takes you to your hotel or guesthouse in town or in the villages of the Ammeln valley; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Agadir to Tafraout?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Agadir to Tafraout?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Tafraout to Agadir?",
+          "topic": "return",
+          "a": "Yes, we also drive Tafraout to Agadir: send the trip the other way on WhatsApp. We have no base in Tafraout, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Agadir Tafraout : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel à Agadir jusqu'à Tafraout, dans l'Anti-Atlas, entre granit rose et amandiers. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Agadir – Tafraout avec chauffeur privé",
+      "answer": "Un taxi privé d'Agadir à Tafraout, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Agadir jusqu'à votre hôtel ou votre adresse à Tafraout. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Agadir, le trajet part vers le sud-est dans l'Anti-Atlas, par Tiznit ou par la route de montagne d'Aït Baha, jusqu'à Tafraout, entre rochers de granit rose et amandiers. Attendez-vous à de longues séries de virages plutôt qu'à une autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Un trajet en montagne se fait mieux avec des pauses. Demandez à la réservation si vous voulez un arrêt à un point de vue ou une visite des rochers peints près de Tafraout : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Quelques cars et grands taxis partagés desservent Tafraout, souvent avec un changement à Tiznit, et les départs sont rares : renseignez-vous sur les horaires sur place. Il n'y a pas de train au sud de Marrakech."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Agadir, arrivée à Tafraout",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement ou à votre adresse à Agadir, ou le long de la baie jusqu'à Taghazout, à l'heure que vous choisissez.",
+            "À Tafraout, le chauffeur vous dépose à votre hôtel ou maison d'hôtes, en ville ou dans les villages de la vallée des Ammeln : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi d'Agadir à Tafraout ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps d'Agadir à Tafraout en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Tafraout – Agadir ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Tafraout à Agadir : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Tafraout : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "agadir-sidi-ifni": {
+    "en": {
+      "title": "Agadir to Mirleft & Sidi Ifni Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Agadir hotel to Mirleft and Sidi Ifni, down the coast past Tiznit and Legzira beach. A car for your group only, price confirmed before the ride.",
+      "h1": "Agadir to Mirleft & Sidi Ifni taxi with a private driver",
+      "answer": "A private taxi from Agadir to Mirleft & Sidi Ifni is a car with a driver for your group only, from your address in Agadir to your hotel or address in Mirleft or Sidi Ifni. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Agadir the road runs south past Tiznit, then follows the coast to Mirleft, Legzira beach and Sidi Ifni. It is an ordinary road with villages, not a motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Travelers sometimes ask for a break in Tiznit, known for its silver jewellery souk, or at Legzira beach. Ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches run from Agadir towards Tiznit and Sidi Ifni, and shared grand taxis link Tiznit with Mirleft and Sidi Ifni; they cost less per person, but you often change on the way. Check current times locally. There is no train south of Marrakech."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Agadir, drop-off in Mirleft & Sidi Ifni",
+          "paragraphs": [
+            "The driver collects you at your hotel, apartment or address in Agadir, or along the bay up to Taghazout, at the time you choose.",
+            "In Mirleft or Sidi Ifni the driver takes you to your hotel, guesthouse or surf camp; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Agadir to Mirleft or Sidi Ifni?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Agadir to Mirleft or Sidi Ifni?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Mirleft or Sidi Ifni to Agadir?",
+          "topic": "return",
+          "a": "Yes, we also drive Mirleft or Sidi Ifni to Agadir: send the trip the other way on WhatsApp. We have no base in Mirleft or Sidi Ifni, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Agadir Mirleft et Sidi Ifni : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre hôtel à Agadir jusqu'à Mirleft et Sidi Ifni, par Tiznit et la plage de Legzira. Une voiture pour votre groupe, prix confirmé avant le trajet.",
+      "h1": "Taxi Agadir – Mirleft et Sidi Ifni avec chauffeur privé",
+      "answer": "Un taxi privé d'Agadir à Mirleft et Sidi Ifni, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Agadir jusqu'à votre hôtel ou votre adresse à Mirleft ou Sidi Ifni. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Agadir, la route descend vers le sud par Tiznit, puis suit la côte jusqu'à Mirleft, la plage de Legzira et Sidi Ifni. C'est une route ordinaire avec des villages, pas une autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Certains voyageurs demandent une pause à Tiznit, connue pour son souk des bijoux en argent, ou à la plage de Legzira. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars relient Agadir à Tiznit et Sidi Ifni, et des grands taxis partagés vont de Tiznit à Mirleft et Sidi Ifni ; ils coûtent moins cher par personne, mais il faut souvent changer en route. Renseignez-vous sur les horaires sur place. Il n'y a pas de train au sud de Marrakech."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Agadir, arrivée à Mirleft et Sidi Ifni",
+          "paragraphs": [
+            "Le chauffeur vous prend à votre hôtel, à votre appartement ou à votre adresse à Agadir, ou le long de la baie jusqu'à Taghazout, à l'heure que vous choisissez.",
+            "À Mirleft ou Sidi Ifni, le chauffeur vous dépose à votre hôtel, maison d'hôtes ou surf camp : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi d'Agadir à Mirleft ou Sidi Ifni ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps d'Agadir à Mirleft ou Sidi Ifni en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Mirleft ou Sidi Ifni – Agadir ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Mirleft ou Sidi Ifni à Agadir : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Mirleft ou Sidi Ifni : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "marrakech-ouzoud": {
+    "en": {
+      "title": "Marrakech to Ouzoud Falls Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Marrakech riad or hotel to the Ouzoud waterfalls, one way or as a day trip with the driver. Price confirmed before the ride.",
+      "h1": "Marrakech to Ouzoud Falls taxi with a private driver",
+      "answer": "A private taxi from Marrakech to Ouzoud Falls is a car with a driver for your group only, from your address in Marrakech to your hotel or address in Ouzoud Falls. For a riad in the Marrakech medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Marrakech the road heads north-east across the plains, then climbs into the foothills of the Middle Atlas in Azilal province to the falls. These are ordinary roads with villages, and bends on the last part. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Many travelers visit the falls for the day and come back to Marrakech in the evening. If you want the driver to wait and drive you back, or a break on the way, ask when you book: we confirm whether it is possible, and the price, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches and shared grand taxis go towards Azilal or Beni Mellal, but reaching the falls usually means another change; check current times locally. Group day tours also leave from Marrakech. There is no train to Ouzoud."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Marrakech, drop-off in Ouzoud Falls",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Marrakech medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "At Ouzoud the driver stops near the top of the falls or at your guesthouse. The paths down to the pools are on foot."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Marrakech to Ouzoud?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Marrakech to Ouzoud?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Ouzoud to Marrakech?",
+          "topic": "return",
+          "a": "Yes, we also drive Ouzoud to Marrakech: send the trip the other way on WhatsApp. We have no base in Ouzoud, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Marrakech Ouzoud : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Marrakech jusqu'aux cascades d'Ouzoud, en aller simple ou à la journée avec le chauffeur. Prix confirmé avant le trajet.",
+      "h1": "Taxi Marrakech – Ouzoud avec chauffeur privé",
+      "answer": "Un taxi privé de Marrakech à Ouzoud, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Marrakech jusqu'à votre hôtel ou votre adresse à Ouzoud. Pour un riad dans la médina de Marrakech, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Marrakech, la route part vers le nord-est à travers les plaines, puis monte dans les contreforts du Moyen Atlas, dans la province d'Azilal, jusqu'aux cascades. Ce sont des routes ordinaires avec des villages, et des virages sur la fin. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Beaucoup de voyageurs visitent les cascades dans la journée et rentrent à Marrakech le soir. Si vous voulez que le chauffeur attende pour le retour, ou une pause en route, demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et le prix."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars et des grands taxis partagés vont vers Azilal ou Beni Mellal, mais il faut en général changer encore pour rejoindre les cascades : renseignez-vous sur place. Des excursions en groupe partent aussi de Marrakech. Il n'y a pas de train pour Ouzoud."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Marrakech, arrivée à Ouzoud",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Marrakech. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Ouzoud, le chauffeur s'arrête près du haut des cascades ou à votre maison d'hôtes. Les sentiers qui descendent vers les bassins se font à pied."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Marrakech à Ouzoud ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Marrakech à Ouzoud en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Ouzoud – Marrakech ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Ouzoud à Marrakech : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Ouzoud : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "fes-ifrane": {
+    "en": {
+      "title": "Fes to Ifrane Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Fes riad or hotel to Ifrane in the Middle Atlas, one way or as a day trip with the cedar forest. Price confirmed before the ride.",
+      "h1": "Fes to Ifrane taxi with a private driver",
+      "answer": "A private taxi from Fes to Ifrane is a car with a driver for your group only, from your address in Fes to your hotel or address in Ifrane. For a riad in the Fes medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Fes the road heads south and climbs into the Middle Atlas to Ifrane, the mountain town of sloping roofs and parks, surrounded by cedar and oak forests. In winter snow can slow the road near the top. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "Some travelers combine Ifrane with the cedar forest near Azrou, where Barbary macaques live, as a day trip from Fes. If you want stops or the driver to wait and drive you back, ask when you book: we confirm whether it is possible, and the price, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches and shared grand taxis run between Fes and Ifrane and cost less per person; check current times locally. There is no train to Ifrane."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Fes, drop-off in Ifrane",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Fes medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "In Ifrane the driver takes you to your hotel, chalet or address, or to the town centre near the stone lion; put the exact address in your booking."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Fes to Ifrane?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Fes to Ifrane?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Ifrane to Fes?",
+          "topic": "return",
+          "a": "Yes, we also drive Ifrane to Fes: send the trip the other way on WhatsApp. We have no base in Ifrane, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Fès Ifrane : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Fès jusqu'à Ifrane, dans le Moyen Atlas, en aller simple ou à la journée avec la forêt de cèdres. Prix confirmé avant le trajet.",
+      "h1": "Taxi Fès – Ifrane avec chauffeur privé",
+      "answer": "Un taxi privé de Fès à Ifrane, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Fès jusqu'à votre hôtel ou votre adresse à Ifrane. Pour un riad dans la médina de Fès, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Fès, la route part vers le sud et monte dans le Moyen Atlas jusqu'à Ifrane, la ville de montagne aux toits pentus et aux parcs, entourée de forêts de cèdres et de chênes. En hiver, la neige peut ralentir la route en altitude. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Certains voyageurs associent Ifrane à la forêt de cèdres près d'Azrou, où vivent des magots, pour une journée depuis Fès. Pour des arrêts ou si vous voulez que le chauffeur attende pour le retour, demandez-le à la réservation : nous vous confirmons avant le trajet si c'est possible, et le prix."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars et des grands taxis partagés relient Fès à Ifrane et coûtent moins cher par personne : renseignez-vous sur les horaires sur place. Il n'y a pas de train pour Ifrane."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Fès, arrivée à Ifrane",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Fès. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Ifrane, le chauffeur vous dépose à votre hôtel, votre chalet ou votre adresse, ou au centre près du lion de pierre : indiquez l'adresse exacte dans la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Fès à Ifrane ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Fès à Ifrane en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Ifrane – Fès ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet d'Ifrane à Fès : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Ifrane : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
+  "fes-merzouga": {
+    "en": {
+      "title": "Fes to Merzouga Taxi: Private Driver | AtlasTaxiTransfers",
+      "description": "Private taxi from your Fes riad or hotel to Merzouga and the Erg Chebbi dunes, across the Middle Atlas and the Ziz valley. Price confirmed before the ride.",
+      "h1": "Fes to Merzouga taxi with a private driver",
+      "answer": "A private taxi from Fes to Merzouga is a car with a driver for your group only, from your address in Fes to your hotel or address in Merzouga. For a riad in the Fes medina, pickup is at the nearest point a car can reach, agreed when you book. The price depends on the vehicle type and your exact addresses; we confirm it before the ride.",
+      "sections": [
+        {
+          "heading": "The road",
+          "paragraphs": [
+            "From Fes the road crosses the Middle Atlas past Ifrane, Azrou and Midelt, then goes down the Ziz valley past Errachidia and Erfoud to the Erg Chebbi dunes at Merzouga. It is a long drive across mountains and desert plains, not a motorway. We give you the expected journey time when you book."
+          ]
+        },
+        {
+          "heading": "Breaks and stops on the way",
+          "paragraphs": [
+            "A long drive needs breaks. Travelers often ask for a meal stop in Midelt or a view over the palm groves of the Ziz valley. Ask when you book: we confirm whether each stop is possible, and any extra cost, before the ride."
+          ]
+        },
+        {
+          "heading": "Private taxi, grand taxi, bus or train?",
+          "paragraphs": [
+            "Coaches run from Fes towards Errachidia and Merzouga and cost less per person; check current times with the bus companies. There is no train to the desert. Group desert tours also leave from Fes."
+          ],
+          "list": [
+            "Coach, train or grand taxi: cheaper per person, fixed times or departures only when full, and another taxi at each end with your luggage.",
+            "Private taxi: one price per vehicle, leaves when you are ready, door to door with no change, which suits families, groups and heavy luggage."
+          ]
+        },
+        {
+          "heading": "Pickup in Fes, drop-off in Merzouga",
+          "paragraphs": [
+            "Cars cannot drive down most lanes of the Fes medina. If you stay in a riad, the driver waits at the nearest point a car can reach, which we agree when you book. Hotels outside the medina are collected at the door.",
+            "In Merzouga the driver takes you to your hotel, guesthouse or the meeting point of your desert camp, where the camp team usually takes over for the last part into the dunes; give us the camp's details when you book."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a taxi from Fes to Merzouga?",
+          "topic": "cost",
+          "a": "The price depends on the vehicle type and your exact addresses. Send your trip on WhatsApp and we confirm a fixed price before the ride."
+        },
+        {
+          "q": "How long is the drive from Fes to Merzouga?",
+          "a": "It depends on your exact addresses, the road, traffic and the breaks you take. We give you the expected journey time when you book."
+        },
+        {
+          "q": "Do you also drive from Merzouga to Fes?",
+          "topic": "return",
+          "a": "Yes, we also drive Merzouga to Fes: send the trip the other way on WhatsApp. We have no base in Merzouga, so ask us; we confirm the pickup and the price when you book."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send your trip on WhatsApp or call us: the two towns, date and time, your exact pickup and drop-off addresses, number of passengers, luggage, the stops you want and the vehicle type (sedan or SUV, minivan or van). We confirm the vehicle type and the price before the ride."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Taxi Fès Merzouga : chauffeur privé | AtlasTaxiTransfers",
+      "description": "Taxi privé de votre riad ou hôtel à Fès jusqu'à Merzouga et les dunes de l'Erg Chebbi, par le Moyen Atlas et la vallée du Ziz. Prix confirmé avant le trajet.",
+      "h1": "Taxi Fès – Merzouga avec chauffeur privé",
+      "answer": "Un taxi privé de Fès à Merzouga, c'est une voiture avec chauffeur pour votre seul groupe, de votre adresse à Fès jusqu'à votre hôtel ou votre adresse à Merzouga. Pour un riad dans la médina de Fès, la prise en charge se fait au point le plus proche accessible en voiture, convenu à la réservation. Le prix dépend du type de véhicule et de vos adresses exactes ; nous vous le confirmons avant le trajet.",
+      "sections": [
+        {
+          "heading": "La route",
+          "paragraphs": [
+            "Depuis Fès, la route traverse le Moyen Atlas par Ifrane, Azrou et Midelt, puis descend la vallée du Ziz par Errachidia et Erfoud jusqu'aux dunes de l'Erg Chebbi à Merzouga. C'est un long trajet à travers montagnes et plaines désertiques, pas une autoroute. Nous vous donnons la durée prévue à la réservation."
+          ]
+        },
+        {
+          "heading": "Pauses et arrêts en route",
+          "paragraphs": [
+            "Un long trajet demande des pauses. Les voyageurs demandent souvent un arrêt repas à Midelt ou un point de vue sur les palmeraies de la vallée du Ziz. Demandez-le à la réservation : nous vous confirmons avant le trajet si chaque arrêt est possible, et son éventuel coût."
+          ]
+        },
+        {
+          "heading": "Taxi privé, grand taxi, car ou train ?",
+          "paragraphs": [
+            "Des cars relient Fès à Errachidia et Merzouga et coûtent moins cher par personne : vérifiez les horaires en vigueur auprès des compagnies. Il n'y a pas de train vers le désert. Des circuits en groupe vers le désert partent aussi de Fès."
+          ],
+          "list": [
+            "Car, train ou grand taxi : moins chers par personne, horaires fixes ou départ quand la voiture est pleine, et un autre taxi à chaque bout avec vos bagages.",
+            "Taxi privé : un prix par véhicule, départ quand vous êtes prêts, de porte à porte sans changement, idéal pour les familles, les groupes et les gros bagages."
+          ]
+        },
+        {
+          "heading": "Prise en charge à Fès, arrivée à Merzouga",
+          "paragraphs": [
+            "Les voitures ne circulent pas dans la plupart des ruelles de la médina de Fès. Si vous logez dans un riad, le chauffeur vous attend au point le plus proche accessible en voiture, convenu à la réservation. Les hôtels hors médina sont desservis à la porte.",
+            "À Merzouga, le chauffeur vous dépose à votre hôtel, votre maison d'hôtes ou au point de rendez-vous de votre camp, où l'équipe du camp prend en général le relais pour la fin du trajet dans les dunes : donnez-nous les coordonnées du camp à la réservation."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un taxi de Fès à Merzouga ?",
+          "topic": "cost",
+          "a": "Le prix dépend du type de véhicule et de vos adresses exactes. Envoyez votre trajet sur WhatsApp : nous vous confirmons un prix fixe avant le trajet."
+        },
+        {
+          "q": "Combien de temps de Fès à Merzouga en voiture ?",
+          "a": "Cela dépend de vos adresses exactes, de la route, de la circulation et des pauses. Nous vous donnons la durée prévue à la réservation."
+        },
+        {
+          "q": "Faites-vous aussi le trajet Merzouga – Fès ?",
+          "topic": "return",
+          "a": "Oui, nous faisons aussi le trajet de Merzouga à Fès : envoyez-nous le trajet dans l'autre sens sur WhatsApp. Nous n'avons pas de base à Merzouga : demandez-nous, nous vous confirmons la prise en charge et le prix à la réservation."
+        },
+        {
+          "q": "Comment réserver ?",
+          "a": "Envoyez votre trajet sur WhatsApp ou appelez-nous : les deux villes, la date et l'heure, vos adresses exactes de départ et d'arrivée, le nombre de passagers, les bagages, les arrêts souhaités et le type de véhicule (berline ou SUV, minivan ou van). Nous vous confirmons le type de véhicule et le prix avant le trajet."
+        }
+      ]
+    }
+  },
 };
