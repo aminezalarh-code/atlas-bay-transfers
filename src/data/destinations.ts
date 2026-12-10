@@ -9,7 +9,7 @@ import type { AirportCode, Localized } from "@/types";
  * Facts only: well-known sights, no distances, driving times, prices, opening hours or tickets.
  * `bases` = our bases that serve the place, nearest first ([] = not near any base: the page says so).
  * `routeDestIds` = destination IDs of our airport routes (src/data/airports.ts) that go there.
- * `townIds` = our town-to-town pages that go there (src/data/town-routes.ts).
+ * `townIds` = our town-to-town pages that go there or leave from there (src/data/town-routes.ts).
  */
 export type DestinationTheme = "cities" | "coast" | "nature";
 
@@ -148,7 +148,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["RAK"],
     routeDestIds: ["marrakech"],
-    townIds: ["marrakech-essaouira", "marrakech-agadir", "marrakech-ourika", "marrakech-imlil", "marrakech-ouarzazate", "marrakech-merzouga"],
+    townIds: ["marrakech-essaouira", "marrakech-agadir", "marrakech-ourika", "marrakech-imlil", "marrakech-ouarzazate", "marrakech-merzouga", "marrakech-casablanca", "marrakech-taghazout", "marrakech-fes", "marrakech-safi", "marrakech-ouzoud"],
     alt: { en: "Jemaa el-Fna square in Marrakech at the end of the day", fr: "La place Jemaa el-Fna à Marrakech en fin de journée" },
   },
   {
@@ -201,7 +201,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["FEZ"],
     routeDestIds: ["fes"],
-    townIds: ["fes-meknes", "fes-chefchaouen", "casablanca-fes", "marrakech-fes"],
+    townIds: ["fes-meknes", "fes-chefchaouen", "casablanca-fes", "marrakech-fes", "fes-al-hoceima", "fes-oujda", "fes-ifrane", "fes-merzouga"],
     alt: { en: "Dye vats of the Chouara tannery in Fes", fr: "Les cuves de teinture de la tannerie Chouara à Fès" },
   },
   {
@@ -318,7 +318,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["CMN"],
     routeDestIds: ["casablanca"],
-    townIds: ["casablanca-rabat", "marrakech-casablanca", "casablanca-fes", "casablanca-tangier", "casablanca-chefchaouen"],
+    townIds: ["casablanca-rabat", "marrakech-casablanca", "casablanca-fes", "casablanca-tangier", "casablanca-chefchaouen", "casablanca-safi", "casablanca-el-jadida"],
     alt: { en: "Casablanca at sunrise with the Hassan II Mosque", fr: "Casablanca au lever du soleil avec la mosquée Hassan II" },
   },
   {
@@ -356,7 +356,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["TNG"],
     routeDestIds: ["tangier"],
-    townIds: ["tangier-chefchaouen", "tangier-tetouan", "tangier-asilah", "casablanca-tangier"],
+    townIds: ["tangier-chefchaouen", "tangier-tetouan", "tangier-asilah", "casablanca-tangier", "tangier-al-hoceima"],
     alt: { en: "Cap Spartel lighthouse near Tangier", fr: "Le phare du cap Spartel près de Tanger" },
   },
   {
@@ -555,7 +555,7 @@ export const MOROCCO_DESTINATIONS: MoroccoDestination[] = [
     ],
     bases: ["AGA"],
     routeDestIds: ["agadir"],
-    townIds: ["agadir-taghazout", "agadir-essaouira", "marrakech-agadir"],
+    townIds: ["agadir-taghazout", "agadir-essaouira", "marrakech-agadir", "agadir-imsouane", "agadir-taroudant", "agadir-tafraout", "agadir-sidi-ifni"],
     alt: { en: "The bay of Agadir seen from above", fr: "La baie d'Agadir vue d'en haut" },
   },
   {
