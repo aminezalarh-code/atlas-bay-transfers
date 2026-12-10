@@ -237,3 +237,11 @@ dakhla-oyster-farms has no free photo and uses the Dakhla photo.
 | dakhla-kitesurf | [Kitesurf-Dakhla-Morocco (5).JPG](https://commons.wikimedia.org/wiki/File:Kitesurf-Dakhla-Morocco_(5).JPG) | Nomadz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | morocco-mall | [Casablanca Day Trip (Aquadream at Morocco Mall) - Flickr 8587110661](https://www.flickr.com/photos/shawnatregunna/8587110661/) | Shawna Tregunna | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | fes-cooking-class | [Fez, Morocco- Cooking.jpg](https://commons.wikimedia.org/wiki/File:Fez,_Morocco-_Cooking.jpg) | nathalie_r | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+
+
+## Photos added 2026-12-10 (Terres d'Amanar, Agadir hammam)
+
+| Page | File | Author | Licence |
+| --- | --- | --- | --- |
+| terres-amanar | [Amanar.jpg](https://commons.wikimedia.org/wiki/File:Amanar.jpg) | Chafikazul | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| agadir-hammam | [Hammam Saffarin DSCF6564.jpg](https://commons.wikimedia.org/wiki/File:Hammam_Saffarin_DSCF6564.jpg) | R Prazeres | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
